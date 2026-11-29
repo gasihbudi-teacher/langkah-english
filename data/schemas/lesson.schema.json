@@ -14,11 +14,11 @@
     },
     "rangkuman": {
       "type": "object",
-      "required": ["idea", "example"],
-      "dependentRequired": {"question": ["answer"], "answer": ["question"]},
+      "required": ["idea", "example", "exampleExplanation"],
       "properties": {
         "idea": {"type": "string", "pattern": "\\S"},
         "example": {"type": "string", "pattern": "\\S"},
+        "exampleExplanation": {"type": "string", "pattern": "\\S"},
         "extra": {
           "type": "object",
           "required": ["label", "text"],
@@ -27,9 +27,7 @@
             "text": {"type": "string", "pattern": "\\S"}
           },
           "additionalProperties": false
-        },
-        "question": {"type": "string", "pattern": "\\S"},
-        "answer": {"type": "string", "pattern": "\\S"}
+        }
       },
       "additionalProperties": false
     },

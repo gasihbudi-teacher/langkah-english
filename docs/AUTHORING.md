@@ -206,6 +206,6 @@ Run the full Python validator and all Node `.mjs` tests, including `tests/v7-qua
 
 ## Optional Rangkuman view
 
-Add a top-level `rangkuman` object to a lesson to offer a quick-start view. Write `idea` in plain Indonesian and put one short English example in `example`. Use a newline to show each sentence of a contrast on its own line. Add both `question` and `answer` for a quick check, or omit both. The question stays visible and the answer opens on request.
+Add a top-level `rangkuman` object to a lesson to offer a quick-start view. Write `idea` in plain Indonesian and put one short English example in `example`. Use a newline to show each sentence of a contrast on its own line. In `exampleExplanation`, add one or two short sentences in Indonesian that point out what to notice. This explanation appears directly below the example.
 
-Add `extra` only when the example needs optional help. Use `{"label":"Petunjuk","text":"..."}` for a hint, translation, or short explanation. Keep information needed to attempt the question in the visible summary. Students choose a view when arriving at a lesson with `rangkuman`. Lessons without this field open directly in the full view.
+Add `extra` only when the example needs optional help. Use `{"label":"Petunjuk","text":"..."}` for a hint, translation, or short explanation. Use the shared Latihan section for practice questions. Students choose a view when arriving at a lesson with `rangkuman`. Lessons without this field open directly in the full view.

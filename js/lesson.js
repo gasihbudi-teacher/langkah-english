@@ -41,10 +41,8 @@ try{
       <p lang="id">${formatIdText(summary.idea)}</p>
       <h2>${t('summaryExample')}</h2>
       <p lang="en" class="summary-example">${esc(summary.example)}</p>
+      <p lang="id">${formatIdText(summary.exampleExplanation)}</p>
       ${summary.extra?`<details class="summary-disclosure"><summary lang="id">${esc(summary.extra.label)}</summary><p lang="id">${formatIdText(summary.extra.text)}</p></details>`:''}
-      ${summary.question?`<h2>${t('summaryTry')}</h2>
-      <p lang="id">${formatIdText(summary.question)}</p>
-      <details class="summary-disclosure"><summary>${t('summaryAnswer')}</summary><p lang="id">${formatIdText(summary.answer)}</p></details>`:''}
     </section>`;
   }
 
