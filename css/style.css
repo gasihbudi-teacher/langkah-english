@@ -996,3 +996,30 @@ body {
   padding: 0 .45rem;
   font-size: .75rem;
 }
+
+/* Optional quick-start view for lessons with an authored summary. */
+.lesson-view-controls, .lesson-view-buttons {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem;
+}
+.lesson-view-controls { justify-content: space-between; margin: 1rem 0; }
+.lesson-view-buttons button[aria-pressed="false"] {
+  color: var(--forest); background: var(--surface); border-color: var(--control-line);
+}
+.lesson-summary-view {
+  padding: clamp(1rem, 3vw, 1.6rem); border: 1px solid var(--line);
+  border-radius: 18px; background: var(--surface);
+}
+.lesson-summary-view h2 { margin: 1rem 0 .4rem; font: 700 1.15rem/1.35 var(--body); }
+.lesson-summary-view h2:first-child { margin-top: 0; }
+.lesson-summary-view p { margin: 0 0 .65rem; }
+.lesson-summary-view .summary-example {
+  white-space: pre-line; padding: .75rem; border-radius: 10px; background: var(--paper);
+}
+.summary-disclosure { padding: 0 .75rem; background: var(--wash, var(--paper)); border-radius: 10px; }
+.summary-disclosure > summary { min-height: 44px; padding: .65rem 0; cursor: pointer; }
+.summary-disclosure > p { padding-bottom: .75rem; }
+#lesson-practice { margin-top: 1.5rem; }
+
+.compact-lesson-intro .reading-intro > p,
+.compact-lesson-intro .reading-intro .learning-meta { display: none; }
+.compact-lesson-intro .reading-intro h1 { margin-bottom: 0; }

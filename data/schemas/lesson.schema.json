@@ -12,6 +12,27 @@
     "id": {
       "type": "string"
     },
+    "rangkuman": {
+      "type": "object",
+      "required": ["idea", "example"],
+      "dependentRequired": {"question": ["answer"], "answer": ["question"]},
+      "properties": {
+        "idea": {"type": "string", "pattern": "\\S"},
+        "example": {"type": "string", "pattern": "\\S"},
+        "extra": {
+          "type": "object",
+          "required": ["label", "text"],
+          "properties": {
+            "label": {"type": "string", "pattern": "\\S"},
+            "text": {"type": "string", "pattern": "\\S"}
+          },
+          "additionalProperties": false
+        },
+        "question": {"type": "string", "pattern": "\\S"},
+        "answer": {"type": "string", "pattern": "\\S"}
+      },
+      "additionalProperties": false
+    },
     "objectives": {
       "type": "array",
       "items": {

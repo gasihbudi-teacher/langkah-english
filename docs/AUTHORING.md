@@ -203,3 +203,9 @@ Write `[[simple present]]`, `[[subject]]`, `[[have been]]`, or `[[will]]`. The r
 Do not add on-page filters. The generic `js/pathway.js` groups resources from `data/catalog.json` into native HTML `<details>` lists. Grade navigation links should point to `#grade-9-materi` or `#grade-9-latihan`, etc., or the older `#grade-9` anchor (supported). Keep data IDs and progress storage keys stable.
 
 Run the full Python validator and all Node `.mjs` tests, including `tests/v7-quality.mjs`. Preview the static site over HTTP in a **normal mobile browser** to verify the guide, checkpoint answers and language switch, accordion sections, and existing quizzes. Do not claim an independent teacher/real-browser review unless it has happened.
+
+## Optional Rangkuman view
+
+Add a top-level `rangkuman` object to a lesson to offer a quick-start view. Write `idea` in plain Indonesian and put one short English example in `example`. Use a newline to show each sentence of a contrast on its own line. Add both `question` and `answer` for a quick check, or omit both. The question stays visible and the answer opens on request.
+
+Add `extra` only when the example needs optional help. Use `{"label":"Petunjuk","text":"..."}` for a hint, translation, or short explanation. Keep information needed to attempt the question in the visible summary. Students choose a view when arriving at a lesson with `rangkuman`. Lessons without this field open directly in the full view.
