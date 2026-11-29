@@ -1,5 +1,6 @@
 """Run with python3 tests/lesson-views-browser.py (Playwright and Chromium)."""
 import json
+import re
 import shutil
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -36,8 +37,20 @@ def verify_lesson(page, url, resource):
     data = json.loads((ROOT / resource["file"]).read_text())
     panel = page.locator("#lesson-summary-view")
     if "blocks" in data["rangkuman"]:
-        expected = " ".join(b["text"] for b in data["rangkuman"]["blocks"])
-        assert " ".join(panel.inner_text().split()) == " ".join(expected.split())
+        expected = []
+        for block in data["rangkuman"]["blocks"]:
+            value = block["text"]
+            if block["type"] == "heading":
+                value = re.sub(r"^(\d+)\. ", r"\1 ", value)
+            if block["type"] != "text" or value.strip() != "---":
+                expected.append(value)
+        assert panel.inner_text().split() == " ".join(expected).split()
+        if resource["id"] == "grade12-discussion-text":
+            cards = panel.locator(".summary-section")
+            expect(cards).to_have_count(4)
+            expect(cards.locator("h2 .summary-section-number")).to_have_text(["1", "2", "3", "4"])
+            expect(cards.nth(1).locator("h3").first).to_have_text("1. Issue (Isu)")
+            assert all(card.is_visible() for card in cards.all())
     else:
         expect(panel.locator(".summary-example")).to_have_text(data["rangkuman"]["example"])
     summary.press("Enter")

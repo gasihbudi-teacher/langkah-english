@@ -1,4 +1,4 @@
-# Handoff AI • Membuat dan mengubah halaman materi Langkah English
+# Handoff AI • Arsitektur halaman materi Langkah English dan standar Rangkuman
 
 Gunakan panduan ini jika tugasmu adalah membuat **Rangkuman**, mengubah **Penjelasan Bertahap**, atau mengintegrasikan satu materi lengkap. Hasil penulisan materi adalah JSON UTF-8. Satu materi memakai satu ID, satu berkas konten, satu entri katalog, dan satu catatan selesai.
 
@@ -54,11 +54,20 @@ Enam bidang akar wajib adalah `id`, `rangkuman`, `objectives`, `blocks`, `practi
 
 Untuk menerbitkan contoh seperti ini, buat entri `type: "lesson"` di katalog dengan ID yang sama dan `file: "data/lessons/reading-time-signals.json"`. Salin bidang metadata dari entri nyata yang penempatannya sesuai. Lihat `data/schemas/catalog.schema.json` untuk nama dan tipe yang diizinkan.
 
+## Standar penulisan Rangkuman
+
+- Gunakan naskah yang diberikan pengguna sebagai sumber. Pertahankan isi, urutan, judul, penomoran, contoh, paragraf, dan penjelasan dari naskah. Jika naskah belum diberikan, minta naskah kepada pengguna. Penjelasan Bertahap memiliki naskah dan tujuan tersendiri.
+- Jika batas bagian, judul, atau penomoran belum jelas, tanyakan kepada pengguna sebelum menyusun JSON. Jika ada beberapa judul tanpa nomor, pastikan apakah pengguna ingin memberi nomor atau membiarkannya tanpa nomor. Setelah dikonfirmasi, hanya gunakan nomor yang disetujui.
+- Setiap bagian utama mempunyai satu kotak putih. Kotak tersusun satu kolom pada desktop maupun ponsel. Semua kotak langsung terlihat saat Rangkuman dipilih. Bantuan tambahan boleh berbentuk buka-tutup bila diminta atau tersedia sebagai bantuan opsional dalam naskah.
+- Simpan nomor judul utama di dalam teks sumber, misalnya `2. Struktur Discussion Text (Sederhana)`. Perender memindahkan angka itu ke lencana pastel berteks gelap dan menampilkan judul di sebelahnya. Angkanya muncul sekali dan mengikuti sumber, termasuk jika dimulai dari `3.`. Judul tunggal tanpa nomor tampil dalam satu kotak tanpa lencana.
+- Subbagian memakai `subheading`. Pertahankan angka subbagian sebagai teks biasa jika ada. Simpan pemisah `---` sebagai blok `text` tersendiri. Pemisah tersebut disembunyikan pada tampilan Rangkuman.
+- Gunakan `grade12-discussion-text` sebagai contoh empat kotak. Materi lain akan diperbarui satu per satu ketika pengguna memberi naskahnya.
+
 ## Dua format Rangkuman
 
-**Ringkas.** Gunakan `idea` (gagasan inti dalam bahasa Indonesia), `example` (contoh Inggris), dan `exampleExplanation` (apa yang perlu diperhatikan dalam contoh, dalam bahasa Indonesia). Ketiganya wajib dan berisi teks. Untuk pasangan kalimat, pisahkan dengan `\n`. Penjelasan contoh selalu terlihat. Satu bantuan tambahan bersifat opsional, misalnya `"extra": {"label":"Arti kata kunci","text":"[[After]] berarti sesudah."}`. Label boleh sesuai kebutuhan materi. Hilangkan seluruh `extra` jika tidak diperlukan. Latihan sudah tersedia setelah tampilan dipilih.
+**Ringkas.** Jika naskah mengikuti bentuk ini, gunakan `idea` (gagasan inti dalam bahasa Indonesia), `example` (contoh Inggris), dan `exampleExplanation` (apa yang perlu diperhatikan dalam contoh, dalam bahasa Indonesia). Ketiganya wajib dan berisi teks. Untuk pasangan kalimat, pisahkan dengan `\n`. Penjelasan contoh selalu terlihat. Satu bantuan tambahan bersifat opsional, misalnya `"extra": {"label":"Arti kata kunci","text":"[[After]] berarti sesudah."}`. Label boleh sesuai kebutuhan materi. Hilangkan seluruh `extra` jika tidak diperlukan. Latihan sudah tersedia setelah tampilan dipilih.
 
-**Naskah berbagian.** Gunakan objek dengan satu array `blocks` berisi satu atau lebih blok. Empat jenis yang didukung adalah `heading`, `subheading`, `text`, dan `example`. Urutan array adalah urutan baca. Contoh fragmen yang menggantikan nilai properti `rangkuman`:
+**Naskah berbagian.** Gunakan objek dengan satu array `blocks` berisi satu atau lebih blok. Empat jenis yang didukung adalah `heading`, `subheading`, `text`, dan `example`. Urutan array adalah urutan baca. Setiap `heading` memulai kotak baru. Isi sebelum judul pertama, jika ada dalam naskah yang sudah dikonfirmasi, tampil di kotak pembuka tersendiri. Contoh fragmen yang menggantikan nilai properti `rangkuman`:
 
 ```json
 {
@@ -71,7 +80,7 @@ Untuk menerbitkan contoh seperti ini, buat entri `type: "lesson"` di katalog den
 }
 ```
 
-Gunakan satu format per Rangkuman. Bentuk berbagian memakai perender teks aman yang sama dengan materi penuh. Bentuk ini tidak memuat kontrol latihan, scaffold, atau salinan navigasi.
+Gunakan satu format per Rangkuman. Jika naskah satu bagian tidak memiliki susunan gagasan, contoh, dan penjelasan, pakai format `blocks` dalam satu kotak sesuai naskah. Bentuk berbagian memakai perender teks aman yang sama dengan materi penuh. Bentuk ini tidak memuat kontrol latihan, scaffold, atau salinan navigasi.
 
 ## Urutan Penjelasan Bertahap dan bidang blok
 

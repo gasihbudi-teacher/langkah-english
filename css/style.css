@@ -1005,10 +1005,21 @@ body {
 .lesson-view-buttons button[aria-pressed="false"] {
   color: var(--forest); background: var(--surface); border-color: var(--control-line);
 }
-.lesson-summary-view {
+.lesson-summary-view:not(.lesson-summary-sectioned), .summary-section {
   padding: clamp(1rem, 3vw, 1.6rem); border: 1px solid var(--line);
   border-radius: 18px; background: var(--surface);
 }
+.summary-sections { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.summary-section { overflow-wrap: anywhere; }
+.summary-section-title { display: flex; align-items: baseline; gap: .65rem; }
+.summary-section-number {
+  display: inline-grid; place-items: center; flex-shrink: 0;
+  min-width: 2rem; min-height: 2rem; padding-inline: .35rem;
+  border-radius: .5rem; color: var(--ink); background: #e9ddf7;
+}
+.summary-section:nth-child(4n+2) .summary-section-number { background: #d9efe5; }
+.summary-section:nth-child(4n+3) .summary-section-number { background: #f8e9b9; }
+.summary-section:nth-child(4n+4) .summary-section-number { background: #dceaf8; }
 .lesson-summary-view h2 { margin: 1rem 0 .4rem; font: 700 1.15rem/1.35 var(--body); }
 .lesson-summary-view h2:first-child { margin-top: 0; }
 .lesson-summary-view p { margin: 0 0 .65rem; }

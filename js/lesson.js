@@ -37,8 +37,30 @@ try{
     });
   }
 
+  function renderSummarySections(items) {
+    const sections=[];
+    let section={body:[]};
+    for(const item of items){
+      if(item.type==='heading'){
+        if(section.title || section.body.length)sections.push(section);
+        section={title:item.text,body:[]};
+      }else if(item.type!=='text' || item.text.trim()!=='---' || item.idText){
+        section.body.push(item);
+      }
+    }
+    sections.push(section);
+
+    return sections.map(({title,body})=>{
+      const marker=title?.match(/^\s*(?:([0-9]+)[.)]|\(([0-9]+)\))\s+(?=\S)/);
+      const heading=title ? `<h2 class="summary-section-title" lang="id">${marker
+        ? `<span class="summary-section-number">${esc(marker[1] ?? marker[2])}</span><span>${formatIdText(title.slice(marker[0].length))}</span>`
+        : formatIdText(title)}</h2>` : '';
+      return `<section class="summary-section article-body">${heading}${blocks(body)}</section>`;
+    }).join('');
+  }
+
   function renderSummary() {
-    const content=summary.blocks ? `<div class="article-body">${blocks(summary.blocks)}</div>` : `
+    const content=summary.blocks ? `<div class="summary-sections">${renderSummarySections(summary.blocks)}</div>` : `
       <h2>${t('summaryIdea')}</h2>
       <p lang="id">${formatIdText(summary.idea)}</p>
       <h2>${t('summaryExample')}</h2>
@@ -46,7 +68,7 @@ try{
       <p lang="id">${formatIdText(summary.exampleExplanation)}</p>
       ${summary.extra?`<details class="summary-disclosure"><summary lang="id">${esc(summary.extra.label)}</summary><p lang="id">${formatIdText(summary.extra.text)}</p></details>`:''}
     `;
-    return `<section id="lesson-summary-view" class="lesson-summary-view" aria-label="${t('lessonSummaryView')}" hidden>${content}</section>`;
+    return `<section id="lesson-summary-view" class="lesson-summary-view${summary.blocks ? ' lesson-summary-sectioned' : ''}" aria-label="${t('lessonSummaryView')}" hidden>${content}</section>`;
   }
 
   function render(){

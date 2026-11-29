@@ -1,6 +1,6 @@
 # Handoff AI • Arsitektur situs Langkah English
 
-Gunakan dokumen ini untuk mengintegrasikan materi, kuis, atau kosakata ke paket situs. Untuk menulis atau mengubah isi pelajaran, gunakan juga `AI-HANDOFF-LANGKAH-ENGLISH-MATERIAL-PAGES-ARCHITECTURE.md`. Pedoman ini menjelaskan versi yang memiliki dua pilihan tampilan pada setiap materi.
+Gunakan dokumen ini untuk mengintegrasikan materi, kuis, atau kosakata ke paket situs. Untuk menulis atau mengubah isi pelajaran, gunakan juga `AI-HANDOFF-LANGKAH-ENGLISH-MATERIAL-PAGES-ARCHITECTURE-AND-RANGKUMAN-STANDARDS.md`. Pedoman ini menjelaskan versi yang memiliki dua pilihan tampilan pada setiap materi.
 
 ## Cara situs menemukan konten
 
