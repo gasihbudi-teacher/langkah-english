@@ -70,6 +70,7 @@ async def main():
   errors=[]
   desktop.on('pageerror',lambda e:errors.append(str(e)))
   await setup(desktop,'lesson.html','lesson.js','?id=grade9-reading')
+  await desktop.locator('[data-lesson-view="full"]').click()
   await desktop.locator('.scaffold-guide').wait_for()
   title=await desktop.locator('article.reading h1').inner_text()
   steps=await desktop.locator('.scaffold-step').count()
@@ -127,6 +128,7 @@ async def main():
   mobile_errors=[]
   mobile.on('pageerror',lambda e:mobile_errors.append(str(e)))
   await setup(mobile,'lesson.html','lesson.js','?id=grade9-reading')
+  await mobile.locator('[data-lesson-view="full"]').click()
   await mobile.locator('.scaffold-guide').wait_for()
   mobile_overflow=await mobile.evaluate('Math.max(document.body.scrollWidth,document.documentElement.scrollWidth)-innerWidth')
   assert mobile_overflow==0,mobile_overflow

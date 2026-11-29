@@ -2,6 +2,7 @@
 
 Use the block definitions in `data/schemas/lesson.schema.json` and the current guidance in `docs/AUTHORING.md`. Preserve published IDs, scoring and saved progress.
 
+- Every lesson has a top-level `rangkuman` for the quick view. When editing a summary, preserve the root `blocks`, `objectives`, `practice`, and `assessments`. Use the formats in [the material pages handoff](docs/AI-HANDOFF-LANGKAH-ENGLISH-MATERIAL-PAGES-ARCHITECTURE.md).
 - Write scaffold step titles without manual list numbers. Give each step a distinct teaching purpose. Revisit an example when a new question helps the learner notice a different feature.
 - Pair English and Indonesian models by meaning. Preserve names, facts, sequence and meaningful paragraph breaks.
 - When learners follow or construct one connected passage, keep the introduction, steps and model consistent in setting, characters and relevant details. Write the model as the finished passage. Put commentary about its construction in the teaching explanation.

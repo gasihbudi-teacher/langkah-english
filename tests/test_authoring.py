@@ -15,6 +15,7 @@ class AuthoringTests(unittest.TestCase):
         self.step = {"title": "Compare forms", "explanation": "Identify the verb.", "english": "Mira swims."}
         self.lesson = {
             "id": "grammar", "objectives": ["Identify verb forms."], "assessments": [],
+            "rangkuman": {"idea": "Cari kata kerja.", "example": "Mira swims.", "exampleExplanation": "[[Swims]] menunjukkan kegiatan Mira."},
             "blocks": [
                 {"type": "scaffold", "steps": [self.step, dict(self.step, english="The birds sing.")]},
                 {"type": "breakdown", "sentence": "Although it rained, we went.",
@@ -26,6 +27,23 @@ class AuthoringTests(unittest.TestCase):
             "practice": [{"id": "verb", "prompt": "She ___ daily.", "choices": ["reads", "read"],
                           "explanation": "Use the singular form.", "answer": 0}],
         }
+
+    def test_summary_contract(self):
+        lesson = deepcopy(self.lesson)
+        del lesson["rangkuman"]
+        self.assertTrue(list(content_errors("lesson", lesson)))
+        for summary in (
+            {"idea": "Konsep", "example": "She runs."},
+            {"blocks": []},
+            {"blocks": [{"type": "heading", "text": " "}]},
+            {"blocks": [self.lesson["blocks"][0]]},
+            dict(self.lesson["rangkuman"], blocks=[{"type": "text", "text": "Isi"}]),
+        ):
+            with self.subTest(summary=summary):
+                lesson["rangkuman"] = summary
+                self.assertTrue(list(content_errors("lesson", lesson)))
+        lesson["rangkuman"] = {"blocks": [{"type": "example", "text": "She runs.", "note": "Ia berlari."}]}
+        self.assertEqual(list(content_errors("lesson", lesson)), [])
 
     def test_grammar_examples_and_open_reflection(self):
         self.assertEqual(list(content_errors("lesson", self.lesson)), [])

@@ -18,6 +18,7 @@ async def main():
    errors=[]
    page.on('pageerror',lambda e:errors.append(str(e)))
    await setup(page,'lesson.html','lesson.js','?id='+lesson_id)
+   await page.locator('[data-lesson-view="full"]').click()
    await page.locator('.scaffold-guide').wait_for()
    generic=await page.locator('.scaffold-guide strong, .scaffold-guide .example-label').all_inner_texts()
    for label in ['Artinya:', 'Mengapa?', 'Coba pahami:']:

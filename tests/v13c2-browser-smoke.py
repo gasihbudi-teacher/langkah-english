@@ -79,11 +79,13 @@ async def main():
   assert ('V13-C2' in stage or 'V13-C3' in stage or 'V13-C4' in stage or 'V13-C5' in stage or 'V13-D' in stage or 'V13-D' in stage) and overflow==0,(stage,overflow)
   # TKA-03 lesson
   await setup(page,'lesson.html','lesson.js','?id=tka-classify-outline-summarize-synthesize')
+  await page.locator('[data-lesson-view="full"]').click()
   await page.wait_for_selector('.scaffold-step')
   s3=await page.locator('.scaffold-step').count(); e3=await page.locator('.worked-example').count(); m3=len((await page.locator('.scaffold-model .example-english').inner_text()).split())
   assert (s3,e3)==(11,10) and 200<=m3<=300,(s3,e3,m3,errors)
   # TKA-04 lesson
   await setup(page,'lesson.html','lesson.js','?id=tka-context-vocabulary-reference-connectors')
+  await page.locator('[data-lesson-view="full"]').click()
   await page.wait_for_selector('.scaffold-step')
   s4=await page.locator('.scaffold-step').count(); e4=await page.locator('.worked-example').count(); m4=len((await page.locator('.scaffold-model .example-english').inner_text()).split())
   assert (s4,e4)==(10,10) and 200<=m4<=300,(s4,e4,m4,errors)

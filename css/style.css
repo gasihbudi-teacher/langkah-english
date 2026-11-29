@@ -997,7 +997,7 @@ body {
   font-size: .75rem;
 }
 
-/* Optional quick-start view for lessons with an authored summary. */
+/* Lesson view controls and authored summaries. */
 .lesson-view-controls, .lesson-view-buttons {
   display: flex; flex-wrap: wrap; align-items: center; gap: .5rem;
 }

@@ -1,0 +1,100 @@
+"""Run with python3 tests/lesson-views-browser.py (Playwright and Chromium)."""
+import json
+import shutil
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from threading import Thread
+
+from playwright.sync_api import expect, sync_playwright
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class StaticFiles(SimpleHTTPRequestHandler):
+    def log_message(self, *args):
+        pass
+
+
+def assert_view(page, selected):
+    for name in ("summary", "full"):
+        button = page.locator(f'[data-lesson-view="{name}"]')
+        expect(button).to_have_attribute("aria-pressed", str(name == selected).lower())
+        assert page.locator(f"#lesson-{name}-view").is_visible() == (name == selected)
+    for element in ("#lesson-shared-content", "#lesson-practice-link"):
+        assert page.locator(element).is_visible() == (selected is not None)
+    assert page.locator("#lesson-view-cue").is_visible() == (selected is None)
+
+
+def verify_lesson(page, url, resource):
+    page.goto(url + resource["id"], wait_until="domcontentloaded")
+    summary = page.locator('[data-lesson-view="summary"]')
+    full = page.locator('[data-lesson-view="full"]')
+    assert_view(page, None)
+    summary.click()
+    assert_view(page, "summary")
+    data = json.loads((ROOT / resource["file"]).read_text())
+    panel = page.locator("#lesson-summary-view")
+    if "blocks" in data["rangkuman"]:
+        expected = " ".join(b["text"] for b in data["rangkuman"]["blocks"])
+        assert " ".join(panel.inner_text().split()) == " ".join(expected.split())
+    else:
+        expect(panel.locator(".summary-example")).to_have_text(data["rangkuman"]["example"])
+    summary.press("Enter")
+    assert_view(page, None)
+    full.click()
+    assert_view(page, "full")
+    assert page.locator("#practice .panel").count() == len(data["practice"])
+    full.press("Space")
+    assert_view(page, None)
+    full.click()
+    summary.click()
+    assert_view(page, "summary")
+    full.click()
+    assert_view(page, "full")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
+def main():
+    catalog = json.loads((ROOT / "data/catalog.json").read_text())
+    lessons = [r for r in catalog["resources"] if r["type"] == "lesson"]
+    handler = partial(StaticFiles, directory=str(ROOT))
+    with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server, sync_playwright() as pw:
+        Thread(target=server.serve_forever, daemon=True).start()
+        url = f"http://127.0.0.1:{server.server_port}/lesson.html?id="
+        browser = pw.chromium.launch(executable_path=shutil.which("chromium"))
+        for width in (390, 1280):
+            page = browser.new_page(viewport={"width": width, "height": 840}, reduced_motion="reduce")
+            page.route("https://**/*", lambda route: route.abort())
+            errors = []
+            page.on("pageerror", lambda error: errors.append(str(error)))
+            for resource in lessons:
+                verify_lesson(page, url, resource)
+            page.goto(url + "grade12-discussion-text#belajar-langkah-1")
+            assert_view(page, None)
+            page.locator('[data-lesson-view="summary"]').click()
+            page.locator("#lesson-practice-link").click()
+            choice = page.locator("#practice [data-answer]").first
+            choice.click()
+            page.locator('[data-lesson-view="full"]').click()
+            expect(choice).to_have_attribute("aria-pressed", "true")
+            page.locator("[data-lang=en]").click()
+            assert_view(page, "full")
+            expect(choice).to_have_attribute("aria-pressed", "true")
+            page.locator(".focus-button").click()
+            page.locator('[data-lesson-view="summary"]').click()
+            assert "focus-reading" not in page.locator("body").get_attribute("class").split()
+            page.locator("#complete").click()
+            page.reload()
+            assert_view(page, None)
+            page.locator('[data-lesson-view="summary"]').click()
+            expect(page.locator("#completion")).not_to_be_empty()
+            assert not errors, errors
+            page.close()
+            print(f"PASS {len(lessons)} lesson routes at {width}px", flush=True)
+        browser.close()
+        server.shutdown()
+
+
+if __name__ == "__main__":
+    main()

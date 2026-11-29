@@ -1,254 +1,462 @@
 {
   "id": "grade12-discussion-text",
   "rangkuman": {
-    "idea": "[[Discussion text]] membahas satu isu dari dua sisi. Penulis menunjukkan alasan yang mendukung dan yang menentang, lalu memberi simpulan atau saran yang mempertimbangkan keduanya.",
-    "example": "Should students bring mobile phones to school?\nStudents can use phones to call their parents in an emergency. However, phones can distract students during class.",
-    "exampleExplanation": "Kalimat pertama membuka isu. Kalimat kedua menunjukkan manfaat ponsel, lalu [[however]] memperkenalkan masalahnya. Saran yang mempertimbangkan keduanya bisa mengizinkan siswa membawa ponsel untuk keadaan darurat dan membatasi penggunaannya saat pelajaran.",
-    "extra": {
-      "label": "Arti dalam bahasa Indonesia",
-      "text": "Bolehkah siswa membawa ponsel ke sekolah?\nSiswa bisa memakai ponsel untuk menelepon orang tua dalam keadaan darurat. Namun, ponsel bisa mengganggu konsentrasi siswa saat pelajaran."
-    }
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "1. Apa Itu Discussion Text?"
+      },
+      {
+        "type": "text",
+        "text": "Discussion Text adalah teks yang membahas satu isu (masalah atau topik) dari dua sudut pandang yang berbeda: pro (mendukung) dan kontra (menolak) . Tujuan teks ini bukan untuk memaksa kamu memilih satu sisi, tetapi agar kamu bisa melihat suatu masalah dari berbagai sisi sebelum mengambil kesimpulan atau rekomendasi ."
+      },
+      {
+        "type": "text",
+        "text": "Contoh isu sederhana:"
+      },
+      {
+        "type": "text",
+        "text": "· “Should students bring mobile phones to school?” (Haruskah siswa membawa ponsel ke sekolah?)"
+      },
+      {
+        "type": "text",
+        "text": "· “Is online learning better than face-to-face learning?” (Apakah belajar online lebih baik daripada tatap muka?)"
+      },
+      {
+        "type": "text",
+        "text": "---"
+      },
+      {
+        "type": "heading",
+        "text": "2. Struktur Discussion Text (Sederhana)"
+      },
+      {
+        "type": "text",
+        "text": "Discussion text punya 4 bagian utama :"
+      },
+      {
+        "type": "subheading",
+        "text": "1. Issue (Isu)"
+      },
+      {
+        "type": "text",
+        "text": "Bagian pembuka yang menyatakan masalah yang akan dibahas."
+      },
+      {
+        "type": "text",
+        "text": "Contoh: “Some people think students should bring phones to school. Others disagree.”"
+      },
+      {
+        "type": "subheading",
+        "text": "2. Arguments For (Argumen Mendukung)"
+      },
+      {
+        "type": "text",
+        "text": "Alasan-alasan yang mendukung isu tersebut."
+      },
+      {
+        "type": "text",
+        "text": "Contoh: “A phone is useful for calling parents in an emergency.”"
+      },
+      {
+        "type": "subheading",
+        "text": "3. Arguments Against (Argumen Menolak)"
+      },
+      {
+        "type": "text",
+        "text": "Alasan-alasan yang menolak atau tidak setuju dengan isu tersebut."
+      },
+      {
+        "type": "text",
+        "text": "Contoh: “Phones can disturb students in class.”"
+      },
+      {
+        "type": "subheading",
+        "text": "4. Conclusion / Recommendation (Kesimpulan atau Rekomendasi)"
+      },
+      {
+        "type": "text",
+        "text": "Penutup yang berisi kesimpulan atau saran dari penulis berdasarkan kedua sisi argumen ."
+      },
+      {
+        "type": "text",
+        "text": "Contoh: “In my opinion, students should not use phones during class, but they can bring them for emergencies.”"
+      },
+      {
+        "type": "text",
+        "text": "---"
+      },
+      {
+        "type": "heading",
+        "text": "3. Ciri Bahasa (Language Features) untuk Pre-A1"
+      },
+      {
+        "type": "text",
+        "text": "Kamu tidak perlu menghafal semua istilah. Fokus pada 3 hal ini saja:"
+      },
+      {
+        "type": "subheading",
+        "text": "· Simple Present Tense"
+      },
+      {
+        "type": "text",
+        "text": "Karena membahas fakta atau pendapat umum, discussion text sering memakai tenses sederhana (Simple Present) ."
+      },
+      {
+        "type": "text",
+        "text": "Contoh: “Phones are useful.” / “Some people think phones are bad.”"
+      },
+      {
+        "type": "subheading",
+        "text": "· Thinking Verbs (Kata Kerja Berpikir)"
+      },
+      {
+        "type": "text",
+        "text": "Kata kerja seperti think, believe, feel, agree, disagree ."
+      },
+      {
+        "type": "text",
+        "text": "Contoh: “I think students should not bring phones.”"
+      },
+      {
+        "type": "subheading",
+        "text": "· Connectors (Kata Penghubung)"
+      },
+      {
+        "type": "text",
+        "text": "Untuk menghubungkan argumen pro dan kontra: however, on the other hand, but, also ."
+      },
+      {
+        "type": "text",
+        "text": "Contoh: “Phones are useful. However, they can be distracting.”"
+      },
+      {
+        "type": "text",
+        "text": "---"
+      },
+      {
+        "type": "heading",
+        "text": "4. Contoh Discussion Text Sangat Sederhana"
+      },
+      {
+        "type": "text",
+        "text": "Topik: Should Students Bring Mobile Phones to School?"
+      },
+      {
+        "type": "subheading",
+        "text": "Issue:"
+      },
+      {
+        "type": "example",
+        "text": "Many students bring mobile phones to school. Some teachers agree, but some teachers do not agree."
+      },
+      {
+        "type": "subheading",
+        "text": "Arguments For:"
+      },
+      {
+        "type": "example",
+        "text": "First, a phone is very useful. Students can call their parents if there is an emergency. Second, students can use the internet to help them study."
+      },
+      {
+        "type": "subheading",
+        "text": "Arguments Against:"
+      },
+      {
+        "type": "example",
+        "text": "However, phones can disturb the class. Some students play games or chat during the lesson. Also, phones can be lost or broken at school."
+      },
+      {
+        "type": "subheading",
+        "text": "Conclusion:"
+      },
+      {
+        "type": "example",
+        "text": "In my opinion, students can bring phones to school, but they must not use them during class. They should only use phones for important things."
+      }
+    ]
   },
   "objectives": [
-    "Mengenali isu, alasan yang mendukung, alasan yang menentang, dan saran dalam [[discussion text]].",
-    "Mengenali perubahan sudut pandang melalui kata penghubung seperti [[however]].",
-    "Menentukan saran yang mempertimbangkan kedua sisi isu."
+    "Mengidentifikasi isu serta alasan pendukung dan penentang dalam satu bacaan.",
+    "Mengenali perubahan sudut pandang melalui [[while]] dan [[however]].",
+    "Menilai apakah sebuah simpulan mempertimbangkan manfaat dan kendala bagi siswa."
   ],
   "blocks": [
     {
-      "type": "heading",
-      "text": "1. Apa Itu Discussion Text?"
+      "type": "definition",
+      "title": "Apa itu Discussion Text: Weighing Two Sides?",
+      "text": "[[Discussion text]] adalah teks yang membahas suatu persoalan kontroversial dari dua sudut pandang—argumen pendukung ([[for]]) dan argumen penentang ([[against]])—sebelum menarik kesimpulan yang proporsional."
     },
     {
-      "type": "text",
-      "text": "Discussion Text adalah teks yang membahas satu isu (masalah atau topik) dari dua sudut pandang yang berbeda: pro (mendukung) dan kontra (menolak) . Tujuan teks ini bukan untuk memaksa kamu memilih satu sisi, tetapi agar kamu bisa melihat suatu masalah dari berbagai sisi sebelum mengambil kesimpulan atau rekomendasi ."
+      "type": "scaffold",
+      "intro": "Baca empat kalimat tentang perjalanan ke sekolah. Saat membaca, pikirkan dua hal: siapa yang bisa terbantu oleh ajakan sekolah, dan siapa yang mungkin kesulitan mengikutinya?",
+      "steps": [
+        {
+          "title": "Kenali keputusan yang masih terbuka",
+          "explanation": "Apa yang sedang dipertimbangkan sekolah? Perhatikan kata kerja sesudah [[schools]].",
+          "english": "Should schools encourage students to leave private cars at home?",
+          "indonesian": "Perlukah sekolah mengajak siswa untuk meninggalkan mobil pribadi di rumah?",
+          "why": "Kata [[encourage]] berarti mengajak. Pertanyaannya adalah apakah sekolah perlu mengajak siswa memakai cara lain untuk berangkat. Keluarga masih punya pilihan."
+        },
+        {
+          "title": "Temukan manfaat yang diharapkan",
+          "explanation": "Jika lebih banyak siswa berjalan kaki atau bersepeda, apa yang mungkin berubah di gerbang sekolah?",
+          "english": "Walking or cycling could ease congestion at the school gate.",
+          "indonesian": "Berjalan kaki atau bersepeda bisa mengurangi kemacetan di gerbang sekolah.",
+          "why": "Yang dibahas adalah kemacetan di gerbang. Kata [[could]] penting di sini. Penulis memperkirakan kemacetan bisa berkurang, tetapi belum melaporkan bahwa gerbang sudah lebih sepi."
+        },
+        {
+          "title": "Ikuti perubahan sudut pandang",
+          "explanation": "Sesudah membaca manfaatnya, cari siswa yang keadaannya membuat ajakan tadi sulit diikuti.",
+          "english": "However, students who live far away may have no safe route.",
+          "indonesian": "Namun, siswa yang tinggal jauh mungkin tidak punya jalur yang aman.",
+          "why": "Kata [[However]] mengalihkan perhatian kita dari keadaan di gerbang ke perjalanan siswa dari rumah. Walaupun gerbang bisa lebih lengang, siswa tetap perlu jalur yang aman untuk berjalan kaki atau bersepeda."
+        },
+        {
+          "title": "Periksa seberapa luas keberatan itu berlaku",
+          "explanation": "Baca kembali bagian sesudah [[However]]. Apakah penulis tahu pasti bahwa setiap siswa yang tinggal jauh menghadapi kendala ini?",
+          "english": "students who live far away may have no safe route.",
+          "indonesian": "siswa yang tinggal jauh mungkin tidak punya jalur yang aman.",
+          "why": "[[Who live far away]] menunjukkan siswa yang sedang dibicarakan. Kata [[may]] berarti mungkin. Jadi, penulis mengingatkan kita pada risiko yang perlu diperhitungkan tanpa menyamaratakan perjalanan mereka."
+        },
+        {
+          "title": "Hubungkan usulan sekolah dengan manfaatnya",
+          "explanation": "Pada awal kalimat terakhir, temukan dua hal yang bisa dilakukan sekolah agar siswa lebih mudah memilih cara lain untuk berangkat.",
+          "english": "The school could improve bicycle parking and share information about bus routes",
+          "indonesian": "Sekolah bisa memperbaiki tempat parkir sepeda dan membagikan informasi tentang rute bus",
+          "why": "Tempat parkir membantu siswa yang bisa bersepeda. Informasi rute membantu keluarga mencari tahu apakah bus bisa menjadi pilihan. Keduanya mendukung ajakan mengurangi perjalanan dengan mobil."
+        },
+        {
+          "title": "Uji apakah simpulannya menanggapi kedua sisi",
+          "explanation": "Baca akhir kalimat terakhir. Setelah sekolah menawarkan dukungan tadi, keputusan apa yang tetap bisa diambil keluarga?",
+          "english": "while allowing families to choose another option when their journey is difficult.",
+          "indonesian": "sambil tetap membolehkan keluarga memilih cara lain jika perjalanan mereka sulit.",
+          "why": "Di sini [[while allowing]] menghubungkan dua bagian dari satu usulan. Sekolah memudahkan perjalanan tanpa mobil sekaligus memberi ruang bagi keluarga yang perjalanannya sulit.",
+          "check": "Bayangkan kalimat terakhir berhenti tepat setelah [[bus routes]]. Keberatan mana yang masih perlu dijawab sekolah? Jelaskan dengan mengacu pada bacaan.",
+          "checkAnswer": "Siswa yang tinggal jauh mungkin tidak punya jalur yang aman untuk berjalan kaki atau bersepeda. Informasi bus dan tempat parkir belum tentu mengatasi kesulitan itu. Bagian akhir kalimat memastikan keluarga mereka tetap boleh memilih cara lain."
+        }
+      ],
+      "modelTitle": "Perlukah sekolah mengajak siswa bepergian tanpa mobil pribadi?",
+      "modelEnglish": "Should schools encourage students to leave private cars at home? Walking or cycling could ease congestion at the school gate. However, students who live far away may have no safe route. The school could improve bicycle parking and share information about bus routes while allowing families to choose another option when their journey is difficult.",
+      "modelIndonesian": "Perlukah sekolah mengajak siswa untuk meninggalkan mobil pribadi di rumah? Berjalan kaki atau bersepeda bisa mengurangi kemacetan di gerbang sekolah. Namun, siswa yang tinggal jauh mungkin tidak punya jalur yang aman. Sekolah bisa memperbaiki tempat parkir sepeda dan membagikan informasi tentang rute bus sambil tetap membolehkan keluarga memilih cara lain jika perjalanan mereka sulit."
     },
     {
-      "type": "text",
-      "text": "Contoh isu sederhana:"
+      "type": "synthesis",
+      "title": "Jadi, apa inti konsep ini?",
+      "text": "Jadi intinya, [[discussion text]] tidak menyembunyikan kelemahan suatu ide. Bagian [[for]] dan [[against]] harus sama-sama masuk akal, dan bagian [[conclusion]] boleh memilih posisi selama tetap mempertimbangkan kedua sisi."
     },
     {
-      "type": "text",
-      "text": "· “Should students bring mobile phones to school?” (Haruskah siswa membawa ponsel ke sekolah?)"
-    },
-    {
-      "type": "text",
-      "text": "· “Is online learning better than face-to-face learning?” (Apakah belajar online lebih baik daripada tatap muka?)"
-    },
-    {
-      "type": "text",
-      "text": "---"
-    },
-    {
-      "type": "heading",
-      "text": "2. Struktur Discussion Text (Sederhana)"
-    },
-    {
-      "type": "text",
-      "text": "Discussion text punya 4 bagian utama :"
+      "type": "rule",
+      "text": "Struktur [[discussion text]] terdiri atas [[issue]] (topik perdebatan), [[arguments for]] (alasan mendukung), [[arguments against]] (alasan menentang), dan [[conclusion]] (simpulan atau rekomendasi seimbang)."
     },
     {
       "type": "subheading",
-      "text": "1. Issue (Isu)"
+      "text": "Kesalahan berpikir yang sering terjadi"
     },
     {
-      "type": "text",
-      "text": "Bagian pembuka yang menyatakan masalah yang akan dibahas."
-    },
-    {
-      "type": "text",
-      "text": "Contoh: “Some people think students should bring phones to school. Others disagree.”"
-    },
-    {
-      "type": "subheading",
-      "text": "2. Arguments For (Argumen Mendukung)"
-    },
-    {
-      "type": "text",
-      "text": "Alasan-alasan yang mendukung isu tersebut."
-    },
-    {
-      "type": "text",
-      "text": "Contoh: “A phone is useful for calling parents in an emergency.”"
-    },
-    {
-      "type": "subheading",
-      "text": "3. Arguments Against (Argumen Menolak)"
-    },
-    {
-      "type": "text",
-      "text": "Alasan-alasan yang menolak atau tidak setuju dengan isu tersebut."
-    },
-    {
-      "type": "text",
-      "text": "Contoh: “Phones can disturb students in class.”"
-    },
-    {
-      "type": "subheading",
-      "text": "4. Conclusion / Recommendation (Kesimpulan atau Rekomendasi)"
-    },
-    {
-      "type": "text",
-      "text": "Penutup yang berisi kesimpulan atau saran dari penulis berdasarkan kedua sisi argumen ."
-    },
-    {
-      "type": "text",
-      "text": "Contoh: “In my opinion, students should not use phones during class, but they can bring them for emergencies.”"
-    },
-    {
-      "type": "text",
-      "text": "---"
+      "type": "mistake",
+      "incorrect": "Walking could ease congestion, so everyone should walk to school.",
+      "correct": "Walking could ease congestion, but students without a safe route need another option.",
+      "explanation": "Kalimat pertama memakai manfaat di gerbang untuk menarik simpulan tentang semua siswa. Kalimat kedua juga memperhitungkan keamanan perjalanan dari rumah."
     },
     {
       "type": "heading",
-      "text": "3. Ciri Bahasa (Language Features) untuk Pre-A1"
+      "text": "Bandingkan dua ringkasan bacaan pembuka"
     },
     {
       "type": "text",
-      "text": "Kamu tidak perlu menghafal semua istilah. Fokus pada 3 hal ini saja:"
+      "text": "Dua siswa menulis ringkasan tentang usulan sekolah. Baca keduanya. Ringkasan mana yang masih memperhitungkan keluarga yang perjalanannya sulit?"
     },
     {
-      "type": "subheading",
-      "text": "· Simple Present Tense"
+      "type": "example_group",
+      "title": "Dua cara merangkum usulan sekolah",
+      "collapsed": false,
+      "items": [
+        {
+          "english": "The school could help more students cycle to reduce traffic at the gate.",
+          "indonesian": "Sekolah bisa membantu lebih banyak siswa bersepeda untuk mengurangi kemacetan di gerbang.",
+          "note": "Ringkasan ini menangkap satu manfaat. Kalau hanya membaca kalimat ini, kita belum tahu mengapa sebagian keluarga perlu pilihan lain."
+        },
+        {
+          "english": "The school could support cycling and bus travel while keeping other options open for families with difficult journeys.",
+          "indonesian": "Sekolah bisa mendukung siswa yang bersepeda atau naik bus sambil tetap memberi pilihan lain kepada keluarga yang perjalanannya sulit.",
+          "note": "Bagian sebelum [[while]] merangkum dukungan sekolah. Bagian sesudahnya menunjukkan bagaimana usulan itu menanggapi kendala sebagian keluarga."
+        }
+      ]
     },
     {
-      "type": "text",
-      "text": "Karena membahas fakta atau pendapat umum, discussion text sering memakai tenses sederhana (Simple Present) ."
+      "type": "checkpoint",
+      "id": "guided-grade12-discussion-text",
+      "prompt": "Which concern should supporters of fewer car journeys address?",
+      "translation": "Kendala mana yang perlu ditanggapi oleh pendukung pengurangan perjalanan dengan mobil?",
+      "choices": [
+        "Safer routes could encourage cycling.",
+        "Some students live far from a safe route.",
+        "Walking could reduce queues at the gate."
+      ],
+      "answer": 1,
+      "translationChoices": [
+        "Rute yang lebih aman bisa mendorong siswa bersepeda.",
+        "Sebagian siswa tinggal jauh dari rute yang aman.",
+        "Berjalan kaki bisa mengurangi antrean di gerbang."
+      ],
+      "explanation": "Jarak dan keamanan membatasi pilihan sebagian siswa. Dua opsi lainnya menyebut manfaat atau cara mendukung kebijakan.",
+      "hint": "Periksa apakah setiap kalimat menyebut manfaat, usulan, atau kendala yang dialami keluarga."
     },
     {
-      "type": "text",
-      "text": "Contoh: “Phones are useful.” / “Some people think phones are bad.”"
+      "type": "breakdown",
+      "sentence": "The school could improve bicycle parking and share information about bus routes while allowing families to choose another option when their journey is difficult.",
+      "parts": [
+        {
+          "english": "The school could improve bicycle parking",
+          "meaning": "Sekolah bisa memperbaiki tempat parkir sepeda. Kata [[could]] menunjukkan bahwa ini masih berupa usulan."
+        },
+        {
+          "english": "and share information about bus routes",
+          "meaning": "Sekolah juga bisa membagikan informasi tentang rute bus. Yang ditawarkan di sini adalah informasi untuk merencanakan perjalanan."
+        },
+        {
+          "english": "while allowing families to choose another option",
+          "meaning": "Pada saat yang sama, keluarga tetap boleh memilih cara lain untuk berangkat."
+        },
+        {
+          "english": "when their journey is difficult.",
+          "meaning": "Pilihan lain itu tersedia ketika perjalanan keluarga tersebut sulit. Bagian ini menjawab kekhawatiran tentang jarak dan keamanan."
+        }
+      ]
     },
     {
-      "type": "subheading",
-      "text": "· Thinking Verbs (Kata Kerja Berpikir)"
-    },
-    {
-      "type": "text",
-      "text": "Kata kerja seperti think, believe, feel, agree, disagree ."
-    },
-    {
-      "type": "text",
-      "text": "Contoh: “I think students should not bring phones.”"
-    },
-    {
-      "type": "subheading",
-      "text": "· Connectors (Kata Penghubung)"
-    },
-    {
-      "type": "text",
-      "text": "Untuk menghubungkan argumen pro dan kontra: however, on the other hand, but, also ."
-    },
-    {
-      "type": "text",
-      "text": "Contoh: “Phones are useful. However, they can be distracting.”"
-    },
-    {
-      "type": "text",
-      "text": "---"
+      "type": "reflection",
+      "prompt": "Compare: (A) “Every student must cycle to school.” vs. (B) “Cycling should be encouraged where safe routes are available.” What changes in the writer's conclusion?",
+      "translation": "Bandingkan: (A) “Setiap siswa wajib bersepeda ke sekolah.” vs. (B) “Bersepeda sebaiknya didorong jika tersedia jalur yang aman.” Apa yang berubah dalam kesimpulan penulis?",
+      "answer": "A memakai [[must]] untuk semua siswa. B memakai [[should]] dengan syarat [[where safe routes are available]], sehingga keselamatan ikut menentukan pilihan."
     },
     {
       "type": "heading",
-      "text": "4. Contoh Discussion Text Sangat Sederhana"
+      "text": "Latihan membaca mandiri tentang perjalanan ke sekolah"
     },
     {
       "type": "text",
-      "text": "Topik: Should Students Bring Mobile Phones to School?"
-    },
-    {
-      "type": "subheading",
-      "text": "Issue:"
+      "text": "Bacaan kedua ini membahas pertanyaan yang sama dengan alasan yang lebih rinci. Temukan satu manfaat dan satu kendala tambahan, lalu periksa bagaimana penulis menanggapi keduanya dalam simpulan."
     },
     {
       "type": "example",
-      "text": "Many students bring mobile phones to school. Some teachers agree, but some teachers do not agree."
+      "text": "Should schools encourage students to travel without private cars? Supporters say walking, cycling, and public transport can reduce transport emissions and may ease traffic near school gates. However, critics point out that long distances, bad weather, and unsafe routes can make these options difficult. They argue that a single rule would not fit every family. A balanced proposal is to improve bicycle parking and information about bus routes first, while allowing flexibility for students whose journeys are less straightforward.",
+      "note": "Periksa apa yang ingin dikurangi sekolah, kendala keluarga, dan kata yang membuat usulan akhir tetap luwes."
     },
     {
-      "type": "subheading",
-      "text": "Arguments For:"
+      "type": "summary",
+      "title": "Yang perlu kamu ingat",
+      "items": [
+        "[[Discussion text]] menimbang dua sisi persoalan secara adil: [[arguments for]] dan [[arguments against]].",
+        "Gunakan kata penghubung seperti [[however]], [[while]], dan [[on the other hand]] untuk mengenali perpindahan sudut pandang.",
+        "Kesimpulan yang baik tidak mengabaikan keberatan, melainkan merumuskan solusi atau posisi yang mempertimbangkan kedua sisi."
+      ]
     },
     {
-      "type": "example",
-      "text": "First, a phone is very useful. Students can call their parents if there is an emergency. Second, students can use the internet to help them study."
+      "type": "self_check",
+      "title": "Coba sendiri · tanpa nilai",
+      "prompt": "Tulis dua kalimat Inggris tentang ponsel di sekolah. Beri satu alasan pendukung pada kalimat pertama. Gunakan [[however]] untuk menyampaikan keberatan pada kalimat kedua.",
+      "model": "Supporters say smartphones help students check dictionaries quickly during lessons. However, critics argue that phones can distract students from classroom discussions.",
+      "modelTranslation": "Pendukung mengatakan ponsel pintar membantu siswa memeriksa kamus dengan cepat saat pelajaran. Namun, pengkritik berpendapat bahwa ponsel dapat mengalihkan perhatian siswa dari diskusi kelas.",
+      "criteria": "Sebutkan manfaat dan keberatan yang relevan. Gunakan [[however]] untuk memperlihatkan peralihan sudut pandang."
     },
     {
-      "type": "subheading",
-      "text": "Arguments Against:"
-    },
-    {
-      "type": "example",
-      "text": "However, phones can disturb the class. Some students play games or chat during the lesson. Also, phones can be lost or broken at school."
-    },
-    {
-      "type": "subheading",
-      "text": "Conclusion:"
-    },
-    {
-      "type": "example",
-      "text": "In my opinion, students can bring phones to school, but they must not use them during class. They should only use phones for important things."
+      "type": "vocabulary",
+      "title": "Bekal kosakata penting",
+      "items": [
+        {
+          "english": "emission",
+          "indonesian": "emisi / gas buang"
+        },
+        {
+          "english": "route",
+          "indonesian": "rute / jalur perjalanan"
+        },
+        {
+          "english": "benefit",
+          "indonesian": "manfaat"
+        },
+        {
+          "english": "limitation",
+          "indonesian": "keterbatasan / hambatan"
+        },
+        {
+          "english": "proposal",
+          "indonesian": "usulan / rancangan solusi"
+        },
+        {
+          "english": "flexibility",
+          "indonesian": "fleksibilitas / keluwesan"
+        },
+        {
+          "english": "congestion",
+          "indonesian": "kemacetan"
+        }
+      ]
     }
   ],
   "practice": [
     {
       "id": "p1",
-      "prompt": "What issue does the discussion text address?",
+      "prompt": "Why might encouraging alternatives to cars work better than requiring every family to give up the car?",
       "choices": [
-        "Whether students should bring phones to school.",
-        "Why parents need new phones.",
-        "How schools should repair broken phones.",
-        "Which learning apps teachers should recommend."
+        "The passage gives every family the same bus route.",
+        "The change in wording would make the road safer.",
+        "An invitation leaves room for families facing unsafe or unusually long journeys.",
+        "An invitation makes each student responsible for improving the roads."
       ],
-      "answer": 0,
-      "explanation": "Isunya adalah boleh atau tidaknya siswa membawa ponsel ke sekolah. Merek ponsel, perbaikan, dan pemilihan aplikasi bukan fokus bacaan.",
+      "answer": 2,
+      "explanation": "Bacaan menyebut jarak, cuaca, dan keamanan. Ajakan memberi ruang untuk mempertimbangkan ketiganya; perubahan kata saja tidak memperbaiki jalan atau menyediakan angkutan.",
       "translationId": {
-        "prompt": "Isu apa yang dibahas dalam teks?",
+        "prompt": "Mengapa mendorong pilihan selain mobil bisa lebih sesuai daripada mewajibkan setiap keluarga meninggalkan mobil?",
         "choices": [
-          "Apakah siswa sebaiknya membawa ponsel ke sekolah.",
-          "Mengapa orang tua perlu ponsel baru.",
-          "Bagaimana sekolah sebaiknya memperbaiki ponsel yang rusak.",
-          "Aplikasi belajar apa yang sebaiknya disarankan guru."
+          "Bacaan menyediakan rute bus yang sama bagi setiap keluarga.",
+          "Perubahan kata akan membuat jalan lebih aman.",
+          "Ajakan memberi pilihan bagi keluarga yang menghadapi rute berbahaya atau perjalanan sangat jauh.",
+          "Ajakan membuat tiap siswa bertanggung jawab memperbaiki jalan."
         ]
       }
     },
     {
       "id": "p2",
-      "prompt": "Which detail follows “However” to support the opposing viewpoint?",
+      "prompt": "Which sentence best introduces an opposing viewpoint in a discussion text?",
       "choices": [
-        "Students can call their parents.",
-        "Some students play games during lessons.",
-        "Students can use the internet to study.",
-        "Many students bring phones to school."
+        "Furthermore, cycling helps students arrive at school feeling active.",
+        "However, students who live ten kilometres away need reliable bus services.",
+        "For example, many students enjoy riding bicycles with their friends.",
+        "In addition, lower car use reduces noise around the school."
       ],
       "answer": 1,
-      "explanation": "Kata [[However]] mengawali sisi kontra. Bermain gim saat pelajaran adalah contoh gangguan. Menelepon orang tua dan memakai internet untuk belajar muncul di bagian yang mendukung.",
+      "explanation": "Kata penghubung [[However]] menandai pergeseran dari manfaat bersepeda menuju sudut pandang penentang (kebutuhan transportasi bagi siswa yang tinggal jauh).",
       "translationId": {
-        "prompt": "Rincian mana yang muncul setelah [[However]] untuk mendukung sisi yang menentang?",
+        "prompt": "Kalimat mana yang paling tepat memperkenalkan sudut pandang yang berlawanan dalam teks diskusi?",
         "choices": [
-          "Siswa bisa menelepon orang tua.",
-          "Sebagian siswa bermain gim saat pelajaran.",
-          "Siswa bisa memakai internet untuk belajar.",
-          "Banyak siswa membawa ponsel ke sekolah."
+          "Selain itu, bersepeda membantu siswa tiba di sekolah dengan tubuh bugar.",
+          "Namun, siswa yang tinggal sepuluh kilometer jauhnya memerlukan layanan bus yang andal.",
+          "Sebagai contoh, banyak siswa senang bersepeda bersama teman-teman mereka.",
+          "Di samping itu, berkurangnya penggunaan mobil menurunkan kebisingan di sekitar sekolah."
         ]
       }
     },
     {
       "id": "p3",
-      "prompt": "Which recommendation considers both sides of the issue?",
+      "prompt": "Which conclusion most closely preserves the author’s final proposal?",
       "choices": [
-        "Ban students from bringing phones to school.",
-        "Allow students to use phones freely in class.",
-        "Let students bring phones, but keep them put away during class.",
-        "Allow phones during every lesson and collect them at break."
+        "Add bus routes and require students living far away to use them.",
+        "Improve bicycle parking and bus-route information, and allow other choices for difficult journeys.",
+        "Let each family choose its transport and postpone the parking changes.",
+        "Improve bicycle parking but reserve alternatives for days of heavy rain."
       ],
-      "answer": 2,
-      "explanation": "Saran ini mempertahankan manfaat membawa ponsel untuk hal penting sekaligus membatasi penggunaannya saat pelajaran. Larangan membawa ponsel menghilangkan manfaat itu, sedangkan penggunaan bebas tidak mengatasi gangguan.",
+      "answer": 1,
+      "explanation": "Penulis mendukung dua perbaikan sambil mengakui keragaman perjalanan. Memberi informasi tentang rute berbeda dari menambah rute; hujan juga bukan satu-satunya kendala.",
       "translationId": {
-        "prompt": "Saran mana yang mempertimbangkan kedua sisi isu?",
+        "prompt": "Simpulan mana yang paling sesuai dengan usulan akhir penulis?",
         "choices": [
-          "Larang siswa membawa ponsel ke sekolah.",
-          "Izinkan siswa menggunakan ponsel dengan bebas di kelas.",
-          "Izinkan siswa membawa ponsel, tetapi minta mereka menyimpannya saat pelajaran.",
-          "Izinkan ponsel saat setiap pelajaran dan kumpulkan saat istirahat."
+          "Tambah rute bus dan wajibkan siswa yang tinggal jauh menggunakannya.",
+          "Perbaiki parkir sepeda dan informasi rute bus, serta beri pilihan lain untuk perjalanan yang sulit.",
+          "Biarkan keluarga memilih kendaraan dan tunda perbaikan parkir.",
+          "Perbaiki parkir sepeda, tetapi izinkan pilihan lain hanya ketika hujan deras."
         ]
       }
     }

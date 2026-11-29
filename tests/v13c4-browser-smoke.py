@@ -64,6 +64,7 @@ async def setup(page,pathname,entry,query=''):
 
 async def check_lesson(page,lesson_id,expected_steps):
  await setup(page,'lesson.html','lesson.js','?id='+lesson_id)
+ await page.locator('[data-lesson-view="full"]').click()
  await page.wait_for_selector('.scaffold-step')
  steps=await page.locator('.scaffold-step').count()
  examples=await page.locator('.worked-example').count()

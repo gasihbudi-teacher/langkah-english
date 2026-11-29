@@ -21,9 +21,11 @@ try{
   const prerequisite=(m.prerequisites||[]).map(id=>c.resources.find(r=>r.id===id&&r.type==='lesson')).filter(Boolean);
   const summary=d.rangkuman;
   let activeView=null;
+  let pendingAnchor=location.hash;
 
   function selectView(view) {
     activeView=view;
+    if(view!=='full')document.body.classList.remove('focus-reading');
     document.querySelector('#content .reading').classList.toggle('compact-lesson-intro',view!=='full');
     document.querySelector('#lesson-view-cue').hidden=view!==null;
     document.querySelector('#lesson-shared-content').hidden=view===null;
@@ -36,21 +38,22 @@ try{
   }
 
   function renderSummary() {
-    return `<section id="lesson-summary-view" class="lesson-summary-view" aria-label="${t('lessonSummaryView')}" hidden>
+    const content=summary.blocks ? `<div class="article-body">${blocks(summary.blocks)}</div>` : `
       <h2>${t('summaryIdea')}</h2>
       <p lang="id">${formatIdText(summary.idea)}</p>
       <h2>${t('summaryExample')}</h2>
       <p lang="en" class="summary-example">${esc(summary.example)}</p>
       <p lang="id">${formatIdText(summary.exampleExplanation)}</p>
       ${summary.extra?`<details class="summary-disclosure"><summary lang="id">${esc(summary.extra.label)}</summary><p lang="id">${formatIdText(summary.extra.text)}</p></details>`:''}
-    </section>`;
+    `;
+    return `<section id="lesson-summary-view" class="lesson-summary-view" aria-label="${t('lessonSummaryView')}" hidden>${content}</section>`;
   }
 
   function render(){
     const oldIndex = document.querySelector('.reader-index');
     const showIndex = oldIndex?.open;
     const openPhases = [...document.querySelectorAll('.scaffold-phase[open]')].map(phase=>phase.id);
-    const practiceSection=`<section${summary?' id="lesson-practice"':''} aria-label="${t('tryIt')}"><h2>${t('tryIt')}</h2><p class="lesson-practice-instruction" lang="id">${t('lessonPracticeInstruction')}</p><div id="practice"></div></section>`;
+    const practiceSection=`<section id="lesson-practice" aria-label="${t('tryIt')}"><h2>${t('tryIt')}</h2><p class="lesson-practice-instruction" lang="id">${t('lessonPracticeInstruction')}</p><div id="practice"></div></section>`;
     document.querySelector('#content').innerHTML=`<article class="reading" data-track="${esc(primary.pathway)}">
     <a href="${esc(backUrl)}" class="page-back">← ${t('backPath')}</a>
     <div class="reading-intro">
@@ -58,30 +61,28 @@ try{
       <h1>${esc(m.title)}</h1><p>${esc(m.description)}</p>
       <div class="learning-meta"><span>${esc(t('difficulty'+m.difficulty))}</span>${m.estimatedMinutes?`<span>${icon('clock')} ${esc(m.estimatedMinutes)} ${t('minute')}</span>`:''}<span>${t('unofficial')}</span></div>
     </div>
-    ${summary?`<div class="lesson-view-controls">
+    <div class="lesson-view-controls">
       <div class="lesson-view-buttons" role="group" aria-label="${t('lessonViews')}">
         <button type="button" data-lesson-view="summary" aria-controls="lesson-summary-view">${t('lessonSummaryView')}</button>
         <button type="button" data-lesson-view="full" aria-controls="lesson-full-view">${t('lessonFullView')}</button>
       </div>
       <a id="lesson-practice-link" class="button button-outline" href="#lesson-practice" hidden>${t('readPractice')} ↓</a>
-    </div><p id="lesson-view-cue">${t('lessonViewCue')}</p>${renderSummary()}<div id="lesson-full-view" hidden>`:''}
+    </div><p id="lesson-view-cue">${t('lessonViewCue')}</p>${renderSummary()}<div id="lesson-full-view" hidden>
     <div class="article-body lesson-opening">${blocks(d.blocks.filter(b=>b.type==='definition'))}</div>
     <details class="panel objectives-panel"><summary>${t('objectives')}</summary><ul>${d.objectives.map(o=>`<li lang="id">${formatIdText(o)}</li>`).join('')}</ul></details>
     ${prerequisite.length?`<div class="notice">${t('prerequisite')}: ${prerequisite.map(r=>`<a href="${link(r.id,r.type)}">${esc(r.title)}</a>`).join(', ')}</div>`:''}
     <div class="article-body">${blocks(d.blocks.filter(b=>b.type!=='definition'&&b.type!=='vocabulary'))}</div>
-    ${summary?'':practiceSection}
 
     <div class="article-body lesson-vocabulary">${blocks(d.blocks.filter(b=>b.type==='vocabulary'))}</div>
-    ${summary?`</div><div id="lesson-shared-content" hidden>${practiceSection}`:''}
+    </div><div id="lesson-shared-content" hidden>${practiceSection}
     <section class="panel complete-box"><h2>${t('nextStep')}</h2>${assessments.map(r=>`<p><a class="button button-outline" href="${link(r.id,'quiz')}">${esc(r.title)} ${icon('arrow')}</a></p>`).join('')}
     <div class="toolbar"><button type="button" id="complete">${icon('check')} ${t('completeLesson')}</button></div><p id="completion" role="status" class="muted"></p></section>
     <nav class="lesson-links" aria-label="${t('related')}">${previous?`<a href="${link(previous.id)}" class="button button-outline">← ${t('previousLesson')}</a>`:'<span></span>'}${following?`<a href="${link(following.id)}" class="button button-outline">${t('nextLesson')} →</a>`:''}</nav>
-    ${related.length?`<section class="panel"><h2>${t('related')}</h2>${related.map(r=>`<p><a href="${link(r.id,r.type)}">${esc(r.title)} ${icon('arrow')}</a></p>`).join('')}</section>`:''}${summary?'</div>':''}</article>`;
+    ${related.length?`<section class="panel"><h2>${t('related')}</h2>${related.map(r=>`<p><a href="${link(r.id,r.type)}">${esc(r.title)} ${icon('arrow')}</a></p>`).join('')}</section>`:''}</div></article>`;
 
 
     // V10 reader tools operate on the rendered V9 blocks without changing lesson content.
     const reading=document.querySelector('#content .reading');
-    const intro=reading.querySelector('.reading-intro');
     const targets=[
       ['readOverview',reading.querySelector('.concept-definition')],
       ['readGuide',reading.querySelector('.scaffold-guide')],
@@ -94,16 +95,22 @@ try{
     const tools=document.createElement('nav');tools.className='lesson-tools';
     tools.setAttribute('aria-label',t('readingContents'));
     tools.innerHTML=`<details class="reader-index" ${showIndex?'open':''}><summary><span class="lesson-tools-text">${t('readingContents')}</span></summary><div class="lesson-toc">${targets.map(([key,element])=>`<a href="#${element.id}">${t(key)}</a>`).join('')}</div></details><button class="focus-button" type="button" aria-pressed="false"></button>`;
-    if(summary){
-      reading.querySelector('#lesson-full-view').prepend(tools);
-      reading.querySelectorAll('[data-lesson-view]').forEach(button=>{
-        button.addEventListener('click',()=>{
-          selectView(button.dataset.lessonView);
-          updateReadingProgress();
-        });
+    reading.querySelector('#lesson-full-view').prepend(tools);
+    reading.querySelectorAll('[data-lesson-view]').forEach(button=>{
+      button.addEventListener('click',()=>{
+        selectView(activeView===button.dataset.lessonView ? null : button.dataset.lessonView);
+        activeFocus();
+        if(activeView && pendingAnchor){
+          const target=openLinkedDetails(pendingAnchor);
+          if(target){
+            pendingAnchor='';
+            target.scrollIntoView();
+          }
+        }
+        updateReadingProgress();
       });
-      selectView(activeView);
-    }else intro.insertAdjacentElement('afterend',tools);
+    });
+    selectView(activeView);
     for(const id of openPhases)document.getElementById(id).open=true;
     const focusButton=tools.querySelector('.focus-button');
     const activeFocus=()=>{
@@ -153,8 +160,7 @@ try{
     let id;
     try { id = decodeURIComponent(hash.slice(1)); } catch { return; }
     const target = document.getElementById(id);
-    if(summary && target?.closest('#lesson-full-view'))selectView('full');
-    else if(summary && !activeView && target?.closest('#lesson-shared-content'))selectView('summary');
+    if(!target || target.closest('[hidden]'))return;
     for (let current=target; current; current=current.parentElement) {
       if (current instanceof HTMLDetailsElement) current.open=true;
     }
@@ -162,9 +168,10 @@ try{
   }
   render();
   onLanguageChange(render);
-  const target = openLinkedDetails(location.hash);
-  if (target) requestAnimationFrame(()=>target.scrollIntoView());
-  addEventListener('hashchange',()=>openLinkedDetails(location.hash));
+  addEventListener('hashchange',()=>{
+    const target=openLinkedDetails(location.hash);
+    pendingAnchor=target ? '' : location.hash;
+  });
   document.querySelector('#content').addEventListener('click',event=>{
     const link=event.target.closest('a[href^="#"]');
     if(link)openLinkedDetails(link.hash);

@@ -3,6 +3,7 @@
   "type": "object",
   "required": [
     "id",
+    "rangkuman",
     "objectives",
     "blocks",
     "practice",
@@ -14,8 +15,22 @@
     },
     "rangkuman": {
       "type": "object",
-      "required": ["idea", "example", "exampleExplanation"],
+      "if": {"required": ["blocks"]},
+      "then": {
+        "not": {"anyOf": [{"required": ["idea"]}, {"required": ["example"]}, {"required": ["exampleExplanation"]}, {"required": ["extra"]}]}
+      },
+      "else": {"required": ["idea", "example", "exampleExplanation"]},
       "properties": {
+        "blocks": {
+          "$ref": "#/properties/blocks",
+          "minItems": 1,
+          "items": {
+            "properties": {
+              "type": {"enum": ["heading", "subheading", "text", "example"]},
+              "text": {"pattern": "\\S"}
+            }
+          }
+        },
         "idea": {"type": "string", "pattern": "\\S"},
         "example": {"type": "string", "pattern": "\\S"},
         "exampleExplanation": {"type": "string", "pattern": "\\S"},

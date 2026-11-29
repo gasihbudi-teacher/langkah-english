@@ -115,6 +115,7 @@ async def run():
   await page.locator('#search-input').fill('adverbial')
   test_counts['search_adverbial_cards']=await page.locator('#search-results .resource-card').count()
   await setup(page,'lesson.html','lesson.js',query='?id=inversion',screenshot='/tmp/langkah_v10_lesson_browser.png')
+  await page.locator('[data-lesson-view="full"]').click()
   test_counts['lesson_heading']=await page.locator('h1').first.inner_text()
   test_counts['lesson_nav_links']=await page.locator('.lesson-toc a').count()
   test_counts['lesson_examples']=await page.locator('.worked-example').count()

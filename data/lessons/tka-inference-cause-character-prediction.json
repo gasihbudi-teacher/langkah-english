@@ -1,5 +1,10 @@
 {
   "id": "tka-inference-cause-character-prediction",
+  "rangkuman": {
+    "idea": "Untuk memperkirakan apa yang akan terjadi, mulai dari keadaan yang sudah disebut. Pilih kemungkinan yang memerlukan paling sedikit tebakan tambahan.",
+    "example": "The usual room was closed because workers were painting it.",
+    "exampleExplanation": "Ruangan ditutup karena sedang dicat. Masuk akal jika kelas perlu ruang lain, tetapi kalimat itu belum memberi tahu di mana kelas akan berlangsung."
+  },
   "objectives": [
     "Menyusun inferensi dari beberapa petunjuk dan membedakan fakta tertulis dari asumsi.",
     "Menelusuri sebab, akibat, dan rantai kejadian tanpa menyamakan urutan dengan hubungan kausal.",

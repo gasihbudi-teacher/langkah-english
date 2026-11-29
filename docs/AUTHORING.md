@@ -204,8 +204,10 @@ Do not add on-page filters. The generic `js/pathway.js` groups resources from `d
 
 Run the full Python validator and all Node `.mjs` tests, including `tests/v7-quality.mjs`. Preview the static site over HTTP in a **normal mobile browser** to verify the guide, checkpoint answers and language switch, accordion sections, and existing quizzes. Do not claim an independent teacher/real-browser review unless it has happened.
 
-## Optional Rangkuman view
+## Rangkuman and Penjelasan Bertahap
 
-Add a top-level `rangkuman` object to a lesson to offer a quick-start view. Write `idea` in plain Indonesian and put one short English example in `example`. Use a newline to show each sentence of a contrast on its own line. In `exampleExplanation`, add one or two short sentences in Indonesian that point out what to notice. This explanation appears directly below the example.
+Every lesson requires one top-level `rangkuman`. Use `idea`, `example`, and `exampleExplanation` for a short Indonesian explanation, an English example, and a visible Indonesian note explaining the example. Optional `extra` contains a learner-chosen `label` and `text`. Alternatively, use `rangkuman.blocks` for a supplied multi-section summary. Its allowed types are `heading`, `subheading`, `text`, and `example`. Choose a single summary format per lesson.
 
-Add `extra` only when the example needs optional help. Use `{"label":"Petunjuk","text":"..."}` for a hint, translation, or short explanation. Use the shared Latihan section for practice questions. Students choose a view when arriving at a lesson with `rangkuman`. Lessons without this field open directly in the full view.
+Keep the full lesson in the separate root `blocks` array. The `summary` block inside that array belongs to Penjelasan Bertahap. On arrival, both view buttons are off. Either button opens its view exclusively, and pressing the active button closes it. Both views lead to the same practice questions and completion record.
+
+For complete current contracts and the authoring checklist, see [the material pages handoff](AI-HANDOFF-LANGKAH-ENGLISH-MATERIAL-PAGES-ARCHITECTURE.md).
