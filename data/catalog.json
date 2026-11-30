@@ -6495,6 +6495,50 @@
       "aiGenerated": false,
       "unofficial": true,
       "estimatedMinutes": 55
+    },
+    {
+      "id": "utbk-ai-in-education-scaffolding-1",
+      "title": "UTBK Scaffolding 01 - Argumentative Text",
+      "description": "Latihan literasi UTBK tentang peran AI dalam pendidikan: pahami teks akademik per paragraf, lalu hubungkan argumen dan evaluasi bukti pada bacaan utuh. Dilengkapi bekal kosakata untuk pemula.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "utbk"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea",
+        "Vocabulary in Context",
+        "Making Inferences",
+        "Explicit Information",
+        "Reference and Cohesion",
+        "Counterargument and Rebuttal",
+        "Author’s Purpose",
+        "Text Organization",
+        "Supporting Evidence"
+      ],
+      "tags": [
+        "UTBK",
+        "scaffolding",
+        "literasi bahasa Inggris",
+        "artificial intelligence",
+        "AI in education",
+        "kecerdasan buatan",
+        "pendidikan",
+        "teknologi",
+        "critical reading",
+        "argumentative text",
+        "Pre-A1 support"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/utbk-ai-in-education-scaffolding-1.json",
+      "glossaryFile": "data/glossaries/utbk-ai-in-education-scaffolding-1.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "topic"
     }
   ],
   "curriculumNote": "Pemetaan tematik terhadap CP Inggris 2025 Fase D/E/F dan buku pemerintah, bukan silabus wajib atau kutipan buku."

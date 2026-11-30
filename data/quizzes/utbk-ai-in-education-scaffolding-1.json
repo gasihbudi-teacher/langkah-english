@@ -1,0 +1,434 @@
+{
+  "id": "utbk-ai-in-education-scaffolding-1",
+  "questionCount": 16,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "paragraph-1",
+      "title": "AI in Education — Paragraph 1",
+      "text": "Artificial intelligence (AI) tools are increasingly capable of producing answers that resemble the work of a knowledgeable student. For educators, this creates a dilemma: should schools restrict such tools or incorporate them into everyday learning? Neither unrestricted access nor a complete ban adequately addresses the issue. The educational value of AI depends less on how sophisticated the software is than on the role it plays in the learning process. A tool that helps learners examine their reasoning may support intellectual growth, whereas one that routinely performs the reasoning on their behalf may weaken their independence."
+    },
+    {
+      "id": "paragraph-2",
+      "title": "AI in Education — Paragraph 2",
+      "text": "Imagine a school that introduces AI assistance in two otherwise similar classes. In one class, students receive complete solutions whenever they encounter a difficult task. In the other, they must first propose an answer and then use the software to identify weaknesses in their reasoning. Both groups might submit equally polished assignments, yet their performance could differ considerably when the assistance is withdrawn. This possibility illustrates a distinction between the quality of a finished product and the competence of the person who produced it. The former is visible immediately; the latter requires evidence gathered under conditions in which students work independently."
+    },
+    {
+      "id": "paragraph-3",
+      "title": "AI in Education — Paragraph 3",
+      "text": "Advocates of unrestricted access might object that refusing students immediate assistance places struggling learners at a disadvantage. Their concern deserves attention, particularly when individual feedback from teachers is scarce. However, access to assistance does not necessarily require access to complete solutions. An AI system could offer progressively more explicit hints, allowing a learner to request additional support only when necessary. Such an arrangement would not eliminate difficulties, nor would it guarantee that every learner makes progress. Its potential benefit lies in preserving opportunities to think while reducing the likelihood that temporary confusion becomes a reason to abandon a task."
+    },
+    {
+      "id": "paragraph-4",
+      "title": "AI in Education — Paragraph 4",
+      "text": "Schools should therefore judge AI-assisted instruction by what students can subsequently accomplish without the technology, rather than by the apparent sophistication of their submitted work. This does not mean that independent assessment should replace all collaborative or technology-supported activities. Instead, it should complement them, providing teachers with a basis for determining whether assistance has developed a transferable skill or merely improved a particular assignment. If schools adopt this approach, they can make decisions about AI use in response to evidence of learning rather than the attractiveness of the technology itself."
+    },
+    {
+      "id": "full-passage",
+      "title": "Artificial Intelligence in Education: Support or Dependence?",
+      "text": "Artificial intelligence (AI) tools are increasingly capable of producing answers that resemble the work of a knowledgeable student. For educators, this creates a dilemma: should schools restrict such tools or incorporate them into everyday learning? Neither unrestricted access nor a complete ban adequately addresses the issue. The educational value of AI depends less on how sophisticated the software is than on the role it plays in the learning process. A tool that helps learners examine their reasoning may support intellectual growth, whereas one that routinely performs the reasoning on their behalf may weaken their independence.\n\nImagine a school that introduces AI assistance in two otherwise similar classes. In one class, students receive complete solutions whenever they encounter a difficult task. In the other, they must first propose an answer and then use the software to identify weaknesses in their reasoning. Both groups might submit equally polished assignments, yet their performance could differ considerably when the assistance is withdrawn. This possibility illustrates a distinction between the quality of a finished product and the competence of the person who produced it. The former is visible immediately; the latter requires evidence gathered under conditions in which students work independently.\n\nAdvocates of unrestricted access might object that refusing students immediate assistance places struggling learners at a disadvantage. Their concern deserves attention, particularly when individual feedback from teachers is scarce. However, access to assistance does not necessarily require access to complete solutions. An AI system could offer progressively more explicit hints, allowing a learner to request additional support only when necessary. Such an arrangement would not eliminate difficulties, nor would it guarantee that every learner makes progress. Its potential benefit lies in preserving opportunities to think while reducing the likelihood that temporary confusion becomes a reason to abandon a task.\n\nSchools should therefore judge AI-assisted instruction by what students can subsequently accomplish without the technology, rather than by the apparent sophistication of their submitted work. This does not mean that independent assessment should replace all collaborative or technology-supported activities. Instead, it should complement them, providing teachers with a basis for determining whether assistance has developed a transferable skill or merely improved a particular assignment. If schools adopt this approach, they can make decisions about AI use in response to evidence of learning rather than the attractiveness of the technology itself."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Main Idea",
+      "prompt": "[Main Idea] Which statement best captures the central argument of paragraph 1?",
+      "choices": [
+        "Schools should decide whether to adopt AI according to the sophistication of its software.",
+        "The educational impact of AI depends on whether it supports or substitutes for learners’ thinking.",
+        "The main challenge of AI in education is identifying work that students have not produced themselves.",
+        "Schools should prioritize preventing excessive AI use over incorporating it into instruction."
+      ],
+      "answer": 1,
+      "evidence": "The educational value of AI depends less on how sophisticated the software is than on the role it plays in the learning process.",
+      "explanation": "Inti paragraf adalah peran AI dalam proses berpikir siswa, bukan kecanggihan teknologinya. Kalimat terakhir membandingkan AI yang membantu siswa menelaah penalaran dengan AI yang mengambil alih penalaran. Opsi tentang mendeteksi karya siswa menyempitkan persoalan menjadi isu keaslian tugas.",
+      "translationId": {
+        "prompt": "[Main Idea] Pernyataan manakah yang paling tepat merangkum argumen utama paragraf 1?",
+        "choices": [
+          "Sekolah seharusnya memutuskan apakah akan menggunakan AI berdasarkan kecanggihan perangkat lunaknya.",
+          "Dampak AI terhadap pendidikan bergantung pada apakah AI mendukung atau menggantikan proses berpikir siswa.",
+          "Tantangan utama AI dalam pendidikan adalah mengidentifikasi pekerjaan yang tidak dihasilkan sendiri oleh siswa.",
+          "Sekolah seharusnya lebih mengutamakan pencegahan penggunaan AI berlebihan daripada mengintegrasikannya ke pembelajaran."
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Vocabulary in Context",
+      "prompt": "[Vocabulary in Context] The word “incorporate” in paragraph 1 is closest in meaning to ...",
+      "choices": [
+        "regulate",
+        "evaluate",
+        "develop",
+        "integrate"
+      ],
+      "answer": 3,
+      "evidence": "should schools restrict such tools or incorporate them into everyday learning?",
+      "explanation": "Frasa incorporate them into everyday learning berarti memasukkan alat tersebut ke dalam proses pembelajaran sehari-hari. Integrate memiliki makna memadukan atau mengintegrasikan. Regulate berarti mengatur, bukan memasukkan sesuatu ke dalam suatu kegiatan.",
+      "translationId": {
+        "prompt": "[Vocabulary in Context] Kata “incorporate” pada paragraf 1 paling dekat maknanya dengan ...",
+        "choices": [
+          "mengatur",
+          "menilai",
+          "mengembangkan",
+          "mengintegrasikan"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] Which use of AI would the author most likely regard as educationally beneficial?",
+      "choices": [
+        "Asking students to justify their own solutions after receiving AI feedback.",
+        "Providing model answers before students attempt comparable tasks.",
+        "Using AI to rewrite students’ arguments until the wording is more convincing.",
+        "Allowing students to select AI-generated explanations that match their initial opinions."
+      ],
+      "answer": 0,
+      "evidence": "A tool that helps learners examine their reasoning may support intellectual growth, whereas one that routinely performs the reasoning on their behalf may weaken their independence.",
+      "explanation": "AI yang membantu meninjau penalaran sendiri sejalan dengan manfaat yang disebutkan penulis. Siswa masih harus menyusun dan mempertanggungjawabkan solusi. Menghasilkan jawaban sebelum siswa mencoba berisiko mengambil alih proses berpikir, sedangkan memilih penjelasan yang cocok dengan pendapat awal belum menunjukkan peninjauan penalaran.",
+      "translationId": {
+        "prompt": "[Making Inferences] Penggunaan AI manakah yang kemungkinan besar dianggap bermanfaat bagi pendidikan oleh penulis?",
+        "choices": [
+          "Meminta siswa memberikan alasan atas solusi mereka sendiri setelah menerima umpan balik AI.",
+          "Memberikan contoh jawaban sebelum siswa mencoba tugas yang sejenis.",
+          "Menggunakan AI untuk menulis ulang argumen siswa sampai susunan katanya lebih meyakinkan.",
+          "Mengizinkan siswa memilih penjelasan buatan AI yang sesuai dengan pendapat awal mereka."
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Explicit Information",
+      "prompt": "[Explicit Information] According to paragraph 2, how does the second class use AI differently from the first?",
+      "choices": [
+        "Students are given more challenging assignments before receiving assistance.",
+        "Students are assessed independently before using AI to complete their work.",
+        "Students formulate an initial response before using AI to examine their reasoning.",
+        "Students compare complete AI solutions before deciding which one to submit."
+      ],
+      "answer": 2,
+      "evidence": "In the other, they must first propose an answer and then use the software to identify weaknesses in their reasoning.",
+      "explanation": "Urutannya jelas: siswa terlebih dahulu mengajukan jawaban, lalu memakai AI untuk mengidentifikasi kelemahan penalaran. Teks tidak mengatakan kelas kedua mendapat tugas lebih sulit atau dinilai secara mandiri sebelum menggunakan AI.",
+      "translationId": {
+        "prompt": "[Explicit Information] Menurut paragraf 2, apa perbedaan cara kelas kedua menggunakan AI dibandingkan kelas pertama?",
+        "choices": [
+          "Siswa diberi tugas yang lebih sulit sebelum menerima bantuan.",
+          "Siswa dinilai secara mandiri sebelum menggunakan AI untuk menyelesaikan pekerjaan mereka.",
+          "Siswa menyusun jawaban awal sebelum menggunakan AI untuk menelaah penalaran mereka.",
+          "Siswa membandingkan solusi lengkap dari AI sebelum memutuskan mana yang akan dikumpulkan."
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Reference and Cohesion",
+      "prompt": "[Reference and Cohesion] What does “the latter” in the final sentence of paragraph 2 refer to?",
+      "choices": [
+        "The competence of the person who produced it.",
+        "The quality of the finished product.",
+        "The conditions under which students work independently.",
+        "The assistance that the two classes receive."
+      ],
+      "answer": 0,
+      "evidence": "This possibility illustrates a distinction between the quality of a finished product and the competence of the person who produced it. The former is visible immediately; the latter requires evidence gathered under conditions in which students work independently.",
+      "explanation": "The former merujuk pada unsur pertama dari dua hal yang dibandingkan, yaitu kualitas hasil akhir. The latter merujuk pada unsur kedua, yaitu kompetensi orang yang mengerjakannya. Kondisi bekerja mandiri merupakan cara memperoleh bukti kompetensi, bukan rujukan the latter.",
+      "translationId": {
+        "prompt": "[Reference and Cohesion] Apa yang dirujuk oleh “the latter” dalam kalimat terakhir paragraf 2?",
+        "choices": [
+          "Kompetensi orang yang menghasilkan pekerjaan tersebut.",
+          "Kualitas hasil akhir.",
+          "Kondisi ketika siswa bekerja secara mandiri.",
+          "Bantuan yang diterima kedua kelas."
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] What is implied by the possibility that both classes submit equally polished assignments?",
+      "choices": [
+        "The two approaches are likely to develop comparable levels of competence.",
+        "Similar assignment quality can conceal differences in students’ ability to work independently.",
+        "The quality of assignments declines mainly when students receive too little assistance.",
+        "The use of AI makes the differences between classroom tasks less significant."
+      ],
+      "answer": 1,
+      "evidence": "Both groups might submit equally polished assignments, yet their performance could differ considerably when the assistance is withdrawn.",
+      "explanation": "Kata yet menunjukkan kontras: hasil tugas dapat sama baiknya, tetapi kemampuan tanpa bantuan mungkin berbeda. Karena itu, kesamaan hasil tugas tidak cukup untuk menyimpulkan kesamaan kompetensi. Paragraf ini merupakan skenario hipotetis, bukan laporan hasil penelitian.",
+      "translationId": {
+        "prompt": "[Making Inferences] Apa yang tersirat dari kemungkinan bahwa kedua kelas mengumpulkan tugas yang sama-sama baik dan rapi?",
+        "choices": [
+          "Kedua pendekatan kemungkinan mengembangkan tingkat kompetensi yang sebanding.",
+          "Kualitas tugas yang serupa dapat menyembunyikan perbedaan kemampuan siswa untuk bekerja mandiri.",
+          "Kualitas tugas menurun terutama ketika siswa menerima terlalu sedikit bantuan.",
+          "Penggunaan AI membuat perbedaan antartugas kelas menjadi kurang penting."
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Counterargument and Rebuttal",
+      "prompt": "[Counterargument and Rebuttal] How does the author respond to the objection raised at the beginning of paragraph 3?",
+      "choices": [
+        "By suggesting that students who struggle should depend on teacher feedback rather than AI.",
+        "By accepting that students should receive complete answers when teacher feedback is limited.",
+        "By arguing that unequal access to teachers is more important than the way AI is used.",
+        "By recognizing the need for support but questioning whether it must take the form of complete answers."
+      ],
+      "answer": 3,
+      "evidence": "However, access to assistance does not necessarily require access to complete solutions.",
+      "explanation": "Penulis mengakui bahwa siswa yang kesulitan membutuhkan bantuan, terutama ketika umpan balik guru terbatas. Namun, ia menolak anggapan bahwa bantuan harus berbentuk solusi lengkap. Ia menawarkan petunjuk bertahap sebagai alternatif, bukan menyarankan siswa hanya bergantung pada guru.",
+      "translationId": {
+        "prompt": "[Counterargument and Rebuttal] Bagaimana penulis menanggapi keberatan yang dikemukakan pada awal paragraf 3?",
+        "choices": [
+          "Dengan menyarankan agar siswa yang kesulitan bergantung pada umpan balik guru, bukan AI.",
+          "Dengan menerima bahwa siswa seharusnya mendapat jawaban lengkap ketika umpan balik guru terbatas.",
+          "Dengan berpendapat bahwa ketimpangan akses kepada guru lebih penting daripada cara AI digunakan.",
+          "Dengan mengakui perlunya bantuan tetapi mempertanyakan apakah bantuan itu harus berbentuk jawaban lengkap."
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Explicit Information",
+      "prompt": "[Explicit Information] Which feature of the proposed AI assistance is explicitly mentioned in paragraph 3?",
+      "choices": [
+        "The system determines the difficulty of future tasks from students’ earlier mistakes.",
+        "Teachers decide in advance which students are permitted to receive full solutions.",
+        "Students can request further guidance when the available hints are insufficient.",
+        "The system gives the same sequence of hints to every student to ensure consistency."
+      ],
+      "answer": 2,
+      "evidence": "An AI system could offer progressively more explicit hints, allowing a learner to request additional support only when necessary.",
+      "explanation": "Usulan penulis adalah petunjuk yang semakin jelas, dengan bantuan tambahan saat diperlukan oleh siswa. Tidak ada keterangan bahwa sistem menentukan tingkat kesulitan tugas berikutnya atau guru memilih siapa yang berhak mendapat solusi lengkap.",
+      "translationId": {
+        "prompt": "[Explicit Information] Fitur bantuan AI yang diusulkan manakah yang disebutkan secara tersurat dalam paragraf 3?",
+        "choices": [
+          "Sistem menentukan tingkat kesulitan tugas berikutnya berdasarkan kesalahan siswa sebelumnya.",
+          "Guru menentukan sejak awal siswa mana yang diizinkan menerima solusi lengkap.",
+          "Siswa dapat meminta panduan tambahan ketika petunjuk yang tersedia belum mencukupi.",
+          "Sistem memberikan urutan petunjuk yang sama kepada setiap siswa untuk menjamin konsistensi."
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] What can be inferred from the author’s qualification that the proposed arrangement would not guarantee progress for every learner?",
+      "choices": [
+        "The author considers differences in learning outcomes a reason to reject AI assistance.",
+        "The author views guided assistance as promising but recognizes that it has limitations.",
+        "The author believes struggling students should receive complete answers if hints fail.",
+        "The author expects the proposed hints to benefit only students who already perform well."
+      ],
+      "answer": 1,
+      "evidence": "Such an arrangement would not eliminate difficulties, nor would it guarantee that every learner makes progress.",
+      "explanation": "Penulis membatasi klaim manfaatnya: bantuan bertahap dapat menyediakan kesempatan berpikir, tetapi tidak menjamin kemajuan semua siswa. Ini merupakan sikap hati-hati, bukan penolakan terhadap AI atau klaim bahwa hanya siswa berprestasi yang mendapat manfaat.",
+      "translationId": {
+        "prompt": "[Making Inferences] Apa yang dapat disimpulkan dari pernyataan pembatas penulis bahwa pengaturan yang diusulkan tidak menjamin kemajuan setiap siswa?",
+        "choices": [
+          "Penulis menganggap perbedaan hasil belajar sebagai alasan untuk menolak bantuan AI.",
+          "Penulis memandang bantuan terarah sebagai sesuatu yang menjanjikan, tetapi mengakui keterbatasannya.",
+          "Penulis meyakini siswa yang kesulitan harus menerima jawaban lengkap jika petunjuk tidak berhasil.",
+          "Penulis memperkirakan petunjuk yang diusulkan hanya bermanfaat bagi siswa yang sudah berprestasi baik."
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Explicit Information",
+      "prompt": "[Explicit Information] What does paragraph 4 recommend regarding independent assessment?",
+      "choices": [
+        "It should be used mainly to identify students whose submitted work appears unusually sophisticated.",
+        "It should be introduced only after schools have established a permanent policy on AI.",
+        "It should gradually take the place of activities involving AI-assisted learning.",
+        "It should be used alongside activities involving collaboration or technological assistance."
+      ],
+      "answer": 3,
+      "evidence": "This does not mean that independent assessment should replace all collaborative or technology-supported activities. Instead, it should complement them, providing teachers with a basis for determining whether assistance has developed a transferable skill or merely improved a particular assignment.",
+      "explanation": "Penulis secara eksplisit mengatakan asesmen mandiri seharusnya melengkapi kegiatan kolaboratif atau berbantuan teknologi, bukan menggantikannya. Opsi yang menjadikannya pengganti kegiatan berbantuan AI bertentangan dengan kalimat tersebut.",
+      "translationId": {
+        "prompt": "[Explicit Information] Apa rekomendasi paragraf 4 mengenai asesmen mandiri?",
+        "choices": [
+          "Asesmen mandiri seharusnya digunakan terutama untuk mengidentifikasi siswa yang hasil tugasnya tampak luar biasa canggih.",
+          "Asesmen mandiri seharusnya diterapkan hanya setelah sekolah menetapkan kebijakan permanen mengenai AI.",
+          "Asesmen mandiri seharusnya secara bertahap menggantikan kegiatan pembelajaran berbantuan AI.",
+          "Asesmen mandiri seharusnya digunakan bersama kegiatan yang melibatkan kolaborasi atau bantuan teknologi."
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Vocabulary in Context",
+      "prompt": "[Vocabulary in Context] In paragraph 4, the phrase “a transferable skill” most nearly refers to a skill that ...",
+      "choices": [
+        "can be improved by transferring part of the work to a technological tool.",
+        "can be taught to another learner through a collaborative activity.",
+        "can be applied beyond the particular task in which it was developed.",
+        "can be demonstrated through a well-presented assignment completed with assistance."
+      ],
+      "answer": 2,
+      "evidence": "whether assistance has developed a transferable skill or merely improved a particular assignment.",
+      "explanation": "Transferable skill dikontraskan dengan peningkatan satu tugas tertentu. Maksudnya adalah kemampuan yang dapat diterapkan pada tugas atau situasi lain, bukan kemampuan yang dipindahkan kepada orang lain atau pekerjaan yang dialihkan ke teknologi.",
+      "translationId": {
+        "prompt": "[Vocabulary in Context] Dalam paragraf 4, frasa “a transferable skill” paling dekat merujuk pada keterampilan yang ...",
+        "choices": [
+          "dapat ditingkatkan dengan mengalihkan sebagian pekerjaan kepada alat teknologi.",
+          "dapat diajarkan kepada siswa lain melalui kegiatan kolaboratif.",
+          "dapat diterapkan di luar tugas tertentu tempat keterampilan itu dikembangkan.",
+          "dapat ditunjukkan melalui tugas yang disajikan dengan baik dan diselesaikan dengan bantuan."
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Author’s Purpose",
+      "prompt": "[Author’s Purpose] What is the author’s main purpose in paragraph 4?",
+      "choices": [
+        "To propose a criterion for evaluating the educational effectiveness of AI assistance.",
+        "To explain why collaborative activities produce less reliable results than individual tasks.",
+        "To establish rules for identifying assignments that are likely to have been generated by AI.",
+        "To predict how advances in AI will change the sophistication of future school assignments."
+      ],
+      "answer": 0,
+      "evidence": "Schools should therefore judge AI-assisted instruction by what students can subsequently accomplish without the technology, rather than by the apparent sophistication of their submitted work.",
+      "explanation": "Penulis mengusulkan dasar untuk menilai efektivitas pembelajaran berbantuan AI: kemampuan siswa setelah bantuan dilepas. Ia bukan sedang merumuskan aturan untuk mendeteksi tugas buatan AI atau menganggap semua kegiatan kolaboratif kurang dapat dipercaya.",
+      "translationId": {
+        "prompt": "[Author’s Purpose] Apa tujuan utama penulis dalam paragraf 4?",
+        "choices": [
+          "Mengusulkan kriteria untuk menilai efektivitas bantuan AI dalam pendidikan.",
+          "Menjelaskan mengapa kegiatan kolaboratif menghasilkan hasil yang kurang dapat diandalkan dibandingkan tugas individu.",
+          "Menetapkan aturan untuk mengidentifikasi tugas yang kemungkinan dihasilkan oleh AI.",
+          "Memprediksi bagaimana kemajuan AI akan mengubah kecanggihan tugas sekolah pada masa depan."
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Main Idea",
+      "prompt": "[Main Idea] Which statement best expresses the author’s overall position on the use of AI in education?",
+      "choices": [
+        "Schools should expand AI access primarily to compensate for shortages of teacher feedback.",
+        "Schools should restrict AI whenever students produce work that exceeds their usual level of performance.",
+        "Schools should prioritize guided AI use because it is more likely to improve the quality of submitted work.",
+        "Schools should structure AI assistance to preserve students’ reasoning and evaluate whether they gain independent competence."
+      ],
+      "answer": 3,
+      "evidence": "Schools should therefore judge AI-assisted instruction by what students can subsequently accomplish without the technology, rather than by the apparent sophistication of their submitted work.",
+      "explanation": "Paragraf 1 menempatkan proses berpikir sebagai dasar manfaat AI, paragraf 2 membedakan hasil tugas dan kompetensi, paragraf 3 menawarkan bantuan bertahap, dan paragraf 4 mengusulkan asesmen mandiri. Simpulan yang paling lengkap memadukan proses berpikir dan bukti kompetensi mandiri. Opsi tentang kualitas tugas mengabaikan pembedaan utama dalam paragraf 2 dan 4.",
+      "translationId": {
+        "prompt": "[Main Idea] Pernyataan manakah yang paling tepat mengungkapkan posisi penulis secara keseluruhan mengenai penggunaan AI dalam pendidikan?",
+        "choices": [
+          "Sekolah seharusnya memperluas akses AI terutama untuk mengatasi keterbatasan umpan balik guru.",
+          "Sekolah seharusnya membatasi AI setiap kali siswa menghasilkan pekerjaan yang melampaui tingkat kinerja biasanya.",
+          "Sekolah seharusnya memprioritaskan penggunaan AI terarah karena lebih mungkin meningkatkan kualitas tugas yang dikumpulkan.",
+          "Sekolah seharusnya mengatur bantuan AI agar proses penalaran siswa tetap terjaga dan menilai apakah mereka memperoleh kompetensi mandiri."
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Text Organization",
+      "prompt": "[Text Organization] How does paragraph 3 contribute to the argument developed in paragraphs 1 and 2?",
+      "choices": [
+        "It provides empirical confirmation that the second class in paragraph 2 achieves superior independent performance.",
+        "It addresses a possible cost of limiting assistance and offers a way to preserve support without removing the need to reason.",
+        "It introduces an alternative objective that makes the distinction between assignment quality and competence less relevant.",
+        "It shifts the argument from students’ reasoning to the question of whether AI can replace teachers’ feedback entirely."
+      ],
+      "answer": 1,
+      "evidence": "However, access to assistance does not necessarily require access to complete solutions.",
+      "explanation": "Paragraf 1 dan 2 mengangkat masalah pengambilalihan penalaran dan perbedaan hasil tugas dengan kemampuan mandiri. Paragraf 3 mengakui risiko membatasi bantuan bagi siswa yang kesulitan, lalu menawarkan petunjuk bertahap. Paragraf 3 tidak melaporkan hasil eksperimen; contoh dua kelas pada paragraf 2 bersifat hipotetis.",
+      "translationId": {
+        "prompt": "[Text Organization] Bagaimana paragraf 3 berkontribusi terhadap argumen yang dikembangkan dalam paragraf 1 dan 2?",
+        "choices": [
+          "Paragraf itu memberikan konfirmasi empiris bahwa kelas kedua pada paragraf 2 mencapai kinerja mandiri yang lebih baik.",
+          "Paragraf itu menanggapi kemungkinan dampak negatif pembatasan bantuan dan menawarkan cara mempertahankan dukungan tanpa menghilangkan kebutuhan untuk bernalar.",
+          "Paragraf itu memperkenalkan tujuan alternatif yang membuat perbedaan antara kualitas tugas dan kompetensi menjadi kurang relevan.",
+          "Paragraf itu mengalihkan argumen dari penalaran siswa ke pertanyaan apakah AI dapat sepenuhnya menggantikan umpan balik guru."
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Supporting Evidence",
+      "prompt": "[Supporting Evidence] Which hypothetical finding would most directly strengthen the rationale for guided assistance in paragraphs 2 and 3?",
+      "choices": [
+        "Initially comparable students given graduated hints later solved new problems without AI more successfully than those given complete solutions.",
+        "Initially comparable students given graduated hints produced better assignments than those who worked without AI assistance.",
+        "Initially comparable students given complete solutions reported greater satisfaction with the software than those given graduated hints.",
+        "Teachers using graduated hints spent less time evaluating assignment presentation than teachers who permitted complete solutions."
+      ],
+      "answer": 0,
+      "evidence": "Its potential benefit lies in preserving opportunities to think while reducing the likelihood that temporary confusion becomes a reason to abandon a task.",
+      "explanation": "Ini pertanyaan hipotetis, bukan temuan penelitian yang disebut teks. Paragraf 3 mengusulkan petunjuk bertahap agar siswa tetap berpikir. Paragraf 2 dan 4 menjelaskan bahwa kemampuan tanpa bantuan lebih relevan daripada tampilan tugas. Temuan tentang penyelesaian masalah baru tanpa AI, dengan kemampuan awal yang sebanding, paling langsung mendukung alasan penggunaan petunjuk bertahap. Tugas yang lebih rapi atau kepuasan pengguna tidak cukup mengukur kompetensi mandiri.",
+      "translationId": {
+        "prompt": "[Supporting Evidence] Temuan hipotetis manakah yang paling langsung memperkuat alasan penggunaan bantuan terarah dalam paragraf 2 dan 3?",
+        "choices": [
+          "Siswa dengan kemampuan awal yang sebanding yang diberi petunjuk bertahap kemudian lebih berhasil menyelesaikan masalah baru tanpa AI dibandingkan siswa yang diberi solusi lengkap.",
+          "Siswa dengan kemampuan awal yang sebanding yang diberi petunjuk bertahap menghasilkan tugas lebih baik daripada siswa yang bekerja tanpa bantuan AI.",
+          "Siswa dengan kemampuan awal yang sebanding yang diberi solusi lengkap melaporkan kepuasan lebih tinggi terhadap perangkat lunak dibandingkan siswa yang diberi petunjuk bertahap.",
+          "Guru yang menggunakan petunjuk bertahap menghabiskan lebih sedikit waktu menilai penyajian tugas daripada guru yang mengizinkan solusi lengkap."
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] A school finds that AI-assisted assignments have improved, but students perform no better than before on comparable tasks completed independently. Which conclusion is most consistent with the passage?",
+      "choices": [
+        "The improvement confirms that AI has developed skills that students can apply to other tasks.",
+        "The independent tasks should carry less weight because they do not represent AI-supported learning.",
+        "The improved assignments alone are insufficient evidence that students have developed greater independent competence.",
+        "The school should replace AI-supported activities with independent assessment until assignment quality declines."
+      ],
+      "answer": 2,
+      "evidence": "Instead, it should complement them, providing teachers with a basis for determining whether assistance has developed a transferable skill or merely improved a particular assignment.",
+      "explanation": "Kasus ini merupakan penerapan hipotetis. Paragraf 2 membedakan kualitas hasil dan kompetensi, sedangkan paragraf 4 menyarankan asesmen mandiri untuk menguji keterampilan yang dapat ditransfer. Hasil tugas yang membaik tanpa peningkatan pada tugas mandiri belum cukup membuktikan peningkatan kompetensi mandiri. Teks juga tidak menuntut penghapusan semua kegiatan berbantuan AI.",
+      "translationId": {
+        "prompt": "[Making Inferences] Sebuah sekolah menemukan bahwa tugas berbantuan AI mengalami peningkatan kualitas, tetapi kinerja siswa pada tugas sebanding yang dikerjakan secara mandiri tidak lebih baik daripada sebelumnya. Simpulan manakah yang paling sesuai dengan bacaan?",
+        "choices": [
+          "Peningkatan itu menegaskan bahwa AI telah mengembangkan keterampilan yang dapat diterapkan siswa pada tugas lain.",
+          "Tugas mandiri seharusnya diberi bobot lebih rendah karena tidak mewakili pembelajaran berbantuan AI.",
+          "Peningkatan kualitas tugas saja belum cukup menjadi bukti bahwa siswa telah mengembangkan kompetensi mandiri yang lebih tinggi.",
+          "Sekolah seharusnya mengganti kegiatan berbantuan AI dengan asesmen mandiri sampai kualitas tugas menurun."
+        ]
+      }
+    }
+  ]
+}
