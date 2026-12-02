@@ -9,7 +9,7 @@ Gunakan panduan ini jika tugasmu adalah membuat **Rangkuman**, mengubah **Penjel
 | “Ganti Rangkuman” | Hanya objek `rangkuman` di akar `data/lessons/<id>.json`. Pertahankan seluruh bidang lain. |
 | “Ganti contoh pada salah satu langkah” | Langkah yang dimaksud di akar `blocks` → blok `scaffold` → `steps`. |
 | “Ganti ringkasan di akhir penjelasan bertahap” | Blok `{"type":"summary",...}` dalam akar `blocks`. Tanyakan maksudnya jika pengguna menyebut “ringkasan” dan lokasinya ambigu. |
-| “Tambah latihan singkat dalam materi” | Array akar `practice`, yang bisa diakses dari kedua tampilan. |
+| “Tambah latihan singkat dalam materi” | Array akar `practice`, yang ditampilkan pada panel Latihan tersendiri. |
 | “Hubungkan tes topik” | ID kuis yang terdaftar di array akar `assessments`. Berkas tes lengkap berada di `data/quizzes/`. |
 | “Ganti judul di menu” | `title` entri materi di `data/catalog.json`. Nama berkas dan ID stabil. |
 
@@ -19,12 +19,12 @@ Jika penulis memberi naskah final dan meminta kata demi kata, pertahankan kalima
 
 | Keadaan | Tombol yang ditekan | Hasil |
 | --- | --- | --- |
-| Baru datang atau memuat ulang | Belum ada | Judul, navigasi, petunjuk memilih, dan kedua tombol terlihat. Isi materi dan Latihan tersembunyi. |
-| Belum memilih | Salah satu | Hanya tampilan pilihan terbuka. Tautan Latihan dan bagian bersama muncul. |
+| Baru datang atau memuat ulang | Belum ada | Judul, navigasi, petunjuk memilih, dan tiga tombol (Rangkuman, Penjelasan Bertahap, Latihan) terlihat. Ketiga panel tersembunyi. |
+| Belum memilih | Salah satu | Hanya panel pilihan terbuka. Bagian tindakan bersama muncul; Latihan hanya terlihat saat tombol Latihan dipilih. |
 | Sudah memilih | Tombol lain | Tampilan langsung berpindah. Hanya satu yang terlihat. |
 | Sudah memilih | Tombol yang sedang aktif | Pilihan kembali kosong dan bagian bersama tersembunyi. |
 
-`lesson.html?id=<id>` adalah halaman bersama. `js/lesson.js` memegang nilai sementara `activeView` berupa `null`, `summary`, atau `full`. Kedua kontrol adalah tombol asli dengan `aria-controls` dan `aria-pressed`. Panel memakai `hidden`. Pergantian tampilan pada halaman yang sama mempertahankan pilihan jawaban Latihan. Mengganti bahasa menggambar ulang UI sambil mempertahankan tampilan terpilih dan pilihan jawaban latihan. Kunjungan baru selalu dimulai dengan dua tombol nonaktif, termasuk ketika URL mempunyai fragmen. Tujuan fragmen dapat dibuka sesudah siswa memilih tampilan yang memuatnya.
+`lesson.html?id=<id>` adalah halaman bersama. `js/lesson.js` memegang nilai sementara `activeView` berupa `null`, `summary`, `full`, atau `practice`. Ketiga kontrol adalah tombol asli dengan `aria-controls` dan `aria-pressed`; panel masing-masing memakai `hidden`. Hanya satu panel yang terbuka pada satu waktu, dan menekan tombol yang sedang aktif menutup semua panel. Latihan memiliki panel mandiri, bukan bagian dari Rangkuman atau Penjelasan Bertahap. Pergantian panel pada halaman yang sama mempertahankan pilihan jawaban Latihan. Mengganti bahasa menggambar ulang UI sambil mempertahankan panel terpilih dan pilihan jawaban latihan. Kunjungan baru selalu dimulai dengan tiga tombol nonaktif, termasuk ketika URL mempunyai fragmen. Tautan isi materi yang mengarah ke panel tersembunyi akan membuka panel yang sesuai.
 
 ## Format berkas materi
 
@@ -84,7 +84,7 @@ Gunakan satu format per Rangkuman. Jika naskah satu bagian tidak memiliki susuna
 
 ## Urutan Penjelasan Bertahap dan bidang blok
 
-`js/lesson.js` menampilkan alat baca, lalu mengelompokkan blok `definition` sebagai pembuka. Sesudahnya muncul tujuan yang bisa dibuka, prasyarat jika ada, dan blok isi dalam urutan penulis. Semua blok `vocabulary` ditampilkan di bagian kosakata sesudah isi. Latihan dan tindakan selesai berada di luar kedua panel, dalam satu bagian bersama. `js/core.js` memetakan data blok ke HTML.
+`js/lesson.js` menampilkan alat baca, lalu mengelompokkan blok `definition` sebagai pembuka. Sesudahnya muncul tujuan yang bisa dibuka, prasyarat jika ada, dan blok isi dalam urutan penulis. Semua blok `vocabulary` ditampilkan di bagian kosakata sesudah isi. Latihan ditampilkan dalam panel ketiga yang berdiri sendiri. Tindakan selesai, kuis lanjutan, navigasi materi, dan materi terkait tetap berada di bagian bersama setelah panel yang dipilih. `js/core.js` memetakan data blok ke HTML.
 
 | Jenis blok akar | Isi dan tampilan |
 | --- | --- |
@@ -119,12 +119,12 @@ Setiap langkah wajib memiliki `title` dan `explanation`. Tulis judul tanpa nomor
 
 `practice` adalah latihan satu jawaban. Setiap item mempunyai `id` unik dalam materi, `prompt`, `choices` berbeda, `answer` berupa indeks mulai dari 0, dan `explanation`. Validator umum menerima 2–8 pilihan. Ikuti jumlah yang ditentukan untuk materi tersebut. Jika `translationId.choices` disediakan, jumlah dan urutannya harus sama. Terjemahan pilihan boleh dihilangkan bila perbedaan bentuk grammar hilang dalam bahasa Indonesia. Jangan membocorkan kunci lewat terjemahan atau petunjuk. Bacaan materi disajikan dalam blok; `passageId` dengan rujukan bacaan digunakan pada kuis tersendiri.
 
-Hanya ada satu DOM `#practice`, satu peta jawaban selama halaman terbuka, dan satu tombol selesai. Jika soal mengacu pada bacaan lengkap, siswa perlu membaca teks sumber di Penjelasan Bertahap. Saat menyusun materi baru, buat konteks soal jelas juga bagi siswa yang masuk melalui Rangkuman. Menekan tombol selesai mencatat ID materi di `langkah.progress.v1`. Pilihan tampilan sendiri tidak dicatat. `assessments` menghubungkan ke kuis yang terdaftar. Kuis mengelola mode, penilaian, waktu, dan drafnya sendiri.
+Hanya ada satu DOM `#practice`, satu peta jawaban selama halaman terbuka, dan satu tombol selesai. Panel Latihan dibuka secara terpisah dari Rangkuman dan Penjelasan Bertahap. Jika soal mengacu pada bacaan lengkap, siswa perlu membaca teks sumber di Penjelasan Bertahap. Saat menyusun materi baru, buat konteks soal jelas juga bagi siswa yang masuk melalui Rangkuman atau langsung ke Latihan. Menekan tombol selesai mencatat ID materi di `langkah.progress.v1`. Pilihan tampilan sendiri tidak dicatat. `assessments` menghubungkan ke kuis yang terdaftar. Kuis mengelola mode, penilaian, waktu, dan drafnya sendiri.
 
 ## Pemeriksaan sebelum penyerahan
 
 1. Tunjukkan berkas yang diubah dan bidang yang disentuh. Untuk revisi Rangkuman, bandingkan objek lama dan baru setelah mengeluarkan kunci `rangkuman`; sisanya harus identik.
 2. Jalankan `python3 -B tools/validate.py` dan `python3 -B -m unittest discover -s tests -p 'test_*.py'`. Periksa juga apakah contoh menjelaskan konsep, terjemahan setia, kunci tepat, dan seluruh tautan punya tujuan.
 3. Jalankan `python3 tests/lesson-views-browser.py` dengan Playwright dan Chromium. Tes ini menyediakan server HTTP sementara. Untuk melihatnya sendiri, jalankan `python3 -m http.server 8000` dari akar repo, lalu buka `http://localhost:8000/lesson.html?id=<id>`.
-4. Coba mulai tanpa pilihan, buka masing-masing panel, tekan pilihan yang sama dua kali, berpindah langsung ke pilihan lain, dan muat ulang. Uji lewat keyboard serta pada layar ponsel. Periksa Latihan dari kedua tampilan, praktik setelah berganti bahasa, progres selesai, dan tautan kuis.
+4. Coba mulai tanpa pilihan, buka masing-masing panel, tekan pilihan yang sama dua kali, berpindah langsung ke pilihan lain, dan muat ulang. Uji lewat keyboard serta pada layar ponsel. Periksa ketiga panel secara terpisah, buka Latihan dari tombolnya dan dari daftar isi, pastikan jawaban tetap tersimpan saat berpindah panel atau bahasa, lalu periksa progres selesai dan tautan kuis.
 5. Sertakan laporan validasi saat menyerahkan JSON atau ZIP. Contoh pembanding yang terbit adalah `negative-inversion-grade-12` untuk Rangkuman ringkas dan `grade12-discussion-text` untuk Rangkuman dengan bagian-bagian tersendiri.

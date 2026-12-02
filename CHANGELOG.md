@@ -1,5 +1,25 @@
 # Langkah English --- Changelog
 
+## Unreleased — Separate lesson practice panel
+
+### Platform and learning experience
+
+- Added Latihan as a third independent lesson view beside Rangkuman and Penjelasan Bertahap.
+- Practice questions are now hidden until the Latihan view is opened; switching views or clicking the active view closes the current panel.
+- Preserved answer selections when switching lesson views or changing interface language.
+- Updated lesson table-of-contents links so a link to practice opens the Latihan view automatically.
+- Updated lesson browser regression coverage and architecture/authoring documentation.
+
+### Verification
+
+- `python3 -B tools/validate.py`: PASS (159 resources, 1,343 questions).
+- `python3 -B -m unittest discover -s tests -p 'test_*.py'`: PASS (9 tests).
+- `node tests/scoring.mjs`: PASS.
+- `node tests/v13e1-presentation.mjs`: PASS (67 lessons).
+- Lesson and linked assessment browser smoke test: PASS on mobile and desktop.
+- HTTP-based Playwright lesson suite: PASS for all 67 lessons at 390px and 1,280px.
+
+
 ## 2026-10-31 --- V13-E1: Grade 9 Lesson 1
 
 ### Educational content

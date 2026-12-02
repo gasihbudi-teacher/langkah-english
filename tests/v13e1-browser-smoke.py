@@ -96,6 +96,7 @@ async def main():
    await first_reveal.locator('summary').click()
    feedback=await first_reveal.locator('p').inner_text()
    assert 'taman sekolah' in feedback.lower() and 'ruang sains' in feedback.lower(),feedback
+  await desktop.locator('[data-lesson-view="practice"]').click()
   await desktop.locator('#practice [data-answer="0"]').first.click()
   practice_feedback=await desktop.locator('#practice .inline-feedback').first.inner_text()
   assert 'Benar' in practice_feedback,practice_feedback

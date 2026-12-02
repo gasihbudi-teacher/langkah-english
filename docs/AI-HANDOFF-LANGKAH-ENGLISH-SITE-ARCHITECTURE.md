@@ -1,6 +1,6 @@
 # Handoff AI • Arsitektur situs Langkah English
 
-Gunakan dokumen ini untuk mengintegrasikan materi, kuis, atau kosakata ke paket situs. Untuk menulis atau mengubah isi pelajaran, gunakan juga `AI-HANDOFF-LANGKAH-ENGLISH-MATERIAL-PAGES-ARCHITECTURE-AND-RANGKUMAN-STANDARDS.md`. Pedoman ini menjelaskan versi yang memiliki dua pilihan tampilan pada setiap materi.
+Gunakan dokumen ini untuk mengintegrasikan materi, kuis, atau kosakata ke paket situs. Untuk menulis atau mengubah isi pelajaran, gunakan juga `AI-HANDOFF-LANGKAH-ENGLISH-MATERIAL-PAGES-ARCHITECTURE-AND-RANGKUMAN-STANDARDS.md`. Pedoman ini menjelaskan versi yang memiliki tiga panel pilihan pada setiap materi.
 
 ## Cara situs menemukan konten
 
@@ -9,7 +9,7 @@ Langkah English adalah situs statis. HTML memuat modul JavaScript dan CSS langsu
 1. Halaman daftar atau pencarian membaca `resources` dalam `data/catalog.json`.
 2. Kartu memakai judul dan deskripsi katalog. Tujuannya dibentuk dari `type` dan `id`, misalnya `lesson.html?id=grade12-discussion-text`.
 3. `resource(id,type)` di `js/core.js` mencari entri, mengambil berkas pada `file`, dan mencocokkan ID di dalam berkas dengan ID katalog.
-4. Modul halaman merender JSON. Untuk materi, nama, urutan, tautan terkait, dan lokasi di jalur berasal dari katalog. Isi kedua tampilan dan daftar kuis lanjutannya berasal dari berkas pelajaran.
+4. Modul halaman merender JSON. Untuk materi, nama, urutan, tautan terkait, dan lokasi di jalur berasal dari katalog. Isi ketiga panel (Rangkuman, Penjelasan Bertahap, dan Latihan) serta daftar kuis lanjutannya berasal dari berkas pelajaran.
 5. Identitas yang sama dipakai kembali untuk tautan dan progres. Ganti judul lewat katalog jika diperlukan dan pertahankan ID yang sudah diterbitkan.
 
 ## Peta halaman dan dependensi
@@ -21,7 +21,7 @@ Langkah English adalah situs statis. HTML memuat modul JavaScript dan CSS langsu
 | TKA | `tka.html`, `js/tka.js` | Membaca katalog serta peta modul, sumber pendukung, dan simulasi terpilih. Untuk memasang pasangan materi dan kuis pada modul bernomor tertentu, cek peta `published` di sini. |
 | Soal Berbasis Teks | `text-based.html`, `js/text-based.js` | Kuis dikelompokkan menurut keterampilan dan tingkat. Setiap pasangan keterampilan dan tingkat hanya mempunyai satu slot. |
 | Pencarian | `search.html?q=...`, `js/search.js` | Mencari pada judul, deskripsi, jenis, tingkat, tag, topik tata bahasa, keterampilan membaca, dan penempatan. Frasa seperti “kelas 12” dikenali. Isi paragraf dalam JSON materi tidak menjadi indeks pencarian. |
-| Materi | `lesson.html?id=...`, `js/lesson.js` | Dua pilihan awal, Rangkuman dan Penjelasan Bertahap. Pemilihan bersifat sementara. Keduanya memakai latihan, penanda selesai, dan tautan kuis yang sama. |
+| Materi | `lesson.html?id=...`, `js/lesson.js` | Tiga pilihan panel sejajar: Rangkuman, Penjelasan Bertahap, dan Latihan. Pemilihan bersifat sementara dan hanya satu panel terbuka pada satu waktu. Tindakan selesai dan tautan kuis digunakan bersama. |
 | Kuis | `quiz.html?id=...`, `js/quiz.js` | Pengantar, kosakata opsional, pilihan mode yang tersedia, pertanyaan, bacaan, jarak teks, navigasi, tanda soal, draf, dan pengumpulan. Durasi serta mode menentukan perilaku waktu. |
 | Hasil | `results.html?attempt=...`, `js/results.js` | Mencari percobaan yang tersimpan berdasarkan ID percobaan. Menggunakan salinan soal dan jawaban dari saat kuis diselesaikan. |
 
@@ -71,7 +71,7 @@ Glosarium adalah pendamping kuis. Isinya `quizId` dan `sections`. Setiap bagian 
 - `langkah.progress.v1` menyimpan pelajaran selesai, percobaan kuis, dan aktivitas pada browser perangkat itu.
 - `langkah.draft.<quiz-id>` menyimpan posisi, jawaban, tanda, waktu, mode, dan salinan kuis. Perubahan isi kuis dapat membuat draf lama tidak bisa dilanjutkan karena aplikasi membandingkan isi kuis dengan salinannya.
 - `langkah.language.v2` dan `langkah.quizSpacing` menyimpan preferensi. `langkah.last` pada session storage membantu halaman hasil mencari percobaan terakhir.
-- Jawaban latihan di dalam materi dan pilihan Rangkuman/Penjelasan Bertahap hidup di halaman yang sedang terbuka. Tombol selesai menggunakan satu ID materi untuk kedua tampilan.
+- Jawaban latihan di dalam materi dan pilihan panel Rangkuman/Penjelasan Bertahap/Latihan hidup di halaman yang sedang terbuka. Jawaban tetap dipertahankan ketika siswa berpindah panel atau mengganti bahasa. Tombol selesai menggunakan satu ID materi untuk seluruh panel.
 
 ## Cara mengintegrasikan dan memeriksa
 

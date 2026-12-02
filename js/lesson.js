@@ -28,10 +28,10 @@ try{
     if(view!=='full')document.body.classList.remove('focus-reading');
     document.querySelector('#content .reading').classList.toggle('compact-lesson-intro',view!=='full');
     document.querySelector('#lesson-view-cue').hidden=view!==null;
+    document.querySelectorAll('[data-lesson-view-panel]').forEach(panel=>{
+      panel.hidden=panel.dataset.lessonViewPanel!==view;
+    });
     document.querySelector('#lesson-shared-content').hidden=view===null;
-    document.querySelector('#lesson-practice-link').hidden=view===null;
-    document.querySelector('#lesson-summary-view').hidden=view!=='summary';
-    document.querySelector('#lesson-full-view').hidden=view!=='full';
     document.querySelectorAll('[data-lesson-view]').forEach(button=>{
       button.setAttribute('aria-pressed',String(button.dataset.lessonView===view));
     });
@@ -68,14 +68,14 @@ try{
       <p lang="id">${formatIdText(summary.exampleExplanation)}</p>
       ${summary.extra?`<details class="summary-disclosure"><summary lang="id">${esc(summary.extra.label)}</summary><p lang="id">${formatIdText(summary.extra.text)}</p></details>`:''}
     `;
-    return `<section id="lesson-summary-view" class="lesson-summary-view${summary.blocks ? ' lesson-summary-sectioned' : ''}" aria-label="${t('lessonSummaryView')}" hidden>${content}</section>`;
+    return `<section id="lesson-summary-view" class="lesson-summary-view${summary.blocks ? ' lesson-summary-sectioned' : ''}" data-lesson-view-panel="summary" aria-label="${t('lessonSummaryView')}" hidden>${content}</section>`;
   }
 
   function render(){
     const oldIndex = document.querySelector('.reader-index');
     const showIndex = oldIndex?.open;
     const openPhases = [...document.querySelectorAll('.scaffold-phase[open]')].map(phase=>phase.id);
-    const practiceSection=`<section id="lesson-practice" aria-label="${t('tryIt')}"><h2>${t('tryIt')}</h2><p class="lesson-practice-instruction" lang="id">${t('lessonPracticeInstruction')}</p><div id="practice"></div></section>`;
+    const practiceSection=`<section id="lesson-practice-view" class="lesson-practice-view" data-lesson-view-panel="practice" aria-label="${t('readPractice')}" hidden><div id="lesson-practice"><h2>${t('tryIt')}</h2><p class="lesson-practice-instruction" lang="id">${t('lessonPracticeInstruction')}</p><div id="practice"></div></div></section>`;
     document.querySelector('#content').innerHTML=`<article class="reading" data-track="${esc(primary.pathway)}">
     <a href="${esc(backUrl)}" class="page-back">← ${t('backPath')}</a>
     <div class="reading-intro">
@@ -87,16 +87,16 @@ try{
       <div class="lesson-view-buttons" role="group" aria-label="${t('lessonViews')}">
         <button type="button" data-lesson-view="summary" aria-controls="lesson-summary-view">${t('lessonSummaryView')}</button>
         <button type="button" data-lesson-view="full" aria-controls="lesson-full-view">${t('lessonFullView')}</button>
+        <button type="button" data-lesson-view="practice" aria-controls="lesson-practice-view">${t('readPractice')}</button>
       </div>
-      <a id="lesson-practice-link" class="button button-outline" href="#lesson-practice" hidden>${t('readPractice')} ↓</a>
-    </div><p id="lesson-view-cue">${t('lessonViewCue')}</p>${renderSummary()}<div id="lesson-full-view" hidden>
+    </div><p id="lesson-view-cue">${t('lessonViewCue')}</p>${renderSummary()}<div id="lesson-full-view" data-lesson-view-panel="full" hidden>
     <div class="article-body lesson-opening">${blocks(d.blocks.filter(b=>b.type==='definition'))}</div>
     <details class="panel objectives-panel"><summary>${t('objectives')}</summary><ul>${d.objectives.map(o=>`<li lang="id">${formatIdText(o)}</li>`).join('')}</ul></details>
     ${prerequisite.length?`<div class="notice">${t('prerequisite')}: ${prerequisite.map(r=>`<a href="${link(r.id,r.type)}">${esc(r.title)}</a>`).join(', ')}</div>`:''}
     <div class="article-body">${blocks(d.blocks.filter(b=>b.type!=='definition'&&b.type!=='vocabulary'))}</div>
 
     <div class="article-body lesson-vocabulary">${blocks(d.blocks.filter(b=>b.type==='vocabulary'))}</div>
-    </div><div id="lesson-shared-content" hidden>${practiceSection}
+    </div>${practiceSection}<div id="lesson-shared-content" hidden>
     <section class="panel complete-box"><h2>${t('nextStep')}</h2>${assessments.map(r=>`<p><a class="button button-outline" href="${link(r.id,'quiz')}">${esc(r.title)} ${icon('arrow')}</a></p>`).join('')}
     <div class="toolbar"><button type="button" id="complete">${icon('check')} ${t('completeLesson')}</button></div><p id="completion" role="status" class="muted"></p></section>
     <nav class="lesson-links" aria-label="${t('related')}">${previous?`<a href="${link(previous.id)}" class="button button-outline">← ${t('previousLesson')}</a>`:'<span></span>'}${following?`<a href="${link(following.id)}" class="button button-outline">${t('nextLesson')} →</a>`:''}</nav>
@@ -177,12 +177,15 @@ try{
       const feedback=section.querySelector('[role="status"]');const showFeedback=()=>{const value=practiceAnswers.get(q.id);feedback.hidden=!Number.isInteger(value);feedback.dataset.correct=String(value===q.answer);if(!feedback.hidden)feedback.innerHTML='<strong>'+esc(value===q.answer?t('correct'):t('notQuite'))+'</strong> '+formatIdText(q.explanation)};section.querySelectorAll('[data-answer]').forEach(btn=>btn.onclick=()=>{practiceAnswers.set(q.id,Number(btn.dataset.answer));section.querySelectorAll('[data-answer]').forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));showFeedback()});showFeedback();target.append(section)});
     const completion=document.querySelector('#completion');function status(){if(progress.read().lessons?.[m.id])completion.textContent=t('alreadyComplete');else completion.textContent=''}status();document.querySelector('#complete').onclick=()=>{if(!progress.read().lessons?.[m.id])progress.complete(m.id,m.title);completion.textContent=t('justComplete')};
   }
-  function openLinkedDetails(hash) {
+  function openLinkedDetails(hash, revealPanel=false) {
     if (!hash) return;
     let id;
     try { id = decodeURIComponent(hash.slice(1)); } catch { return; }
     const target = document.getElementById(id);
-    if(!target || target.closest('[hidden]'))return;
+    if(!target)return;
+    const panel=target.closest('[data-lesson-view-panel]');
+    if(revealPanel && panel?.hidden)selectView(panel.dataset.lessonViewPanel);
+    if(target.closest('[hidden]'))return;
     for (let current=target; current; current=current.parentElement) {
       if (current instanceof HTMLDetailsElement) current.open=true;
     }
@@ -191,11 +194,11 @@ try{
   render();
   onLanguageChange(render);
   addEventListener('hashchange',()=>{
-    const target=openLinkedDetails(location.hash);
+    const target=openLinkedDetails(location.hash,true);
     pendingAnchor=target ? '' : location.hash;
   });
   document.querySelector('#content').addEventListener('click',event=>{
     const link=event.target.closest('a[href^="#"]');
-    if(link)openLinkedDetails(link.hash);
+    if(link)openLinkedDetails(link.hash,true);
   });
 }catch(e){error(e)}

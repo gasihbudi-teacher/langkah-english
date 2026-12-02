@@ -18,12 +18,11 @@ class StaticFiles(SimpleHTTPRequestHandler):
 
 
 def assert_view(page, selected):
-    for name in ("summary", "full"):
+    for name in ("summary", "full", "practice"):
         button = page.locator(f'[data-lesson-view="{name}"]')
         expect(button).to_have_attribute("aria-pressed", str(name == selected).lower())
         assert page.locator(f"#lesson-{name}-view").is_visible() == (name == selected)
-    for element in ("#lesson-shared-content", "#lesson-practice-link"):
-        assert page.locator(element).is_visible() == (selected is not None)
+    assert page.locator("#lesson-shared-content").is_visible() == (selected is not None)
     assert page.locator("#lesson-view-cue").is_visible() == (selected is None)
 
 
@@ -31,9 +30,11 @@ def verify_lesson(page, url, resource):
     page.goto(url + resource["id"], wait_until="domcontentloaded")
     summary = page.locator('[data-lesson-view="summary"]')
     full = page.locator('[data-lesson-view="full"]')
+    practice = page.locator('[data-lesson-view="practice"]')
     assert_view(page, None)
     summary.click()
     assert_view(page, "summary")
+    assert not page.locator("#lesson-practice").is_visible()
     data = json.loads((ROOT / resource["file"]).read_text())
     panel = page.locator("#lesson-summary-view")
     if "blocks" in data["rangkuman"]:
@@ -57,14 +58,23 @@ def verify_lesson(page, url, resource):
     assert_view(page, None)
     full.click()
     assert_view(page, "full")
-    assert page.locator("#practice .panel").count() == len(data["practice"])
+    assert not page.locator("#lesson-practice").is_visible()
     full.press("Space")
     assert_view(page, None)
+    practice.click()
+    assert_view(page, "practice")
+    assert page.locator("#practice .panel").count() == len(data["practice"])
+    practice.press("Enter")
+    assert_view(page, None)
     full.click()
+    assert_view(page, "full")
     summary.click()
     assert_view(page, "summary")
     full.click()
     assert_view(page, "full")
+    page.locator(".reader-index > summary").click()
+    page.locator('.lesson-toc a[href="#practice"]').click()
+    assert_view(page, "practice")
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
 
@@ -86,7 +96,10 @@ def main():
             page.goto(url + "grade12-discussion-text#belajar-langkah-1")
             assert_view(page, None)
             page.locator('[data-lesson-view="summary"]').click()
-            page.locator("#lesson-practice-link").click()
+            assert_view(page, "summary")
+            page.locator('[data-lesson-view="full"]').click()
+            assert_view(page, "full")
+            page.locator('[data-lesson-view="practice"]').click()
             choice = page.locator("#practice [data-answer]").first
             choice.click()
             page.locator('[data-lesson-view="full"]').click()
