@@ -18,47 +18,47 @@
     },
     {
       "type": "scaffold",
-      "intro": "Baca laporan singkat tentang bantalan di kaki kursi. Mulailah dari perubahan yang diamati, lalu gunakan kata-kata di sekitarnya untuk menilai seberapa yakin penulis pada manfaat bantalan itu.",
+      "intro": "Kita mulai dari frasa [[gradual decline]] di laporan. Lihat perubahan pada kalimat sebelumnya, lalu perhatikan seberapa kuat simpulan yang didukung bukti.",
       "steps": [
         {
-          "title": "Kenali apa yang diuji",
-          "explanation": "Cari benda yang dipasang dan tempat pengujiannya di kalimat pertama.",
-          "english": "Two classrooms tried felt pads under chair legs.",
-          "indonesian": "Dua kelas mencoba memasang bantalan kain di bawah kaki kursi.",
-          "why": "Frasa [[under chair legs]] membantu kita memahami fungsi [[felt pads]] sebagai bantalan. Dua kelas itulah tempat pengujiannya."
+          "title": "Temukan kata sasaran dalam konteks",
+          "explanation": "Frasa [[gradual decline]] muncul setelah laporan menyebut perubahan tingkat kebisingan. Baca kalimat sebelumnya untuk menemukan petunjuk maknanya.",
+          "english": "Noise went down a little each week. This gradual decline suggests a possible benefit.",
+          "indonesian": "Kebisingan berkurang sedikit setiap minggu. Penurunan bertahap ini mengisyaratkan kemungkinan manfaat.",
+          "why": "Ungkapan [[fell a little each week]] menjadi petunjuk untuk memahami [[gradual decline]]."
         },
         {
-          "title": "Cari petunjuk arah perubahan",
-          "explanation": "Baca kalimat kedua sebelum menebak makna kata baru di kalimat ketiga.",
-          "english": "Noise levels fell a little each week.",
-          "indonesian": "Tingkat kebisingan turun sedikit setiap minggu.",
-          "why": "Kata [[fell]] memberi arah perubahan. Yang diukur adalah tingkat kebisingan, bukan jumlah kursi."
-        },
-        {
-          "title": "Uji makna kata dari konteks",
-          "explanation": "Hubungkan awal kalimat ketiga dengan perubahan mingguan pada kalimat sebelumnya.",
+          "title": "Gabungkan makna dua kata",
+          "explanation": "Kata [[decline]] berarti penurunan. Kata [[gradual]] menjelaskan bahwa perubahan terjadi sedikit demi sedikit.",
           "english": "The gradual decline",
           "indonesian": "Penurunan bertahap",
-          "why": "Kata [[decline]] merujuk pada penurunan tadi. Frasa [[a little each week]] menjelaskan [[gradual]]: sedikit demi sedikit, bukan sekaligus pada satu hari."
+          "why": "[[Decline]] menunjukkan arah perubahan, sedangkan [[gradual]] menunjukkan kecepatannya."
         },
         {
-          "title": "Bedakan hasil dari tafsir penulis",
-          "explanation": "Pada kalimat ketiga, bedakan sesuatu yang sudah diukur dari manfaat yang masih diduga.",
-          "english": "suggests a possible benefit.",
-          "indonesian": "mengisyaratkan kemungkinan manfaat.",
-          "why": "Penurunan kebisingan tercatat. Kata [[suggests]] dan [[possible]] menunjukkan bahwa penulis masih berhati-hati saat mengaitkan penurunan itu dengan bantalan."
+          "title": "Pisahkan hasil dan dugaan",
+          "explanation": "Penurunan kebisingan adalah hasil yang diukur. Manfaat bantalan adalah dugaan tentang penyebabnya, bukan hasil yang sudah dibuktikan.",
+          "english": "Noise went down a little each week. The decline suggests a possible benefit.",
+          "indonesian": "Kebisingan berkurang sedikit setiap minggu. Penurunan itu mengisyaratkan kemungkinan manfaat.",
+          "why": "Kalimat pertama melaporkan perubahan. Kata [[suggests]] dan [[possible]] menunjukkan bahwa manfaatnya masih berupa kemungkinan."
         },
         {
-          "title": "Baca batas temuan",
-          "explanation": "Apa yang berubah setelah penulis memakai penghubung di awal kalimat terakhir?",
-          "english": "However, the team took no measurements in other classrooms.",
-          "indonesian": "Namun, tim tidak melakukan pengukuran di kelas lain.",
-          "why": "Kata [[however]] menghubungkan dugaan manfaat dengan batas bukti. Hasil di dua kelas belum memberi tahu kita apa yang akan terjadi di kelas lain."
+          "title": "Perhatikan tingkat kepastian",
+          "explanation": "Kata [[suggests]] dan [[possible]] menyatakan kemungkinan. Kata [[proves]] menyatakan bukti yang jauh lebih kuat.",
+          "english": "The results suggest a benefit.\nThe results prove a benefit.",
+          "indonesian": "Hasilnya mengisyaratkan adanya manfaat.\nHasilnya membuktikan adanya manfaat.",
+          "why": "[[Prove]] lebih pasti daripada [[suggest]]. Jangan memakai klaim yang lebih kuat daripada bukti."
+        },
+        {
+          "title": "Batasi simpulan dengan bukti",
+          "explanation": "Kata [[however]] memperkenalkan batas. Tim tidak mengukur kelas lain, jadi hasil ini belum berlaku untuk semua kelas.",
+          "english": "The pads may help reduce noise in the two classes studied. However, the team did not measure noise in other classes.",
+          "indonesian": "Bantalan itu mungkin membantu mengurangi kebisingan di dua kelas yang diteliti. Namun, tim tidak mengukur kebisingan di kelas lain.",
+          "why": "Simpulan menyebut kemungkinan manfaat, tetapi tetap membatasi hasil pada dua kelas yang diukur."
         }
       ],
-      "modelTitle": "Teks model yang akan kita pelajari bersama",
-      "modelEnglish": "Two classrooms tried felt pads under chair legs. Noise levels fell a little each week. The gradual decline suggests a possible benefit. However, the team took no measurements in other classrooms.",
-      "modelIndonesian": "Dua kelas mencoba memasang bantalan kain di bawah kaki kursi. Tingkat kebisingan turun sedikit setiap minggu. Penurunan bertahap ini mengisyaratkan kemungkinan manfaat. Namun, tim tidak melakukan pengukuran di kelas lain."
+      "modelTitle": "Laporan singkat tentang bantalan kursi",
+      "modelEnglish": "Two classes put soft pads under chairs. Noise went down a little each week. This gradual decline suggests a possible benefit. However, the team did not measure noise in other classes.",
+      "modelIndonesian": "Dua kelas memasang bantalan lembut di bawah kursi. Kebisingan berkurang sedikit setiap minggu. Penurunan bertahap ini mengisyaratkan kemungkinan manfaat. Namun, tim tidak mengukur kebisingan di kelas lain."
     },
     {
       "type": "synthesis",

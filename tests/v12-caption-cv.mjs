@@ -20,15 +20,24 @@ for(const id of ['grade12-caption-text','grade12-curriculum-vitae']){
  assert.equal(l.blocks[0].type,'definition');assert.equal(l.blocks[1].type,'scaffold');assert.equal(l.blocks[2].type,'synthesis');
  assert.equal(l.blocks.at(-1).type,'vocabulary');
  const guide=l.blocks[1];
- assert.ok(guide.steps.length>=10 && guide.steps.length<=20,'Too few steps');
+ assert.ok(guide.steps.length>=1,'A scaffold must have at least one purposeful step');
  assert.equal(new Set(guide.steps.map(s=>s.title.toLowerCase())).size,guide.steps.length);
  for(const st of guide.steps){
-   for(const key of ['title','explanation','english','indonesian','why','check','checkAnswer'])assert.ok(st[key]?.length>=8,`${id}: missing ${key}`);
+   assert.ok(st.title?.trim()&&st.explanation?.trim(),`${id}: every step needs a clear purpose and explanation`);
+   const hasCheck=typeof st.check==='string'&&st.check.trim().length>0;
+   const hasAnswer=typeof st.checkAnswer==='string'&&st.checkAnswer.trim().length>0;
+   assert.equal(hasCheck,hasAnswer,`${id}: check and answer must be paired`);
+   if(id==='grade12-caption-text'){
+     for(const key of ['english','indonesian','why'])assert.ok(st[key]?.length>=8,`${id}: legacy caption step missing ${key}`);
+     assert.ok(hasCheck,`${id}: unchanged legacy caption scaffold retains its existing checks`);
+   }else{
+     assert.ok(!hasCheck,`${id}: pilot CV scaffold must keep checks after the teaching sequence`);
+   }
  }
  const cards=l.blocks.filter(x=>x.type==='example_group').flatMap(x=>x.items);
  assert.ok(cards.length>=10);
  assert.equal(new Set(cards.map(e=>e.english.toLowerCase())).size,cards.length);
- assert.ok(cards.every(e=>e.english && e.indonesian && e.note));
+ assert.ok(cards.every(e=>e.english&&e.indonesian&&e.note));
  assert.equal(l.blocks.filter(x=>x.type==='checkpoint').length,1);
  assert.equal(l.blocks.filter(x=>x.type==='self_check').length,1);
  assert.deepEqual(l.assessments,[quizEntry.id]);
@@ -38,12 +47,16 @@ for(const id of ['grade12-caption-text','grade12-curriculum-vitae']){
  for(const q of z.questions){
   assert.equal(q.choices.length,4);assert.equal(q.translationId.choices.length,4);
   assert.ok(q.explanation.length>30);
-  if(q.passageId){const p=z.passages.find(p=>p.id===q.passageId);assert.ok(p && p.text.includes(q.evidence));}
+  if(q.passageId){const p=z.passages.find(p=>p.id===q.passageId);assert.ok(p&&p.text.includes(q.evidence));}
  }
 }
-const pic=read('data/lessons/grade12-caption-text.json').blocks[1];
-assert.ok(pic.modelImage && fs.existsSync(path.join(root,pic.modelImage)));
-assert.ok(pic.modelImageAlt.length>30);
+const caption=read('data/lessons/grade12-caption-text.json').blocks[1];
+assert.ok(caption.modelImage&&fs.existsSync(path.join(root,caption.modelImage)));
+assert.ok(caption.modelImageAlt.length>30);
 const cv=read('data/lessons/grade12-curriculum-vitae.json');
+const cvGuide=cv.blocks.find(b=>b.type==='scaffold');
+assert.equal(cvGuide.steps.length,7,'Pilot CV has seven material-specific teaching moves, not a fixed 10-step template');
+assert.ok(cvGuide.steps.some(s=>/tujuan cv/i.test(s.title)));
+assert.ok(cvGuide.steps.some(s=>/privasi/i.test(s.title)));
 assert.ok(cv.blocks.find(b=>b.type==='self_check').criteria.includes('pribadi'));
-console.log('PASS V12 add-on: 2 new Grade 12 lessons, 27 learning steps, 28 explained examples, 24 untimed balanced quiz items, catalogue and image registered.');
+console.log('PASS V12 caption + pilot CV: catalogue, image, assessments and scoring preserved; caption scaffold unchanged; CV uses seven purposeful steps with independent practice after teaching and no embedded step checks.');

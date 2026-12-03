@@ -1,14 +1,14 @@
 {
   "id": "grade10-visual-information",
   "rangkuman": {
-    "idea": "Saat membaca grafik atau poster, periksa dulu apa yang dihitung. Judul, satuan, dan catatan kecil membantu kita membaca angka dengan tepat.",
-    "example": "Reading challenge registrations: Monday, 24 students; Tuesday, 31 students; Wednesday, 39 students.",
-    "exampleExplanation": "Angkanya menunjukkan pendaftar ([[registrations]]). Ada lebih banyak pendaftar pada hari Rabu, tetapi data ini belum memberi tahu berapa siswa yang benar-benar hadir."
+    "idea": "Baca judul, label, angka, dan catatan bersama-sama. Periksa apa yang dihitung sebelum membuat simpulan.",
+    "example": "Sample registrations: Monday 30%, Wednesday 45%, Friday 25% (100 total).",
+    "exampleExplanation": "Hari Rabu memiliki bagian pendaftaran terbesar. Angka ini menunjukkan pendaftaran, bukan jumlah orang yang benar-benar hadir."
   },
   "objectives": [
-    "Menggabungkan angka, judul, dan keterangan untuk memahami informasi visual.",
-    "Membaca contoh dari mudah ke panjang dan menelaah satu teks utuh.",
-    "Mengerjakan cek pemahaman, latihan kalimat, dan kuis yang terhubung."
+    "Menemukan kegiatan, hari, waktu, dan lokasi dengan menggabungkan judul, label, angka, dan keterangan pada poster.",
+    "Membandingkan persentase pendaftaran dengan memperhatikan total dan label data.",
+    "Membuat simpulan yang didukung poster tanpa menyamakan pendaftaran dengan kehadiran."
   ],
   "blocks": [
     {
@@ -18,233 +18,203 @@
     },
     {
       "type": "scaffold",
-      "intro": "Fokus materi: Menggabungkan angka, judul, dan keterangan untuk memahami informasi visual. Amati contoh pada setiap langkah, lalu gunakan bagian latihan berikutnya untuk menerapkan keterampilan tersebut.",
+      "intro": "Amati poster Pekan Membaca. Kita baca jadwal dan grafiknya, lalu simpulkan hanya dari informasi yang ditampilkan.",
       "steps": [
         {
-          "title": "Mengapa memakai visual?",
-          "explanation": "Poster dan infografik menyatukan teks, angka, dan gambar untuk menyampaikan pesan tertentu.",
-          "english": "The event starts at 8 a.m.",
-          "indonesian": "Acara dimulai pukul delapan pagi.",
-          "why": "Waktu adalah informasi faktual."
+          "title": "Mulai dari judul dan catatan",
+          "explanation": "Judul memberi tahu topik poster. Catatan di bawah judul memberi lokasi yang berlaku untuk semua kegiatan, kecuali ada keterangan lain.",
+          "english": "SCHOOL READING WEEK\nAll activities take place at the school library.",
+          "indonesian": "PEKAN MEMBACA SEKOLAH\nSemua kegiatan berlangsung di perpustakaan sekolah.",
+          "why": "Judul menyebut acara. Catatan memberi lokasi untuk seluruh jadwal."
         },
         {
-          "title": "Baca judul dan tujuan",
-          "explanation": "Judul membantu mengetahui pertanyaan apa yang sedang dijawab sebuah visual.",
-          "english": "SCHOOL READING WEEK — Monday: book exchange.",
-          "indonesian": "PEKAN MEMBACA SEKOLAH — Senin: tukar buku.",
-          "why": "Judul memberi tema umum, sedangkan baris hari Senin menyebut salah satu kegiatan."
+          "title": "Baca satu baris jadwal",
+          "explanation": "Dalam satu baris, baca hari, kegiatan, dan waktu bersama. Jangan pisahkan angka dari labelnya.",
+          "english": "FRIDAY — Library visit — 08:00–09:00",
+          "indonesian": "JUMAT — Kunjungan perpustakaan — 08.00–09.00",
+          "why": "Baris ini menunjukkan kegiatan pada hari Jumat dan waktu mulainya pukul 08.00."
         },
         {
-          "title": "Judul kecil dan label",
-          "explanation": "Label menunjukkan arti tiap bagian; jangan membaca angka tanpa labelnya.",
-          "english": "Thirty students registered.",
-          "indonesian": "Tiga puluh siswa telah mendaftar.",
-          "why": "Angka perlu dihubungkan dengan apa yang dihitung."
+          "title": "Baca angka bersama labelnya",
+          "explanation": "Bagian bawah poster menunjukkan persentase pendaftaran. Total pendaftar adalah 100; persentase menunjukkan bagian dari jumlah itu.",
+          "english": "Sample registrations (100 total): Mon 30%, Wed 45%, Fri 25%.",
+          "indonesian": "Contoh pendaftaran (total 100 pendaftar): Senin 30%, Rabu 45%, Jumat 25%.",
+          "why": "Label [[registrations]] menjelaskan apa yang dihitung. Angka 100 menunjukkan jumlah seluruh pendaftar; persentase menunjukkan bagiannya."
         },
         {
-          "title": "Simbol dan legenda",
-          "explanation": "Warna atau ikon hanya bermakna jika dipahami menurut legenda atau penjelasan yang disediakan.",
-          "english": "♻ = recycling point; ✓ = registration completed.",
-          "indonesian": "♻ = titik daur ulang; ✓ = pendaftaran selesai.",
-          "why": "Makna ikon harus mengikuti legenda yang diberikan pada visual, bukan selalu makna pribadi pembaca."
+          "title": "Bandingkan angka yang sejenis",
+          "explanation": "Ketiga angka sama-sama menunjukkan persentase pendaftaran. Karena ukurannya sama, kita dapat membandingkannya.",
+          "english": "Monday 30% · Wednesday 45% · Friday 25%",
+          "indonesian": "Senin 30% · Rabu 45% · Jumat 25%",
+          "why": "Angka terbesar adalah 45%, jadi bagian pendaftaran terbesar ada pada hari Rabu."
         },
         {
-          "title": "Baca angka",
-          "explanation": "Identifikasi angka mentah dan pastikan terkait dengan kategori yang benar.",
-          "english": "20 students joined on Monday.",
-          "indonesian": "Dua puluh siswa ikut pada hari Senin.",
-          "why": "Angka ini menghitung orang."
-        },
-        {
-          "title": "Satuan dan persentase",
-          "explanation": "[[30%]] berbeda dari [[30 people]]; pahami total acuan dan satuannya.",
-          "english": "30% of 100 students chose Friday.",
-          "indonesian": "30% dari 100 siswa memilih Jumat.",
-          "why": "[[30%]] menyatakan 30 dari setiap 100; pahami total acuan sebelum membandingkan angka."
-        },
-        {
-          "title": "Gabungkan dengan kategori",
-          "explanation": "Hubungkan angka dengan kelompok dan periode waktu yang dimaksud.",
-          "english": "The chart compares percentages, so the bars do not represent the number of students directly.",
-          "indonesian": "Grafik itu membandingkan persentase, sehingga batangnya tidak langsung menunjukkan jumlah siswa.",
-          "why": "[[Percentages]] berbeda dari jumlah mentah; perlu melihat satuan sebelum membandingkan."
-        },
-        {
-          "title": "Bandingkan informasi",
-          "explanation": "Bandingkan bagian yang memang menggunakan satuan dan ukuran sebanding.",
-          "english": "According to the timetable, the second workshop lasts forty-five minutes.",
-          "indonesian": "Menurut jadwal, lokakarya kedua berlangsung empat puluh lima menit.",
-          "why": "Informasi waktu diambil dari jadwal; pembaca perlu membedakan durasi dari waktu mulai."
-        },
-        {
-          "title": "Simpulan yang dibatasi data",
-          "explanation": "Visual tidak otomatis menjelaskan sebab suatu perubahan; jangan menambah hasil yang tidak ditampilkan.",
-          "english": "The poster reports more registrations on Wednesday, but it does not show how many people actually attended.",
-          "indonesian": "Poster melaporkan lebih banyak pendaftaran hari Rabu, tetapi tidak menampilkan jumlah kehadiran sebenarnya.",
-          "why": "Pendaftaran dan kehadiran bukan ukuran yang sama."
-        },
-        {
-          "title": "Jelaskan pesan utuh",
-          "explanation": "Jawab pertanyaan tentang poster dengan bukti dari judul, label, angka, dan konteksnya.",
-          "english": "Because the chart shows only three days, we cannot conclude that interest rose throughout the month.",
-          "indonesian": "Karena grafik hanya menunjukkan tiga hari, kita tidak bisa menyimpulkan minat terus naik sepanjang bulan.",
-          "why": "Kesimpulan harus sesuai cakupan data."
+          "title": "Batasi simpulan pada data",
+          "explanation": "Poster menyebut contoh pendaftaran, bukan jumlah orang yang hadir. Jangan mengubah persentase pendaftaran menjadi jumlah kehadiran.",
+          "english": "The poster shows 45% of registrations on Wednesday, not 45 attendees.",
+          "indonesian": "Poster menunjukkan 45% pendaftaran pada hari Rabu, bukan 45 orang yang hadir.",
+          "why": "Pendaftaran dan kehadiran adalah dua hal yang berbeda."
         }
       ],
-      "modelTitle": "Teks model yang akan kita pelajari bersama",
-      "modelEnglish": "POSTER: School Reading Week. Monday: book exchange, 09.00–11.00. Wednesday: storytelling, 10.00–11.00. Friday: library visit, 08.00–09.00. All activities take place at the school library unless stated otherwise.",
-      "modelIndonesian": "POSTER: Pekan Membaca Sekolah. Senin: tukar buku, pukul 09.00–11.00. Rabu: bercerita, pukul 10.00–11.00. Jumat: kunjungan perpustakaan, pukul 08.00–09.00. Semua kegiatan berlangsung di perpustakaan sekolah kecuali disebutkan lain.",
+      "modelTitle": "Amati poster ini",
+      "modelEnglish": "POSTER: School Reading Week. Monday: book exchange, 09:00–11:00. Wednesday: storytelling, 10:00–11:00. Friday: library visit, 08:00–09:00. All activities take place at the school library unless stated otherwise. Sample registrations by day (100 total): Monday 30%, Wednesday 45%, Friday 25%. Illustrative example — not attendance data.",
+      "modelIndonesian": "POSTER: Pekan Membaca Sekolah. Senin: tukar buku, pukul 09.00–11.00. Rabu: bercerita, pukul 10.00–11.00. Jumat: kunjungan perpustakaan, pukul 08.00–09.00. Semua kegiatan berlangsung di perpustakaan sekolah kecuali disebutkan lain. Contoh pendaftaran per hari (total 100 pendaftar): Senin 30%, Rabu 45%, Jumat 25%. Contoh ilustrasi — bukan data kehadiran.",
       "modelImage": "assets/reading-week-poster.svg",
-      "modelImageAlt": "Poster School Reading Week: Senin tukar buku pukul 09–11, Rabu bercerita pukul 10–11, Jumat kunjungan perpustakaan pukul 08–09; contoh pendaftaran 30%, 45%, 25% dari total 100."
+      "modelImageAlt": "Poster Pekan Membaca Sekolah dengan jadwal kegiatan dan grafik contoh persentase pendaftaran.",
+      "modelNote": "Angka pendaftaran pada poster merupakan ilustrasi, bukan data kehadiran."
     },
     {
       "type": "synthesis",
       "title": "Jadi, apa inti konsep ini?",
-      "text": "Jadi intinya, setiap angka harus dibaca bersama [[unit]], periode waktu, dan kelompok yang diukur. Grafik tiga hari tidak membuktikan tren sebulan. Baca judul dan label sebelum menarik kesimpulan."
+      "text": "Baca judul dan catatan untuk memahami topik serta lokasi. Baca setiap angka bersama label dan satuannya. Persentase pendaftaran tidak sama dengan jumlah kehadiran."
     },
     {
       "type": "text",
-      "text": "Poster sering berisi sedikit kalimat, tetapi setiap angka dan label penting. Kita akan memeriksa judul, satuan, dan sumber sebelum menyimpulkan."
+      "text": "Poster ini memiliki jadwal kegiatan dan grafik pendaftaran. Baca setiap bagian sesuai informasi yang ditampilkan."
     },
     {
       "type": "rule",
-      "text": "Untuk membaca [[infographic]], periksa [[title]], [[labels]], [[units]], dan [[source]]. Jangan membandingkan angka dari satuan berbeda."
+      "text": "Periksa [[title]], [[labels]], [[units]], [[total]], dan [[notes]] sebelum membandingkan angka atau menarik simpulan."
     },
     {
       "type": "subheading",
-      "text": "Contoh pemahaman dan kesalahan yang sering terjadi"
+      "text": "Contoh membaca bagian poster"
     },
     {
       "type": "mistake",
-      "incorrect": "The chart proves attendance increased all week.",
-      "correct": "The chart shows registration increases on the three listed days only.",
-      "explanation": "Hindari memperluas kesimpulan melewati data pada poster."
+      "incorrect": "45% of students attended on Wednesday.",
+      "correct": "45% of sample registrations were on Wednesday.",
+      "explanation": "Poster menunjukkan persentase pendaftaran. Poster tidak menyatakan bahwa 45% siswa benar-benar hadir."
     },
     {
       "type": "heading",
-      "text": "Pelajari lebih banyak contoh sebelum latihan"
+      "text": "Perhatikan jadwal dan grafik pada poster"
     },
     {
       "type": "text",
-      "text": "Baca kalimat Inggris dulu. Lalu baca terjemahan bahasa Indonesianya dan penjelasan “Mengapa?”. Kamu tidak perlu menghafal sekaligus."
+      "text": "Baca satu contoh, lalu lihat terjemahan dan penjelasannya. Perhatikan informasi yang ditunjukkan oleh setiap label."
     },
     {
       "type": "example_group",
-      "title": "1 · Contoh dasar, satu per satu",
+      "title": "1 · Membaca jadwal",
       "collapsed": false,
       "items": [
         {
-          "english": "The event starts at 8 a.m.",
-          "indonesian": "Acara dimulai pukul delapan pagi.",
-          "note": "Waktu adalah informasi faktual."
+          "english": "MONDAY — Book exchange — 09:00–11:00",
+          "indonesian": "SENIN — Tukar buku — 09.00–11.00",
+          "note": "Baris ini menghubungkan hari, kegiatan, dan waktu."
         },
         {
-          "english": "Bring a reusable bottle.",
-          "indonesian": "Bawalah botol minum yang dapat dipakai ulang.",
-          "note": "Kalimat pendek dapat berupa ajakan."
+          "english": "WEDNESDAY — Storytelling — 10:00–11:00",
+          "indonesian": "RABU — Bercerita — 10.00–11.00",
+          "note": "Kegiatan bercerita berlangsung pada hari Rabu."
         },
         {
-          "english": "Thirty students registered.",
-          "indonesian": "Tiga puluh siswa telah mendaftar.",
-          "note": "Angka perlu dihubungkan dengan apa yang dihitung."
+          "english": "FRIDAY — Library visit — 08:00–09:00",
+          "indonesian": "JUMAT — Kunjungan perpustakaan — 08.00–09.00",
+          "note": "Kegiatan hari Jumat dimulai paling awal."
         }
       ]
     },
     {
       "type": "checkpoint",
       "id": "guided-grade10-visual-information",
-      "prompt": "Which sentence means “Bawalah botol minum yang dapat dipakai ulang.”?",
-      "translation": "Kalimat bahasa Inggris mana yang berarti “Bawalah botol minum yang dapat dipakai ulang.”?",
+      "prompt": "Which activity is scheduled for Friday?",
+      "translation": "Kegiatan apa yang dijadwalkan pada hari Jumat?",
       "choices": [
-        "The event starts at 8 a.m.",
-        "Bring a reusable bottle.",
-        "Thirty students registered."
+        "Book exchange",
+        "Storytelling",
+        "Library visit"
       ],
-      "answer": 1,
+      "answer": 2,
       "translationChoices": [
-        "Acara dimulai pukul delapan pagi.",
-        "Bawalah botol minum yang dapat dipakai ulang.",
-        "Tiga puluh siswa telah mendaftar."
+        "Tukar buku",
+        "Bercerita",
+        "Kunjungan perpustakaan"
       ],
-      "explanation": "Pilihan kedua sama dengan contoh yang sudah dibahas. Kalimat pendek dapat berupa ajakan.",
-      "hint": "Lihat kembali tiga contoh dasar. Bandingkan makna kata yang membedakan ketiganya."
+      "explanation": "Baris Friday pada poster menunjukkan kegiatan library visit.",
+      "hint": "Lihat baris yang berlabel FRIDAY."
     },
     {
       "type": "breakdown",
-      "sentence": "The event starts at 8 a.m.",
+      "sentence": "WEDNESDAY — Storytelling — 10:00–11:00",
       "parts": [
         {
-          "english": "The",
-          "meaning": "Baca kata pembuka ini untuk memulai memahami makna."
+          "english": "WEDNESDAY",
+          "meaning": "Hari kegiatan: Rabu."
         },
         {
-          "english": "event starts at 8 a.m.",
-          "meaning": "Baca bagian berikut sebagai informasi utama. Makna lengkap: Acara dimulai pukul delapan pagi."
+          "english": "Storytelling",
+          "meaning": "Nama kegiatan: bercerita."
+        },
+        {
+          "english": "10:00–11:00",
+          "meaning": "Waktu kegiatan: pukul 10.00 sampai 11.00."
         }
       ]
     },
     {
       "type": "example_group",
-      "title": "2 · Bandingkan makna dan tujuan",
+      "title": "2 · Membaca grafik pendaftaran",
       "collapsed": false,
       "items": [
         {
-          "english": "20 students joined on Monday.",
-          "indonesian": "Dua puluh siswa ikut pada hari Senin.",
-          "note": "Angka ini menghitung orang."
+          "english": "SAMPLE REGISTRATIONS BY DAY (100 TOTAL)",
+          "indonesian": "CONTOH PENDAFTARAN PER HARI (TOTAL 100%)",
+          "note": "Judul grafik memberi tahu apa yang dihitung dan total acuannya."
         },
         {
-          "english": "20 minutes of exercise were planned.",
-          "indonesian": "Direncanakan dua puluh menit olahraga.",
-          "note": "Angka sama tidak berarti informasi sama karena satuannya berbeda."
+          "english": "Monday 30% · Wednesday 45% · Friday 25%",
+          "indonesian": "Senin 30% · Rabu 45% · Jumat 25%",
+          "note": "Hari Rabu memiliki bagian pendaftaran terbesar."
         },
         {
-          "english": "The poster says registration closes on Friday, not Saturday.",
-          "indonesian": "Poster itu menyatakan pendaftaran ditutup hari Jumat, bukan Sabtu.",
-          "note": "Informasi tenggat harus diambil dari teks poster, bukan dikira-kira."
-        },
-        {
-          "english": "The chart compares percentages, so the bars do not represent the number of students directly.",
-          "indonesian": "Grafik itu membandingkan persentase, sehingga batangnya tidak langsung menunjukkan jumlah siswa.",
-          "note": "[[Percentages]] berbeda dari jumlah mentah; perlu melihat satuan sebelum membandingkan."
-        },
-        {
-          "english": "According to the timetable, the second workshop lasts forty-five minutes.",
-          "indonesian": "Menurut jadwal, lokakarya kedua berlangsung empat puluh lima menit.",
-          "note": "Informasi waktu diambil dari jadwal; pembaca perlu membedakan durasi dari waktu mulai."
+          "english": "Illustrative example — not attendance data.",
+          "indonesian": "Contoh ilustrasi — bukan data kehadiran.",
+          "note": "Catatan membatasi arti angka pada grafik."
         }
       ]
     },
     {
       "type": "reflection",
-      "prompt": "What changes in meaning between the two examples?",
-      "translation": "Apa yang berbeda dalam makna atau tujuan kedua contoh?",
-      "answer": "Perhatikan apakah yang berubah adalah tindakan, tujuan kalimat, waktu, alasan, atau kekuatan klaim. Angka ini menghitung orang. Angka sama tidak berarti informasi sama karena satuannya berbeda."
+      "prompt": "Does 45% mean that 45 students attended on Wednesday?",
+      "translation": "Apakah 45% berarti 45 siswa hadir pada hari Rabu?",
+      "answer": "Tidak. Angka 45% menunjukkan bagian pendaftaran dari total 100%. Poster secara jelas menyebut bahwa angka ini bukan data kehadiran."
     },
     {
       "type": "example_group",
-      "title": "3 · Contoh dalam kalimat lebih panjang",
+      "title": "3 · Kesimpulan yang didukung dan tidak didukung",
       "collapsed": false,
       "items": [
         {
-          "english": "The poster reports more registrations on Wednesday, but it does not show how many people actually attended.",
-          "indonesian": "Poster melaporkan lebih banyak pendaftaran hari Rabu, tetapi tidak menampilkan jumlah kehadiran sebenarnya.",
-          "note": "Pendaftaran dan kehadiran bukan ukuran yang sama."
+          "english": "Wednesday had the largest share of registrations.",
+          "indonesian": "Hari Rabu memiliki bagian pendaftaran terbesar.",
+          "note": "Didukung oleh angka 45%, yang paling besar."
         },
         {
-          "english": "Because the chart shows only three days, we cannot conclude that interest rose throughout the month.",
-          "indonesian": "Karena grafik hanya menunjukkan tiga hari, kita tidak bisa menyimpulkan minat terus naik sepanjang bulan.",
-          "note": "Kesimpulan harus sesuai cakupan data."
+          "english": "Forty-five students attended on Wednesday.",
+          "indonesian": "Empat puluh lima siswa hadir pada hari Rabu.",
+          "note": "Tidak didukung; grafik menunjukkan persentase pendaftaran, bukan kehadiran."
+        },
+        {
+          "english": "The poster lists three event days.",
+          "indonesian": "Poster mencantumkan tiga hari kegiatan.",
+          "note": "Didukung oleh jadwal Senin, Rabu, dan Jumat."
+        },
+        {
+          "english": "Registrations kept rising throughout the month.",
+          "indonesian": "Pendaftaran terus meningkat sepanjang bulan.",
+          "note": "Tidak didukung; poster hanya memberi data tiga hari."
         }
       ]
     },
     {
       "type": "heading",
-      "text": "Bacaan contoh: terapkan strategi di teks utuh"
+      "text": "Bacaan contoh: terapkan pada poster lain"
     },
     {
       "type": "text",
-      "text": "Bacalah paragraf Inggris berikut. Jika terasa sulit, cari kosakata yang sudah diperkenalkan, lalu temukan satu kalimat utama terlebih dahulu."
+      "text": "Gunakan informasi pada deskripsi poster berikut untuk melihat apakah kamu dapat membedakan angka, satuan, dan batas data."
     },
     {
       "type": "example",
@@ -253,24 +223,24 @@
     },
     {
       "type": "text",
-      "text": "Sebelum latihan mandiri, coba jelaskan dengan bahasa Indonesia: topiknya apa, bagian mana merupakan bukti, dan hal apa yang belum bisa kita pastikan dari bacaan?"
+      "text": "Pada latihan berikutnya, gunakan angka dan catatan yang benar-benar disebutkan. Jangan menambah informasi yang tidak ada."
     },
     {
       "type": "summary",
       "title": "Yang perlu kamu ingat",
       "items": [
-        "Menggabungkan angka, judul, dan keterangan untuk memahami informasi visual.",
-        "Untuk membaca [[infographic]], periksa [[title]], [[labels]], [[units]], dan [[source]]. Jangan membandingkan angka dari satuan berbeda.",
-        "Saat berlatih, kembali ke kalimat bukti sebelum menentukan jawaban. Kamu boleh membuka bantuan terjemahan."
+        "Mulai dari judul dan catatan untuk memahami topik serta lokasi.",
+        "Baca angka bersama label, satuan, dan total acuannya.",
+        "Bedakan pendaftaran dari kehadiran. Simpulan harus sesuai dengan data yang ditampilkan."
       ]
     },
     {
       "type": "self_check",
-      "title": "Coba sendiri · tanpa nilai",
-      "prompt": "Tulis satu kesimpulan bahasa Inggris yang didukung contoh di atas. Angka ini mengukur apa, kapan, dan untuk kelompok mana?",
-      "model": "The poster says registration closes on Friday, not Saturday.",
-      "modelTranslation": "Poster itu menyatakan pendaftaran ditutup hari Jumat, bukan Sabtu.",
-      "criteria": "Informasi tenggat harus diambil dari teks poster, bukan dikira-kira."
+      "title": "Tulis simpulan singkat · tanpa nilai",
+      "prompt": "Tulis satu kalimat bahasa Inggris tentang perubahan pendaftaran dari Senin sampai Rabu. Tambahkan satu batas data yang perlu diingat.",
+      "model": "Registrations increased from Monday to Wednesday, but the poster does not show attendance or later days.",
+      "modelTranslation": "Pendaftaran meningkat dari Senin sampai Rabu, tetapi poster tidak menunjukkan kehadiran atau hari-hari berikutnya.",
+      "criteria": "Sebutkan pendaftaran, bukan kehadiran. Batasi simpulan pada tiga hari yang ditampilkan."
     },
     {
       "type": "vocabulary",
@@ -302,43 +272,60 @@
   "practice": [
     {
       "id": "p1",
-      "prompt": "Which sentence contains “starts”?",
+      "prompt": "Which day has the largest share of sample registrations?",
       "choices": [
-        "Bring a reusable bottle.",
-        "The event starts at 8 a.m.",
-        "Thirty students registered.",
-        "20 students joined on Monday."
+        "Monday — 30%",
+        "Wednesday — 45%",
+        "Friday — 25%"
       ],
       "answer": 1,
-      "explanation": "Ungkapan [[starts]] muncul dalam kalimat [[The event starts at 8 a.m.]]. Waktu adalah informasi faktual.",
+      "explanation": "45% adalah persentase terbesar pada grafik, sehingga hari Rabu memiliki bagian pendaftaran terbesar.",
       "translationId": {
-        "prompt": "Kalimat mana yang memuat “starts”?",
+        "prompt": "Hari apa yang memiliki bagian pendaftaran terbesar?",
         "choices": [
-          "Bawalah botol minum yang dapat dipakai ulang.",
-          "Acara dimulai pukul delapan pagi.",
-          "Tiga puluh siswa telah mendaftar.",
-          "Dua puluh siswa ikut pada hari Senin."
+          "Senin — 30%",
+          "Rabu — 45%",
+          "Jumat — 25%"
         ]
       }
     },
     {
       "id": "p2",
-      "prompt": "Which sentence contains “registered”?",
+      "prompt": "What does the poster tell us about attendance?",
       "choices": [
-        "The event starts at 8 a.m.",
-        "Bring a reusable bottle.",
-        "Thirty students registered.",
-        "20 students joined on Monday."
+        "45 students attended on Wednesday.",
+        "All 100 registered students attended.",
+        "The poster does not show attendance.",
+        "Attendance was the same on all days."
       ],
       "answer": 2,
-      "explanation": "Ungkapan [[registered]] muncul dalam kalimat [[Thirty students registered.]]. Angka perlu dihubungkan dengan apa yang dihitung.",
+      "explanation": "Catatan poster menyebut bahwa angka tersebut adalah contoh pendaftaran, bukan data kehadiran.",
       "translationId": {
-        "prompt": "Kalimat mana yang memuat “registered”?",
+        "prompt": "Apa yang diberitahukan poster tentang kehadiran?",
         "choices": [
-          "Acara dimulai pukul delapan pagi.",
-          "Bawalah botol minum yang dapat dipakai ulang.",
-          "Tiga puluh siswa telah mendaftar.",
-          "Dua puluh siswa ikut pada hari Senin."
+          "45 siswa hadir pada hari Rabu.",
+          "Semua 100 siswa yang mendaftar hadir.",
+          "Poster tidak menunjukkan data kehadiran.",
+          "Jumlah kehadiran sama pada semua hari."
+        ]
+      }
+    },
+    {
+      "id": "p3",
+      "prompt": "Where do all activities take place?",
+      "choices": [
+        "At the school library",
+        "In the school hall",
+        "On the sports field"
+      ],
+      "answer": 0,
+      "explanation": "Catatan di bawah judul menyatakan bahwa semua kegiatan berlangsung di perpustakaan sekolah.",
+      "translationId": {
+        "prompt": "Di mana semua kegiatan berlangsung?",
+        "choices": [
+          "Di perpustakaan sekolah",
+          "Di aula sekolah",
+          "Di lapangan olahraga"
         ]
       }
     }

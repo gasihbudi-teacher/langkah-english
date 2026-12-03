@@ -18,79 +18,56 @@
     },
     {
       "type": "scaffold",
-      "intro": "Apa yang biasanya kamu lakukan sebelum sekolah? Mulai dengan satu kebiasaan. Lalu ceritakan kebiasaan orang lain, sangkal, dan ubah menjadi pertanyaan.",
+      "intro": "Kita mulai dari makna: kebiasaan dan fakta. Lalu kita lihat perbedaan kata kerja kegiatan dan [[be]], sebelum membentuk kalimat negatif dan pertanyaan.",
       "steps": [
         {
-          "title": "Kenali kebiasaan",
-          "explanation": "Pikirkan kegiatan yang berulang. Bagian mana yang memberi tahu kita seberapa sering kegiatan itu dilakukan?",
-          "english": "I study English every afternoon.",
-          "indonesian": "Saya belajar bahasa Inggris setiap sore.",
-          "why": "[[Every afternoon]] memberi tahu kita bahwa kegiatan belajar ini berulang. Orang itu bisa saja sedang melakukan hal lain saat berbicara."
+          "title": "Makna: kebiasaan dan fakta",
+          "explanation": "Gunakan [[simple present]] untuk kebiasaan dan fakta umum. Keterangan seperti [[every afternoon]] dapat menunjukkan kebiasaan.",
+          "english": "I study every afternoon.\nThe sun rises in the east.",
+          "indonesian": "Saya belajar setiap sore.\nMatahari terbit di timur.",
+          "why": "Kalimat pertama menyatakan kegiatan berulang. Kalimat kedua menyatakan fakta umum."
         },
         {
-          "title": "Cari subjeknya",
-          "explanation": "Kalimat ini membicarakan kebiasaan siapa? Cari pelaku sebelum memilih bentuk kata kerjanya.",
-          "english": "My cousins study English every afternoon.",
-          "indonesian": "Sepupu-sepupu saya belajar bahasa Inggris setiap sore.",
-          "why": "[[My cousins]] adalah subjek jamak. Kita bisa menggantinya dengan [[they]] tanpa mengubah [[study]]."
+          "title": "Temukan subjek",
+          "explanation": "Subjek adalah orang atau benda yang dibicarakan. Bentuk kata kerja kegiatan mengikuti subjek ini.",
+          "english": "Mira studies English every day.",
+          "indonesian": "Mira belajar bahasa Inggris setiap hari.",
+          "why": "Mira adalah satu orang. Kita dapat menggantinya dengan [[she]]."
         },
         {
-          "title": "Nyatakan keadaan",
-          "explanation": "Untuk menyatakan keadaan seperti siap, pasangkan subjek dengan bentuk [[be]] yang sesuai.",
-          "english": "I am ready. She is ready. They are ready.",
-          "indonesian": "Saya siap. Dia siap. Mereka siap.",
-          "why": "Kata [[ready]] menyatakan keadaan. Yang berubah mengikuti subjek ialah [[am]], [[is]], atau [[are]]."
+          "title": "Sesuaikan kata kerja kegiatan",
+          "explanation": "Dengan [[I/you/we/they]], gunakan bentuk dasar. Dengan [[he/she/it]] atau satu nama, biasanya tambahkan [[-s/-es]].",
+          "english": "I play chess.\nMira plays chess.\nI study English.\nMira studies English.",
+          "indonesian": "Saya bermain catur.\nMira bermain catur.\nSaya belajar bahasa Inggris.\nMira belajar bahasa Inggris.",
+          "why": "Mira satu orang, jadi [[play]] menjadi [[plays]] dan [[study]] menjadi [[studies]]."
         },
         {
-          "title": "Verba dasar untuk I/you/we/they",
-          "explanation": "Dalam kalimat positif, subjek ini biasanya memakai verba dasar: [[I study]], [[they study]].",
-          "english": "I study English every afternoon.",
-          "indonesian": "Saya belajar bahasa Inggris setiap sore.",
-          "why": "Subjek [[I]] memakai bentuk dasar [[study]] dalam kalimat afirmatif."
-        },
-        {
-          "title": "Perhatikan ejaan untuk satu orang",
-          "explanation": "Bandingkan kata yang digunakan bersama [[I]] dan [[she]]. Keduanya menyatakan kebiasaan, meski ejaannya berubah.",
-          "english": "I study after lunch. She studies after lunch. I play chess. She plays chess.",
-          "indonesian": "Saya belajar setelah makan siang. Dia belajar setelah makan siang. Saya bermain catur. Dia bermain catur.",
-          "why": "Pada [[study]], sebelum [[y]] ada huruf konsonan, sehingga bentuknya [[studies]]. Pada [[play]], sebelumnya ada huruf vokal, jadi cukup tambahkan [[s]] menjadi [[plays]]."
-        },
-        {
-          "title": "Negatif dengan be",
-          "explanation": "Tambahkan [[not]] setelah [[am/is/are]]; tidak menggunakan [[don't]] bersama [[be]] utama.",
-          "english": "She is not ready.",
-          "indonesian": "Dia belum siap.",
-          "why": "Karena predikat memakai [[is]], negasinya [[is not]], bukan [[does not is]]."
+          "title": "Kata be menyatakan keadaan",
+          "explanation": "Kata [[be]] menyatakan keadaan atau identitas. Gunakan [[am]] dengan [[I]], [[is]] dengan [[he/she/it]], dan [[are]] dengan [[you/we/they]].",
+          "english": "I am ready.\nMira is ready.\nThey are ready.",
+          "indonesian": "Saya siap.\nMira siap.\nMereka siap.",
+          "why": "Kalimat ini menyatakan keadaan, bukan kegiatan seperti [[play]] atau [[study]]."
         },
         {
           "title": "Negatif dengan do/does",
-          "explanation": "Gunakan [[do not/does not]] lalu verba dasar. Bandingkan [[she studies]] dengan [[she does not study]].",
-          "english": "She does not study every afternoon.",
-          "indonesian": "Dia tidak belajar setiap sore.",
-          "why": "[[Does not]] sudah menandai subjek [[she]], sehingga [[study]] tetap bentuk dasar."
-        },
-        {
-          "title": "Pertanyaan dengan be",
-          "explanation": "Pindahkan [[am/is/are]] ke depan subjek saat membentuk pertanyaan sederhana.",
-          "english": "Is she ready?",
-          "indonesian": "Apakah dia siap?",
-          "why": "Pertanyaan dengan [[be]] dibuat dengan memindahkan [[is]] sebelum subjek [[she]]."
+          "explanation": "Untuk kata kerja kegiatan, gunakan [[do not]] atau [[does not]] sebelum bentuk dasar kata kerja.",
+          "english": "I do not play on Sunday.\nMira does not play on Sunday.",
+          "indonesian": "Saya tidak bermain pada hari Minggu.\nMira tidak bermain pada hari Minggu.",
+          "why": "[[Does]] sudah menandai subjek [[Mira]], jadi kata kerja utama kembali ke bentuk dasar [[play]]."
         },
         {
           "title": "Pertanyaan dengan do/does",
-          "explanation": "Awali pertanyaan verba biasa dengan [[do/does]], disusul subjek dan verba dasar.",
-          "english": "Does she study every day?",
-          "indonesian": "Apakah dia belajar setiap hari?",
-          "why": "Pertanyaan memakai [[does]] dan verba dasar [[study]], bukan [[studies]]."
+          "explanation": "Untuk menanyakan kebiasaan dengan kata kerja kegiatan, letakkan [[do/does]] sebelum subjek. Setelah subjek, gunakan kata kerja dasar.",
+          "english": "Do you play chess?\nDoes Mira play chess?",
+          "indonesian": "Apakah kamu bermain catur?\nApakah Mira bermain catur?",
+          "why": "Gunakan [[does]] untuk [[Mira]], tetapi kata kerja tetap [[play]], bukan [[plays]]."
         },
         {
-          "title": "Pilih cara menyangkal",
-          "explanation": "Mira membuat dua pernyataan tentang dirinya. Bagaimana ia mengatakan kebalikannya jika ternyata ia tidak sibuk dan Jumat adalah hari liburnya?",
-          "english": "I am busy. I work on Fridays.",
-          "indonesian": "Saya sibuk. Saya bekerja pada hari Jumat.",
-          "why": "Kalimat pertama menggambarkan keadaan. Kalimat kedua menyebut kegiatan rutin. Periksa kata yang menjadi predikat pada masing-masing kalimat.",
-          "check": "Bagaimana Mira menyangkal kedua pernyataan itu sambil mempertahankan subjek dan kebiasaan hari Jumat?",
-          "checkAnswer": "[[I am not busy. I do not work on Fridays.]] Letakkan [[not]] sesudah [[am]]. Untuk menyangkal kegiatan [[work]], gunakan [[do not]]."
+          "title": "Be tidak memakai do/does",
+          "explanation": "Dengan [[be]], letakkan [[not]] setelah [[am/is/are]]. Untuk pertanyaan, pindahkan [[am/is/are]] ke depan subjek.",
+          "english": "Mira is not ready.\nIs Mira ready?",
+          "indonesian": "Mira belum siap.\nApakah Mira siap?",
+          "why": "Kata [[be]] sudah menjadi kata kerja utama. Karena itu, kita tidak menambahkan [[do/does]]."
         }
       ]
     },

@@ -18,100 +18,59 @@
     },
     {
       "type": "scaffold",
-      "intro": "Baca CV fiktif Nadia untuk posisi relawan perpustakaan. Gunakan bagian yang sama untuk menilai kecocokan pengalaman, keterampilan, dan data kontaknya.",
+      "intro": "Nadia melamar menjadi relawan perpustakaan sekolah. Lihat tujuan lamarannya, lalu perhatikan cara memilih dan menulis informasi CV yang benar-benar ia miliki.",
       "steps": [
         {
-          "title": "Cari tujuan lamaran Nadia",
-          "explanation": "Temukan baris yang menyebut posisi yang Nadia inginkan. Bayangkan kamu anggota panitia yang membaca lamarannya.",
+          "title": "Mulai dari tujuan CV",
+          "explanation": "CV membantu pembaca melihat apakah pendidikan, kegiatan, dan keterampilan seseorang sesuai dengan kesempatan yang dituju.",
           "english": "Application: School Library Volunteer",
           "indonesian": "Lamaran: Relawan perpustakaan sekolah",
-          "why": "Kata [[Application]] menunjukkan tujuan lamaran. Posisi yang Nadia inginkan memberi petunjuk tentang pengalaman mana yang perlu dicari panitia.",
-          "check": "Apakah baris lamaran ini sudah membuktikan bahwa Nadia pernah menjadi relawan perpustakaan?",
-          "checkAnswer": "Belum. Baris ini menyebut posisi yang dituju. Untuk melihat pengalaman sebelumnya, cari kegiatan yang disertai tugas yang pernah Nadia lakukan."
+          "why": "Posisi yang dituju membantu kita memilih informasi yang paling relevan."
         },
         {
-          "title": "Pilih cara menghubungi pelamar",
-          "explanation": "Jika panitia ingin mengundang Nadia untuk wawancara, baris mana yang bisa mereka gunakan?",
-          "english": "Contact: nadia.student@example.com",
-          "indonesian": "Kontak: nadia.student@example.com",
-          "why": "Nadia mencantumkan satu alamat surel. Alamat berdomain [[example.com]] ini fiktif dan hanya dipakai untuk latihan.",
-          "check": "Perlukah menambahkan alamat rumah Nadia agar panitia bisa mengirim undangan lewat surel? Mengapa?",
-          "checkAnswer": "Untuk mengirim surel, alamat kontak sudah cukup. Alamat rumah tidak diperlukan untuk tujuan itu."
-        },
-        {
-          "title": "Baca profil sebagai pernyataan minat",
-          "explanation": "Perhatikan apa yang dikatakan Nadia sesudah menyebut dirinya siswa kelas 12.",
-          "english": "Profile: Grade 12 student interested in library services and community projects.",
-          "indonesian": "Profil: Siswa kelas 12 yang berminat pada layanan perpustakaan dan kegiatan masyarakat.",
-          "why": "Ungkapan [[interested in]] memperkenalkan minat Nadia. Panitia masih perlu membaca bagian kegiatan untuk mengetahui pekerjaan yang pernah ia lakukan.",
-          "check": "Bolehkah panitia menyimpulkan dari profil ini saja bahwa Nadia pernah mengelola perpustakaan?",
-          "checkAnswer": "Belum. Minat pada layanan perpustakaan tidak menunjukkan tugas tertentu yang sudah ia kerjakan."
-        },
-        {
-          "title": "Periksa status pendidikan",
-          "explanation": "Baca nama sekolah, kelas, dan keterangan waktu pada baris pendidikan.",
+          "title": "Pilih informasi siswa yang relevan",
+          "explanation": "CV siswa tidak harus berisi pekerjaan berbayar. Pendidikan, kegiatan sekolah, proyek, dan keterampilan nyata juga dapat dicantumkan.",
           "english": "Education: SMA Nusantara, Grade 12 (2026–present)",
           "indonesian": "Pendidikan: SMA Nusantara, kelas 12 (2026–sekarang)",
-          "why": "Kata [[present]] di akhir rentang waktu berarti sampai sekarang. Nadia sedang menempuh pendidikan yang ia tulis di sini.",
-          "check": "Kalau formulir meminta tahun kelulusan, dapatkah kamu langsung menyalin angka 2026?",
-          "checkAnswer": "Tidak. Angka itu ada di awal rentang waktu pendidikan. Nadia tidak mencantumkan tahun kelulusan."
+          "why": "Bagian pendidikan memberi pembaca informasi dasar tentang pelamar."
         },
         {
-          "title": "Cari bukti pengalaman relawan",
-          "explanation": "Lihat bagian sesudah tahun pada baris kegiatan. Apa tugas Nadia dan untuk apa buku itu ditata?",
-          "english": "Activities: Library Volunteer (2026) — Organized donated books for a reading corner.",
-          "indonesian": "Kegiatan: Relawan perpustakaan (2026) — Menata buku sumbangan untuk pojok baca.",
-          "why": "Sebutan [[Library Volunteer]] memberi tahu perannya. Bagian [[Organized donated books for a reading corner]] menjelaskan tugasnya dan ke mana buku itu ditujukan.",
-          "check": "Jika Nadia hanya menulis nama perannya dan tahun, informasi apa yang hilang bagi panitia?",
-          "checkAnswer": "Panitia masih tahu bahwa Nadia pernah menjadi relawan, tetapi tidak tahu bahwa ia menata buku sumbangan untuk pojok baca."
+          "title": "Jelaskan tugas yang benar-benar dilakukan",
+          "explanation": "Jangan hanya menulis nama kegiatan. Tambahkan kata kerja yang menjelaskan tugas atau hasil pekerjaanmu.",
+          "english": "Library Volunteer — Organized donated books for a reading corner.",
+          "indonesian": "Relawan perpustakaan — Menata buku sumbangan untuk pojok baca.",
+          "why": "Baris ini menyebut peran Nadia dan tugas yang benar-benar ia lakukan."
         },
         {
-          "title": "Tentukan batas kontribusi Nadia",
-          "explanation": "Baca entri proyeknya. Temukan kata kerja dan benda yang menunjukkan apa yang ia hasilkan.",
-          "english": "Project: Reading Week (2025) — Designed a poster for the school reading campaign.",
-          "indonesian": "Proyek: Pekan Membaca (2025) — Mendesain poster untuk kampanye membaca di sekolah.",
-          "why": "[[Designed]] menyebut tindakan Nadia dan [[a poster]] menyebut hasilnya. Pekan Membaca adalah nama kegiatannya.",
-          "check": "Apakah entri ini cukup untuk menulis bahwa Nadia memimpin seluruh kampanye membaca? Mengapa?",
-          "checkAnswer": "Buktinya hanya menyebut peran mendesain poster. Untuk mengaku memimpin, Nadia perlu menunjukkan tanggung jawab lain, misalnya mengoordinasikan panitia."
+          "title": "Tulis proyek sesuai kontribusi",
+          "explanation": "Gunakan kata kerja yang tepat untuk pekerjaanmu. Jika kamu membuat poster, jangan menulis bahwa kamu memimpin seluruh acara.",
+          "english": "Reading Week — Designed a poster.",
+          "indonesian": "Pekan Membaca — Mendesain poster.",
+          "why": "Kata [[designed]] sesuai dengan hasil yang dapat ditunjukkan. Kata [[led]] membutuhkan bukti bahwa Nadia memimpin kegiatan."
         },
         {
-          "title": "Hubungkan keterampilan dengan bukti",
-          "explanation": "Baca tiga keterampilan Nadia. Mana yang bisa ia jelaskan dengan menunjukkan hasil proyek Pekan Membaca?",
+          "title": "Pilih keterampilan yang dapat dibuktikan",
+          "explanation": "Cantumkan keterampilan yang benar-benar kamu miliki dan dapat kamu jelaskan dengan contoh. Tulis tingkat kemampuan dengan jujur.",
           "english": "Skills: Teamwork, basic spreadsheet use, poster design.",
           "indonesian": "Keterampilan: Kerja sama, penggunaan dasar lembar kerja elektronik, desain poster.",
-          "why": "Daftar keterampilan memberi pembaca gambaran singkat. Bukti di bagian lain dapat memperkuat salah satu klaim itu.",
-          "check": "Bagian mana yang bisa Nadia tunjuk saat ditanya tentang [[poster design]]? Apa yang bisa ia ceritakan?",
-          "checkAnswer": "Ia bisa menunjuk entri [[Project]] dan menjelaskan bagaimana ia mendesain poster kampanye membaca."
+          "why": "Kata [[basic]] membatasi tingkat kemampuan. Proyek poster memberi contoh untuk keterampilan desain poster."
         },
         {
-          "title": "Baca tingkat keterampilan dengan teliti",
-          "explanation": "Periksa kata sebelum [[spreadsheet use]]. Apa yang bisa disimpulkan panitia tentang kemampuan Nadia?",
-          "english": "basic spreadsheet use",
-          "indonesian": "penggunaan dasar lembar kerja elektronik",
-          "why": "Kata [[basic]] memberi batas pada klaim Nadia. Ia menyatakan kemampuan dasar dan belum merinci tugas apa saja yang pernah ia selesaikan.",
-          "check": "Bolehkah panitia menulis bahwa Nadia bisa mengotomatiskan daftar buku hanya berdasarkan baris ini?",
-          "checkAnswer": "Belum. Nadia baru menyebut kemampuan dasar. Panitia bisa meminta contoh tugas yang pernah ia kerjakan."
+          "title": "Susun bagian agar mudah dipindai",
+          "explanation": "Gunakan judul bagian yang jelas dan urutan yang konsisten. Letakkan informasi yang paling relevan di tempat yang mudah ditemukan.",
+          "english": "Education · Activities · Projects · Skills",
+          "indonesian": "Pendidikan · Kegiatan · Proyek · Keterampilan",
+          "why": "Pembaca dapat menemukan informasi tanpa harus membaca seluruh CV sebagai satu paragraf."
         },
         {
-          "title": "Bandingkan tahun kegiatan dan proyek",
-          "explanation": "Temukan tahun Pekan Membaca. Bandingkan dengan tahun pada entri relawan perpustakaan.",
-          "english": "Reading Week (2025)",
-          "indonesian": "Pekan Membaca (2025)",
-          "why": "Keterangan dalam tanda kurung membantu panitia menentukan urutan pengalaman meskipun kegiatan dan proyek ditulis di bagian yang berbeda.",
-          "check": "Jika ditanya apa yang ia kerjakan lebih dahulu, pengalaman mana yang perlu Nadia ceritakan?",
-          "checkAnswer": "Ia mendesain poster untuk Pekan Membaca pada 2025. Pengalaman menata buku sebagai relawan tercatat pada 2026."
-        },
-        {
-          "title": "Pilih entri untuk ditonjolkan",
-          "explanation": "Kembali ke tujuan lamaran. Jika perpustakaan membutuhkan bantuan untuk menata koleksi, pilih pengalaman Nadia yang paling langsung menunjukkan kesiapan itu.",
-          "english": "Organized donated books for a reading corner.",
-          "indonesian": "Menata buku sumbangan untuk pojok baca.",
-          "why": "Kata kerja dan benda pada entri ini langsung cocok dengan tugas menata koleksi. Proyek poster memberi bukti keterampilan lain.",
-          "check": "Jika panitia yang sama justru membutuhkan pembuat poster acara, pengalaman Nadia mana yang akan kamu tonjolkan?",
-          "checkAnswer": "Tonjolkan proyek Pekan Membaca. Pengalamannya tetap sama, tetapi yang dipilih sesuai dengan tugas membuat poster."
+          "title": "Periksa kebenaran dan privasi",
+          "explanation": "Periksa nama, tanggal, tugas, dan keterampilan. Gunakan kontak yang diperlukan saja; jangan mencantumkan nomor identitas atau alamat rumah lengkap tanpa alasan yang sah.",
+          "english": "Contact: nadia.student@example.com",
+          "indonesian": "Kontak: nadia.student@example.com",
+          "why": "Alamat surel cukup untuk contoh ini. CV harus jujur dan tidak membagikan data pribadi yang tidak diperlukan."
         }
       ],
-      "modelTitle": "Model CV siswa · contoh fiktif, bukan data untuk disalin",
+      "modelTitle": "Contoh CV fiktif Nadia",
       "modelEnglish": "Nadia Putri\nApplication: School Library Volunteer\nContact: nadia.student@example.com\nProfile: Grade 12 student interested in library services and community projects.\nEducation: SMA Nusantara, Grade 12 (2026–present)\nActivities: Library Volunteer (2026) — Organized donated books for a reading corner.\nProject: Reading Week (2025) — Designed a poster for the school reading campaign.\nSkills: Teamwork, basic spreadsheet use, poster design.",
       "modelIndonesian": "Nadia Putri\nLamaran: Relawan perpustakaan sekolah\nKontak: nadia.student@example.com\nProfil: Siswa kelas 12 yang berminat pada layanan perpustakaan dan kegiatan masyarakat.\nPendidikan: SMA Nusantara, kelas 12 (2026–sekarang)\nKegiatan: Relawan perpustakaan (2026) — Menata buku sumbangan untuk pojok baca.\nProyek: Pekan Membaca (2025) — Mendesain poster untuk kampanye membaca di sekolah.\nKeterampilan: Kerja sama, penggunaan dasar lembar kerja elektronik, desain poster."
     },
