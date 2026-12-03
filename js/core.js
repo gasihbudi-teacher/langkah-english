@@ -24,8 +24,51 @@ export function validateQuiz(d){
  }
 }
 export const score=scoreResponses;
-const key='langkah.progress.v1';let memory;
-export const progress={read(){try{return JSON.parse(localStorage.getItem(key))||{lessons:{},attempts:[],activity:[]}}catch{return memory||{lessons:{},attempts:[],activity:[]}}},write(v){memory=v;try{localStorage.setItem(key,JSON.stringify(v))}catch{const n=document.createElement('p');n.className='notice';n.textContent=t('storageWarning');document.querySelector('main').prepend(n)}},complete(id,title){const p=this.read();p.lessons??={};p.activity??=[];p.lessons[id]=Date.now();p.activity.unshift({title,at:Date.now(),kind:'Lesson completed'});p.activity=p.activity.slice(0,30);this.write(p)},save(attempt){const p=this.read();p.attempts??=[];p.activity??=[];p.attempts.unshift(attempt);p.attempts=p.attempts.slice(0,100);p.activity.unshift({title:attempt.title,at:Date.now(),kind:`Examination: ${attempt.result.percentage}%`});p.activity=p.activity.slice(0,30);this.write(p)}};
+const key='langkah.progress.v1';
+let memory;
+let storageUnavailable=false;
+const emptyProgress=()=>({lessons:{},attempts:[],activity:[]});
+function showStorageWarning(){
+ try{
+  const main=document.querySelector('main');
+  if(!main||main.querySelector('.storage-warning'))return;
+  const n=document.createElement('p');
+  n.className='notice storage-warning';
+  n.setAttribute('role','status');
+  n.textContent=t('storageWarning');
+  main.prepend(n);
+ }catch{/* Keep session progress even if the warning cannot be rendered. */}
+}
+function clearStorageWarning(){
+ try{document.querySelector('main')?.querySelector('.storage-warning')?.remove()}
+ catch{/* Storage recovery must not depend on notice cleanup. */}
+}
+export const progress={
+ read(){
+  if(storageUnavailable)return memory??emptyProgress();
+  try{return JSON.parse(localStorage.getItem(key))||emptyProgress()}
+  catch{storageUnavailable=true;return memory??emptyProgress()}
+ },
+ write(v){
+  memory=v;
+  try{
+   localStorage.setItem(key,JSON.stringify(v));
+   storageUnavailable=false;
+   clearStorageWarning();
+  }catch{
+   storageUnavailable=true;
+   showStorageWarning();
+  }
+ },
+ complete(id,title){
+  const p=this.read();p.lessons??={};p.activity??=[];p.lessons[id]=Date.now();
+  p.activity.unshift({title,at:Date.now(),kind:'Lesson completed'});p.activity=p.activity.slice(0,30);this.write(p)
+ },
+ save(attempt){
+  const p=this.read();p.attempts??=[];p.activity??=[];p.attempts.unshift(attempt);p.attempts=p.attempts.slice(0,100);
+  p.activity.unshift({title:attempt.title,at:Date.now(),kind:`Examination: ${attempt.result.percentage}%`});p.activity=p.activity.slice(0,30);this.write(p)
+ }
+};
 export const time=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
 // V6: explicit [[English term]] syntax inside Indonesian teaching prose.
 // Every character from authored JSON is HTML-escaped. Only our own span markup is inserted.
