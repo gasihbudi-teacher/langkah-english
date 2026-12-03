@@ -90,12 +90,13 @@ try{
         <button type="button" data-lesson-view="practice" aria-controls="lesson-practice-view">${t('readPractice')}</button>
       </div>
     </div><p id="lesson-view-cue">${t('lessonViewCue')}</p>${renderSummary()}<div id="lesson-full-view" data-lesson-view-panel="full" hidden>
+    ${d.blocks.some(b=>b.type==='vocabulary'&&b.position==='opening')?`<div class="article-body lesson-opening lesson-glossary">${blocks(d.blocks.filter(b=>b.type==='vocabulary'&&b.position==='opening'))}</div>`:''}
     <div class="article-body lesson-opening">${blocks(d.blocks.filter(b=>b.type==='definition'))}</div>
     <details class="panel objectives-panel"><summary>${t('objectives')}</summary><ul>${d.objectives.map(o=>`<li lang="id">${formatIdText(o)}</li>`).join('')}</ul></details>
     ${prerequisite.length?`<div class="notice">${t('prerequisite')}: ${prerequisite.map(r=>`<a href="${link(r.id,r.type)}">${esc(r.title)}</a>`).join(', ')}</div>`:''}
     <div class="article-body">${blocks(d.blocks.filter(b=>b.type!=='definition'&&b.type!=='vocabulary'))}</div>
 
-    <div class="article-body lesson-vocabulary">${blocks(d.blocks.filter(b=>b.type==='vocabulary'))}</div>
+    ${d.blocks.some(b=>b.type==='vocabulary'&&b.position!=='opening')?`<div class="article-body lesson-vocabulary">${blocks(d.blocks.filter(b=>b.type==='vocabulary'&&b.position!=='opening'))}</div>`:''}
     </div>${practiceSection}<div id="lesson-shared-content" hidden>
     <section class="panel complete-box"><h2>${t('nextStep')}</h2>${assessments.map(r=>`<p><a class="button button-outline" href="${link(r.id,'quiz')}">${esc(r.title)} ${icon('arrow')}</a></p>`).join('')}
     <div class="toolbar"><button type="button" id="complete">${icon('check')} ${t('completeLesson')}</button></div><p id="completion" role="status" class="muted"></p></section>

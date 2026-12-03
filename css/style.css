@@ -431,7 +431,12 @@ progress::-moz-progress-bar { background: var(--forest); }
 .scaffold-step { border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 1.25rem 0 .5rem; margin: 1.35rem 0; background: transparent; }
 .scaffold-step h3 { display: flex; align-items: baseline; gap: .7rem; color: var(--ink); font: 600 1.32rem/1.4 var(--display); }
 .scaffold-count { display: inline-grid; place-items: center; flex: none; min-width: 28px; height: 28px; border-radius: 7px; color: var(--forest); background: var(--mint); font: 650 .92rem/1 var(--body); }
+.scaffold-pattern { margin: .75rem 0 1rem; padding: .7rem .95rem; border-left: 3px solid var(--track,var(--forest)); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; background: var(--wash,var(--mint)); }
+.scaffold-pattern-label { display: block; margin-bottom: .3rem; color: var(--forest); font: 700 .76rem/1.4 var(--body); letter-spacing: .04em; text-transform: uppercase; }
+.scaffold-pattern pre { margin: 0; color: var(--ink); font: 650 1rem/1.75 var(--body); white-space: pre-wrap; overflow-wrap: anywhere; }
+.scaffold-step > p { white-space: pre-line; }
 .scaffold-sample { padding: .1rem 0; background: none; border: 0; }
+.scaffold-sample .example-english { white-space: pre-line; }
 .scaffold-insight, .example-reason, .article-body .worked-example .example-reason { color: var(--ink); font: 400 1rem/1.65 var(--body); background: none; padding: 0; }
 .scaffold-review { margin-top: .85rem; border: 0; padding: 0; font-size: 1rem; }
 .scaffold-review details, .translation-detail, .writing-self-check details { margin: .55rem 0; padding: .1rem .8rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); }

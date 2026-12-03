@@ -12,13 +12,44 @@
   ],
   "blocks": [
     {
+      "type": "vocabulary",
+      "title": "Glossary · Istilah penting",
+      "items": [
+        {
+          "english": "S (Subject)",
+          "indonesian": "Subjek: orang atau benda yang dibicarakan."
+        },
+        {
+          "english": "V1 (Verb 1)",
+          "indonesian": "Bentuk kata kerja awal, misalnya play, study, dan read."
+        },
+        {
+          "english": "Be",
+          "indonesian": "Am, is, are. Digunakan untuk menyatakan keadaan atau identitas."
+        },
+        {
+          "english": "Do / Does",
+          "indonesian": "Kata bantu untuk kalimat negatif dan pertanyaan dengan kata kerja kegiatan."
+        },
+        {
+          "english": "Action verb",
+          "indonesian": "Kata kerja kegiatan, misalnya play, study, dan read."
+        },
+        {
+          "english": "Pelengkap (Complement)",
+          "indonesian": "Kata atau frasa setelah be yang melengkapi makna, misalnya ready atau a student."
+        }
+      ],
+      "position": "opening"
+    },
+    {
       "type": "definition",
       "title": "Apa itu Simple Present Tense?",
       "text": "[[Simple present tense]] adalah bentuk kata kerja untuk kebiasaan, fakta umum, dan jadwal yang berlaku secara rutin."
     },
     {
       "type": "scaffold",
-      "intro": "Kita mulai dari makna: kebiasaan dan fakta. Lalu kita lihat perbedaan kata kerja kegiatan dan [[be]], sebelum membentuk kalimat negatif dan pertanyaan.",
+      "intro": "Kita mulai dari makna [[simple present]]. Setelah itu, kita lihat pola kalimat positif, negatif, dan pertanyaan untuk kata kerja kegiatan serta [[be]].",
       "steps": [
         {
           "title": "Makna: kebiasaan dan fakta",
@@ -29,52 +60,57 @@
         },
         {
           "title": "Temukan subjek",
-          "explanation": "Subjek adalah orang atau benda yang dibicarakan. Bentuk kata kerja kegiatan mengikuti subjek ini.",
+          "explanation": "[[Subject]] adalah orang atau benda yang dibicarakan. Bentuk kalimat mengikuti subject ini.",
           "english": "Mira studies English every day.",
           "indonesian": "Mira belajar bahasa Inggris setiap hari.",
           "why": "Mira adalah satu orang. Kita dapat menggantinya dengan [[she]]."
         },
         {
-          "title": "Sesuaikan kata kerja kegiatan",
-          "explanation": "Dengan [[I/you/we/they]], gunakan bentuk dasar. Dengan [[he/she/it]] atau satu nama, biasanya tambahkan [[-s/-es]].",
+          "title": "Kalimat positif dengan kata kerja kegiatan",
+          "pattern": "S (I, You, We, They) + V1\nS (He, She, It) + V1 + -s/-es",
+          "explanation": "Untuk kalimat positif, gunakan V1 dengan I, you, we, dan they.\nDengan he, she, it, atau satu nama, tambahkan -s atau -es pada V1.",
           "english": "I play chess.\nMira plays chess.\nI study English.\nMira studies English.",
           "indonesian": "Saya bermain catur.\nMira bermain catur.\nSaya belajar bahasa Inggris.\nMira belajar bahasa Inggris.",
-          "why": "Mira satu orang, jadi [[play]] menjadi [[plays]] dan [[study]] menjadi [[studies]]."
+          "why": "Mira satu orang. Karena itu, play menjadi plays dan study menjadi studies."
         },
         {
-          "title": "Kata be menyatakan keadaan",
-          "explanation": "Kata [[be]] menyatakan keadaan atau identitas. Gunakan [[am]] dengan [[I]], [[is]] dengan [[he/she/it]], dan [[are]] dengan [[you/we/they]].",
+          "title": "Kalimat dengan be",
+          "pattern": "S + am/is/are + pelengkap",
+          "explanation": "[[Be]] menyatakan keadaan atau identitas.\nGunakan am dengan I.\nGunakan is dengan he, she, atau it.\nGunakan are dengan you, we, atau they.",
           "english": "I am ready.\nMira is ready.\nThey are ready.",
           "indonesian": "Saya siap.\nMira siap.\nMereka siap.",
-          "why": "Kalimat ini menyatakan keadaan, bukan kegiatan seperti [[play]] atau [[study]]."
+          "why": "Kalimat ini menyatakan keadaan, bukan kegiatan seperti play atau study."
         },
         {
           "title": "Negatif dengan do/does",
-          "explanation": "Untuk kata kerja kegiatan, gunakan [[do not]] atau [[does not]] sebelum bentuk dasar kata kerja.",
+          "pattern": "S (I, You, We, They) + do not + V1\nS (He, She, It) + does not + V1",
+          "explanation": "Untuk kata kerja kegiatan, gunakan do not atau does not sebelum V1.\nGunakan do not dengan I, you, we, dan they.\nGunakan does not dengan he, she, it, atau satu nama.",
           "english": "I do not play on Sunday.\nMira does not play on Sunday.",
           "indonesian": "Saya tidak bermain pada hari Minggu.\nMira tidak bermain pada hari Minggu.",
-          "why": "[[Does]] sudah menandai subjek [[Mira]], jadi kata kerja utama kembali ke bentuk dasar [[play]]."
+          "why": "Setelah does not, kata kerja tetap V1: play, bukan plays."
         },
         {
           "title": "Pertanyaan dengan do/does",
-          "explanation": "Untuk menanyakan kebiasaan dengan kata kerja kegiatan, letakkan [[do/does]] sebelum subjek. Setelah subjek, gunakan kata kerja dasar.",
+          "pattern": "Do + S (I, You, We, They) + V1?\nDoes + S (He, She, It) + V1?",
+          "explanation": "Untuk pertanyaan tentang kegiatan, letakkan do atau does sebelum subject.\nSetelah subject, gunakan V1.",
           "english": "Do you play chess?\nDoes Mira play chess?",
           "indonesian": "Apakah kamu bermain catur?\nApakah Mira bermain catur?",
-          "why": "Gunakan [[does]] untuk [[Mira]], tetapi kata kerja tetap [[play]], bukan [[plays]]."
+          "why": "Gunakan does untuk Mira. Kata kerja setelahnya tetap V1: play."
         },
         {
-          "title": "Be tidak memakai do/does",
-          "explanation": "Dengan [[be]], letakkan [[not]] setelah [[am/is/are]]. Untuk pertanyaan, pindahkan [[am/is/are]] ke depan subjek.",
+          "title": "Negatif dan pertanyaan dengan be",
+          "pattern": "S + am/is/are + not + pelengkap\nAm/Is/Are + S + pelengkap?",
+          "explanation": "Untuk kalimat negatif, letakkan not setelah am, is, atau are.\nUntuk pertanyaan, pindahkan am, is, atau are ke depan subject.\nJangan gunakan do/does dengan be.",
           "english": "Mira is not ready.\nIs Mira ready?",
           "indonesian": "Mira belum siap.\nApakah Mira siap?",
-          "why": "Kata [[be]] sudah menjadi kata kerja utama. Karena itu, kita tidak menambahkan [[do/does]]."
+          "why": "Be sudah menjadi kata kerja utama. Karena itu, kita tidak menambahkan do atau does."
         }
       ]
     },
     {
       "type": "synthesis",
       "title": "Jadi, apa inti konsep ini?",
-      "text": "Jadi intinya, [[I/you/we/they]] memakai kata kerja dasar, sedangkan [[he/she/it]] biasanya membutuhkan [[-s]] atau [[-es]] pada kalimat afirmatif. Dalam pertanyaan dan negatif, perubahan itu ditangani oleh [[does]], sehingga kata kerja utama kembali ke bentuk dasar."
+      "text": "Jadi intinya, [[I/you/we/they]] memakai V1, sedangkan [[he/she/it]] biasanya membutuhkan [[-s]] atau [[-es]] pada kalimat positif. Dalam pertanyaan dan negatif, perubahan itu ditangani oleh [[does]], sehingga kata kerja utama kembali ke V1."
     },
     {
       "type": "heading",
@@ -134,7 +170,7 @@
       "type": "mistake",
       "incorrect": "He does not studies on Sundays.",
       "correct": "He does not study on Sundays.",
-      "explanation": "[[Does]] sudah menunjukkan subjek orang ketiga tunggal; [[verb]] setelah [[does not]] harus berbentuk dasar [[study]]."
+      "explanation": "[[Does]] sudah menunjukkan subjek orang ketiga tunggal; [[verb]] setelah [[does not]] harus menggunakan V1 [[study]]."
     },
     {
       "type": "mistake",
@@ -166,7 +202,7 @@
         {
           "english": "I study English every afternoon.",
           "indonesian": "Saya belajar bahasa Inggris setiap sore.",
-          "note": "[[Subject]] [[I]] memakai [[verb]] dasar [[study]] untuk rutinitas."
+          "note": "[[Subject]] [[I]] memakai V1 [[study]] untuk rutinitas."
         },
         {
           "english": "She studies English every afternoon.",
@@ -191,7 +227,7 @@
         "She studying daily."
       ],
       "answer": 0,
-      "explanation": "Dalam kalimat positif ini, [[she]] memakai [[studies]]. Bentuk dasar [[study]] cocok dengan [[they]], sedangkan [[studying]] tidak dapat menjadi predikat sendiri.",
+      "explanation": "Dalam kalimat positif ini, [[she]] memakai [[studies]]. V1 [[study]] cocok dengan [[they]], sedangkan [[studying]] tidak dapat menjadi predikat sendiri.",
       "hint": "Temukan siapa yang punya kebiasaan itu. Periksa apakah kalimat positifnya mempunyai kata kerja yang sesuai dengan subjek.",
       "translationChoices": [
         "Dia belajar setiap hari.",
@@ -229,12 +265,12 @@
         {
           "english": "I do not drink tea.",
           "indonesian": "Saya tidak minum teh.",
-          "note": "Negatif dengan [[I]] menggunakan [[do]] [[not]] + [[verb]] dasar."
+          "note": "Negatif dengan [[I]] menggunakan [[do]] [[not]] + V1."
         },
         {
           "english": "He does not drink tea.",
           "indonesian": "Dia tidak minum teh.",
-          "note": "Negatif dengan [[he]] menggunakan [[does not]]; [[drink]] tetap bentuk dasar."
+          "note": "Negatif dengan [[he]] menggunakan [[does not]]; [[drink]] tetap V1."
         },
         {
           "english": "Does your sister sing?",

@@ -49,6 +49,18 @@ const cv=read('data/lessons/grade12-curriculum-vitae.json');
 assert.ok(cv.blocks.find(b=>b.type==='self_check').criteria.includes('pribadi'));
 const simple=read('data/lessons/simple-present.json');
 assert.ok(simple.blocks.find(b=>b.type==='checkpoint'));
+assert.equal(simple.blocks[0].type,'vocabulary','Simple Present glossary must appear before the definition');
+assert.equal(simple.blocks[0].position,'opening','Grammar glossary must render at the start of the lesson');
+assert.ok(simple.blocks[0].items.some(item=>item.english==='V1 (Verb 1)'),'Glossary must establish V1 before using it repeatedly');
+const simpleGuide=simple.blocks.find(b=>b.type==='scaffold');
+assert.equal(simpleGuide.steps.filter(step=>step.pattern).length,5,'Each Simple Present sentence pattern should be shown before its explanation');
+const multiLinePatterns=simpleGuide.steps.filter(step=>step.pattern?.includes('\n'));
+assert.equal(multiLinePatterns.length,4,'Pattern alternatives should be separated onto their own lines');
+for(const step of simpleGuide.steps.filter(step=>step.pattern)){
+  assert.ok(!/kata kerja dasar|bentuk dasar/i.test(step.explanation),'Use the glossary term V1 consistently');
+}
+assert.ok(simpleGuide.steps.find(step=>step.title==='Negatif dengan do/does').pattern.includes('S (I, You, We, They) + do not + V1'));
+assert.ok(simpleGuide.steps.find(step=>step.title==='Negatif dengan do/does').pattern.includes('S (He, She, It) + does not + V1'));
 const vocab=read('data/lessons/grade12-academic-vocab.json');
 assert.ok(vocab.blocks.find(b=>b.type==='self_check'));
 console.log('PASS pilot scaffolding quality: four subject-specific lesson routes, material-specific entry points, no step-level questions, paired language support, and post-teaching checks/practice.');
