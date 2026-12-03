@@ -1,15 +1,15 @@
 {
   "id": "negative-inversion-grade-12",
   "rangkuman": {
-    "idea": "Kalau [[never]] dipindah ke awal untuk memberi penekanan, kata bantu seperti [[has]] ikut maju ke depan subjek. Kata kerja utama tetap sama.",
+    "idea": "Saat [[never]] berada di awal untuk memberi penekanan, [[auxiliary]] seperti [[has]] berpindah ke depan [[S]] ([[she]]). [[Main verb]] tetap di belakang.",
     "example": "She has never seen snow.\nNever has she seen snow.",
-    "exampleExplanation": "Di kalimat kedua, [[never]] ada di awal dan [[has]] pindah ke depan [[she]]. Bentuk [[seen]] tetap sama."
+    "exampleExplanation": "Pada kalimat kedua, [[never]] berada di awal dan [[has]] berpindah ke depan [[S]] [[she]]. Bentuk [[seen]] tetap."
   },
   "objectives": [
-    "Memahami fungsi [[Negative Inversion]] (penekanan kuat & nada resmi) dan membalik urutan menjadi [[Kata Bantu + Subjek + Kata Kerja]].",
-    "Memakai kata bantu yang sudah ada atau menambah [[do / does / did]] + kata kerja dasar ([[V1]]).",
+    "Memahami fungsi [[Negative Inversion]] (penekanan kuat dan nada lebih formal) serta mengenali pola [[negative/restrictive expression + auxiliary + S + main verb]].",
+    "Mengenali penggunaan [[auxiliary]] yang sudah ada atau pola [[do / does / did + S + V1]].",
     "Mengenali pola [[Hardly... when]], [[No sooner... than]], [[Not only... but also]], dan [[Only after / Not until]].",
-    "Memperbaiki kesalahan umum seperti lupa [[did]] atau membiarkan akhiran [[-ed]]."
+    "Memperbaiki kesalahan umum, seperti tidak memakai [[did]] atau tetap menggunakan [[V2]] setelah [[did]]."
   ],
   "blocks": [
     {
@@ -19,104 +19,125 @@
       "items": [
         {
           "english": "Negative inversion",
-          "indonesian": "Susunan saat ungkapan negatif atau pembatas berada di awal, lalu kata bantu mendahului subjek."
+          "indonesian": "Pola yang menempatkan negative/restrictive expression di awal, lalu auxiliary sebelum S."
         },
         {
-          "english": "Pemicu (trigger)",
-          "indonesian": "Kata atau frasa pembuka yang menyebabkan inversi, misalnya never, rarely, atau only after."
+          "english": "Negative/restrictive expression",
+          "indonesian": "Ungkapan negatif atau pembatas, seperti never, rarely, only after, only by, dan under no circumstances."
         },
         {
           "english": "S (Subject)",
-          "indonesian": "Subjek: orang atau benda yang dibicarakan."
+          "indonesian": "Orang atau benda yang dibicarakan."
         },
         {
-          "english": "Auxiliary",
-          "indonesian": "Kata bantu pertama dalam kelompok kata kerja, misalnya have, had, do/does/did, can, atau should."
+          "english": "Auxiliary (have, can, must, do, is, are)",
+          "indonesian": "Kata bantu."
         },
         {
           "english": "V1 / V2 / V3",
-          "indonesian": "V1 = bentuk dasar (go); V2 = bentuk lampau (went); V3 = bentuk ketiga (gone)."
+          "indonesian": "V1 = bentuk dasar (go); V2 = bentuk past (went); V3 = bentuk ketiga (gone)."
         },
         {
-          "english": "Klausa utama / anak kalimat",
-          "indonesian": "Klausa adalah bagian kalimat yang memiliki subjek dan kata kerja. Klausa utama menyampaikan pesan utama; anak kalimat memberi keterangan, misalnya waktu."
+          "english": "Main clause / subordinate clause",
+          "indonesian": "Clause memiliki S dan verb. Main clause menyampaikan pesan utama; subordinate clause memberi keterangan, misalnya waktu."
         },
         {
           "english": "V-ing",
-          "indonesian": "Bentuk kata kerja dengan akhiran -ing, misalnya practicing."
+          "indonesian": "Verb dengan akhiran -ing, misalnya practicing."
         }
       ]
     },
     {
       "type": "definition",
       "title": "Apa itu Negative Inversion?",
-      "text": "Susunan ini memberi penekanan lebih kuat dan sering terasa lebih formal. Kalimatnya tetap berupa pernyataan, bukan pertanyaan."
+      "text": "Negative inversion menempatkan negative/restrictive expression di awal kalimat. Auxiliary muncul sebelum S. Pola ini memberi penekanan dan sering digunakan dalam bahasa formal. Kalimatnya tetap pernyataan, bukan pertanyaan."
     },
     {
       "type": "scaffold",
       "title": "Mengenali pola Negative Inversion",
-      "intro": "Fokus utama materi ini adalah mengenali pola formal dan memperbaiki susunan kalimat. Perhatikan contoh terlebih dahulu; kita tidak perlu menghafal semua pemicu sekaligus atau memakai pola ini dalam percakapan sehari-hari.",
+      "intro": "Materi ini berfokus pada pengenalan pola formal dan perbaikan susunan kalimat. Perhatikan perubahan urutan pada contoh. Pola ini lebih sering digunakan dalam bahasa formal daripada percakapan sehari-hari.",
       "steps": [
         {
           "title": "Makna tetap, penekanan berubah",
           "explanation": "Kedua kalimat menyampaikan pengalaman yang sama. Kalimat kedua menonjolkan [[never]] dan terasa lebih tegas atau formal. Bentuknya tetap pernyataan, bukan pertanyaan.",
           "english": "She has never seen snow.\nNever has she seen snow.",
-          "indonesian": "Dia belum pernah melihat salju.\nBelum pernah dia melihat salju.",
-          "why": "Perhatikan [[never]] yang berada di awal. Kata bantu [[has]] ikut berpindah ke depan subjek [[she]]. Kata kerja [[seen]] tetap di belakang."
+          "indonesian": "Dia belum pernah melihat salju.\nDia belum pernah melihat salju.",
+          "why": "Perhatikan [[never]] di awal. Auxiliary [[has]] berpindah ke depan [[S]] [[she]]. Main verb [[seen]] tetap di belakang."
         },
         {
-          "title": "Jika kata bantu sudah ada",
-          "pattern": "Pemicu + auxiliary + S + kata kerja utama ...",
-          "explanation": "Jika kalimat sudah memiliki [[auxiliary]] atau modal, pindahkan kata bantu pertama ke depan subjek. Jangan menambahkan [[do/does/did]]. Bentuk kata kerja utama setelahnya tetap mengikuti pola asal.",
-          "english": "They have never visited Bali.\nNever have they visited Bali.\nStudents must not open this door.\nUnder no circumstances must students open this door.",
-          "indonesian": "Mereka belum pernah mengunjungi Bali.\nBelum pernah mereka mengunjungi Bali.\nSiswa tidak boleh membuka pintu ini.\nDalam keadaan apa pun, siswa tidak boleh membuka pintu ini.",
-          "why": "Pada contoh pertama, [[have]] berpindah ke depan [[they]]. Pada contoh kedua, [[must]] berpindah ke depan [[students]]. Tidak perlu menambah kata bantu baru."
+          "title": "Jika auxiliary (have, can, must, do, is, are) sudah ada",
+          "pattern": "Negative/restrictive expression + auxiliary + S + main verb ...",
+          "explanation": "Jika kalimat sudah memiliki [[auxiliary]], pindahkan auxiliary pertama ke depan [[S]]. Jangan menambahkan [[do/does/did]].",
+          "english": "They have never visited Bali.\nNever have they visited Bali.",
+          "indonesian": "Mereka belum pernah mengunjungi Bali.\nMereka belum pernah mengunjungi Bali.",
+          "why": "Auxiliary [[have]] berpindah ke depan [[S]] [[they]]. Main verb [[visited]] tetap di belakang."
         },
         {
-          "title": "Jika kata bantu belum ada",
-          "pattern": "Present: Pemicu + do + S + V1 ... (I/you/we/they)\nPresent: Pemicu + does + S + V1 ... (he/she/it)\nPast: Pemicu + did + S + V1 ... (semua subjek)",
-          "explanation": "Jika kalimat memakai kata kerja biasa dan belum memiliki [[auxiliary]], tambahkan [[do]], [[does]], atau [[did]].\nPilih [[do/does]] untuk present sesuai subjek. Gunakan [[did]] untuk past.\nSetelah [[do/does/did]], kata kerja utama selalu kembali ke [[V1]].",
-          "english": "They seldom arrive late.\nSeldom do they arrive late.\nShe rarely visits us.\nRarely does she visit us.\nHe never called me.\nNever did he call me.",
-          "indonesian": "Mereka jarang datang terlambat.\nJarang sekali mereka datang terlambat.\nDia jarang mengunjungi kami.\nJarang sekali dia mengunjungi kami.\nDia tidak pernah menelepon saya.\nTidak pernah dia menelepon saya.",
-          "why": "Perhatikan [[do]] untuk [[they]], [[does]] untuk [[she]], dan [[did]] untuk kalimat lampau. Setelah kata bantu itu, gunakan [[arrive]], [[visit]], dan [[call]]—bukan arrives, visits, atau called."
+          "title": "Under no circumstances",
+          "pattern": "Under no circumstances + auxiliary + S + main verb ...",
+          "explanation": "[[Under no circumstances]] sudah menyatakan larangan. Karena itu, [[not]] tidak digunakan lagi pada kalimat inversi.",
+          "english": "Students must not open this door.\nUnder no circumstances must students open this door.",
+          "indonesian": "Siswa tidak boleh membuka pintu ini.\nDalam keadaan apa pun, siswa tidak boleh membuka pintu ini.",
+          "why": "Auxiliary [[must]] berpindah ke depan [[S]] [[students]]. Main verb [[open]] tetap setelahnya."
         },
         {
-          "title": "Only after dan Not until: balik klausa utama",
-          "pattern": "Only after / Not until + S + V ..., + auxiliary + S + kata kerja utama ...",
-          "explanation": "Jika [[Only after]] atau [[Not until]] diikuti anak kalimat waktu, urutan di anak kalimat tetap normal.\nInversi terjadi pada klausa utama, yaitu bagian yang menyampaikan pesan utama.",
+          "title": "Jika auxiliary belum ada (present)",
+          "pattern": "Negative/restrictive expression + do + S + V1 ... (I, you, we, they)\nNegative/restrictive expression + does + S + V1 ... (he, she, it)",
+          "explanation": "Jika kalimat memakai main verb tanpa auxiliary, gunakan [[do]] atau [[does]] sebelum [[S]]. Pilih sesuai [[S]]. Setelah [[do/does]], gunakan [[V1]].",
+          "english": "They seldom arrive late.\nSeldom do they arrive late.\nShe rarely visits us.\nRarely does she visit us.",
+          "indonesian": "Mereka jarang datang terlambat.\nMereka jarang sekali datang terlambat.\nDia jarang mengunjungi kami.\nDia jarang sekali mengunjungi kami.",
+          "why": "Subject [[they]] memakai [[do]]; [[she]] memakai [[does]]. Main verb tetap [[V1]]: [[arrive]] dan [[visit]]."
+        },
+        {
+          "title": "Jika auxiliary belum ada (past)",
+          "pattern": "Negative/restrictive expression + did + S + V1 ... (all subjects)",
+          "explanation": "Untuk kalimat past, gunakan [[did]] untuk semua [[S]]. Setelah [[did]], main verb tetap [[V1]].",
+          "english": "He never called me.\nNever did he call me.",
+          "indonesian": "Dia tidak pernah menelepon saya.\nDia tidak pernah menelepon saya.",
+          "why": "Bentuk [[called]] berubah menjadi [[call]] setelah [[did]]."
+        },
+        {
+          "title": "Only after dan Not until: inversi di main clause",
+          "pattern": "Only after + S + verb ..., auxiliary + S + main verb ...\nNot until + S + verb ..., auxiliary + S + main verb ...",
+          "explanation": "Pada kedua pola, bagian setelah ungkapan tetap memakai urutan biasa ([[S + verb]]). Inversi terjadi di [[main clause]].",
           "english": "Only after the rain stopped did we go home.\nNot until the bell rang did the students leave.",
           "indonesian": "Kami baru pulang setelah hujan berhenti.\nPara siswa baru pergi setelah bel berbunyi.",
-          "why": "Bagian [[the rain stopped]] dan [[the bell rang]] tetap memakai urutan subjek–kata kerja biasa. Inversi muncul di klausa utama: [[did we go]] dan [[did the students leave]]."
+          "why": "[[The rain stopped]] dan [[the bell rang]] tetap memakai urutan [[S + verb]]. Inversi hanya muncul di main clause: [[did we go]] dan [[did the students leave]]."
         },
         {
           "title": "Hardly / Scarcely dan No sooner",
           "pattern": "Hardly / Scarcely + had + S + V3 + when + S + V2 ...\nNo sooner + had + S + V3 + than + S + V2 ...",
-          "explanation": "Ketiga ungkapan ini menunjukkan bahwa satu peristiwa terjadi tepat sebelum peristiwa lain.\nGunakan [[had + S + V3]] pada bagian awal. Pasangannya tetap: [[hardly/scarcely ... when]] dan [[no sooner ... than]].",
+          "explanation": "Pola ini menunjukkan dua peristiwa yang terjadi hampir bersamaan. Pada bagian pertama, gunakan [[had + S + V3]]. Pasangannya tetap: [[Hardly/Scarcely ... when]] dan [[No sooner ... than]].",
           "english": "Hardly had we sat down when the bell rang.\nNo sooner had the bus left than it started to rain.",
           "indonesian": "Kami baru saja duduk ketika bel berbunyi.\nBegitu bus berangkat, hujan langsung turun.",
-          "why": "Kata bantu [[had]] berada sebelum subjek. Perhatikan pasangan [[when]] setelah [[hardly]] dan [[than]] setelah [[no sooner]]."
+          "why": "Auxiliary [[had]] berada sebelum [[S]]. Gunakan [[when]] setelah [[Hardly/Scarcely]] dan [[than]] setelah [[No sooner]]."
         },
         {
-          "title": "Not only: inversi pada bagian pertama",
-          "pattern": "Not only + auxiliary + S + kata kerja ..., but + S + also + kata kerja ...",
-          "explanation": "Jika [[Not only]] membuka kalimat, lakukan inversi pada klausa pertama.\nSetelah [[but]], klausa kedua kembali memakai urutan biasa.",
+          "title": "Not only: inversi hanya pada klausa pertama",
+          "pattern": "Not only + auxiliary + S + main verb ..., but + S + also + main verb ...",
+          "explanation": "Jika [[Not only]] membuka kalimat, lakukan inversi hanya pada klausa pertama. Setelah [[but]], gunakan urutan biasa: [[S + also + verb]].",
           "english": "Not only did Mira sing, but she also danced.",
           "indonesian": "Mira tidak hanya bernyanyi, tetapi dia juga menari.",
-          "why": "Inversi terjadi pada [[did Mira sing]]. Setelah [[but]], urutannya normal: [[she also danced]]."
+          "why": "Inversi hanya terjadi pada [[did Mira sing]]. Setelah [[but]], klausa kedua kembali ke urutan biasa: [[she also danced]].",
+          "mistake": {
+            "incorrect": "Not only did Mira sing, but did she also dance.",
+            "correct": "Not only did Mira sing, but she also danced.",
+            "explanation": "Setelah [[but]], klausa kedua memakai urutan biasa ([[she also danced]]), bukan inversi ([[did she also dance]])."
+          }
         },
         {
           "title": "Only by: cara yang menjadi syarat",
-          "pattern": "Only by + V-ing + auxiliary + S + V1 ...",
-          "explanation": "Frasa [[Only by + V-ing]] membatasi cara untuk mencapai hasil. Jika frasa ini berada di awal, kata bantu muncul sebelum subjek.",
+          "pattern": "Only by + V-ing + auxiliary + S + main verb ...",
+          "explanation": "Frasa [[Only by + V-ing]] membatasi cara untuk mencapai hasil. Jika frasa ini berada di awal, auxiliary diletakkan sebelum [[S]].",
           "english": "Only by practicing every day can you improve.",
           "indonesian": "Hanya dengan berlatih setiap hari, kamu bisa berkembang.",
-          "why": "Frasa [[Only by practicing every day]] berada di awal. Kata bantu [[can]] mendahului subjek [[you]], lalu diikuti [[improve]] ([[V1]])."
+          "why": "Auxiliary [[can]] mendahului [[S]] [[you]], lalu main verb [[improve]] tetap [[V1]]."
         }
       ]
     },
     {
       "type": "rule",
-      "text": "Setelah pemicu seperti [[never]] atau [[rarely]], urutannya adalah kata bantu, subjek, lalu kata kerja utama."
+      "text": "Setelah negative/restrictive expression seperti [[never]] atau [[rarely]], letakkan [[auxiliary]] sebelum [[S]], lalu ikuti dengan [[main verb]]."
     },
     {
       "type": "heading",
@@ -124,21 +145,21 @@
     },
     {
       "type": "rule",
-      "text": "Cara 1 (Ada Kata Bantu): [[Kata Negatif]] + [[Kata Bantu (has/had/can/was)]] + [[Subjek]] + [[Kata Kerja Tetap]]"
+      "text": "Cara 1 (Ada Auxiliary): [[Negative/restrictive expression + auxiliary + S + main verb ...]]"
     },
     {
       "type": "example",
       "text": "Biasa: She has never seen snow.\nInversi: Never has she seen snow.",
-      "note": "[[has]] hanya bertukar posisi dengan [[she]]. Bentuk [[seen]] tidak ikut berubah."
+      "note": "Auxiliary [[has]] hanya bertukar posisi dengan [[S]] [[she]]. Bentuk [[seen]] ([[V3]]) tetap."
     },
     {
       "type": "rule",
-      "text": "Cara 2 (Tanpa Kata Bantu): [[Kata Negatif]] + [[do / does / did]] + [[Subjek]] + [[V1 (Kata Kerja Dasar)]]"
+      "text": "Cara 2 (Tanpa Auxiliary): [[Negative/restrictive expression + do / does / did + S + V1 ...]]"
     },
     {
       "type": "example",
       "text": "Biasa: He rarely arrived late.\nInversi: Rarely did he arrive late.",
-      "note": "Karena waktu lampau sudah diwakili [[did]], [[arrived]] wajib kembali ke bentuk dasar [[arrive]]."
+      "note": "Karena waktu past sudah diwakili [[did]], [[arrived]] wajib kembali ke [[V1]] [[arrive]]."
     },
     {
       "type": "heading",
@@ -146,33 +167,33 @@
     },
     {
       "type": "example_group",
-      "title": "1. Simple Present (do / does + Subjek + V1)",
+      "title": "1. Simple Present (do / does + S + V1)",
       "collapsed": true,
       "items": [
         {
           "english": "She rarely misses morning class.\nRarely does she miss morning class.",
           "indonesian": "Jarang sekali ia melewatkan kelas pagi.",
-          "note": "Subjek tunggal [[she]] memakai [[does]] + [[miss]] ([[V1]])."
+          "note": "Subject [[she]] memakai [[does]] + [[miss]] ([[V1]])."
         },
         {
           "english": "They seldom eat fast food.\nSeldom do they eat fast food.",
           "indonesian": "Jarang sekali mereka makan makanan cepat saji.",
-          "note": "Subjek jamak [[they]] memakai [[do]] + [[eat]] ([[V1]])."
+          "note": "Subject [[they]] memakai [[do]] + [[eat]] ([[V1]])."
         },
         {
           "english": "Students seldom have free time before exams.\nSeldom do students have free time before exams.",
           "indonesian": "Jarang sekali siswa punya waktu luang sebelum ujian.",
-          "note": "[[have]] berarti 'punya' (kata kerja utama), jadi tetap perlu [[do]]."
+          "note": "Di sini, [[have]] berarti 'punya' dan berfungsi sebagai [[main verb]], jadi tetap perlu [[do]]."
         },
         {
           "english": "The bus never arrives early.\nNever does the bus arrive early.",
           "indonesian": "Tidak pernah bus itu datang lebih awal.",
-          "note": "Subjek tunggal [[the bus]] memakai [[does]] + [[arrive]] ([[V1]])."
+          "note": "Subject [[the bus]] memakai [[does]] + [[arrive]] ([[V1]])."
         },
         {
           "english": "This rule does not hurt students in any way.\nIn no way does this rule hurt students.",
           "indonesian": "Aturan ini sama sekali tidak merugikan siswa.",
-          "note": "Subjek tunggal [[this rule]] memakai [[does]] + [[hurt]] ([[V1]])."
+          "note": "Subject [[this rule]] memakai [[does]] + [[hurt]] ([[V1]])."
         },
         {
           "english": "He not only studies hard but also helps friends.\nNot only does he study hard, but he also helps friends.",
@@ -183,13 +204,13 @@
     },
     {
       "type": "example_group",
-      "title": "2. Simple Past (did + Subjek + V1)",
+      "title": "2. Simple Past (did + S + V1)",
       "collapsed": true,
       "items": [
         {
           "english": "The team never gave up.\nAt no time did the team give up.",
           "indonesian": "Sama sekali tidak pernah tim itu menyerah.",
-          "note": "Lampau tanpa kata bantu → pakai [[did]] + [[give]] ([[V1]])."
+          "note": "Past tanpa auxiliary → gunakan [[did]] + [[give]] ([[V1]])."
         },
         {
           "english": "She knew very little about the surprise.\nLittle did she know about the surprise.",
@@ -199,49 +220,49 @@
         {
           "english": "I never expected such a high score.\nNever did I expect such a high score.",
           "indonesian": "Tidak pernah saya menyangka nilai setinggi itu.",
-          "note": "Semua subjek lampau memakai [[did]] + [[expect]] ([[V1]])."
+          "note": "Semua subject pada kalimat past memakai [[did]] + [[expect]] ([[V1]])."
         },
         {
           "english": "They not only won but also broke the record.\nNot only did they win, but they also broke the record.",
           "indonesian": "Mereka tidak hanya menang, tetapi juga memecahkan rekor.",
-          "note": "Setelah [[Not only]] pakai [[did they win]] ([[V1]]), lalu [[but they also broke]] normal."
+          "note": "Setelah [[Not only]] gunakan [[did they win]] ([[V1]]), lalu setelah [[but]] gunakan urutan biasa: [[they also broke]]."
         },
         {
           "english": "We went home only after the rain stopped.\nOnly after the rain stopped did we go home.",
           "indonesian": "Baru setelah hujan berhenti, kami pulang.",
-          "note": "Anak kalimat [[the rain stopped]] tetap normal; inversi [[did we go]] di bagian kedua."
+          "note": "Subordinate clause [[the rain stopped]] tetap memakai urutan biasa; inversi [[did we go]] terjadi di main clause."
         },
         {
           "english": "He did not understand until he read the note.\nNot until he read the note did he understand.",
           "indonesian": "Baru setelah membaca catatan itu, ia mengerti.",
-          "note": "[[he read the note]] tetap normal; inversi [[did he understand]] di klausa utama."
+          "note": "[[he read the note]] tetap memakai urutan biasa; inversi [[did he understand]] terjadi di main clause."
         }
       ]
     },
     {
       "type": "example_group",
-      "title": "3. Present & Past Perfect (have / has / had + Subjek + V3)",
+      "title": "3. Present & Past Perfect (have / has / had + S + V3)",
       "collapsed": true,
       "items": [
         {
           "english": "I have never seen such a clean room.\nNever have I seen such a clean room.",
           "indonesian": "Belum pernah saya melihat ruangan sebersih ini.",
-          "note": "Tarik [[have]] ke depan [[I]]; [[seen]] ([[V3]]) tetap."
+          "note": "Pindahkan [[have]] ke depan [[S]] [[I]]; [[seen]] ([[V3]]) tetap."
         },
         {
           "english": "The school has never held a bigger event.\nNever has the school held a bigger event.",
           "indonesian": "Belum pernah sekolah mengadakan acara sebesar ini.",
-          "note": "Tarik [[has]] ke depan [[the school]]; [[held]] ([[V3]]) tetap."
+          "note": "Pindahkan [[has]] ke depan [[S]] [[the school]]; [[held]] ([[V3]]) tetap."
         },
         {
           "english": "They have seldom complained about the rules.\nSeldom have they complained about the rules.",
           "indonesian": "Jarang sekali mereka mengeluh tentang aturan.",
-          "note": "Tarik [[have]] ke depan [[they]]; [[complained]] ([[V3]]) tetap."
+          "note": "Pindahkan [[have]] ke depan [[S]] [[they]]; [[complained]] ([[V3]]) tetap."
         },
         {
           "english": "We had hardly started when the bell rang.\nHardly had we started when the bell rang.",
           "indonesian": "Kami baru saja mulai ketika bel berbunyi.",
-          "note": "Pasangan tetap: [[Hardly had]] + [[subjek]] + [[V3]] ... [[when]]."
+          "note": "Pola tetap: [[Hardly had]] + [[S]] + [[V3]] ... [[when]]."
         },
         {
           "english": "She had scarcely sat down when the phone rang.\nScarcely had she sat down when the phone rang.",
@@ -251,44 +272,44 @@
         {
           "english": "The train had no sooner left than it rained.\nNo sooner had the train left than it rained.",
           "indonesian": "Begitu kereta berangkat, hujan langsung turun.",
-          "note": "Pasangan tetap: [[No sooner had]] + [[subjek]] + [[V3]] ... [[than]]."
+          "note": "Pola tetap: [[No sooner had]] + [[S]] + [[V3]] ... [[than]]."
         }
       ]
     },
     {
       "type": "example_group",
-      "title": "4. Modals & Pasif (can / must / should + Subjek + ...)",
+      "title": "4. Modals & Pasif (can / must / should + S + ...)",
       "collapsed": true,
       "items": [
         {
           "english": "You must not share your password under any circumstances.\nUnder no circumstances must you share your password.",
           "indonesian": "Dalam kondisi apa pun kamu tidak boleh membagikan kata sandimu.",
-          "note": "Tarik modal [[must]] ke depan [[you]]; [[share]] ([[V1]]) tetap."
+          "note": "Pindahkan auxiliary [[must]] ke depan [[S]] [[you]]; [[share]] ([[V1]]) tetap."
         },
         {
           "english": "This door should not be left open under any circumstances.\nUnder no circumstances should this door be left open.",
           "indonesian": "Dalam kondisi apa pun pintu ini tidak boleh dibiarkan terbuka.",
-          "note": "Pada kalimat pasif, hanya [[should]] yang maju ke depan [[this door]]."
+          "note": "Pada kalimat pasif, hanya auxiliary [[should]] yang berpindah ke depan [[S]] [[this door]]."
         },
         {
           "english": "A beginner can rarely solve this puzzle alone.\nRarely can a beginner solve this puzzle alone.",
           "indonesian": "Jarang sekali pemula bisa memecahkan teka-teki ini sendirian.",
-          "note": "Tarik [[can]] ke depan [[a beginner]]; [[solve]] ([[V1]]) tetap."
+          "note": "Pindahkan [[can]] ke depan [[S]] [[a beginner]]; [[solve]] ([[V1]]) tetap."
         },
         {
           "english": "The teacher will never accept late work.\nAt no time will the teacher accept late work.",
           "indonesian": "Guru tidak akan pernah menerima tugas yang terlambat.",
-          "note": "Tarik [[will]] ke depan [[the teacher]]; [[accept]] ([[V1]]) tetap."
+          "note": "Pindahkan [[will]] ke depan [[S]] [[the teacher]]; [[accept]] ([[V1]]) tetap."
         },
         {
           "english": "We can improve only by practicing daily.\nOnly by practicing daily can we improve.",
           "indonesian": "Hanya dengan berlatih setiap hari kita bisa berkembang.",
-          "note": "[[Only by practicing daily]] adalah frasa, jadi langsung diikuti [[can we improve]]."
+          "note": "[[Only by practicing daily]] adalah frasa, lalu diikuti pola [[can + S + main verb]]."
         },
         {
           "english": "They could not hide the truth in any way.\nIn no way could they hide the truth.",
           "indonesian": "Mereka sama sekali tidak bisa menyembunyikan kebenaran.",
-          "note": "Tarik [[could]] ke depan [[they]]; [[hide]] ([[V1]]) tetap."
+          "note": "Pindahkan [[could]] ke depan [[S]] [[they]]; [[hide]] ([[V1]]) tetap."
         }
       ]
     },
@@ -300,13 +321,13 @@
       "type": "mistake",
       "incorrect": "Never did he admitted his mistake.",
       "correct": "Never did he admit his mistake.",
-      "explanation": "Sudah ada [[did]], jadi kata kerja wajib kembali ke dasar [[admit]] (bukan *admitted*)."
+      "explanation": "Sudah ada [[did]], jadi main verb harus memakai [[V1]] [[admit]], bukan [[admitted]]."
     },
     {
       "type": "mistake",
       "incorrect": "Only after did she finish her work she went home.",
       "correct": "Only after she finished her work did she go home.",
-      "explanation": "Jangan membalik kalimat tepat setelah [[Only after]]. Pindahkan [[did]] ke bagian kedua ([[did she go]])."
+      "explanation": "Jangan lakukan inversi di subordinate clause setelah [[Only after]]. Inversi terjadi di main clause: [[did she go]]."
     },
     {
       "type": "heading",
@@ -318,16 +339,16 @@
       "prompt": "Tulis ulang memakai [[Negative Inversion]]:\n1. She seldom missed a class. (Mulai: [[Seldom]])\n2. They did not leave until the rain stopped. (Mulai: [[Not until]])",
       "model": "1. Seldom did she miss a class.\n2. Not until the rain stopped did they leave.",
       "modelTranslation": "1. Jarang sekali ia melewatkan kelas.\n2. Baru setelah hujan berhenti, mereka pergi.",
-      "criteria": "Nomor 1 memakai [[did]] sebelum [[she]] dan kata kerja dasar [[miss]]; nomor 2 membiarkan [[Not until the rain stopped]] tetap normal dan membalik bagian kedua menjadi [[did they leave]]."
+      "criteria": "Nomor 1 memakai [[did]] sebelum [[S]] [[she]] dan [[V1]] [[miss]]. Nomor 2 membiarkan [[Not until the rain stopped]] tetap normal, lalu memakai inversi di main clause: [[did they leave]]."
     },
     {
       "type": "summary",
       "title": "Ingat 4 Hal Ini",
       "items": [
-        "Setelah [[never]] atau [[rarely]], letakkan kata bantu sebelum subjek.",
-        "Jika kalimat asal memakai kata kerja utama dalam simple present atau simple past tanpa kata bantu, gunakan [[do]], [[does]], atau [[did]] dan bentuk dasar kata kerja.",
-        "Pasangan tetap: [[Hardly / Scarcely ... when]] dan [[No sooner ... than]] (pakai [[had + Subjek + V3]]).",
-        "Setelah [[Only after]] / [[Not until]], balik bagian kedua kalimat (klausa utama)."
+        "Setelah [[never]] atau [[rarely]], letakkan [[auxiliary]] sebelum [[S]].",
+        "Jika belum ada [[auxiliary]], gunakan [[do]], [[does]], atau [[did]] + [[S]] + [[V1]].",
+        "Pasangan tetap: [[Hardly / Scarcely ... when]] dan [[No sooner ... than]] (gunakan [[had + S + V3]]).",
+        "Setelah [[Only after]] / [[Not until]], inversi terjadi di [[main clause]], bukan di subordinate clause."
       ]
     }
   ],
@@ -342,7 +363,7 @@
         "had seen I"
       ],
       "answer": 1,
-      "explanation": "Setelah [[Never]], kata bantu [[have]] pindah ke depan subjek [[I]], diikuti [[seen]] ([[have I seen]]).",
+      "explanation": "Setelah [[Never]], [[auxiliary]] [[have]] pindah ke depan S [[I]], diikuti [[seen]] ([[have I seen]]).",
       "translationId": {
         "prompt": "Belum pernah saya melihat ruang kelas sebersih ini."
       }
@@ -357,7 +378,7 @@
         "do the students arrives"
       ],
       "answer": 1,
-      "explanation": "Subjek jamak [[the students]] pada masa sekarang memakai [[do]] di depan subjek dan bentuk dasar [[arrive]] ([[do the students arrive]]).",
+      "explanation": "S jamak [[the students]] pada masa sekarang memakai [[do]] di depan S dan [[V1]] [[arrive]] ([[do the students arrive]]).",
       "translationId": {
         "prompt": "Jarang sekali para siswa datang terlambat untuk kelas pagi."
       }
@@ -372,7 +393,7 @@
         "do students may open"
       ],
       "answer": 2,
-      "explanation": "Modal [[may]] sudah ada, jadi cukup pindahkan [[may]] ke depan subjek [[students]] sebelum [[open]].",
+      "explanation": "Modal [[may]] sudah ada, jadi cukup pindahkan [[may]] ke depan S [[students]] sebelum [[open]].",
       "translationId": {
         "prompt": "Dalam kondisi apa pun siswa tidak boleh membuka pintu ini selama ujian."
       }
@@ -387,7 +408,7 @@
         "has she close"
       ],
       "answer": 1,
-      "explanation": "Pola [[No sooner... than]] memakai inversi [[had + Subjek + V3]] ([[had she closed]]).",
+      "explanation": "Pola [[No sooner... than]] memakai inversi [[had + S + V3]] ([[had she closed]]).",
       "translationId": {
         "prompt": "Begitu ia menutup pintu, telepon langsung berbunyi."
       }
@@ -402,7 +423,7 @@
         "passed she"
       ],
       "answer": 2,
-      "explanation": "Setelah [[Not only]], gunakan [[did + she + pass]] dengan kata kerja dasar [[pass]] (bukan *passed*).",
+      "explanation": "Setelah [[Not only]], gunakan [[did + she + pass]] dengan [[V1]] [[pass]] (bukan *passed*).",
       "translationId": {
         "prompt": "Ia tidak hanya lulus ujian, tetapi juga mendapat nilai tertinggi."
       }

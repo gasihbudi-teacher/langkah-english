@@ -15,31 +15,91 @@
     },
     "rangkuman": {
       "type": "object",
-      "if": {"required": ["blocks"]},
-      "then": {
-        "not": {"anyOf": [{"required": ["idea"]}, {"required": ["example"]}, {"required": ["exampleExplanation"]}, {"required": ["extra"]}]}
+      "if": {
+        "required": [
+          "blocks"
+        ]
       },
-      "else": {"required": ["idea", "example", "exampleExplanation"]},
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "idea"
+              ]
+            },
+            {
+              "required": [
+                "example"
+              ]
+            },
+            {
+              "required": [
+                "exampleExplanation"
+              ]
+            },
+            {
+              "required": [
+                "extra"
+              ]
+            }
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "idea",
+          "example",
+          "exampleExplanation"
+        ]
+      },
       "properties": {
         "blocks": {
           "$ref": "#/properties/blocks",
           "minItems": 1,
           "items": {
             "properties": {
-              "type": {"enum": ["heading", "subheading", "text", "example"]},
-              "text": {"pattern": "\\S"}
+              "type": {
+                "enum": [
+                  "heading",
+                  "subheading",
+                  "text",
+                  "example"
+                ]
+              },
+              "text": {
+                "pattern": "\\S"
+              }
             }
           }
         },
-        "idea": {"type": "string", "pattern": "\\S"},
-        "example": {"type": "string", "pattern": "\\S"},
-        "exampleExplanation": {"type": "string", "pattern": "\\S"},
+        "idea": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "example": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "exampleExplanation": {
+          "type": "string",
+          "pattern": "\\S"
+        },
         "extra": {
           "type": "object",
-          "required": ["label", "text"],
+          "required": [
+            "label",
+            "text"
+          ],
           "properties": {
-            "label": {"type": "string", "pattern": "\\S"},
-            "text": {"type": "string", "pattern": "\\S"}
+            "label": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "text": {
+              "type": "string",
+              "pattern": "\\S"
+            }
           },
           "additionalProperties": false
         }
@@ -210,7 +270,9 @@
                 "type": "string"
               },
               "position": {
-                "enum": ["opening"]
+                "enum": [
+                  "opening"
+                ]
               },
               "items": {
                 "type": "array",
@@ -401,6 +463,29 @@
                     "phase": {
                       "type": "string",
                       "minLength": 4
+                    },
+                    "mistake": {
+                      "type": "object",
+                      "required": [
+                        "incorrect",
+                        "correct",
+                        "explanation"
+                      ],
+                      "properties": {
+                        "incorrect": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "correct": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "explanation": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "additionalProperties": false
                     }
                   },
                   "additionalProperties": false,
