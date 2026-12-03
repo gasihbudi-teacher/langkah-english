@@ -8,7 +8,8 @@ const pilots={
   'simple-present':7,
   'grade12-academic-vocab':5,
   'grade10-visual-information':5,
-  'grade12-curriculum-vitae':7
+  'grade12-curriculum-vitae':7,
+  'negative-inversion-grade-12':7
 };
 for(const [id,expectedSteps] of Object.entries(pilots)){
   const lesson=read(`data/lessons/${id}.json`);
@@ -61,6 +62,27 @@ for(const step of simpleGuide.steps.filter(step=>step.pattern)){
 }
 assert.ok(simpleGuide.steps.find(step=>step.title==='Negatif dengan do/does').pattern.includes('S (I, You, We, They) + do not + V1'));
 assert.ok(simpleGuide.steps.find(step=>step.title==='Negatif dengan do/does').pattern.includes('S (He, She, It) + does not + V1'));
+const negative=read('data/lessons/negative-inversion-grade-12.json');
+assert.equal(negative.blocks[0].type,'vocabulary','Negative Inversion glossary must appear before the definition');
+assert.equal(negative.blocks[0].position,'opening','Negative Inversion glossary must render at the start of the lesson');
+const negativeTerms=negative.blocks[0].items.map(item=>item.english);
+for(const term of ['Negative inversion','Pemicu (trigger)','S (Subject)','Auxiliary','V1 / V2 / V3','Klausa utama / anak kalimat','V-ing']){
+  assert.ok(negativeTerms.includes(term),`Negative Inversion glossary missing ${term}`);
+}
+const negativeGuide=negative.blocks.find(b=>b.type==='scaffold');
+assert.equal(negative.blocks[0].items.length,7,'Negative Inversion glossary should contain only the notation used in the lesson');
+assert.equal(negativeGuide.steps.length,7,'Negative Inversion should use its diagnosed seven-step recognition route');
+assert.equal(negativeGuide.steps.filter(step=>step.pattern).length,6,'Structural moves should show their pattern before explanation');
+assert.match(negativeGuide.steps[0].english,/She has never seen snow\.\nNever has she seen snow\./,'Negative Inversion should begin with a meaning-preserving recognition contrast');
+assert.match(negativeGuide.steps[2].pattern,/do \+ S \+ V1[\s\S]*does \+ S \+ V1[\s\S]*did \+ S \+ V1/,'do/does/did patterns should be displayed on separate lines');
+assert.match(negativeGuide.steps[3].explanation,/Inversi terjadi pada klausa utama/,'Only after / Not until must keep inversion in the main clause');
+assert.ok(negativeGuide.steps[4].pattern.includes('Hardly / Scarcely') && negativeGuide.steps[4].pattern.includes('No sooner'), 'Hardly/Scarcely and No sooner fixed pairs should be explicit');
+assert.match(negativeGuide.steps[5].explanation,/Setelah \[\[but\]\]/,'Not only should keep the second clause in ordinary order');
+assert.match(negativeGuide.steps[6].pattern,/Only by \+ V-ing/,'Only by should be covered because it appears in the source assessment');
+assert.equal(negative.practice.length,6,'Negative Inversion independent practice must remain unchanged');
+assert.equal(negative.assessments[0],'negative-inversion-grade-12-test','Negative Inversion assessment reference must remain unchanged');
+const negativeQuiz=JSON.parse(fs.readFileSync(path.join(root,'data/quizzes/negative-inversion-grade-12-test.json'),'utf8'));
+assert.equal(negativeQuiz.questions.length,15,'Negative Inversion scored assessment must remain unchanged');
 const vocab=read('data/lessons/grade12-academic-vocab.json');
 assert.ok(vocab.blocks.find(b=>b.type==='self_check'));
-console.log('PASS pilot scaffolding quality: four subject-specific lesson routes, material-specific entry points, no step-level questions, paired language support, and post-teaching checks/practice.');
+console.log('PASS pilot scaffolding quality: five subject-specific lesson routes, material-specific entry points, no step-level questions, paired language support, and post-teaching checks/practice.');
