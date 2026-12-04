@@ -170,7 +170,10 @@ async def run():
         assert await menu.evaluate("""el => {
             const style = getComputedStyle(el);
             const innerWidth = el.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
-            return Math.abs(el.querySelector(".route-menu").offsetWidth - innerWidth) < 2;
+            const toggle = el.parentElement.querySelector(".nav-toggle");
+            const rightAligned = Math.abs(el.getBoundingClientRect().right - toggle.getBoundingClientRect().right) < 2;
+            return rightAligned && el.getBoundingClientRect().left > 12 &&
+                Math.abs(el.querySelector(".route-menu").offsetWidth - innerWidth) < 2;
         }""")
         await page.keyboard.press("Escape")
         results["mobile_escape_closes_menu"] = await page.locator(".nav-toggle").get_attribute("aria-expanded")

@@ -231,7 +231,7 @@ progress::-moz-progress-bar { background: var(--forest); }
   .nav .nav-toggle { order: 2; display: flex; gap: .45rem; min-height: 44px; padding: .5rem .7rem; border: 1px solid var(--control-line); background: var(--surface); color: var(--forest); border-radius: var(--radius-sm); }
   .menu-lines { position: relative; width: 14px; height: 12px; border-block: 1.6px solid currentColor; }
   .menu-lines::after { content: ''; position: absolute; width: 100%; left: 0; top: 3.5px; border-top: 1.6px solid currentColor; }
-  .nav .nav-links { display: none; position: absolute; z-index: 2; top: calc(100% - 2px); left: 12px; right: 12px; width: auto; margin: 0; padding: .55rem; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); max-height: 75vh; overflow: auto; }
+  .nav .nav-links { display: none; position: absolute; z-index: 2; top: calc(100% - 2px); right: clamp(16px, 4vw, 52px); width: min(18rem, calc(100% - 2 * clamp(16px, 4vw, 52px))); margin: 0; padding: .55rem; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); max-height: 75vh; overflow: auto; }
   .nav .nav-links.is-open { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; gap: 0; }
   .route-toggle { display: none; }
   .route-menu { display: grid; position: static; width: auto; margin: .15rem 0; padding: .2rem 0; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; box-shadow: none; }
@@ -864,6 +864,7 @@ body {
   .site-header { border-radius: 24px 24px 0 0; }
   .site-footer { border-radius: 0 0 24px 24px; }
   .shell { padding-inline: 12px; }
+  .nav .nav-links { right: 12px; width: min(18rem, calc(100% - 24px)); }
   .nav .logo { flex: 1 1 auto; min-width: 0; }
   .logo .brand-mark { flex: none; }
   .logo .brand-type { white-space: normal; }
