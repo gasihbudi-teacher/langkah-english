@@ -97,12 +97,8 @@
 
   /* Homepage: cinematic featured card and tactile horizontal learning rails. */
   .dashboard-welcome { transform-origin: 20% 50%; }
-  .home-featured-card, .home-rail-card {
+  .home-rail-card {
     transition: transform 220ms var(--motion-pop), box-shadow 220ms ease, border-color 220ms ease;
-  }
-  .home-featured-card:hover, .home-featured-card:focus-visible {
-    transform: translateY(-4px) scale(1.012);
-    box-shadow: 0 22px 54px #0007;
   }
   .home-rail-card:hover, .home-rail-card:focus-visible {
     transform: translateY(-5px) scale(1.025);

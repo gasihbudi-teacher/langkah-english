@@ -20,7 +20,7 @@ for (const animation of [
   assert.ok(css.includes(`@keyframes ${animation}`), `Missing ${animation} animation.`);
 }
 for (const surface of [
-  '.dashboard-welcome', '.home-featured-card', '.home-rail-card', '.route-menu', '.lesson-translation[open]',
+  '.dashboard-welcome', '.home-rail-card', '.route-menu', '.lesson-translation[open]',
   '.question-panel #question > h2', '.result-hero h1'
 ]) {
   assert.ok(css.includes(surface), `Missing motion styling for ${surface}.`);

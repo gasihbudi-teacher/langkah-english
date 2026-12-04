@@ -19,17 +19,13 @@ try{
   const railContainer=document.querySelector('#home-rails');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function renderFeatured(){
+  function setPrimaryLessonLink(){
     const featured=resources.find(r=>r.id==='parts-of-speech'&&r.type==='lesson')
       ||resources.filter(r=>r.type==='lesson'&&r.difficulty==='Beginner').sort(sorted)[0]
       ||resources.find(r=>r.type==='lesson');
     if(!featured)return;
     const href=link(featured.id,featured.type);
     document.querySelector('#home-primary-link').href=href;
-    document.querySelector('#home-featured-link').href=href;
-    document.querySelector('#home-featured-title').textContent=featured.title;
-    document.querySelector('#home-featured-description').textContent=featured.description;
-    document.querySelector('.home-featured-art').dataset.track=featured.placements.find(p=>p.pathway==='grammar')?.pathway||featured.placements[0]?.pathway||'grammar';
   }
 
   function renderCard(resource,path,index,record,drafts){
@@ -147,7 +143,7 @@ try{
         ?items.slice(0,6).map(item=>`<div class="activity-row"><span class="activity-marker">${item.kind?.startsWith('Lesson')?'✓':'◎'}</span><div><strong>${esc(item.title)}</strong><small>${item.kind?.startsWith('Lesson')?t('lessonCompleted'):t('examActivity')}${item.kind?.startsWith('Examination:')?' · '+esc(item.kind.slice('Examination:'.length).trim()):''} · ${new Date(item.at).toLocaleDateString(language()==='id'?'id-ID':'en-US')}</small></div></div>`).join('')
         :`<p class="muted home-no-activity">${t('noActivity')}</p>`;
     }
-    renderFeatured();
+    setPrimaryLessonLink();
     renderRails({...p,lessons:lessonProgress,attempts},new Map(drafts.map(item=>[item.resource.id,item.draft])));
   }
 
