@@ -232,7 +232,7 @@ progress::-moz-progress-bar { background: var(--forest); }
   .menu-lines { position: relative; width: 14px; height: 12px; border-block: 1.6px solid currentColor; }
   .menu-lines::after { content: ''; position: absolute; width: 100%; left: 0; top: 3.5px; border-top: 1.6px solid currentColor; }
   .nav .nav-links { display: none; position: absolute; z-index: 2; top: calc(100% - 2px); left: 12px; right: 12px; width: auto; margin: 0; padding: .55rem; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); max-height: 75vh; overflow: auto; }
-  .nav .nav-links.is-open { display: grid; gap: 0; }
+  .nav .nav-links.is-open { display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; gap: 0; }
   .route-toggle { display: none; }
   .route-menu { display: grid; position: static; width: auto; margin: .15rem 0; padding: .2rem 0; border: 0; border-block: 1px solid var(--line); border-radius: 0; background: transparent; box-shadow: none; }
   .nav-links .mobile-progress-link { display: inline-flex; }

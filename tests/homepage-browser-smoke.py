@@ -166,6 +166,12 @@ async def run():
         await page.locator(".nav-toggle").click()
         results["mobile_menu_expanded"] = await page.locator(".nav-toggle").get_attribute("aria-expanded")
         results["mobile_menu_visible"] = await page.locator("#primary-navigation").evaluate("el => getComputedStyle(el).display")
+        menu = page.locator("#primary-navigation")
+        assert await menu.evaluate("""el => {
+            const style = getComputedStyle(el);
+            const innerWidth = el.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+            return Math.abs(el.querySelector(".route-menu").offsetWidth - innerWidth) < 2;
+        }""")
         await page.keyboard.press("Escape")
         results["mobile_escape_closes_menu"] = await page.locator(".nav-toggle").get_attribute("aria-expanded")
 
