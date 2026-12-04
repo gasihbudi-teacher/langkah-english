@@ -208,7 +208,7 @@ const dictionary={
     heroOverline:"Study space for grades 9–12",
     heroTitle:"English Learning Portal",
     heroBody:"English lessons and practice for junior high, senior high, TKA, and UTBK",
-    heroPrimary:"Start with the basics",
+    heroPrimary:"Explore materials",
     heroSecondary:"Explore UTBK prep",
     heroNote:"Free to use · Explanations in Indonesian",
     choiceKicker:"Choose one starting point",
@@ -435,9 +435,6 @@ const dictionary={
     homeRailSasDesc:"Practise for your end-of-semester assessment.",
     homeRailReadingTitle:"Text-Based Questions",
     homeRailReadingDesc:"Practise finding meaning, details, purpose, and evidence in texts.",
-    homeCardLesson:"Lesson",
-    homeCardPractice:"Practice",
-    homeCardTest:"Test",
     homeCarouselPrevious:"Scroll to previous items",
     homeCarouselNext:"Scroll to next items"
   },
@@ -649,7 +646,7 @@ const dictionary={
     heroOverline:"Ruang belajar kelas 9–12",
     heroTitle:"Portal Belajar Bahasa Inggris",
     heroBody:"Kumpulan materi dan latihan bahasa Inggris SMP, SMA, TKA, UTBK",
-    heroPrimary:"Mulai dari dasar",
+    heroPrimary:"Jelajahi materi",
     heroSecondary:"Jelajahi persiapan UTBK",
     heroNote:"Gratis digunakan · Penjelasan dalam Bahasa Indonesia",
     choiceKicker:"Mulai dari sini",
@@ -876,9 +873,6 @@ const dictionary={
     homeRailSasDesc:"Berlatih untuk asesmen akhir semester.",
     homeRailReadingTitle:"Soal Berbasis Teks",
     homeRailReadingDesc:"Berlatih menemukan makna, detail, tujuan, dan bukti dalam teks.",
-    homeCardLesson:"Materi",
-    homeCardPractice:"Latihan",
-    homeCardTest:"Tes",
     homeCarouselPrevious:"Geser ke materi sebelumnya",
     homeCarouselNext:"Geser ke materi berikutnya"
   }

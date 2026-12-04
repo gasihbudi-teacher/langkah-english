@@ -116,7 +116,7 @@ async def run():
         results["pathway_links"] = await page.locator("#learning-choices a").count()
         results["catalog_rails"] = await page.locator(".home-rail").count()
         results["catalog_cards"] = await page.locator(".home-rail-card").count()
-        results["featured_href"] = await page.locator("#home-primary-link").get_attribute("href")
+        results["browse_href"] = await page.locator("#home-primary-link").get_attribute("href")
         results["new_learner_continue_hidden"] = await page.locator("#continue-section").evaluate("el => el.hidden")
 
         track = page.locator("#track-grammar")
@@ -175,7 +175,7 @@ async def run():
         assert results["pathway_links"] == 6
         assert results["catalog_rails"] == 6
         assert results["catalog_cards"] >= 50
-        assert results["featured_href"] == "lesson.html?id=parts-of-speech"
+        assert results["browse_href"] == "#home-rails"
         assert results["new_learner_continue_hidden"]
         assert results["start_rail_overflows"]
         assert results["next_control_scrolls"] and results["previous_control_returns"]

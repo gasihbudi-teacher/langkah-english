@@ -19,26 +19,16 @@ try{
   const railContainer=document.querySelector('#home-rails');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function setPrimaryLessonLink(){
-    const featured=resources.find(r=>r.id==='parts-of-speech'&&r.type==='lesson')
-      ||resources.filter(r=>r.type==='lesson'&&r.difficulty==='Beginner').sort(sorted)[0]
-      ||resources.find(r=>r.type==='lesson');
-    if(!featured)return;
-    const href=link(featured.id,featured.type);
-    document.querySelector('#home-primary-link').href=href;
-  }
-
   function renderCard(resource,path,record,drafts){
-    const kind=resource.type==='lesson'?'homeCardLesson':resource.kind==='test'?'homeCardTest':'homeCardPractice';
-    const difficulty=t('difficulty'+resource.difficulty)||resource.difficulty;
     const href=link(resource.id,resource.type);
+    const symbol=resource.type==='quiz'?'pen':path==='grammar'?'book':'open-book';
+    const hasProgress=resource.type==='lesson'
+      ? Boolean(record.lessons[resource.id])
+      : drafts.has(resource.id) || record.attempts.some(attempt=>attempt.resourceId===resource.id);
     return `<a class="home-rail-card" data-track="${esc(path)}" href="${esc(href)}">
-      <div class="home-card-copy">
-        <div class="home-card-meta"><span>${esc(difficulty)}</span><span aria-hidden="true">·</span><span>${t(kind)}</span></div>
-        <h3>${esc(resource.title)}</h3>
-        <p>${esc(resource.description)}</p>
-        <div class="home-card-footer">${resourceStatus(resource,record,drafts)}<span class="home-card-open" aria-hidden="true">${icon('arrow')}</span></div>
-      </div>
+      <div class="home-card-heading"><span class="home-card-icon" aria-hidden="true">${icon(symbol)}</span><h3>${esc(resource.title)}</h3></div>
+      ${resource.description ? `<p>${esc(resource.description)}</p>` : ''}
+      ${hasProgress ? `<div class="home-card-footer">${resourceStatus(resource,record,drafts)}</div>` : ''}
     </a>`;
   }
 
@@ -138,7 +128,6 @@ try{
         ?items.slice(0,6).map(item=>`<div class="activity-row"><span class="activity-marker">${item.kind?.startsWith('Lesson')?'✓':'◎'}</span><div><strong>${esc(item.title)}</strong><small>${item.kind?.startsWith('Lesson')?t('lessonCompleted'):t('examActivity')}${item.kind?.startsWith('Examination:')?' · '+esc(item.kind.slice('Examination:'.length).trim()):''} · ${new Date(item.at).toLocaleDateString(language()==='id'?'id-ID':'en-US')}</small></div></div>`).join('')
         :`<p class="muted home-no-activity">${t('noActivity')}</p>`;
     }
-    setPrimaryLessonLink();
     renderRails({...p,lessons:lessonProgress,attempts},new Map(drafts.map(item=>[item.resource.id,item.draft])));
   }
 

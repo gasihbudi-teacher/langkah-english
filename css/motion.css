@@ -101,7 +101,7 @@
     transition: transform 220ms var(--motion-pop), box-shadow 220ms ease, border-color 220ms ease;
   }
   .home-rail-card:hover, .home-rail-card:focus-visible {
-    transform: translateY(-5px) scale(1.025);
+    transform: translateY(-2px);
     box-shadow: 0 16px 34px #0007;
   }
   .home-card-cover .path-art { transition: transform 220ms var(--motion-pop); }

@@ -35,6 +35,6 @@ for(const key of [
   'heroOverline','heroTitle','heroBody','heroPrimary','choiceOne','choiceTwo','choiceThree','choiceFour','navSas','navTextBased',
   'homePathsLabel','homeBrowseKicker','homeBrowseAll',
   'homeRailGrammarTitle','homeRailSchoolTitle','homeRailUtbkTitle','homeRailTkaTitle','homeRailSasTitle','homeRailReadingTitle',
-  'homeCardLesson','homeCardPractice','homeCardTest','homeCarouselPrevious','homeCarouselNext','progressNav','backupTitle','backupHelp'
+  'homeCarouselPrevious','homeCarouselNext','progressNav','backupTitle','backupHelp'
 ])assert.ok(dictionary.en[key]&&dictionary.id[key],`Missing homepage translation: ${key}`);
 console.log('PASS homepage redesign: Netflix-style hero and six catalogue rails, six pathway links, accessible carousel controls, bilingual labels, local progress and backup preserved.');
