@@ -167,16 +167,6 @@ body {
 .home-rail-card:hover .home-card-art img, .home-rail-card:focus-visible .home-card-art img {
   transform: scale(1.075); filter: saturate(1.08) brightness(1.06);
 }
-.home-card-topline {
-  position: absolute; top: 10px; left: 10px; right: 10px; display: flex; align-items: center; justify-content: space-between; gap: 7px;
-}
-.home-card-category, .home-card-type {
-  display: inline-flex; align-items: center; min-width: 0; padding: 4px 7px; overflow: hidden;
-  border: 1px solid #ffffff24; border-radius: 4px; color: #fff; background: #101014ed;
-  font-size: .56rem; font-weight: 800; letter-spacing: .075em; line-height: 1.2; text-overflow: ellipsis; text-transform: uppercase; white-space: nowrap;
-}
-.home-card-category { max-width: 74%; }
-.home-card-type { flex: none; color: #f3d9d2; }
 .home-card-content {
   display: flex; flex: 1; flex-direction: column; align-items: flex-start;
   gap: 5px; padding: 10px 11px 11px;
@@ -279,8 +269,6 @@ body {
   .home-rail-all { display: none; }
   .home-rail-control { width: 31px; min-height: 31px; }
   .home-rail-track { grid-auto-columns: 168px; gap: 9px; }
-  .home-card-topline { top: 8px; left: 8px; right: 8px; gap: 5px; }
-  .home-card-category, .home-card-type { padding: 3px 5px; font-size: .5rem; }
   .home-card-content { padding: 8px 9px 9px; gap: 4px; }
   .home-card-title { font-size: .82rem; }
   .home-card-status .status-chip { padding: 2px 5px; font-size: .52rem; }

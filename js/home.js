@@ -20,8 +20,6 @@ try{
   const railContainer=document.querySelector('#home-rails');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  const railLabelKeys={grammar:'navGrammar',school:'navSchool',utbk:'navUtbk',tka:'navTka',sas:'navSas','text-based':'navTextBased'};
-
   function renderCard(resource,path,record,drafts){
     const href=link(resource.id,resource.type);
     const thumbnail=homeThumbnails[resource.id]||homeThumbnailFallbacks[path]||'reading-strategies';
@@ -32,10 +30,6 @@ try{
     return `<a class="home-rail-card" data-track="${esc(path)}" data-thumbnail="${esc(thumbnail)}" href="${esc(href)}" aria-label="${esc(accessibleDescription)}">
       <span class="home-card-art">
         <img src="assets/home-thumbnails/${esc(thumbnail)}.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="640" height="360">
-        <span class="home-card-topline">
-          <span class="home-card-category">${t(railLabelKeys[path]||'lesson')}</span>
-          <span class="home-card-type">${t(resource.type==='quiz'?'quiz':'lesson')}</span>
-        </span>
       </span>
       <span class="home-card-content">
         <span class="home-card-title">${esc(resource.title)}</span>
