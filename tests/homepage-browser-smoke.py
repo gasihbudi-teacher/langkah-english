@@ -113,6 +113,7 @@ async def run():
         assert await page.locator("#hero-title").inner_text() == "Portal Belajar Bahasa Inggris"
         assert await page.locator(".home-hero-description").inner_text() == "Kumpulan materi dan latihan bahasa Inggris SMP, SMA, TKA, UTBK"
         assert await page.locator(".home-hero-actions, #continue-section, .home-browse-heading h2").count() == 0
+        assert await page.locator("#my-progress, .nav-progress, .mobile-progress-link").count() == 0
         results = {}
         results["pathway_links"] = await page.locator("#learning-choices a").count()
         results["catalog_rails"] = await page.locator(".home-rail").count()
@@ -149,7 +150,6 @@ async def run():
         }
         await page.evaluate("value => window.__testStorage.setItem('langkah.progress.v1', JSON.stringify(value))", saved)
         await page.evaluate("() => window.dispatchEvent(new Event('pageshow'))")
-        results["progress_stats"] = await page.locator("#stats .stat").count()
 
         await track.evaluate("el => { el.scrollLeft = 0; }")
         await track.press("ArrowRight")
@@ -178,9 +178,6 @@ async def run():
         await page.keyboard.press("Escape")
         results["mobile_escape_closes_menu"] = await page.locator(".nav-toggle").get_attribute("aria-expanded")
 
-        await page.evaluate("() => { window.location.hash = '#my-progress'; }")
-        results["progress_backup_visible"] = await page.locator("#backup-export").is_visible()
-        results["backup_restore_control"] = await page.locator("label[for='backup-import']").is_visible()
 
         print(json.dumps(results, ensure_ascii=False, indent=2))
         print("BROWSER_ERRORS", json.dumps(errors, ensure_ascii=False))
@@ -196,14 +193,12 @@ async def run():
         assert results["next_control_scrolls"] and results["previous_control_returns"]
         assert results["keyboard_arrow_navigation"]
         assert results["english_toggle"] and results["english_rail_title"] == "Grammar"
-        assert results["progress_stats"] == 2
         assert results["mobile_horizontal_overflow"] == 0
         assert results["mobile_menu_expanded"] == "true"
         assert results["mobile_menu_visible"] == "grid"
         assert results["mobile_escape_closes_menu"] == "false"
-        assert results["progress_backup_visible"] and results["backup_restore_control"]
         assert not errors, f"Browser page errors: {errors}"
-        print("PASS homepage browser smoke: desktop rails, carousel controls, bilingual UI, local progress, backup and mobile navigation.")
+        print("PASS homepage browser smoke: desktop rails, carousel controls, bilingual UI, local card status and mobile navigation.")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,5 @@
 import {getCatalog,esc,link,progress,error,quizDrafts,icon,resourceStatus} from './core.js';
 import {t,initI18n,onLanguageChange,language} from './i18n.js';
-import {setupBackup} from './backup.js';
 import {homeThumbnails,homeThumbnailFallbacks} from './home-thumbnails.mjs';
 
 initI18n();
@@ -92,22 +91,10 @@ try{
     const p=progress.read();
     const lessonProgress=p.lessons||{};
     const attempts=Array.isArray(p.attempts)?p.attempts:[];
-    const average=attempts.length?Math.round(attempts.reduce((sum,attempt)=>sum+(attempt.result?.percentage||0),0)/attempts.length)+'%':'—';
-    document.querySelector('#stats').innerHTML=[[attempts.length,'statExams'],[average,'statAverage']]
-      .map(([value,key])=>`<div class="stat"><strong>${value}</strong><span>${t(key)}</span></div>`).join('');
-
     const drafts=quizDrafts();
-    const activity=document.querySelector('#activity');
-    if(activity){
-      const items=Array.isArray(p.activity)?p.activity:[];
-      activity.innerHTML=items.length
-        ?items.slice(0,6).map(item=>`<div class="activity-row"><span class="activity-marker">${item.kind?.startsWith('Lesson')?'✓':'◎'}</span><div><strong>${esc(item.title)}</strong><small>${item.kind?.startsWith('Lesson')?t('lessonCompleted'):t('examActivity')}${item.kind?.startsWith('Examination:')?' · '+esc(item.kind.slice('Examination:'.length).trim()):''} · ${new Date(item.at).toLocaleDateString(language()==='id'?'id-ID':'en-US')}</small></div></div>`).join('')
-        :`<p class="muted home-no-activity">${t('noActivity')}</p>`;
-    }
     renderRails({...p,lessons:lessonProgress,attempts},drafts);
   }
 
-  setupBackup(renderHome);
   renderHome();
   onLanguageChange(renderHome);
   addEventListener('pageshow',renderHome);

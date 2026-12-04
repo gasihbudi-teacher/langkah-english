@@ -7,7 +7,7 @@ try{
  let a=progress.read().attempts?.find(x=>x.attemptId===params.get('attempt'));if(!a){try{const v=JSON.parse(sessionStorage.getItem('langkah.last'));if(v?.attemptId===params.get('attempt'))a=v}catch{}}
  if(!a){
   function renderEmpty(){
-   document.querySelector('#content').innerHTML=`<article class="reading result-hero"><h1>${t('resultEmptyTitle')}</h1><p>${t('resultsMissing')}</p><a class="button" href="index.html#my-progress">${t('resultsHome')} ${icon('arrow')}</a></article>`;
+   document.querySelector('#content').innerHTML=`<article class="reading result-hero"><h1>${t('resultEmptyTitle')}</h1><p>${t('resultsMissing')}</p><a class="button" href="index.html">${t('resultsHome')} ${icon('arrow')}</a></article>`;
   }
   renderEmpty();onLanguageChange(renderEmpty);
  }else{

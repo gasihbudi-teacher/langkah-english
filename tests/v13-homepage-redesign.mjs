@@ -9,7 +9,7 @@ assert.match(html,/class="dashboard-welcome home-hero"/);
 assert.match(html,/id="learning-choices" class="home-pathway-nav"/);
 assert.match(html,/id="home-rails"/);
 assert.doesNotMatch(html,/id="home-featured-link"/);
-assert.match(html,/id="my-progress"/);
+assert.doesNotMatch(html,/my-progress|Progresku/);
 assert.match(html,/<nav id="learning-choices"[^>]*data-i18n-aria="pathNav"/);
 const destinations=['grammar.html','school.html','utbk.html','tka.html','sas.html','text-based.html'];
 const pathMenu=html.match(/<nav id="learning-choices"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
@@ -17,8 +17,7 @@ assert.ok(pathMenu,'Missing direct pathway navigation');
 assert.deepEqual([...pathMenu.matchAll(/<a href="([^"]+)"/g)].map(match=>match[1]),destinations);
 assert.match(html,/href="tka\.html" aria-label="Persiapan TKA"/,'TKA must remain a first-class homepage destination.');
 for(const removed of ['class="learning-wheel"','class="path-list"','id="choices-title"','class="pathway-shortcut"','data-i18n="progressHistory"','id="pathways"','id="journey-title"','id="grades-title"','id="roadmap-title"'])assert.ok(!html.includes(removed),`Obsolete homepage section remains: ${removed}`);
-for(const id of ['home-rails','stats','activity','backup-export','backup-import','backup-status'])assert.match(html,new RegExp(`id="${id}"`),`Homepage feature missing: ${id}`);
-assert.match(home,/setupBackup\(renderHome\)/,'Backup restore must refresh the progress panel.');
+for(const id of ['home-rails'])assert.match(html,new RegExp(`id="${id}"`),`Homepage feature missing: ${id}`);
 assert.match(home,/scrollBy\(/,'Carousel controls must scroll their own learning rail.');
 assert.match(home,/ArrowLeft.*ArrowRight/s,'Learning rails must support keyboard arrow navigation.');
 assert.match(home,/resourceStatus\(resource,record,drafts\)/,'Cards must reflect locally saved lesson and quiz status.');
@@ -32,6 +31,6 @@ for(const key of [
   'heroOverline','heroTitle','heroBody','choiceOne','choiceTwo','choiceThree','choiceFour','navSas','navTextBased',
   'homePathsLabel','homeBrowseAll',
   'homeRailGrammarTitle','homeRailSchoolTitle','homeRailUtbkTitle','homeRailTkaTitle','homeRailSasTitle','homeRailReadingTitle',
-  'homeCarouselPrevious','homeCarouselNext','progressNav','backupTitle','backupHelp'
+  'homeCarouselPrevious','homeCarouselNext'
 ])assert.ok(dictionary.en[key]&&dictionary.id[key],`Missing homepage translation: ${key}`);
-console.log('PASS homepage redesign: Netflix-style hero and six catalogue rails, six pathway links, accessible carousel controls, bilingual labels, local progress and backup preserved.');
+console.log('PASS homepage redesign: Netflix-style hero and six catalogue rails, six pathway links, accessible carousel controls, bilingual labels, local card status preserved.');
