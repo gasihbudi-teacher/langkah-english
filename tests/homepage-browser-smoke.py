@@ -110,6 +110,8 @@ async def run():
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
         await setup(page, {"width": 1440, "height": 960})
+        assert await page.locator("#hero-title").inner_text() == "Portal Belajar Bahasa Inggris"
+        assert await page.locator(".home-hero-description").inner_text() == "Kumpulan materi dan latihan bahasa Inggris SMP, SMA, TKA, UTBK"
         results = {}
         results["pathway_links"] = await page.locator("#learning-choices a").count()
         results["catalog_rails"] = await page.locator(".home-rail").count()
@@ -128,7 +130,8 @@ async def run():
         results["previous_control_returns"] = await track.evaluate("el => el.scrollLeft <= 8")
 
         await page.locator('.lang-button[data-lang="en"]').click()
-        results["english_toggle"] = "Learn English" in await page.locator("#hero-title").inner_text()
+        results["english_toggle"] = await page.locator("#hero-title").inner_text() == "English Learning Portal"
+        assert await page.locator(".home-hero-description").inner_text() == "English lessons and practice for junior high, senior high, TKA, and UTBK"
         results["english_rail_title"] = await page.locator("#rail-grammar-title").inner_text()
         await page.locator('.lang-button[data-lang="id"]').click()
 
