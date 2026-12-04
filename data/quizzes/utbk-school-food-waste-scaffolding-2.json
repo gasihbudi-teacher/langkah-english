@@ -1,0 +1,434 @@
+{
+  "id": "utbk-school-food-waste-scaffolding-2",
+  "questionCount": 16,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "paragraph-1",
+      "title": "School Food Waste — Paragraph 1",
+      "text": "At the end of lunch, some school canteens throw away food that students have not eaten. It is easy to blame students for taking more than they need, but the problem may have several causes. A serving may be too large, students may dislike a particular dish, or the lunch break may be too short. Schools cannot choose a useful solution until they understand why food is left behind. Looking at the waste can help them ask better questions."
+    },
+    {
+      "id": "paragraph-2",
+      "title": "School Food Waste — Paragraph 2",
+      "text": "One school could begin by recording what is left after lunch for two weeks. Staff might note which dishes are often returned, whether plates are almost full, and whether waste changes on different days. They could also ask students why they did not finish a meal. These notes would not prove the cause by themselves. For example, a large amount of rice left on one day might reflect a popular event or an unusual menu, not a regular problem."
+    },
+    {
+      "id": "paragraph-3",
+      "title": "School Food Waste — Paragraph 3",
+      "text": "Some people may worry that offering smaller portions will leave students hungry. That concern matters: reducing waste should not mean giving everyone too little food. A canteen could let students choose a smaller first serving and return for more if they are still hungry. This option gives students more control while helping the kitchen prepare amounts that are closer to actual demand. It may reduce leftovers, although it cannot remove every reason food is wasted."
+    },
+    {
+      "id": "paragraph-4",
+      "title": "School Food Waste — Paragraph 4",
+      "text": "After trying the change, the school should check both the amount of food thrown away and students’ views of the meals. If waste falls but many students say they are still hungry, the plan needs adjusting. If students have enough to eat and less food is left, the school has a stronger reason to continue. The goal is not simply to serve less food. Instead, it is to match portions more closely to students’ needs."
+    },
+    {
+      "id": "full-passage",
+      "title": "School Food Waste: Finding a Practical Solution",
+      "text": "At the end of lunch, some school canteens throw away food that students have not eaten. It is easy to blame students for taking more than they need, but the problem may have several causes. A serving may be too large, students may dislike a particular dish, or the lunch break may be too short. Schools cannot choose a useful solution until they understand why food is left behind. Looking at the waste can help them ask better questions.\n\nOne school could begin by recording what is left after lunch for two weeks. Staff might note which dishes are often returned, whether plates are almost full, and whether waste changes on different days. They could also ask students why they did not finish a meal. These notes would not prove the cause by themselves. For example, a large amount of rice left on one day might reflect a popular event or an unusual menu, not a regular problem.\n\nSome people may worry that offering smaller portions will leave students hungry. That concern matters: reducing waste should not mean giving everyone too little food. A canteen could let students choose a smaller first serving and return for more if they are still hungry. This option gives students more control while helping the kitchen prepare amounts that are closer to actual demand. It may reduce leftovers, although it cannot remove every reason food is wasted.\n\nAfter trying the change, the school should check both the amount of food thrown away and students’ views of the meals. If waste falls but many students say they are still hungry, the plan needs adjusting. If students have enough to eat and less food is left, the school has a stronger reason to continue. The goal is not simply to serve less food. Instead, it is to match portions more closely to students’ needs."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Main Idea",
+      "prompt": "[Main Idea] Which statement best summarizes paragraph 1?",
+      "choices": [
+        "Schools should require students to finish every meal before they leave.",
+        "Schools need to understand why food is left before choosing how to reduce it.",
+        "The main cause of food waste is that students take more food than they need.",
+        "School canteens should remove dishes that students do not enjoy."
+      ],
+      "answer": 1,
+      "evidence": "Schools cannot choose a useful solution until they understand why food is left behind.",
+      "explanation": "Paragraf ini menyebut beberapa kemungkinan penyebab makanan tersisa. Gagasan utamanya adalah sekolah perlu memahami penyebabnya sebelum memilih solusi. Pilihan C keliru karena menyalahkan siswa sebagai satu-satunya penyebab, padahal teks menyebut beberapa kemungkinan.",
+      "translationId": {
+        "prompt": "[Gagasan Utama] Pernyataan manakah yang paling tepat merangkum paragraf 1?",
+        "choices": [
+          "Sekolah seharusnya mewajibkan siswa menghabiskan semua makanan sebelum pulang.",
+          "Sekolah perlu memahami alasan makanan tersisa sebelum menentukan cara menguranginya.",
+          "Penyebab utama makanan terbuang adalah siswa mengambil makanan lebih banyak daripada yang mereka butuhkan.",
+          "Kantin sekolah sebaiknya menghapus hidangan yang tidak disukai siswa."
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Explicit Information",
+      "prompt": "[Explicit Information] Which possible cause of food waste is mentioned in paragraph 1?",
+      "choices": [
+        "The kitchen has too few workers to prepare meals.",
+        "Students are not allowed to choose what they eat.",
+        "Food is delivered after the lunch break ends.",
+        "The lunch break may be too short."
+      ],
+      "answer": 3,
+      "evidence": "the lunch break may be too short.",
+      "explanation": "Teks secara langsung menyebut waktu istirahat makan siang yang terlalu singkat sebagai salah satu kemungkinan penyebab. Pilihan lain tidak disebutkan dalam paragraf.",
+      "translationId": {
+        "prompt": "[Informasi Tersurat] Kemungkinan penyebab makanan terbuang manakah yang disebutkan dalam paragraf 1?",
+        "choices": [
+          "Dapur memiliki terlalu sedikit pekerja untuk menyiapkan makanan.",
+          "Siswa tidak diizinkan memilih makanan yang mereka santap.",
+          "Makanan diantarkan setelah waktu istirahat makan siang berakhir.",
+          "Waktu istirahat makan siang mungkin terlalu singkat."
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Vocabulary in Context",
+      "prompt": "[Vocabulary in Context] In paragraph 1, “left behind” most nearly means ...",
+      "choices": [
+        "food that remains uneaten",
+        "food that is saved for the next day",
+        "food that is served after the break",
+        "food that students take home"
+      ],
+      "answer": 0,
+      "evidence": "why food is left behind.",
+      "explanation": "Dalam konteks ini, left behind berarti makanan yang masih tersisa dan belum dimakan. Frasa tersebut tidak berarti makanan sengaja disimpan atau dibawa pulang.",
+      "translationId": {
+        "prompt": "[Kosakata dalam Konteks] Dalam paragraf 1, makna “left behind” yang paling dekat adalah ...",
+        "choices": [
+          "makanan yang masih tersisa dan belum dimakan",
+          "makanan yang disimpan untuk hari berikutnya",
+          "makanan yang disajikan setelah waktu istirahat",
+          "makanan yang dibawa pulang oleh siswa"
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Explicit Information",
+      "prompt": "[Explicit Information] What could staff record during the two-week check?",
+      "choices": [
+        "How much money each student spends at lunch.",
+        "How often teachers eat with their classes.",
+        "Which dishes are returned and how much food remains on plates.",
+        "Which students arrive at the canteen first."
+      ],
+      "answer": 2,
+      "evidence": "Staff might note which dishes are often returned, whether plates are almost full, and whether waste changes on different days.",
+      "explanation": "Petugas dapat mencatat hidangan yang sering dikembalikan, kondisi piring, dan perubahan sisa makanan dari hari ke hari. Teks tidak membahas pengeluaran siswa, kebiasaan makan guru, atau urutan kedatangan siswa.",
+      "translationId": {
+        "prompt": "[Informasi Tersurat] Apa yang dapat dicatat petugas selama pemeriksaan dua minggu?",
+        "choices": [
+          "Berapa banyak uang yang dibelanjakan setiap siswa untuk makan siang.",
+          "Seberapa sering guru makan bersama kelas mereka.",
+          "Hidangan mana yang dikembalikan dan berapa banyak makanan yang tersisa di piring.",
+          "Siswa mana yang datang paling awal ke kantin."
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Reference and Cohesion",
+      "prompt": "[Reference and Cohesion] What does “These notes” in paragraph 2 refer to?",
+      "choices": [
+        "The school’s plans for changing the lunch menu.",
+        "The observations about leftovers and students’ reasons for not finishing meals.",
+        "The results of a survey conducted before the two-week check.",
+        "The list of students who visit the canteen each day."
+      ],
+      "answer": 1,
+      "evidence": "Staff might note which dishes are often returned, whether plates are almost full, and whether waste changes on different days. They could also ask students why they did not finish a meal. These notes would not prove the cause by themselves.",
+      "explanation": "These notes merujuk pada seluruh informasi yang baru disebutkan: hidangan yang dikembalikan, kondisi piring, perubahan sisa makanan, dan alasan siswa tidak menghabiskan makanan. Frasa ini tidak merujuk pada rencana menu atau survei sebelumnya.",
+      "translationId": {
+        "prompt": "[Rujukan dan Kepaduan] Apa yang dirujuk oleh “These notes” dalam paragraf 2?",
+        "choices": [
+          "Rencana sekolah untuk mengubah menu makan siang.",
+          "Pengamatan tentang sisa makanan dan alasan siswa tidak menghabiskan makanan.",
+          "Hasil survei yang dilakukan sebelum pemeriksaan dua minggu.",
+          "Daftar siswa yang mengunjungi kantin setiap hari."
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] Why does the author mention a large amount of rice left on a day with a popular event or an unusual menu?",
+      "choices": [
+        "To show that rice is usually the main source of school food waste.",
+        "To suggest that special events should be removed from school schedules.",
+        "To prove that students dislike the food served on certain days.",
+        "To show that one day’s observation may not reveal a regular pattern."
+      ],
+      "answer": 3,
+      "evidence": "For example, a large amount of rice left on one day might reflect a popular event or an unusual menu, not a regular problem.",
+      "explanation": "Contoh itu menunjukkan bahwa sisa makanan pada satu hari dapat dipengaruhi keadaan khusus. Karena itu, sekolah tidak boleh langsung menganggap satu pengamatan sebagai pola yang selalu terjadi.",
+      "translationId": {
+        "prompt": "[Membuat Inferensi] Mengapa penulis menyebut banyak nasi yang tersisa pada hari ketika ada acara populer atau menu yang tidak biasa?",
+        "choices": [
+          "Untuk menunjukkan bahwa nasi biasanya merupakan sumber utama sisa makanan di sekolah.",
+          "Untuk menyarankan agar acara khusus dihapus dari jadwal sekolah.",
+          "Untuk membuktikan bahwa siswa tidak menyukai makanan yang disajikan pada hari-hari tertentu.",
+          "Untuk menunjukkan bahwa pengamatan satu hari belum tentu menggambarkan pola yang biasa terjadi."
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Counterargument and Rebuttal",
+      "prompt": "[Counterargument and Rebuttal] How does the author respond to the worry that smaller portions may leave students hungry?",
+      "choices": [
+        "By suggesting that students can start with less and return for more if needed.",
+        "By arguing that students should finish whatever they are given.",
+        "By recommending that canteens stop serving popular meals.",
+        "By saying that reducing food waste is more important than hunger."
+      ],
+      "answer": 0,
+      "evidence": "A canteen could let students choose a smaller first serving and return for more if they are still hungry.",
+      "explanation": "Penulis mengakui kekhawatiran tentang siswa yang masih lapar, lalu menawarkan porsi awal yang lebih kecil dengan kesempatan mengambil tambahan. Jadi, penulis tidak mengabaikan kebutuhan makan siswa.",
+      "translationId": {
+        "prompt": "[Argumen Tandingan dan Sanggahan] Bagaimana penulis menanggapi kekhawatiran bahwa porsi yang lebih kecil dapat membuat siswa lapar?",
+        "choices": [
+          "Dengan menyarankan agar siswa dapat mengambil porsi awal yang lebih kecil dan kembali untuk menambah jika perlu.",
+          "Dengan berpendapat bahwa siswa harus menghabiskan apa pun yang diberikan kepada mereka.",
+          "Dengan menyarankan agar kantin berhenti menyajikan makanan populer.",
+          "Dengan mengatakan bahwa mengurangi sisa makanan lebih penting daripada rasa lapar."
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Vocabulary in Context",
+      "prompt": "[Vocabulary in Context] The phrase “actual demand” most nearly refers to ...",
+      "choices": [
+        "the amount of food the kitchen can prepare",
+        "the number of students who attend school",
+        "how much food students are likely to want",
+        "the amount of money available for lunch"
+      ],
+      "answer": 2,
+      "evidence": "prepare amounts that are closer to actual demand.",
+      "explanation": "Actual demand merujuk pada jumlah makanan yang benar-benar diinginkan atau dibutuhkan siswa. Maksudnya bukan kapasitas dapur, jumlah siswa yang hadir, atau anggaran makan siang.",
+      "translationId": {
+        "prompt": "[Kosakata dalam Konteks] Frasa “actual demand” paling dekat maknanya dengan ...",
+        "choices": [
+          "jumlah makanan yang dapat disiapkan dapur",
+          "jumlah siswa yang hadir di sekolah",
+          "seberapa banyak makanan yang kemungkinan diinginkan siswa",
+          "jumlah uang yang tersedia untuk makan siang"
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Cause and Effect",
+      "prompt": "[Cause and Effect] What is one likely result of allowing students to choose a smaller first serving?",
+      "choices": [
+        "Every student will finish all the food on the plate.",
+        "The kitchen may prepare amounts closer to what students want.",
+        "Students will no longer need help choosing meals.",
+        "The school will remove every cause of food waste."
+      ],
+      "answer": 1,
+      "evidence": "This option gives students more control while helping the kitchen prepare amounts that are closer to actual demand.",
+      "explanation": "Pilihan porsi awal memberi siswa kendali dan membantu dapur memperkirakan jumlah makanan yang lebih sesuai dengan kebutuhan. Teks hanya menyebut kemungkinan pengurangan sisa, bukan penghapusan semua penyebabnya.",
+      "translationId": {
+        "prompt": "[Sebab dan Akibat] Apa salah satu hasil yang mungkin terjadi jika siswa boleh memilih porsi awal yang lebih kecil?",
+        "choices": [
+          "Setiap siswa akan menghabiskan semua makanan di piring.",
+          "Dapur mungkin menyiapkan makanan dalam jumlah yang lebih mendekati kebutuhan siswa.",
+          "Siswa tidak lagi membutuhkan bantuan untuk memilih makanan.",
+          "Sekolah akan menghilangkan semua penyebab makanan terbuang."
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Explicit Information",
+      "prompt": "[Explicit Information] What two things should the school check after trying the change?",
+      "choices": [
+        "The cost of each meal and the number of workers in the kitchen.",
+        "The speed of the lunch line and the size of the dining room.",
+        "The number of dishes offered and the time students arrive.",
+        "The amount of food thrown away and students’ views of the meals."
+      ],
+      "answer": 3,
+      "evidence": "After trying the change, the school should check both the amount of food thrown away and students’ views of the meals.",
+      "explanation": "Dua hal yang perlu diperiksa adalah jumlah makanan yang dibuang dan pendapat siswa tentang makanan. Keduanya penting agar pengurangan sisa tidak membuat siswa kekurangan makanan.",
+      "translationId": {
+        "prompt": "[Informasi Tersurat] Dua hal apa yang harus diperiksa sekolah setelah mencoba perubahan tersebut?",
+        "choices": [
+          "Biaya setiap makanan dan jumlah pekerja di dapur.",
+          "Kecepatan antrean makan siang dan ukuran ruang makan.",
+          "Jumlah hidangan yang ditawarkan dan waktu kedatangan siswa.",
+          "Jumlah makanan yang dibuang dan pendapat siswa tentang makanan tersebut."
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Text Organization",
+      "prompt": "[Text Organization] What is the main role of paragraph 4 in the whole passage?",
+      "choices": [
+        "It explains how the school can judge whether its proposed change is working.",
+        "It introduces a new reason students leave food uneaten.",
+        "It describes how the canteen first began serving lunch.",
+        "It argues that schools should stop asking students about meals."
+      ],
+      "answer": 0,
+      "evidence": "After trying the change, the school should check both the amount of food thrown away and students’ views of the meals.",
+      "explanation": "Paragraf terakhir menjelaskan cara menilai hasil setelah perubahan dicoba: sekolah memeriksa sisa makanan dan pendapat siswa, lalu menyesuaikan rencana jika perlu. Paragraf ini bukan memperkenalkan penyebab baru.",
+      "translationId": {
+        "prompt": "[Organisasi Teks] Apa fungsi utama paragraf 4 dalam keseluruhan bacaan?",
+        "choices": [
+          "Paragraf itu menjelaskan cara sekolah menilai apakah perubahan yang diusulkan berhasil.",
+          "Paragraf itu memperkenalkan alasan baru mengapa siswa meninggalkan makanan.",
+          "Paragraf itu menggambarkan bagaimana kantin pertama kali mulai menyediakan makan siang.",
+          "Paragraf itu berpendapat bahwa sekolah sebaiknya berhenti menanyakan pendapat siswa tentang makanan."
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Author’s Purpose",
+      "prompt": "[Author’s Purpose] Why does the author write, “The goal is not simply to serve less food”?",
+      "choices": [
+        "To suggest that canteens should reduce meal prices.",
+        "To explain why students should bring lunch from home.",
+        "To clarify that portions should meet students’ needs, not just be smaller.",
+        "To argue that all leftover food should be saved."
+      ],
+      "answer": 2,
+      "evidence": "The goal is not simply to serve less food. Instead, it is to match portions more closely to students’ needs.",
+      "explanation": "Penulis mencegah pembaca salah memahami solusi sebagai sekadar mengurangi jumlah makanan. Tujuannya adalah menyesuaikan porsi dengan kebutuhan siswa agar makanan tidak terbuang tanpa membuat mereka lapar.",
+      "translationId": {
+        "prompt": "[Tujuan Penulis] Mengapa penulis menulis, “The goal is not simply to serve less food”?",
+        "choices": [
+          "Untuk menyarankan agar kantin menurunkan harga makanan.",
+          "Untuk menjelaskan mengapa siswa sebaiknya membawa bekal dari rumah.",
+          "Untuk memperjelas bahwa porsi harus sesuai dengan kebutuhan siswa, bukan sekadar dibuat lebih kecil.",
+          "Untuk berpendapat bahwa semua makanan tersisa harus disimpan."
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Main Idea",
+      "prompt": "[Main Idea] Which statement best expresses the author’s overall recommendation?",
+      "choices": [
+        "Schools should make students responsible for all food that is left.",
+        "Canteens should serve the same portion to every student to avoid waste.",
+        "Schools should focus on changing menus before studying food waste.",
+        "Schools should study why food is left, test flexible portions, and check the results."
+      ],
+      "answer": 3,
+      "evidence": "The goal is not simply to serve less food. Instead, it is to match portions more closely to students’ needs.",
+      "explanation": "Simpulan ini menggabungkan beberapa tahap dalam bacaan: paragraf 1 meminta sekolah memahami penyebab sisa makanan, paragraf 2 memberi cara mengumpulkan informasi, paragraf 3 menawarkan porsi fleksibel, dan paragraf 4 meminta sekolah menilai hasilnya. Kutipan menegaskan bahwa tujuan akhirnya adalah memenuhi kebutuhan siswa, bukan sekadar mengurangi porsi.",
+      "translationId": {
+        "prompt": "[Gagasan Utama] Pernyataan manakah yang paling tepat menggambarkan rekomendasi penulis secara keseluruhan?",
+        "choices": [
+          "Sekolah seharusnya membuat siswa bertanggung jawab atas semua makanan yang tersisa.",
+          "Kantin sebaiknya menyajikan porsi yang sama untuk setiap siswa agar tidak ada makanan terbuang.",
+          "Sekolah sebaiknya berfokus mengubah menu sebelum mempelajari masalah sisa makanan.",
+          "Sekolah sebaiknya mempelajari alasan makanan tersisa, mencoba porsi yang fleksibel, dan memeriksa hasilnya."
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Text Organization",
+      "prompt": "[Text Organization] How does paragraph 2 develop the idea introduced in paragraph 1?",
+      "choices": [
+        "It gives a practical way to investigate possible causes before choosing a solution.",
+        "It argues that food waste is caused by a lack of student discipline.",
+        "It presents a solution that makes the school serve less food immediately.",
+        "It changes the topic from canteen waste to school meal prices."
+      ],
+      "answer": 0,
+      "evidence": "One school could begin by recording what is left after lunch for two weeks.",
+      "explanation": "Paragraf 1 menyatakan bahwa sekolah perlu memahami alasan makanan tersisa. Paragraf 2 mengembangkan gagasan itu dengan contoh langkah pengamatan selama dua minggu dan pertanyaan kepada siswa. Jadi, paragraf 2 menjelaskan cara menyelidiki masalah sebelum memilih solusi.",
+      "translationId": {
+        "prompt": "[Organisasi Teks] Bagaimana paragraf 2 mengembangkan gagasan yang diperkenalkan dalam paragraf 1?",
+        "choices": [
+          "Paragraf itu memberikan cara praktis untuk menyelidiki kemungkinan penyebab sebelum memilih solusi.",
+          "Paragraf itu berpendapat bahwa sisa makanan disebabkan oleh kurangnya kedisiplinan siswa.",
+          "Paragraf itu menyajikan solusi agar sekolah langsung mengurangi jumlah makanan yang disajikan.",
+          "Paragraf itu mengalihkan topik dari sisa makanan kantin ke harga makanan sekolah."
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Supporting Evidence",
+      "prompt": "[Supporting Evidence — Hypothetical] Which finding would most strongly support continuing the smaller-first-serving plan?",
+      "choices": [
+        "Students choose the same meals as before, but the lunch break becomes longer.",
+        "Leftovers decrease over several weeks, and students still report having enough to eat.",
+        "Students say they prefer larger portions, even though less food is prepared.",
+        "The canteen serves fewer dishes, but the amount of waste remains unchanged."
+      ],
+      "answer": 1,
+      "evidence": "If students have enough to eat and less food is left, the school has a stronger reason to continue.",
+      "explanation": "Temuan ini bersifat hipotetis dan paling sesuai dengan dua ukuran keberhasilan yang disebutkan penulis: sisa makanan berkurang dan siswa tetap merasa cukup makan. Perubahan lain saja, seperti waktu istirahat yang lebih panjang, belum menunjukkan bahwa rencana porsi berhasil.",
+      "translationId": {
+        "prompt": "[Bukti Pendukung — Hipotetis] Temuan manakah yang paling kuat mendukung kelanjutan rencana porsi awal yang lebih kecil?",
+        "choices": [
+          "Siswa memilih makanan yang sama seperti sebelumnya, tetapi waktu istirahat makan siang menjadi lebih panjang.",
+          "Sisa makanan berkurang selama beberapa minggu, dan siswa tetap melaporkan bahwa makanan yang mereka terima cukup.",
+          "Siswa mengatakan bahwa mereka lebih menyukai porsi besar, meskipun jumlah makanan yang disiapkan lebih sedikit.",
+          "Kantin menyajikan lebih sedikit jenis hidangan, tetapi jumlah makanan terbuang tidak berubah."
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] Why does the author recommend collecting information both before and after trying flexible portions?",
+      "choices": [
+        "To check whether staff record food waste the same way on different days.",
+        "To identify which dishes students usually return, then see if their preferences change.",
+        "To understand why food is left, then check whether the change reduces waste without leaving students hungry.",
+        "To compare how often students ask for more food before and after the change."
+      ],
+      "answer": 2,
+      "evidence": "After trying the change, the school should check both the amount of food thrown away and students’ views of the meals.",
+      "explanation": "Sebelum mencoba porsi fleksibel, sekolah mengamati sisa makanan dan bertanya kepada siswa untuk memahami penyebabnya. Setelah perubahan dicoba, sekolah memeriksa apakah sisa makanan berkurang dan apakah siswa mendapat cukup makanan. Pilihan B terlalu berfokus pada hidangan yang disukai siswa. Sekolah juga perlu menilai apakah perubahan porsinya berhasil.",
+      "translationId": {
+        "prompt": "[Making Inferences] Mengapa penulis menyarankan sekolah mengumpulkan informasi sebelum dan sesudah mencoba porsi fleksibel?",
+        "choices": [
+          "Untuk memeriksa apakah petugas mencatat sisa makanan dengan cara yang sama pada hari yang berbeda.",
+          "Untuk mengetahui hidangan yang sering dikembalikan siswa, lalu melihat apakah selera mereka berubah.",
+          "Untuk memahami mengapa makanan tersisa, lalu memeriksa apakah perubahan itu mengurangi sisa makanan tanpa membuat siswa kelaparan.",
+          "Untuk membandingkan seberapa sering siswa meminta tambahan makanan sebelum dan sesudah perubahan."
+        ]
+      }
+    }
+  ]
+}
