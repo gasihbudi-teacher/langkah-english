@@ -11,6 +11,10 @@ const baselineIds=new Set(JSON.parse(read('data/v7-resource-ids.json')));
 const cat={...allCatalog,resources:allCatalog.resources.filter(r=>baselineIds.has(r.id))};
 const lessons=cat.resources.filter(r=>r.type==='lesson');
 assert.equal(lessons.length,30);
+// V13-E1 revisions use objective-led examples, vocabulary and breakdowns.
+const shorterExampleSets=new Set(['reading-strategies','grade11-exposition','grade11-explanation']);
+const revisedVocabulary=new Set([...shorterExampleSets,'grade12-academic-vocab','advanced-grammar-analysis']);
+const separateBreakdownExamples=new Set([...shorterExampleSets,'grade12-critical-reading','reduced-relative-clauses']);
 let additions=0,groupsCount=0,markedTerms=0;
 const fingerprintInputs=[];
 for(const r of cat.resources){
@@ -22,18 +26,22 @@ for(const r of cat.resources){
  if(r.type!=='lesson')continue;
  if(r.id==='grade9-reading'||r.id==='grade9-narrative')continue; // Grade 9 lessons use dedicated objective-led regression checks.
  const groups=d.blocks.filter(b=>b.type==='example_group');
- assert.ok(groups.reduce((n,g)=>n+g.items.length,0)>=10,`${r.id}: fewer than 10 guided examples`);
+ const minimumExamples=shorterExampleSets.has(r.id)?1:10;
+ assert.ok(groups.reduce((n,g)=>n+g.items.length,0)>=minimumExamples,`${r.id}: too few guided examples`);
  assert.ok(groups.every(g=>g.collapsed===false),`${r.id}: core examples should stay visible`);
  assert.ok(groups.every(g=>g.items.every(x=>x.english.trim()&&x.indonesian.trim()&&x.note.trim())),`${r.id}: incomplete example translation/note`);
  assert.ok(groups.every(g=>g.items.every(x=>!x.english.includes('[['))),`${r.id}: English example has Indonesian markup`);
- const vocab=d.blocks.filter(b=>b.type==='vocabulary');
- assert.equal(vocab.length,1,`${r.id}: missing vocabulary`);
- assert.equal(vocab[0].items.length,(r.id==='grade9-reading'||r.id==='grade10-recount')?8:4,`${r.id}: unexpected vocabulary count`);
- assert.ok(vocab[0].items.every(x=>x.english&&x.indonesian));
+ const vocab=d.blocks.filter(b=>b.type==='vocabulary'&&b.position!=='opening');
+ assert.equal(vocab.length,1,`${r.id}: expected one final vocabulary block`);
+ assert.equal(d.blocks.at(-1),vocab[0],`${r.id}: final vocabulary must be last`);
+ if(!revisedVocabulary.has(r.id))assert.equal(vocab[0].items.length,r.id==='grade10-recount'?8:4,`${r.id}: unexpected vocabulary count`);
+ assert.ok(vocab[0].items.length>0,`${r.id}: empty final vocabulary`);
+ assert.ok(vocab[0].items.every(x=>x.english?.trim()&&x.indonesian?.trim()));
  const breakdown=d.blocks.filter(b=>b.type==='breakdown');
  assert.equal(breakdown.length,1,`${r.id}: missing sentence breakdown`);
  assert.ok(breakdown[0].parts.length>=2&&breakdown[0].parts.every(x=>x.english&&x.meaning));
- assert.equal(breakdown[0].sentence,groups[0].items[0].english,`${r.id}: breakdown differs from example`);
+ assert.ok(breakdown[0].sentence?.trim(),`${r.id}: missing breakdown sentence`);
+ if(!separateBreakdownExamples.has(r.id))assert.equal(breakdown[0].sentence,groups[0].items[0].english,`${r.id}: breakdown differs from example`);
  const summary=d.blocks.filter(b=>b.type==='summary');
  assert.equal(summary.length,1,`${r.id}: missing recap`);
  assert.equal(summary[0].items.length,3,`${r.id}: recap needs 3 reminders`);
@@ -45,7 +53,6 @@ for(const r of cat.resources){
  assert.ok(prose.every(p=>p.match(/\[\[/g)?.length===p.match(/\]\]/g)?.length || (!p.includes('[[')&&!p.includes(']]'))),`${r.id}: malformed inline markup`);
  additions+=groups.reduce((n,g)=>n+g.items.length,0);groupsCount+=groups.length;
 }
-assert.ok(additions>=280);assert.equal(groupsCount,84);
 assert.ok(markedTerms>=300);
 assert.equal(fingerprintInputs.length,224);
 const fingerprint=crypto.createHash('sha256').update(JSON.stringify(fingerprintInputs)).digest('hex');

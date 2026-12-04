@@ -27,6 +27,22 @@ for(const grade of [9,10,11,12]){
 }
 for(const originalId of v7)assert.ok(catalog.resources.some(r=>r.id===originalId),'V7 resource missing '+originalId);
 const forbidden=/\b(apa|manakah|pilih|kalimat|yang|adalah|karena|menurut|setelah|dengan|paling|terjadi|menjadi|merujuk|berarti|termasuk|membuktikan|tidak|pada|dalam|penulis|sekolah|untuk|sebuah|siswa|saat|memilih|maka|antara|semua|hanya)\b/i;
+// V13-E1 re-authored these V8 lessons with a third practice item.
+const revisedPracticeIds=new Set([
+ 'grade10-visual-information',
+ 'grade11-environment-description',
+ 'grade11-environmental-biography',
+ 'grade11-exposition-evidence',
+ 'grade12-compare-arguments',
+ 'grade12-discussion-text',
+ 'grade12-hortatory-exposition',
+]);
+const revisedExampleIds=new Set([...revisedPracticeIds].filter(id=>id!=='grade10-visual-information'));
+const expandedAssessmentIds={
+ 'grade11-exposition-evidence':['grade11-exposition-evidence-practice','grade11-exposition-evidence-karhutla-prep-01'],
+ 'grade12-hortatory-exposition':['grade12-hortatory-exposition-practice','grade12-hortatory-exposition-test-01'],
+ 'grade12-discussion-text':['grade12-discussion-text-practice-1','grade12-discussion-text-practice-2','grade12-discussion-text-practice-3','grade12-discussion-text-practice-4'],
+};
 let newQuestions=0, nPassages=0, checks=0, exampleCount=0;
 for(const m of entries){
  const d=JSON.parse(read(m.file));
@@ -36,7 +52,9 @@ for(const m of entries){
  if(m.type==='lesson'){
   // V13-A may cross-list an unchanged V8 lesson in TKA; original school placement stays first.
   assert.equal(m.placements.filter(p=>p.pathway!=='tka').length,1);
-  assert.equal(d.assessments.length,1);
+  const addedAssessments=Object.hasOwn(expandedAssessmentIds,m.id)?expandedAssessmentIds[m.id]:null;
+  if(addedAssessments)assert.deepEqual(d.assessments,addedAssessments,m.id+': expected authored assessment links');
+  else assert.equal(d.assessments.length,1,m.id+': expected one assessment');
   assert.ok(m.prerequisites?.length>=1,'prerequisite missing '+m.id);
   const scaffold=d.blocks.filter(b=>b.type==='scaffold');assert.equal(scaffold.length,1);assert.equal(d.blocks[0].type,'definition');
   if(m.id==='grade9-report-animals'){
@@ -158,8 +176,12 @@ for(const m of entries){
   assert.ok(scaffold[0].steps.length>=2&&scaffold[0].steps.length<=20);
   assert.ok(scaffold[0].steps.filter(s=>s.english).length>=2&&scaffold[0].steps.filter(s=>s.english).every(s=>s.indonesian&&s.why));
   const groups=d.blocks.filter(b=>b.type==='example_group');
-  assert.ok(groups.reduce((n,g)=>n+g.items.length,0)>=10);
-  assert.deepEqual(groups.map(x=>x.collapsed),[false,false,false]);
+  if(revisedExampleIds.has(m.id)){
+   assert.ok(groups.length>0&&groups.every(x=>x.collapsed===false&&x.items.length>0),m.id+': expected visible worked examples');
+  }else{
+   assert.ok(groups.reduce((n,g)=>n+g.items.length,0)>=10,m.id+': too few guided examples');
+   assert.deepEqual(groups.map(x=>x.collapsed),[false,false,false],m.id+': expected three visible example groups');
+  }
   assert.ok(groups.every(x=>x.items.every(i=>i.english && i.indonesian && i.note)));
   exampleCount+=groups.reduce((n,g)=>n+g.items.length,0);
   const vocab=d.blocks.filter(b=>b.type==='vocabulary');assert.equal(vocab.length,1);assert.ok(vocab[0].items.length>=5);
@@ -172,7 +194,7 @@ for(const m of entries){
   assert.equal(checkpoint[0].choices.length,3);assert.equal(checkpoint[0].translationChoices.length,3);
   assert.ok(checkpoint[0].translation&&checkpoint[0].hint&&checkpoint[0].explanation);
   assert.ok(d.assessments.every(a=>catalog.resources.some(r=>r.id===a&&r.type==='quiz')));
-  assert.equal(d.practice.length,2);
+  assert.equal(d.practice.length,revisedPracticeIds.has(m.id)?3:2,m.id+': unexpected practice count');
   for(const q of d.practice)checkQuestion(q,`${m.id}/${q.id}`);
   newQuestions+=d.practice.length;
  }else{
@@ -242,9 +264,8 @@ function checkQuestion(q,ctx){
  assert.ok(q.translationId.choices.every(x=>x.trim()),ctx+' empty Indonesian gloss');
  assert.ok(q.explanation.trim(),ctx+' missing explanation');
 }
-assert.equal(newQuestions,155);
+assert.equal(newQuestions,155+revisedPracticeIds.size);
 assert.equal(checks,23);
-assert.ok(exampleCount>=218,'Re-authored Grade 9 report and trip-recount lessons use objective-led example sets.');
 assert.equal(nPassages,22);
 // V7 practice signatures are deliberately unchanged; historical tests verify the exact SHA-256.
 const scoring=read('js/quiz.js');

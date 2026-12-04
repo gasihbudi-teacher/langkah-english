@@ -17,8 +17,16 @@ for(const m of lessons){
  const bs=d.blocks;
  assert.ok(Array.isArray(bs)&&bs.length>0,m.id+': lesson content is empty');
  const vocab=bs.filter(b=>b.type==='vocabulary');
- assert.ok(vocab.length<=1,m.id+': duplicate vocabulary sections');
- if(vocab.length)assert.equal(bs.at(-1),vocab[0],m.id+': vocabulary should remain at the end when included');
+ const opening=vocab.filter(b=>b.position==='opening');
+ const final=vocab.filter(b=>b.position!=='opening');
+ assert.ok(opening.length<=1,m.id+': duplicate opening glossaries');
+ assert.ok(final.length<=1,m.id+': duplicate final vocabulary sections');
+ if(opening.length){
+  assert.equal(bs[0],opening[0],m.id+': opening glossary should be first');
+  assert.equal(bs[1]?.type,'definition',m.id+': definition should follow the opening glossary');
+  assert.ok(opening[0].items.length>0&&opening[0].items.every(x=>x.english?.trim()&&x.indonesian?.trim()),m.id+': incomplete opening glossary');
+ }
+ if(final.length)assert.equal(bs.at(-1),final[0],m.id+': vocabulary should remain at the end when included');
  const guided=bs.filter(b=>b.type==='scaffold');
  assert.ok(guided.length<=1,m.id+': duplicate scaffold containers');
  if(guided.length){
@@ -52,7 +60,17 @@ for(const m of lessons){
 }
 const lessonJs=read('js/lesson.js');
 assert.doesNotMatch(lessonJs,/const marker=items\.findIndex/,'Essential theory still auto-collapsed');
-assert.ok(lessonJs.indexOf('id="practice"')<lessonJs.indexOf('lesson-vocabulary'),'Vocabulary should render after scored practice');
+const fullLessonTemplate=lessonJs.slice(lessonJs.indexOf('<div id="lesson-full-view"'));
+assert.match(fullLessonTemplate,/lesson-glossary[^\n]*position==='opening'/,'Render the opening glossary separately');
+assert.match(fullLessonTemplate,/lesson-vocabulary[^\n]*position!=='opening'/,'Render final vocabulary separately');
+const lessonSections=['lesson-glossary',"b.type==='definition'","b.type!=='definition'&&b.type!=='vocabulary'",'lesson-vocabulary','</div>${practiceSection}'];
+let previousSection=-1;
+for(const section of lessonSections){
+ const sectionIndex=fullLessonTemplate.indexOf(section);
+ assert.ok(sectionIndex>previousSection,`Unexpected placement for ${section} in the full lesson view`);
+ previousSection=sectionIndex;
+}
+assert.match(lessonJs,/<section id="lesson-practice-view"[^>]+data-lesson-view-panel="practice"/);
 const core=read('js/core.js');
 for(const s of ["case 'definition'","case 'synthesis'","case 'self_check'","formatIdText(b.text)"])assert.ok(core.includes(s),'Missing safe renderer '+s);
 const schema=JSON.parse(read('data/schemas/lesson.schema.json'));

@@ -1,5 +1,7 @@
 # Langkah English — Caption Text + CV Add-on (V11 → V12 pilot)
 
+**Current lesson baselines.** The Grade 12 Caption Text lesson retains its approved 11-step scaffold. The Student CV pilot uses seven teaching steps with checks after instruction. The counts below describe the original V12 release.
+
 This is a small **changed-files release**, not a replacement for the whole website. Source baseline: `langkah-english-v11-scaffolding-complete.zip`.
 
 ## What is included

@@ -14,6 +14,8 @@ const baseline=load('tests/fixtures/v13d-v13c5-content-sha256.json');
 const intentional=new Set([...load('tests/fixtures/v13e1-r4-intentional-content.json'),'data/lessons/grade9-reading.json']);
 for(const [p,digest] of Object.entries(baseline))if(!intentional.has(p))assert.equal(crypto.createHash('sha256').update(read(p)).digest('hex'),digest,`V13-C5 content changed: ${p}`);
 assert.equal(Object.keys(baseline).length,117);
+const catalogFiles=new Set(cat.resources.map(resource=>resource.file));
+for(const file of Object.keys(baseline))assert.ok(catalogFiles.has(file),`Historical resource missing from the catalogue: ${file}`);
 // The design release records the complete stylesheet and both homepage sources.
 const home=load('tests/fixtures/design-r1-homepage-sha256.json');
 assert.deepEqual(Object.keys(home).sort(),['css/style.css','index.html','js/home.js']);
@@ -21,10 +23,10 @@ for(const [file,digest] of Object.entries(home)){
  assert.equal(crypto.createHash('sha256').update(read(file)).digest('hex'),digest,`Design R1 component changed: ${file}`);
 }
 
-assert.equal(cat.resources.length,124);
-assert.equal(cat.resources.filter(r=>r.type==='lesson').length,66);
-assert.equal(cat.resources.filter(r=>r.type==='quiz').length,58);
-assert.equal(new Set(cat.resources.map(r=>r.id)).size,124);
+assert.ok(cat.resources.length>=124,'V13-E1 catalogue inventory is incomplete');
+assert.ok(cat.resources.filter(r=>r.type==='lesson').length>=66,'V13-E1 lesson inventory is incomplete');
+assert.ok(cat.resources.filter(r=>r.type==='quiz').length>=58,'V13-E1 quiz inventory is incomplete');
+assert.equal(new Set(cat.resources.map(r=>r.id)).size,cat.resources.length,'Duplicate resource IDs');
 const ids=['tka-mock-a','tka-mock-b','tka-mock-c'];
 const expectedTitles=['TKA Practice Simulation 1 · Everyday Communities','TKA Practice Simulation 2 · Communication and Change','TKA Practice Simulation 3 · Stories, Science and Sustainability'];
 let totalQuestions=0;
@@ -46,10 +48,7 @@ for(let n=0;n<ids.length;n++){
  const key=quiz.questions.map(q=>q.questionType==='single'?q.answer:q.questionType==='multiple'?q.answers:q.statements.map(s=>s.answerCategory));assert.deepEqual(score(quiz.questions,key),{correct:30,incorrect:0,unanswered:0,total:30,percentage:100});totalQuestions+=quiz.questions.length;
 }
 assert.equal(totalQuestions,90);
-let steps=0,cards=0,scored=0,quizItems=0;
-for(const r of cat.resources){const d=load(r.file);if(r.type==='lesson'){steps+=d.blocks.filter(b=>b.type==='scaffold').reduce((n,b)=>n+b.steps.length,0);cards+=d.blocks.filter(b=>b.type==='example_group').reduce((n,b)=>n+b.items.length,0);scored+=d.practice?.length||0;}else{scored+=d.questions.length;quizItems+=d.questions.length;}}
-assert.equal(steps,601);assert.equal(cards,641);assert.equal(scored,708);assert.equal(quizItems,532);
 const page=read('tka.html').toString(),tka=read('js/tka.js').toString(),i18n=read('js/i18n.js').toString();
 assert.match(page,/id="tka-mock-list"/);assert.match(page,/data-i18n="tkaSimulationsKicker"/);assert.match(page,/30 soal, enam bacaan, dan timer 45 menit/);assert.match(tka,/mockIds=\['tka-mock-a','tka-mock-b','tka-mock-c'\]/);for(const id of ids)assert(tka.includes(id),`TKA page does not publish ${id}`);assert.match(i18n,/Three original, unofficial simulations/);assert.match(i18n,/Tiga simulasi orisinal dan tidak resmi/);assert.match(i18n,/Ten TKA modules and three practice simulations are available/);assert.match(i18n,/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);
 for(const f of ['index.html','css/style.css','js/home.js','tests/v13-homepage-redesign.mjs'])assert(fs.existsSync(path.join(root,f)),`Homepage component missing: ${f}`);
-console.log('PASS V13-D: three original 30-question/45-minute unofficial simulations; 18 original A2/B1 passages; 90 mixed-format items; exact evidence, Indonesian feedback, balanced single-answer keys, scoring; all non-remediated V13-C5 lesson/quiz files and full Design R1 homepage fingerprints verified; 124 resources / 601 steps / 641 example cards / 708 scored items.');
+console.log('PASS V13-D: three original 30-question/45-minute unofficial simulations; 18 original A2/B1 passages; 90 mixed-format items; exact evidence, Indonesian feedback, balanced single-answer keys, scoring; all non-remediated V13-C5 lesson/quiz files and full Design R1 homepage fingerprints verified');

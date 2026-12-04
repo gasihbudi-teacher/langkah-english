@@ -84,7 +84,7 @@ Gunakan satu format per Rangkuman. Jika naskah satu bagian tidak memiliki susuna
 
 ## Urutan Penjelasan Bertahap dan bidang blok
 
-`js/lesson.js` menampilkan alat baca, lalu mengelompokkan blok `definition` sebagai pembuka. Sesudahnya muncul tujuan yang bisa dibuka, prasyarat jika ada, dan blok isi dalam urutan penulis. Semua blok `vocabulary` ditampilkan di bagian kosakata sesudah isi. Latihan ditampilkan dalam panel ketiga yang berdiri sendiri. Tindakan selesai, kuis lanjutan, navigasi materi, dan materi terkait tetap berada di bagian bersama setelah panel yang dipilih. `js/core.js` memetakan data blok ke HTML.
+`js/lesson.js` menampilkan alat baca, lalu mengelompokkan blok `definition` sebagai pembuka. Sesudahnya muncul tujuan yang bisa dibuka, prasyarat jika ada, dan blok isi dalam urutan penulis. Satu glosarium pembuka opsional memakai blok `vocabulary` dengan `"position":"opening"` dan tampil sebelum definisi. Blok `vocabulary` penutup diletakkan terakhir dalam JSON dan tampil sesudah isi. Latihan ditampilkan dalam panel ketiga yang berdiri sendiri. Tindakan selesai, kuis lanjutan, navigasi materi, dan materi terkait tetap berada di bagian bersama setelah panel yang dipilih. `js/core.js` memetakan data blok ke HTML.
 
 | Jenis blok akar | Isi dan tampilan |
 | --- | --- |
@@ -100,7 +100,7 @@ Gunakan satu format per Rangkuman. Jika naskah satu bagian tidak memiliki susuna
 | `checkpoint` | `id`, `prompt`, `translation`, tiga `choices`, tiga `translationChoices` berurutan, indeks `answer` 0–2, `hint`, dan `explanation`. Umpan balik langsung, tanpa nilai ujian. |
 | `reflection` | `prompt` Inggris, `translation` Indonesia, dan `answer` Indonesia. Jika diminta membandingkan A/B, tampilkan kedua contoh saat pertanyaan dibaca. |
 | `self_check` | `title`, `prompt`, `model` Inggris, `modelTranslation`, dan `criteria`. Jawaban ketikan untuk memeriksa diri. Model harus memenuhi instruksi yang diberikan. |
-| `vocabulary` | `title` dan `items` yang masing-masing berisi `english` dan `indonesian`. Pilih arti yang sesuai konteks. |
+| `vocabulary` | `title` dan `items` yang masing-masing berisi `english` dan `indonesian`. Gunakan `"position":"opening"` hanya untuk glosarium pembuka opsional. Pilih arti yang sesuai konteks. |
 | `summary` | `title` dan minimal dua string pada `items`. Ini adalah pengingat di dalam materi lengkap. |
 
 Schema di `data/schemas/lesson.schema.json` adalah kontrak penulisan. Perender juga mengenal representasi internal seperti `reference`; gunakan jenis yang diizinkan schema untuk JSON baru.

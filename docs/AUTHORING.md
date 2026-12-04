@@ -82,6 +82,12 @@ The new JSON block shapes are illustrated below. These blocks are supported in `
 
 Use `collapsed:true` for the optional longer-example group (rendered with a native accessible `<details>` element, initially closed). Typically provide at least 3 basics, 3 contrasts, and 2 contextual examples per lesson; verify every English sentence, translation, and teaching note individually.
 
+A lesson may start with one short bilingual glossary for terms or notation learners need during instruction. Use a `vocabulary` block with `"position":"opening"` and put it immediately before the `definition` in `blocks`. Keep the end-of-lesson `Bekal kosakata` block last in `blocks`, without `position`. It appears after the teaching content in the full lesson view. Practice has its own view.
+
+```json
+{"type":"vocabulary","position":"opening","title":"Istilah yang perlu dikenal","items":[{"english":"V1 (Verb 1)","indonesian":"bentuk dasar kata kerja"}]}
+```
+
 ```json
 {"type":"vocabulary","title":"Bekal kosakata","items":[{"english":"habit","indonesian":"kebiasaan"}]}
 ```

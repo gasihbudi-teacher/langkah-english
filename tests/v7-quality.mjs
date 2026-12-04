@@ -9,6 +9,8 @@ const allCatalog=JSON.parse(read('data/catalog.json'));
 const v7Ids=new Set(JSON.parse(read('data/v7-resource-ids.json')));
 const catalog={...allCatalog,resources:allCatalog.resources.filter(r=>v7Ids.has(r.id))};
 const rxId=/\b(apa|manakah|pilih|kalimat|yang|adalah|karena|menurut|setelah|dengan|paling|terjadi|menjadi|merujuk|berarti|termasuk|membuktikan|tidak|pada|dalam|penulis|sekolah|untuk|sebuah|siswa|saat|memilih|maka|antara|semua|hanya)\b/i;
+// These V13-E1 revisions use topic headings and may teach the contrast in the main lesson.
+const objectiveLedExamples=new Set(['reading-strategies','grade11-exposition','grade11-explanation','grade12-critical-reading']);
 let lessonCount=0, checkpointCount=0, answerItems=0, marked=0;
 const fingerprint=[];
 for(const m of catalog.resources){
@@ -24,18 +26,25 @@ for(const m of catalog.resources){
  if(m.id==='grade10-recount'){const check=d.blocks.find(b=>b.type==='checkpoint');assert(check&&check.translationChoices?.length===3);checkpointCount++;answerItems+=check.translationChoices.length;continue;}
  const [scaffold]=d.blocks.filter(b=>b.type==='scaffold');
  assert.ok(scaffold,`${m.id}: missing scaffold`);
- assert.equal(d.blocks[0].type,'definition',`${m.id}: definition must introduce lesson`);
+ const firstBlock=d.blocks[0];
+ const hasOpeningGlossary=firstBlock.type==='vocabulary'&&firstBlock.position==='opening';
+ assert.equal(d.blocks[hasOpeningGlossary?1:0]?.type,'definition',`${m.id}: definition must introduce the lesson after any opening glossary`);
  assert.ok(scaffold.steps.length>=2&&scaffold.steps.length<=20);
  assert.ok(scaffold.intro.length>=65,`${m.id}: introductory explanation too short`);
  assert.ok(scaffold.steps.every(x=>x.explanation.length>=35),`${m.id}: one microstep is too brief`);
  assert.ok(scaffold.steps.filter(s=>s.english).length>=2&&scaffold.steps.filter(s=>s.english).every(s=>s.indonesian&&s.why),`${m.id}: untranslated mini-example`);
  assert.ok(new Set(scaffold.steps.filter(s=>s.english).map(s=>s.english)).size>=2,`${m.id}: no progression`);
  assert.ok(!scaffold.steps.some(x=>rxId.test(x.english||'')),`${m.id}: Indonesian exercise example`);
- const baseIndex=d.blocks.findIndex(x=>x.type==='example_group'&&x.title.startsWith('1'));
- const compareIndex=d.blocks.findIndex(x=>x.type==='example_group'&&x.title.startsWith('2'));
  const checkIndex=d.blocks.findIndex(x=>x.type==='checkpoint');
  const reflectIndex=d.blocks.findIndex(x=>x.type==='reflection');
- assert.ok(baseIndex<checkIndex&&checkIndex<compareIndex&&compareIndex<reflectIndex,`${m.id}: guided content not scaffolded`);
+ if(objectiveLedExamples.has(m.id)){
+  const exampleIndex=d.blocks.findIndex(x=>x.type==='example_group'&&x.collapsed===false&&x.items.length>0);
+  assert.ok(exampleIndex>=0&&exampleIndex<checkIndex&&checkIndex<reflectIndex,`${m.id}: a worked example must precede the checkpoint and reflection`);
+ }else{
+  const baseIndex=d.blocks.findIndex(x=>x.type==='example_group'&&x.title.startsWith('1'));
+  const compareIndex=d.blocks.findIndex(x=>x.type==='example_group'&&x.title.startsWith('2'));
+  assert.ok(baseIndex>=0&&baseIndex<checkIndex&&checkIndex<compareIndex&&compareIndex<reflectIndex,`${m.id}: guided content not scaffolded`);
+ }
  const [check]=d.blocks.filter(x=>x.type==='checkpoint');
  assert.equal(check.id,'guided-'+m.id);
  assert.ok(check.prompt&&!rxId.test(check.prompt),`${m.id}: checkpoint prompt not in English`);

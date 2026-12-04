@@ -9,7 +9,7 @@ Date: 25 October 2026. This replaces the rigid V7/V8 lesson-opening template whi
 3. **Fuller synthesis immediately afterward** — 'Jadi, apa inti konsep ini?' explains how the form/function/strategy works and highlights important limits. Essential definitions, mistakes and rules are not tucked away inside an optional reference panel.
 4. **Further demonstrations** — at least 10 **distinct bilingual explained example cards** in every lesson, visible instead of folded by default, plus existing sentence breakdowns, contrast comparisons, readings and guided checkpoints. Some lessons contain additional older unglossed legacy examples, which should not be confused with the counted bilingual cards.
 5. **Recall and production** — formative checkpoints, reflections, an ungraded free-text self-check with a model answer, and existing scored English-only lesson exercises. Students must decide themselves whether their written response meets the criteria; the browser does not claim to grade it.
-6. **Bekal Kosakata last** — vocabulary is rendered after the lesson's independent exercise section. Critical terms can still be defined inline when they first matter.
+6. **Bekal Kosakata last** — final vocabulary follows the teaching content in the full lesson view. Use the optional opening glossary for terms learners need before the definition.
 
 ## Lesson methods
 
@@ -26,12 +26,12 @@ Two V8 Grade 9 passage quizzes had main-purpose answer keys pointing at demonstr
 
 ## Authoring conventions for future lessons
 
-- Start with `definition` and supply `title` + `text` in plain, kind Indonesian.
+- Start the teaching content with `definition` and supply `title` + `text` in plain, kind Indonesian. An optional opening glossary can precede it.
 - Follow with `scaffold` comprising as many steps as needed within 2–5, not a fixed three-stage template. Only include a full `english` sample if it also has a meaningful `indonesian` translation and a specific `why` note.
 - Put `synthesis` immediately after scaffold; add context and common misconceptions rather than merely repeating objectives.
 - Keep 10+ **different** fully translated and explained items inside `example_group` blocks. All essential worked examples should remain uncollapsed.
 - Add an open-response `self_check` with a topical prompt, English model, Indonesian model translation, and transparent criteria. It is ungraded and unsaved.
-- Keep exactly one `vocabulary` block, located last in JSON; the UI renders it below existing graded exercises.
+- Keep one final `vocabulary` block last in JSON. You may also put one glossary with `"position":"opening"` before the definition for terms learners need up front. The final block appears after the teaching content in the full lesson view. See the [current authoring guide](AUTHORING.md#v6-bilingual-formatting-and-structured-teaching-blocks).
 - Maintain `id`, referenced quizzes and historical student progress keys; future additions should not assume lesson/question counts are fixed.
 
 ## Review still recommended

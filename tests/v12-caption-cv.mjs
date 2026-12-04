@@ -20,7 +20,7 @@ for(const id of ['grade12-caption-text','grade12-curriculum-vitae']){
  assert.equal(l.blocks[0].type,'definition');assert.equal(l.blocks[1].type,'scaffold');assert.equal(l.blocks[2].type,'synthesis');
  assert.equal(l.blocks.at(-1).type,'vocabulary');
  const guide=l.blocks[1];
- assert.ok(guide.steps.length>=1,'A scaffold must have at least one purposeful step');
+ if(id==='grade12-caption-text')assert.equal(guide.steps.length,11,'Caption Text must retain its approved 11-step scaffold');
  assert.equal(new Set(guide.steps.map(s=>s.title.toLowerCase())).size,guide.steps.length);
  for(const st of guide.steps){
    assert.ok(st.title?.trim()&&st.explanation?.trim(),`${id}: every step needs a clear purpose and explanation`);
@@ -28,8 +28,8 @@ for(const id of ['grade12-caption-text','grade12-curriculum-vitae']){
    const hasAnswer=typeof st.checkAnswer==='string'&&st.checkAnswer.trim().length>0;
    assert.equal(hasCheck,hasAnswer,`${id}: check and answer must be paired`);
    if(id==='grade12-caption-text'){
-     for(const key of ['english','indonesian','why'])assert.ok(st[key]?.length>=8,`${id}: legacy caption step missing ${key}`);
-     assert.ok(hasCheck,`${id}: unchanged legacy caption scaffold retains its existing checks`);
+     for(const key of ['english','indonesian','why'])assert.ok(st[key]?.length>=8,`${id}: caption step missing ${key}`);
+     assert.ok(hasCheck,`${id}: approved caption scaffold retains its authored checks`);
    }else{
      assert.ok(!hasCheck,`${id}: pilot CV scaffold must keep checks after the teaching sequence`);
    }
@@ -59,4 +59,4 @@ assert.equal(cvGuide.steps.length,7,'Pilot CV has seven material-specific teachi
 assert.ok(cvGuide.steps.some(s=>/tujuan cv/i.test(s.title)));
 assert.ok(cvGuide.steps.some(s=>/privasi/i.test(s.title)));
 assert.ok(cv.blocks.find(b=>b.type==='self_check').criteria.includes('pribadi'));
-console.log('PASS V12 caption + pilot CV: catalogue, image, assessments and scoring preserved; caption scaffold unchanged; CV uses seven purposeful steps with independent practice after teaching and no embedded step checks.');
+console.log('PASS V12 caption + pilot CV: catalogue, image, assessments and scoring preserved; approved 11-step caption scaffold; CV uses seven purposeful steps with independent practice after teaching and no embedded step checks.');
