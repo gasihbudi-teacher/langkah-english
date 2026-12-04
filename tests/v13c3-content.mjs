@@ -1,15 +1,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
+import {assertHistoricalContent} from './helpers/historical-content.mjs';
 import {validateQuestion,score,isCorrect,isAnswered} from '../js/question-types.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p));
 const load=p=>JSON.parse(read(p));
 const cat=load('data/catalog.json');
 const baseline=load('tests/fixtures/v13c3-v13c2-content-sha256.json');
-const intentional=new Set([...load('tests/fixtures/v13e1-r4-intentional-content.json'),'data/lessons/grade9-reading.json']);for(const [p,digest] of Object.entries(baseline))if(!intentional.has(p))assert.equal(crypto.createHash('sha256').update(read(p)).digest('hex'),digest,`V13-C2 content changed: ${p}`);
+const intentional=new Set([...load('tests/fixtures/v13e1-r4-intentional-content.json'),'data/lessons/grade9-reading.json']);assertHistoricalContent(read,baseline,intentional,'V13-C2 content changed');
 assert.equal(Object.keys(baseline).length,105);
 const catalogFiles=new Set(cat.resources.map(resource=>resource.file));
 for(const file of Object.keys(baseline))assert.ok(catalogFiles.has(file),`Historical resource missing from the catalogue: ${file}`);

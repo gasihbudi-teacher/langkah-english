@@ -3,6 +3,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
+import {assertCurrentReadingStrategiesPractice} from './helpers/reading-strategies-practice.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 // V8 extends the catalogue; this historical regression test checks the untouched V7 baseline.
@@ -11,6 +12,7 @@ const baselineIds=new Set(JSON.parse(read('data/v7-resource-ids.json')));
 const cat={...allCatalog,resources:allCatalog.resources.filter(r=>baselineIds.has(r.id))};
 const lessons=cat.resources.filter(r=>r.type==='lesson');
 assert.equal(lessons.length,30);
+assertCurrentReadingStrategiesPractice(read);
 // V13-E1 revisions use objective-led examples, vocabulary and breakdowns.
 const shorterExampleSets=new Set(['reading-strategies','grade11-exposition','grade11-explanation']);
 const revisedVocabulary=new Set([...shorterExampleSets,'grade12-academic-vocab','advanced-grammar-analysis']);
@@ -54,9 +56,10 @@ for(const r of cat.resources){
  additions+=groups.reduce((n,g)=>n+g.items.length,0);groupsCount+=groups.length;
 }
 assert.ok(markedTerms>=300);
-assert.equal(fingerprintInputs.length,224);
+assert.equal(fingerprintInputs.length,225,'Includes rs2, added with the Reading Strategies practice revision in 207f159');
+// Fingerprint the current main question set; 207f159 revised Reading Strategies rs1 and added rs2.
 const fingerprint=crypto.createHash('sha256').update(JSON.stringify(fingerprintInputs)).digest('hex');
-assert.equal(fingerprint,'cbe9aecfde3c8b6ab9be4b6465bdbedcf226ca13482a3e8bf26fb12e58f7d62e','V5 questions or English answer positions changed');
+assert.equal(fingerprint,'1652229fbea26fcf42a144a767b0aa370546e64a105040d0bb017b65e55b48a6','V5 questions or English answer positions changed');
 assert.match(read('js/lesson.js'),/formatIdText\(q.explanation\)/,'Practice feedback must render safe highlighted terms');
 assert.match(read('css/style.css'),/\.english-term/);
 const core=read('js/core.js');
@@ -69,4 +72,4 @@ const escaped=formatIdText('Baca [[<img src=x onerror=alert(1)>]] & lanjut');
 assert.ok(escaped.includes('&lt;img')&&escaped.includes('&amp;')&&!escaped.includes('<img'));
 const rendered=blocks([{type:'example_group',title:'Contoh',collapsed:true,items:[{english:'She reads.',indonesian:'Dia membaca.',note:'[[She]] diikuti verb.'},{english:'He reads.',indonesian:'Dia membaca.',note:'Juga benar.'}]},{type:'summary',title:'Ringkasan',items:['[[verb]] benar','Pelajari ulang']}]);
 assert.match(rendered,/<details/);assert.match(rendered,/<summary/);assert.match(rendered,/lang="en"/);assert.match(rendered,/Dia membaca/);assert.match(rendered,/<aside/);
-console.log(`PASS V6: ${lessons.length} expanded lessons, ${additions} new explained examples, ${groupsCount} progressive groups, vocab/breakdown/recap, ${markedTerms} inline English labels; all 224 unaffected V5 baseline question records unchanged; renderer escapes HTML.`);
+console.log(`PASS V6: ${lessons.length} expanded lessons, ${additions} new explained examples, ${groupsCount} progressive groups, vocab/breakdown/recap, ${markedTerms} inline English labels; all 225 current question records, including revised Reading Strategies practice, fingerprinted; renderer escapes HTML.`);

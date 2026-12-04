@@ -1,25 +1,31 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
+import {assertHistoricalContent} from './helpers/historical-content.mjs';
 import {validateQuestion,score,isCorrect,isAnswered} from '../js/question-types.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p));
 const load=p=>JSON.parse(read(p));
 const cat=load('data/catalog.json');
 const baseline=load('tests/fixtures/v13c4-v13c3-content-sha256.json');
-const intentional=new Set([...load('tests/fixtures/v13e1-r4-intentional-content.json'),'data/lessons/grade9-reading.json']);for(const [p,digest] of Object.entries(baseline))if(!intentional.has(p))assert.equal(crypto.createHash('sha256').update(read(p)).digest('hex'),digest,`V13-C3 lesson/quiz changed: ${p}`);
+const intentional=new Set([...load('tests/fixtures/v13e1-r4-intentional-content.json'),'data/lessons/grade9-reading.json']);assertHistoricalContent(read,baseline,intentional,'V13-C3 lesson/quiz changed');
 assert.equal(Object.keys(baseline).length,109);
 const catalogFiles=new Set(cat.resources.map(resource=>resource.file));
 for(const file of Object.keys(baseline))assert.ok(catalogFiles.has(file),`Historical resource missing from the catalogue: ${file}`);
-// The design release records the complete stylesheet and both homepage sources.
-const home=load('tests/fixtures/design-r1-homepage-sha256.json');
-assert.deepEqual(Object.keys(home).sort(),['css/style.css','index.html','js/home.js']);
-for(const [file,digest] of Object.entries(home)){
- assert.equal(crypto.createHash('sha256').update(read(file)).digest('hex'),digest,`Design R1 component changed: ${file}`);
-}
-assert.match(read('css/style.css').toString(),/\/\* V13-E1 renderer correction:/,'Expected documented lesson-only CSS extension');
+// Design R1 hashes remain historical provenance, not whole-file gates.
+// The homepage shell/dashboard (9abe1e5), illustrated wheel and home behavior (aa0a8ab),
+// wheel destination update (9274c69), and reduced-motion integration (1a9e099)
+// intentionally evolved the homepage. Global/lesson CSS also changed in 617f7ba,
+// f09677b, 6334a13, 5178cdf and 4b631dd. Semantic behavior is covered by
+// tests/v13-homepage-redesign.mjs and the lesson presentation regressions.
+const designR1Baseline=load('tests/fixtures/design-r1-homepage-sha256.json');
+assert.deepEqual(Object.keys(designR1Baseline).sort(),['css/style.css','index.html','js/home.js'],'Keep the original Design R1 hashes as historical provenance');
+const lessonStyles=read('css/style.css').toString();
+// The V13-E1 CSS provenance was superseded by later renderer/layout work; assert behavior, not a comment.
+assert.match(lessonStyles,/\.english-term\{/,'English terminology styling must remain available');
+assert.match(lessonStyles,/\.lesson-translation \.translation-content\{white-space:pre-line\}/,'Authored Indonesian paragraph breaks must remain visible');
+assert.match(lessonStyles,/@media\(forced-colors:active\)/,'Lesson content must retain forced-colors support');
 assert.ok(cat.resources.length>=117);
 assert.ok(cat.resources.filter(x=>x.type==='lesson').length>=66);
 assert.ok(cat.resources.filter(x=>x.type==='quiz').length>=51);
@@ -87,4 +93,4 @@ assert.match(i18n,/Ten TKA modules and three practice simulations are available/
 assert.match(i18n,/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);
 for(const id of [...ids,'tka-classify-outline-summarize-synthesize','tka-context-vocabulary-reference-connectors','tka-implied-ideas-audience-purpose-message','tka-inference-cause-character-prediction'])assert(tka.includes(id),`TKA page does not publish ${id}`);
 for(const f of ['css/style.css','js/home.js','tests/v13-homepage-redesign.mjs'])assert(fs.existsSync(path.join(root,f)),`Homepage redesign component missing: ${f}`);
-console.log('PASS V13-C4: TKA-07/TKA-08 add 22 steps, 20 explained cards, 6 embedded practices and 24 mixed-format questions; A2/B1 full passages, exact evidence, balanced answer keys, bilingual QA, scoring, all non-remediated V13-C3 lesson/quiz files and full Design R1 homepage fingerprints verified');
+console.log('PASS V13-C4: TKA-07/TKA-08 add 22 steps, 20 explained cards, 6 embedded practices and 24 mixed-format questions; A2/B1 full passages, exact evidence, balanced answer keys, bilingual QA, scoring, all non-remediated V13-C3 lesson/quiz files verified; homepage semantics are covered separately');

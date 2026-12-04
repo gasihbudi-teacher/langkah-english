@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
+import {assertHistoricalContent} from './helpers/historical-content.mjs';
 import {validateQuestion,score,isCorrect,isAnswered} from '../js/question-types.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -12,16 +12,16 @@ const cat=load('data/catalog.json');
 
 const baseline=load('tests/fixtures/v13d-v13c5-content-sha256.json');
 const intentional=new Set([...load('tests/fixtures/v13e1-r4-intentional-content.json'),'data/lessons/grade9-reading.json']);
-for(const [p,digest] of Object.entries(baseline))if(!intentional.has(p))assert.equal(crypto.createHash('sha256').update(read(p)).digest('hex'),digest,`V13-C5 content changed: ${p}`);
+assertHistoricalContent(read,baseline,intentional,'V13-C5 content changed');
 assert.equal(Object.keys(baseline).length,117);
 const catalogFiles=new Set(cat.resources.map(resource=>resource.file));
 for(const file of Object.keys(baseline))assert.ok(catalogFiles.has(file),`Historical resource missing from the catalogue: ${file}`);
-// The design release records the complete stylesheet and both homepage sources.
-const home=load('tests/fixtures/design-r1-homepage-sha256.json');
-assert.deepEqual(Object.keys(home).sort(),['css/style.css','index.html','js/home.js']);
-for(const [file,digest] of Object.entries(home)){
- assert.equal(crypto.createHash('sha256').update(read(file)).digest('hex'),digest,`Design R1 component changed: ${file}`);
-}
+// Design R1 hashes remain historical provenance, not whole-file gates.
+// The homepage shell/dashboard (9abe1e5), illustrated wheel and home behavior (aa0a8ab),
+// wheel destination update (9274c69), and reduced-motion integration (1a9e099)
+// intentionally evolved the homepage. Global/lesson CSS also changed in 617f7ba,
+// f09677b, 6334a13, 5178cdf and 4b631dd. Semantic behavior is covered by
+// tests/v13-homepage-redesign.mjs and the lesson presentation regressions.
 
 assert.ok(cat.resources.length>=124,'V13-E1 catalogue inventory is incomplete');
 assert.ok(cat.resources.filter(r=>r.type==='lesson').length>=66,'V13-E1 lesson inventory is incomplete');
@@ -51,4 +51,4 @@ assert.equal(totalQuestions,90);
 const page=read('tka.html').toString(),tka=read('js/tka.js').toString(),i18n=read('js/i18n.js').toString();
 assert.match(page,/id="tka-mock-list"/);assert.match(page,/data-i18n="tkaSimulationsKicker"/);assert.match(page,/30 soal, enam bacaan, dan timer 45 menit/);assert.match(tka,/mockIds=\['tka-mock-a','tka-mock-b','tka-mock-c'\]/);for(const id of ids)assert(tka.includes(id),`TKA page does not publish ${id}`);assert.match(i18n,/Three original, unofficial simulations/);assert.match(i18n,/Tiga simulasi orisinal dan tidak resmi/);assert.match(i18n,/Ten TKA modules and three practice simulations are available/);assert.match(i18n,/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);
 for(const f of ['index.html','css/style.css','js/home.js','tests/v13-homepage-redesign.mjs'])assert(fs.existsSync(path.join(root,f)),`Homepage component missing: ${f}`);
-console.log('PASS V13-D: three original 30-question/45-minute unofficial simulations; 18 original A2/B1 passages; 90 mixed-format items; exact evidence, Indonesian feedback, balanced single-answer keys, scoring; all non-remediated V13-C5 lesson/quiz files and full Design R1 homepage fingerprints verified');
+console.log('PASS V13-D: three original 30-question/45-minute unofficial simulations; 18 original A2/B1 passages; 90 mixed-format items; exact evidence, Indonesian feedback, balanced single-answer keys, scoring; all non-remediated V13-C5 lesson/quiz files verified; homepage semantics are covered separately');

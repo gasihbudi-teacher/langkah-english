@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {assertCurrentReadingStrategiesPractice} from './helpers/reading-strategies-practice.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 // V8 extends the catalogue; this historical regression test checks the untouched V7 baseline.
@@ -31,9 +32,12 @@ for(const resource of cat.resources){
   assert.ok(Math.max(...totals)-Math.min(...totals)<=1,`Answers clumped: ${resource.id}, ${totals.join(',')}`);
  }
 }
+// Commit 207f159 deliberately revised Reading Strategies rs1 and added rs2.
+assertCurrentReadingStrategiesPractice(read);
+
 // V13-E1 re-authored Grade 9 Narrative. Keep its questions in the language checks.
 assert.equal(revisedNarrative,3,'Grade 9 Narrative must retain its three authored practice items');
-assert.equal(all-revisedNarrative,224,'V5 question inventory outside Grade 9 Narrative changed');
+assert.equal(all-revisedNarrative,225,'V5 inventory includes the approved Reading Strategies rs2 addition from 207f159');
 assert.equal(promptTranslated,all);
 for(const id of ['utbk-mock-a','utbk-mock-b','utbk-mock-c','utbk-reading-lab']){
  const d=JSON.parse(read('data/quizzes/'+id+'.json'));

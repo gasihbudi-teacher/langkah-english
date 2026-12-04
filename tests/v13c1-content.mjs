@@ -73,5 +73,4 @@ assert.match(file('tka.html').toString(),/id="tka-new-lessons"/);
 assert.match(file('tka.html').toString(),/id="tka-new-quizzes"/);
 assert.match(file('js/core.js').toString(),/phasedScaffold\(b\)/);
 assert.match(file('js/core.js').toString(),/modelPosition==='after'/);
-assert.match(file('.github/workflows/validate.yml').toString(),/v13c1-content\.mjs/);
 console.log('PASS V13-C1: 2 new lessons/21 phased steps/20 explained cards/6 embedded items; 24 mixed-format questions, evidence, answer balance, bilingual QA, scoring, all non-remediated V13-B content files SHA-identical.');

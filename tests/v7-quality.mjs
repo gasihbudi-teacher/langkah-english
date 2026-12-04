@@ -3,11 +3,13 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 import crypto from 'node:crypto';
+import {assertCurrentReadingStrategiesPractice} from './helpers/reading-strategies-practice.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const allCatalog=JSON.parse(read('data/catalog.json'));
 const v7Ids=new Set(JSON.parse(read('data/v7-resource-ids.json')));
 const catalog={...allCatalog,resources:allCatalog.resources.filter(r=>v7Ids.has(r.id))};
+assertCurrentReadingStrategiesPractice(read);
 const rxId=/\b(apa|manakah|pilih|kalimat|yang|adalah|karena|menurut|setelah|dengan|paling|terjadi|menjadi|merujuk|berarti|termasuk|membuktikan|tidak|pada|dalam|penulis|sekolah|untuk|sebuah|siswa|saat|memilih|maka|antara|semua|hanya)\b/i;
 // These V13-E1 revisions use topic headings and may teach the contrast in the main lesson.
 const objectiveLedExamples=new Set(['reading-strategies','grade11-exposition','grade11-explanation','grade12-critical-reading']);
@@ -61,8 +63,9 @@ for(const m of catalog.resources){
  checkpointCount++;answerItems+=check.translationChoices.length;
 }
 assert.equal(lessonCount,30);assert.equal(checkpointCount,28);assert.equal(answerItems,84);
-assert.equal(fingerprint.length,224);
-assert.equal(crypto.createHash('sha256').update(JSON.stringify(fingerprint)).digest('hex'),'cbe9aecfde3c8b6ab9be4b6465bdbedcf226ca13482a3e8bf26fb12e58f7d62e');
+// The current main baseline includes the 207f159 rs1 revision and rs2 addition.
+assert.equal(fingerprint.length,225,'Includes rs2, added with the Reading Strategies practice revision in 207f159');
+assert.equal(crypto.createHash('sha256').update(JSON.stringify(fingerprint)).digest('hex'),'1652229fbea26fcf42a144a767b0aa370546e64a105040d0bb017b65e55b48a6');
 // Test renderer: V7 markup must escape input, keep terms in English and hide solutions until answered.
 const excerpt=read('js/core.js').split('// V6: explicit')[1];
 assert.ok(excerpt);
@@ -91,4 +94,4 @@ assert.match(lesson,/const guidedAnswers=new Map\(\)/);
 assert.match(lesson,/d\.blocks\.filter\(b=>b\.type==='definition'\)/);
 assert.match(lesson,/guidedAnswers\.set/);
 assert.match(lesson,/formatIdText\(q.explanation\)/);
-console.log(`PASS V7 historical baseline: 27 unchanged V7 lesson guides retain their original formative checks/reflections; the re-authored Grade 10 descriptive lesson passes the compatible structural checks; re-authored Grade 9 lessons use dedicated V13-E1 regressions; 224 unaffected baseline question records unchanged.`);
+console.log(`PASS V7 historical baseline: 27 unchanged V7 lesson guides retain their original formative checks/reflections; the re-authored Grade 10 descriptive lesson passes the compatible structural checks; re-authored Grade 9 lessons use dedicated V13-E1 regressions; 225 current question records, including the Reading Strategies practice revision, remain fingerprinted.`);
