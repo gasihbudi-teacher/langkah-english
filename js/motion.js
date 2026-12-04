@@ -8,7 +8,7 @@ if (reducedMotion?.matches || !('IntersectionObserver' in window)) {
 
   const revealSelector = [
     '.site-header .logo', '.site-header .nav-actions', '.site-header .nav-toggle',
-    '.dashboard-welcome', '.home-search', '#learning-choices', '.dashboard-grid > *',
+    '.dashboard-welcome', '.home-search', '.home-featured-card', '.home-pathway-nav', '.home-browse-heading', '.home-rail', '.home-rail-card', '#learning-choices', '.dashboard-grid > *',
     '.home-choice-section', '#my-progress', '.pathway-hero', '.path-library',
     '.pathway-sections > *', '.catalog-group', '.topic-fold', '.tka-directory',
     '.tka-overview', '.search-intro', '.search-screen', '.reading-intro',

@@ -142,7 +142,7 @@ Open http://localhost:8000. Python is only a local preview convenience, not a pr
 
 ## Pages and modules
 
-- index.html — homepage, lesson pathway links, progress, diagnostics and recent activity.
+- index.html — featured homepage, six learning-path links, horizontal lesson collections, local progress and backup.
 - grammar.html, utbk.html, school.html — grouped lists for all published materials; no on-page filters.
 - search.html — dedicated sitewide text search (the only main search field).
 - lesson.html?id=RESOURCE_ID — universal lesson renderer and embedded English-first practice with optional Indonesian glosses.
@@ -150,7 +150,7 @@ Open http://localhost:8000. Python is only a local preview convenience, not a pr
 - results.html?attempt=ATTEMPT_ID — locally stored results with answer choices, explanations, evidence and passages.
 - css/style.css — shared responsive styles, keyboard focus, mobile layout.
 - js/core.js — loading, validation, escaping, block rendering, scoring and progress repository.
-- js/home.js, pathway.js, search.js, lesson.js, quiz.js, results.js, translations.js — page controllers and optional translation renderer.
+- js/home.js, pathway.js, search.js, lesson.js, quiz.js, results.js, translations.js — page controllers and optional translation renderer. The homepage builds its learning rails from the central catalogue.
 - data/catalog.json — the sole resource index and editable topic taxonomy.
 - data/lessons and data/quizzes — educational files.
 - data/schemas — JSON schemas describing the authoring contract.
@@ -206,13 +206,15 @@ Scores = correct / total × 100, rounded to the nearest integer. All items have 
 
 ## Accessibility and future integration
 
-Semantic headings, labeled filters, keyboard-operable buttons, visible focus, skip navigation, text-based progress and responsive passage layouts are included. Test with your target screen readers and mobile devices before a large rollout; no formal WCAG certification is claimed. No external fonts or images are required.
+Semantic headings, labeled filters, keyboard-operable buttons, visible focus, skip navigation, text-based progress and responsive passage layouts are included. Homepage collections support touch scrolling, arrow-key navigation and reduced-motion preferences. Test with your target screen readers and mobile devices before a large rollout; no formal WCAG certification is claimed. No external fonts or images are required.
 
 The progress repository interface in core.js isolates storage access for a future cloud adapter. Catalog IDs, explicit placements, lesson blocks, question IDs and attempt snapshots provide boundaries for recommendations, accounts, analytics, flashcards and an admin CMS. These features are not implemented. Cloud sync should handle consent, user identity, migration, conflict resolution and access controls rather than simply copying localStorage to a public database.
 
 ## Validation and acceptance
 
 Run `python tools/validate.py` for file, link, ID, block, answer-range and evidence checks. If Node is available, `node tests/scoring.mjs` tests scoring with all-correct, all-wrong, mixed and unanswered submissions plus invalid quiz rejection. Neither tool is required for hosting.
+
+Optional homepage browser smoke (requires Python Playwright and Chromium): `python tests/homepage-browser-smoke.py`. It checks the desktop learning rails, carousel buttons and arrow keys, bilingual labels, local continuation, backup controls, and mobile navigation/overflow.
 
 Manual checks: filter pathways and grades; open both lesson styles; read Indonesian teaching explanations; answer inline practice; mark completed and refresh; choose both quiz modes; navigate, flag and resume; submit with unanswered items; inspect review and retake; let a timer expire; test a nonexistent resource; inspect 390px and desktop widths. Missing/invalid resources display an actionable library link rather than a blank page.
 
