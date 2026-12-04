@@ -150,29 +150,22 @@ body {
 }
 .home-rail-track::-webkit-scrollbar { display: none; }
 .home-rail-card {
-  display: flex; flex-direction: column; min-width: 0; min-height: 300px; overflow: hidden;
+  display: flex; flex-direction: column; min-width: 0; min-height: 182px; overflow: hidden;
   border: 1px solid #ffffff16; border-radius: 13px; color: #f4f1f7; background: #211f27;
   box-shadow: 0 6px 18px #0002; text-decoration: none; scroll-snap-align: start;
   transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 .home-rail-card:hover, .home-rail-card:focus-visible { z-index: 2; transform: translateY(-5px) scale(1.025); border-color: #ffffff65; color: #fff; box-shadow: 0 16px 34px #0007; }
-.home-card-cover {
-  position: relative; display: grid; place-items: center; flex: none; height: 128px; overflow: hidden;
-  background: linear-gradient(135deg, #293e63, #405b87 58%, #7189ad);
+.home-rail-card::before {
+  content: ""; display: block; width: 36px; height: 4px; flex: none;
+  margin: 15px 15px 0; border-radius: 4px; background: var(--card-accent, #c6b1ee);
 }
-.home-card-cover::before, .home-card-cover::after { content: ""; position: absolute; border: 1px solid #ffffff2a; border-radius: 50%; }
-.home-card-cover::before { width: 170px; height: 170px; transform: translate(25px, 22px); }
-.home-card-cover::after { width: 120px; height: 120px; transform: translate(25px, 22px); }
-.home-rail-card[data-track="school"] .home-card-cover { background: linear-gradient(135deg, #5a3b38, #876042 60%, #b58a5a); }
-.home-rail-card[data-track="utbk"] .home-card-cover { background: linear-gradient(135deg, #25475a, #35657c 60%, #6d8e9b); }
-.home-rail-card[data-track="tka"] .home-card-cover { background: linear-gradient(135deg, #45344e, #725176 60%, #a7798b); }
-.home-rail-card[data-track="sas"] .home-card-cover { background: linear-gradient(135deg, #254d42, #3c7b65 60%, #80a78c); }
-.home-rail-card[data-track="text-based"] .home-card-cover { background: linear-gradient(135deg, #244a4b, #39736d 60%, #85aaa0); }
-.home-card-cover .path-art { position: relative; z-index: 1; width: 78%; height: 86%; object-fit: contain; filter: drop-shadow(0 8px 8px #0003); transition: transform 220ms ease; }
-.home-rail-card:hover .home-card-cover .path-art, .home-rail-card:focus-visible .home-card-cover .path-art { transform: scale(1.09) rotate(-3deg); }
-.home-card-index { position: absolute; z-index: 2; top: 10px; left: 11px; color: #ffffffb8; font: 800 .72rem/1 var(--body); letter-spacing: .08em; }
-.home-card-type { position: absolute; z-index: 2; right: 9px; bottom: 9px; padding: 4px 7px; border: 1px solid #ffffff55; border-radius: 4px; color: #fff; background: #14121955; font-size: .6rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.home-card-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; min-width: 0; padding: 12px 13px 13px; }
+.home-rail-card[data-track="school"] { --card-accent: #f3cc91; }
+.home-rail-card[data-track="utbk"] { --card-accent: #f2b7a6; }
+.home-rail-card[data-track="tka"] { --card-accent: #d6bfe9; }
+.home-rail-card[data-track="sas"] { --card-accent: #a9dcc9; }
+.home-rail-card[data-track="text-based"] { --card-accent: #9dcfe3; }
+.home-card-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; min-width: 0; padding: 10px 15px 14px; }
 .home-card-meta { display: flex; flex-wrap: wrap; gap: 5px; color: #c6c0cc; font-size: .64rem; font-weight: 700; letter-spacing: .025em; }
 .home-card-copy h3 { display: -webkit-box; overflow: hidden; min-height: 2.55em; margin: 7px 0 5px; color: #fff; font: 750 .91rem/1.28 var(--body); letter-spacing: -.025em; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 .home-card-copy p { display: -webkit-box; overflow: hidden; min-height: 3.9em; margin: 0; color: #b9b3c0; font-size: .73rem; line-height: 1.45; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
@@ -236,8 +229,6 @@ body {
   .home-browse-heading { align-items: flex-start; }
   .home-browse-link { display: none; }
   .home-rail-track { grid-auto-columns: clamp(165px, 35vw, 195px); gap: 11px; }
-  .home-rail-card { min-height: 288px; }
-  .home-card-cover { height: 116px; }
   .home-progress .history-layout { grid-template-columns: minmax(0,1fr); }
 }
 @media (max-width: 480px) {
@@ -263,11 +254,6 @@ body {
   .home-rail-all { display: none; }
   .home-rail-control { width: 31px; min-height: 31px; }
   .home-rail-track { grid-auto-columns: 160px; gap: 9px; }
-  .home-rail-card { min-height: 280px; }
-  .home-card-cover { height: 108px; }
-  .home-card-copy { padding: 10px; }
-  .home-card-copy h3 { font-size: .82rem; }
-  .home-card-copy p { font-size: .68rem; }
   .home-progress { padding: 16px 13px; }
   .home-progress-heading { align-items: flex-start; }
   .home-local-badge { font-size: .62rem; }
@@ -282,5 +268,4 @@ body {
 }
 @media (forced-colors: active) {
   .home-rail-card, .home-pathway-nav a, .home-rail-control, .home-button { border: 1px solid CanvasText; }
-  .home-card-cover { forced-color-adjust: none; }
 }

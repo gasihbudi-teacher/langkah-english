@@ -1,4 +1,4 @@
-import {getCatalog,esc,link,progress,error,quizDrafts,icon,pathIllustration,resourceStatus} from './core.js';
+import {getCatalog,esc,link,progress,error,quizDrafts,icon,resourceStatus} from './core.js';
 import {t,initI18n,onLanguageChange,language} from './i18n.js';
 import {setupBackup} from './backup.js';
 
@@ -28,16 +28,11 @@ try{
     document.querySelector('#home-primary-link').href=href;
   }
 
-  function renderCard(resource,path,index,record,drafts){
+  function renderCard(resource,path,record,drafts){
     const kind=resource.type==='lesson'?'homeCardLesson':resource.kind==='test'?'homeCardTest':'homeCardPractice';
     const difficulty=t('difficulty'+resource.difficulty)||resource.difficulty;
     const href=link(resource.id,resource.type);
     return `<a class="home-rail-card" data-track="${esc(path)}" href="${esc(href)}">
-      <div class="home-card-cover" aria-hidden="true">
-        <span class="home-card-index">${String(index+1).padStart(2,'0')}</span>
-        ${pathIllustration(path)}
-        <span class="home-card-type">${t(kind)}</span>
-      </div>
       <div class="home-card-copy">
         <div class="home-card-meta"><span>${esc(difficulty)}</span><span aria-hidden="true">·</span><span>${t(kind)}</span></div>
         <h3>${esc(resource.title)}</h3>
@@ -71,7 +66,7 @@ try{
           </div>
         </header>
         <div class="home-rail-track" id="track-${rail.id}" tabindex="0" aria-label="${esc(title)}">
-          ${items.map((resource,index)=>renderCard(resource,rail.path,index,record,drafts)).join('')}
+          ${items.map(resource=>renderCard(resource,rail.path,record,drafts)).join('')}
         </div>
       </section>`;
     }).join('');
