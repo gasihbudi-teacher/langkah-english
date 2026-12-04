@@ -1,6 +1,7 @@
 import {getCatalog,esc,link,progress,error,quizDrafts,icon,resourceStatus} from './core.js';
 import {t,initI18n,onLanguageChange,language} from './i18n.js';
 import {setupBackup} from './backup.js';
+import {homeThumbnails,homeThumbnailFallbacks} from './home-thumbnails.mjs';
 
 initI18n();
 try{
@@ -19,16 +20,28 @@ try{
   const railContainer=document.querySelector('#home-rails');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  const railLabelKeys={grammar:'navGrammar',school:'navSchool',utbk:'navUtbk',tka:'navTka',sas:'navSas','text-based':'navTextBased'};
+
   function renderCard(resource,path,record,drafts){
     const href=link(resource.id,resource.type);
-    const symbol=resource.type==='quiz'?'pen':path==='grammar'?'book':'open-book';
+    const thumbnail=homeThumbnails[resource.id]||homeThumbnailFallbacks[path]||'reading-strategies';
     const hasProgress=resource.type==='lesson'
       ? Boolean(record.lessons[resource.id])
       : drafts.has(resource.id) || record.attempts.some(attempt=>attempt.resourceId===resource.id);
-    return `<a class="home-rail-card" data-track="${esc(path)}" href="${esc(href)}">
-      <div class="home-card-heading"><span class="home-card-icon" aria-hidden="true">${icon(symbol)}</span><h3>${esc(resource.title)}</h3></div>
-      ${resource.description ? `<p>${esc(resource.description)}</p>` : ''}
-      ${hasProgress ? `<div class="home-card-footer">${resourceStatus(resource,record,drafts)}</div>` : ''}
+    const accessibleDescription=[resource.title,resource.description].filter(Boolean).join('. ');
+    return `<a class="home-rail-card" data-track="${esc(path)}" data-thumbnail="${esc(thumbnail)}" href="${esc(href)}" aria-label="${esc(accessibleDescription)}">
+      <span class="home-card-art">
+        <img src="assets/home-thumbnails/${esc(thumbnail)}.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="640" height="360">
+        <span class="home-card-shade" aria-hidden="true"></span>
+        <span class="home-card-topline">
+          <span class="home-card-category">${t(railLabelKeys[path]||'lesson')}</span>
+          <span class="home-card-type">${t(resource.type==='quiz'?'quiz':'lesson')}</span>
+        </span>
+        <span class="home-card-content">
+          <span class="home-card-title">${esc(resource.title)}</span>
+          ${hasProgress ? `<span class="home-card-status">${resourceStatus(resource,record,drafts)}</span>` : ''}
+        </span>
+      </span>
     </a>`;
   }
 

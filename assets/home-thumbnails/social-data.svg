@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#29394a"/><stop offset="1" stop-color="#536d7b"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#e9bd87" stop-opacity=".35"/><stop offset="1" stop-color="#e9bd87" stop-opacity="0"/></radialGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17232d" stop-opacity=".05"/><stop offset="1" stop-color="#101820" stop-opacity=".55"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="7" result="blur"/><feOffset dy="8" result="offset"/><feComponentTransfer in="offset"><feFuncA type="linear" slope=".25"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grain" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="3" cy="5" r="1" fill="#fff" opacity=".11"/><circle cx="21" cy="19" r=".8" fill="#fff" opacity=".08"/><path d="M28 4 l3 2" stroke="#fff" opacity=".06"/></pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="500" cy="72" r="235" fill="url(#glow)"/>
+  <circle cx="104" cy="310" r="175" fill="#e9bd87" opacity=".055"/>
+  <path d="M0 275 Q158 236 320 277 T640 252 V360 H0Z" fill="url(#desk)"/>
+  <path d="M0 277 Q158 238 320 280 T640 254" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".09"><path d="M32 56 H156 M32 68 H104 M500 290 H602"/><circle cx="580" cy="64" r="3"/><circle cx="602" cy="82" r="2"/><circle cx="54" cy="238" r="3"/></g>
+  <g transform="translate(220 85) scale(1.18)" filter="url(#shadow)">
+      <rect width="184" height="148" rx="13" fill="#eee5d7" stroke="#c7b9a6" stroke-width="4"/>
+      <path d="M28 22 V120 H160" fill="none" stroke="#596a70" stroke-width="4" stroke-linecap="round"/>
+      <rect x="46" y="82" width="20" height="38" rx="4" fill="#e6bd85"/>
+      <rect x="80" y="60" width="20" height="60" rx="4" fill="#87b8aa"/>
+      <rect x="114" y="36" width="20" height="84" rx="4" fill="#b7a0c9"/>
+      <path d="M40 70 Q82 10 151 31" fill="none" stroke="#b87d69" stroke-width="5" stroke-linecap="round" stroke-dasharray="7 8"/>
+    </g><g transform="translate(490 210)" filter="url(#shadow)">
+      <circle r="57" fill="#6b9a9c" stroke="#e8e0d2" stroke-width="7"/>
+      <path d="M-56 -30 Q-27 -61 -4 -40 L8 -13 L-13 0 L-28 29 L-54 18Z M22 -51 L54 -36 L43 -5 L22 7 L16 -17Z M4 20 L35 23 L51 49 L23 61 L2 43Z" fill="#e6c38e" opacity=".95"/>
+      <ellipse rx="24.509999999999998" ry="57" fill="none" stroke="#e8e0d2" stroke-width="3" opacity=".7"/>
+      <path d="M-57 0 H57 M-48.449999999999996 -27.36 Q0 -12.540000000000001 48.449999999999996 -27.36 M-48.449999999999996 27.36 Q0 12.540000000000001 48.449999999999996 27.36" fill="none" stroke="#e8e0d2" stroke-width="3" opacity=".7"/>
+    </g>
+  <rect width="640" height="360" fill="url(#grain)" opacity=".42"/>
+</svg>

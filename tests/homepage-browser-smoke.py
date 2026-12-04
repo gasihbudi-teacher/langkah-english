@@ -14,7 +14,7 @@ from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 JS = ROOT / "js"
-MODULES = ["i18n.js", "question-types.mjs", "core.js", "backup-format.mjs", "backup.js"]
+MODULES = ["i18n.js", "question-types.mjs", "core.js", "backup-format.mjs", "backup.js", "home-thumbnails.mjs"]
 
 
 def module_wrap(name: str) -> str:
@@ -116,6 +116,14 @@ async def run():
         results["pathway_links"] = await page.locator("#learning-choices a").count()
         results["catalog_rails"] = await page.locator(".home-rail").count()
         results["catalog_cards"] = await page.locator(".home-rail-card").count()
+        results["thumbnail_images"] = await page.locator(".home-card-art img").count()
+        results["thumbnail_paths_local"] = await page.locator(".home-card-art img").evaluate_all(
+            "imgs => imgs.every(img => img.getAttribute('src').startsWith('assets/home-thumbnails/'))"
+        )
+        results["thumbnail_alt_text_decorative"] = await page.locator(".home-card-art img").evaluate_all(
+            "imgs => imgs.every(img => img.getAttribute('alt') === '' && img.getAttribute('aria-hidden') === 'true')"
+        )
+        results["card_titles_visible"] = await page.locator(".home-card-title").count()
         results["browse_href"] = await page.locator("#home-primary-link").get_attribute("href")
         results["new_learner_continue_hidden"] = await page.locator("#continue-section").evaluate("el => el.hidden")
 
@@ -175,6 +183,9 @@ async def run():
         assert results["pathway_links"] == 6
         assert results["catalog_rails"] == 6
         assert results["catalog_cards"] >= 50
+        assert results["thumbnail_images"] == results["catalog_cards"]
+        assert results["thumbnail_paths_local"] and results["thumbnail_alt_text_decorative"]
+        assert results["card_titles_visible"] == results["catalog_cards"]
         assert results["browse_href"] == "#home-rails"
         assert results["new_learner_continue_hidden"]
         assert results["start_rail_overflows"]
