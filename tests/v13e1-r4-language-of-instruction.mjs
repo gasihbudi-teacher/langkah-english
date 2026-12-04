@@ -9,7 +9,7 @@ const cat=load('data/catalog.json');
 const i18nSource=read('js/i18n.js')+'\nexport {dictionary};';
 const {dictionary}=await import('data:text/javascript;base64,'+Buffer.from(i18nSource).toString('base64'));
 assert.deepEqual(Object.keys(dictionary.en).sort(),Object.keys(dictionary.id).sort(),'EN/ID interface dictionaries must remain in parity');
-for(const k of ['mainNavigation','homeLink','interfaceLanguage','levelBeginner','levelIntermediate','levelAdvanced','difficultyBeginner','difficultyIntermediate','difficultyAdvanced','lessonPracticeInstruction','modelTranslationLabel','checkpointInstruction','checkpointEnglishVersion','checkpointChoiceHelp','reflectionEnglishVersion','explanationHeading','learningSections','modelPassage','guidedLearning','questionGroup','answerPractice','visualSupport','tkaOrientationKicker','tkaModulesKicker','tkaSupportKicker','tkaRoadmapKicker','tkaPracticeKicker','tkaSimulationsKicker'])assert.ok(dictionary.id[k],`Missing Indonesian language-support key ${k}`);
+for(const k of ['mainNavigation','homeLink','interfaceLanguage','levelBeginner','levelIntermediate','levelAdvanced','difficultyBeginner','difficultyIntermediate','difficultyAdvanced','lessonPracticeInstruction','modelTranslationLabel','checkpointInstruction','checkpointEnglishVersion','checkpointChoiceHelp','reflectionEnglishVersion','explanationHeading','learningSections','modelPassage','guidedLearning','questionGroup','answerPractice','visualSupport','tkaOrientationKicker','tkaModulesKicker','tkaSupportKicker','tkaPracticeKicker','tkaSimulationsKicker'])assert.ok(dictionary.id[k],`Missing Indonesian language-support key ${k}`);
 assert.match(read('js/i18n.js'),/let current='id'/,'First-visit interface language must be Indonesian');
 assert.match(read('js/i18n.js'),/data-i18n-aria/,'Accessible labels must follow the selected interface language');
 
@@ -87,6 +87,6 @@ for(const page of ['grammar.html','school.html','search.html','tka.html','utbk.h
  const html=read(page);assert.match(html,/<html lang="id"/);assert.match(html,/data-i18n-aria="mainNavigation"/);assert.match(html,/data-i18n-aria="interfaceLanguage"/);
 }
 assert.match(read('grammar.html'),/data-i18n="levelBeginner"/);
-for(const k of ['tkaOrientationKicker','tkaModulesKicker','tkaSupportKicker','tkaRoadmapKicker','tkaPracticeKicker','tkaSimulationsKicker'])assert.match(read('tka.html'),new RegExp(`data-i18n="${k}"`));
+for(const k of ['tkaOrientationKicker','tkaModulesKicker','tkaSupportKicker','tkaPracticeKicker','tkaSimulationsKicker'])assert.match(read('tka.html'),new RegExp(`data-i18n="${k}"`));
 assert.match(read('tka.html'),/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);
 console.log(`PASS R4 language-of-instruction: ${lessons.length} lessons, ${steps} scaffold steps (${checks} purposeful checks), ${models} bilingual models, ${exampleItems} bilingual example cards, ${checkpoints} Indonesian-first checkpoints, ${reflections} Indonesian-first reflections, ${selfChecks} Indonesian self-checks, ${qCount} standalone quiz questions + ${embeddedCount} embedded practice items; default-ID feedback and navigation verified.`);

@@ -17,7 +17,6 @@ export const tkaModules=[
 const supportIds=['sentence-structure','reading-bridge','reading-strategies','grade12-critical-reading','grade11-exposition-evidence','grade12-compare-arguments','grade10-descriptive','grade9-narrative'];
 const modules=document.querySelector('#tka-module-list');
 const target=document.querySelector('#tka-support-list');
-const newLessons=document.querySelector('#tka-new-lessons');
 const newQuizzes=document.querySelector('#tka-new-quizzes');
 const newMocks=document.querySelector('#tka-mock-list');
 const mockIds=['tka-mock-a','tka-mock-b','tka-mock-c'];
@@ -43,12 +42,11 @@ function draw(){
   const paths=published[id];
   const lesson=paths?tkaLessons.find(x=>x.id===paths[0]):null;
   const quiz=paths?tkaQuizzes.find(x=>x.id===paths[1]):null;
-  return `<li class="tka-module"><span class="tka-module-code">${esc(id)}</span><strong>${esc(title)}</strong>${lesson&&quiz?`<div class="tka-available"><a href="${link(lesson.id,'lesson')}">${esc(t('tkaOpenLesson'))} ${icon('arrow')}</a><a href="${link(quiz.id,'quiz')}">${esc(t('tkaOpenQuiz'))} ${icon('arrow')}</a></div><span class="tka-released">✓ ${esc(t('tkaPublished'))}</span>`:`<span class="tka-pending">${esc(t('tkaComing'))}</span>`}</li>`;
+  return `<li class="tka-module"><strong>${esc(title)}</strong>${lesson&&quiz?`<div class="tka-available"><a href="${link(lesson.id,'lesson')}">${esc(t('tkaOpenLesson'))} ${icon('arrow')}</a><a href="${link(quiz.id,'quiz')}">${esc(t('tkaOpenQuiz'))} ${icon('arrow')}</a></div><span class="tka-released">✓ ${esc(t('tkaPublished'))}</span>`:`<span class="tka-pending">${esc(t('tkaComing'))}</span>`}</li>`;
  }).join('')}</ol></section>`).join('');
  document.querySelector('#tka-support-progress').textContent=t('tkaSupportCount',{done:items.filter(r=>p.lessons?.[r.id]).length,total:items.length});
  target.innerHTML=items.length?`<ul class="simple-resources tka-support-items">${items.map(card).join('')}</ul>`:`<p class="notice" role="alert">${esc(t('tkaEmpty'))}</p>`;
- newLessons.innerHTML=`<ul class="simple-resources tka-support-items">${tkaLessons.map(card).join('')}</ul>`;
- newQuizzes.innerHTML=`<ul class="simple-resources tka-support-items">${tkaQuizzes.map(card).join('')}</ul>`;
+ newQuizzes.innerHTML=`<ul class="simple-resources tka-support-items">${tkaQuizzes.map(quiz=>card({...quiz,title:quiz.title.replace(/^Latihan TKA-\d+ · /,'')})).join('')}</ul>`;
  newMocks.innerHTML=tkaMocks.length?`<ul class="simple-resources tka-support-items">${tkaMocks.map(card).join('')}</ul>`:`<p class="notice">${esc(t('tkaMockEmpty'))}</p>`;
 }
 try{
@@ -60,7 +58,8 @@ try{
  tkaMocks=mockIds.map(id=>c.resources.find(r=>r.id===id&&r.type==='quiz'&&r.placements.some(p=>p.pathway==='tka'))).filter(Boolean).sort(byResourceTitle);
  draw();onLanguageChange(draw);
  function revealGroup(){
-  const group=document.getElementById(location.hash.slice(1));
+  const id=location.hash.slice(1);
+  const group=document.getElementById(id==='tka-new'?'tka-modules':id);
   if(group?.matches('details.tka-directory'))group.open=true;
  }
  revealGroup();
@@ -70,4 +69,4 @@ try{
   const group=anchor && document.getElementById(anchor.hash.slice(1));
   if(group?.matches('details.tka-directory'))group.open=true;
  });
-}catch(e){target.innerHTML=`<p class="error" role="alert">${esc(e.message)}</p>`;newLessons.innerHTML=`<p class="error" role="alert">${esc(e.message)}</p>`;newQuizzes.innerHTML='';newMocks.innerHTML='';}
+}catch(e){target.innerHTML=`<p class="error" role="alert">${esc(e.message)}</p>`;modules.innerHTML=`<p class="error" role="alert">${esc(e.message)}</p>`;newQuizzes.innerHTML='';newMocks.innerHTML='';}

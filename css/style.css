@@ -334,7 +334,6 @@ progress::-moz-progress-bar { background: var(--forest); }
 .tka-info-grid, .tka-module-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .65rem; }
 .tka-module-grid { list-style: none; padding: 0; }
 .tka-module { display: grid; align-content: start; gap: .45rem; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper); }
-.tka-module-code { color: var(--track); font: 700 .8rem/1.5 var(--body); }
 .tka-available { display: flex; flex-wrap: wrap; gap: .6rem; }
 .tka-available a { display: inline-flex; align-items: center; min-height: 44px; color: var(--track); }
 .tka-released { color: var(--correct); font-size: .85rem; }

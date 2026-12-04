@@ -73,7 +73,7 @@ assert.equal(steps,25);assert.equal(cards,20);assert.equal(embedded,6);assert.eq
 const tka=read('js/tka.js').toString();
 const tkaPage=read('tka.html').toString();
 const i18n=read('js/i18n.js').toString();
-assert.match(tkaPage,/data-i18n="tkaRoadmapKicker"/);
+assert.match(tkaPage,/data-i18n="tkaModulesKicker"/);
 assert.match(tkaPage,/data-i18n="tkaPracticeKicker"/);
 assert.match(tkaPage,/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);
 const home=read('index.html').toString();

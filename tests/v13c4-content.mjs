@@ -86,7 +86,7 @@ for(let i=0;i<ids.length;i++){
 }
 assert.equal(steps,22);assert.equal(cards,20);assert.equal(embedded,6);assert.equal(quizItems,24);
 const tka=read('js/tka.js').toString(),page=read('tka.html').toString(),i18n=read('js/i18n.js').toString();
-assert.match(page,/data-i18n="tkaRoadmapKicker"/);
+assert.match(page,/data-i18n="tkaModulesKicker"/);
 assert.match(page,/data-i18n="tkaPracticeKicker"/);
 assert.match(page,/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);
 assert.match(i18n,/Ten TKA modules and three practice simulations are available/);

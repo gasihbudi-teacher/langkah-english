@@ -91,7 +91,7 @@ async def main():
   errors=[]
   page.on('pageerror',lambda e:errors.append(str(e)))
   await setup(page,'tka.html','tka.js')
-  lessons=await page.locator('#tka-new-lessons .simple-resource').count()
+  lessons=await page.locator('#tka-module-list .tka-available a[href^="lesson.html"]').count()
   quizzes=await page.locator('#tka-new-quizzes .simple-resource').count()
   modules=await page.locator('#tka-module-list .tka-module').count()
   stage=await page.locator('.tka-stage').inner_text()

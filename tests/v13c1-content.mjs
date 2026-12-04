@@ -69,7 +69,7 @@ for(const [n,id] of ids.entries()){
 }
 assert.equal(steps,21);assert.equal(cards,20);assert.equal(items,30);
 assert.match(file('js/tka.js').toString(),/tka-reading-foundations-practice/);
-assert.match(file('tka.html').toString(),/id="tka-new-lessons"/);
+assert.match(file('tka.html').toString(),/id="tka-module-list"/);
 assert.match(file('tka.html').toString(),/id="tka-new-quizzes"/);
 assert.match(file('js/core.js').toString(),/phasedScaffold\(b\)/);
 assert.match(file('js/core.js').toString(),/modelPosition==='after'/);
