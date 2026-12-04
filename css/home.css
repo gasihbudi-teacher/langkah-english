@@ -176,9 +176,8 @@ body {
 }
 .home-card-category, .home-card-type {
   display: inline-flex; align-items: center; min-width: 0; padding: 4px 7px; overflow: hidden;
-  border: 1px solid #ffffff24; border-radius: 4px; color: #fff; background: #101014a8;
+  border: 1px solid #ffffff24; border-radius: 4px; color: #fff; background: #101014ed;
   font-size: .56rem; font-weight: 800; letter-spacing: .075em; line-height: 1.2; text-overflow: ellipsis; text-transform: uppercase; white-space: nowrap;
-  backdrop-filter: blur(7px);
 }
 .home-card-category { max-width: 74%; }
 .home-card-type { flex: none; color: #f3d9d2; }
@@ -195,9 +194,8 @@ body {
 .home-card-status { display: block; max-width: 100%; }
 .home-card-status .status-chip {
   display: inline-flex; max-width: 100%; align-items: center; gap: 5px; padding: 3px 6px; overflow: hidden;
-  border: 1px solid #ffffff25; border-radius: 4px; color: #f4f0f6; background: #101014b8;
+  border: 1px solid #ffffff25; border-radius: 4px; color: #f4f0f6; background: #101014ed;
   font-size: .58rem; line-height: 1.25; text-overflow: ellipsis; white-space: nowrap;
-  backdrop-filter: blur(7px);
 }
 .home-card-status .status-mark { width: 6px; height: 6px; flex: none; border-color: currentColor; }
 .home-card-status .statusComplete, .home-card-status .statusAttempted { color: #b7ebc9; }
