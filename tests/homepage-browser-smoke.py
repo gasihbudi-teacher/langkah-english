@@ -112,6 +112,7 @@ async def run():
         await setup(page, {"width": 1440, "height": 960})
         assert await page.locator("#hero-title").inner_text() == "Portal Belajar Bahasa Inggris"
         assert await page.locator(".home-hero-description").inner_text() == "Kumpulan materi dan latihan bahasa Inggris SMP, SMA, TKA, UTBK"
+        assert await page.locator(".home-hero-actions, #continue-section, .home-browse-heading h2").count() == 0
         results = {}
         results["pathway_links"] = await page.locator("#learning-choices a").count()
         results["catalog_rails"] = await page.locator(".home-rail").count()
@@ -124,8 +125,6 @@ async def run():
             "imgs => imgs.every(img => img.getAttribute('alt') === '' && img.getAttribute('aria-hidden') === 'true')"
         )
         results["card_titles_visible"] = await page.locator(".home-card-title").count()
-        results["browse_href"] = await page.locator("#home-primary-link").get_attribute("href")
-        results["new_learner_continue_hidden"] = await page.locator("#continue-section").evaluate("el => el.hidden")
 
         track = page.locator("#track-grammar")
         results["start_rail_overflows"] = await track.evaluate("el => el.scrollWidth > el.clientWidth")
@@ -150,8 +149,6 @@ async def run():
         }
         await page.evaluate("value => window.__testStorage.setItem('langkah.progress.v1', JSON.stringify(value))", saved)
         await page.evaluate("() => window.dispatchEvent(new Event('pageshow'))")
-        results["returning_learner_continue_visible"] = not await page.locator("#continue-section").evaluate("el => el.hidden")
-        results["continue_link_present"] = await page.locator("#continue a").count() == 1
         results["progress_stats"] = await page.locator("#stats .stat").count()
 
         await track.evaluate("el => { el.scrollLeft = 0; }")
@@ -186,13 +183,10 @@ async def run():
         assert results["thumbnail_images"] == results["catalog_cards"]
         assert results["thumbnail_paths_local"] and results["thumbnail_alt_text_decorative"]
         assert results["card_titles_visible"] == results["catalog_cards"]
-        assert results["browse_href"] == "#home-rails"
-        assert results["new_learner_continue_hidden"]
         assert results["start_rail_overflows"]
         assert results["next_control_scrolls"] and results["previous_control_returns"]
         assert results["keyboard_arrow_navigation"]
         assert results["english_toggle"] and results["english_rail_title"] == "Grammar"
-        assert results["returning_learner_continue_visible"] and results["continue_link_present"]
         assert results["progress_stats"] == 2
         assert results["mobile_horizontal_overflow"] == 0
         assert results["mobile_menu_expanded"] == "true"

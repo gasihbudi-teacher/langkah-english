@@ -9,8 +9,6 @@ assert.match(html,/class="dashboard-welcome home-hero"/);
 assert.match(html,/id="learning-choices" class="home-pathway-nav"/);
 assert.match(html,/id="home-rails"/);
 assert.doesNotMatch(html,/id="home-featured-link"/);
-assert.match(html,/id="home-primary-link"/);
-assert.match(html,/id="continue-section"[^>]*hidden/);
 assert.match(html,/id="my-progress"/);
 assert.match(html,/<nav id="learning-choices"[^>]*data-i18n-aria="pathNav"/);
 const destinations=['grammar.html','school.html','utbk.html','tka.html','sas.html','text-based.html'];
@@ -19,8 +17,7 @@ assert.ok(pathMenu,'Missing direct pathway navigation');
 assert.deepEqual([...pathMenu.matchAll(/<a href="([^"]+)"/g)].map(match=>match[1]),destinations);
 assert.match(html,/href="tka\.html" aria-label="Persiapan TKA"/,'TKA must remain a first-class homepage destination.');
 for(const removed of ['class="learning-wheel"','class="path-list"','id="choices-title"','class="pathway-shortcut"','data-i18n="progressHistory"','id="pathways"','id="journey-title"','id="grades-title"','id="roadmap-title"'])assert.ok(!html.includes(removed),`Obsolete homepage section remains: ${removed}`);
-for(const id of ['home-primary-link','home-rails','stats','activity','backup-export','backup-import','backup-status'])assert.match(html,new RegExp(`id="${id}"`),`Homepage feature missing: ${id}`);
-assert.match(home,/continueSection\.hidden=!hasProgress/,'Returning-user continuation should not appear for a brand-new learner.');
+for(const id of ['home-rails','stats','activity','backup-export','backup-import','backup-status'])assert.match(html,new RegExp(`id="${id}"`),`Homepage feature missing: ${id}`);
 assert.match(home,/setupBackup\(renderHome\)/,'Backup restore must refresh the progress panel.');
 assert.match(home,/scrollBy\(/,'Carousel controls must scroll their own learning rail.');
 assert.match(home,/ArrowLeft.*ArrowRight/s,'Learning rails must support keyboard arrow navigation.');
@@ -32,8 +29,8 @@ const source=read('js/i18n.js')+'\nexport {dictionary};';
 const {dictionary}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
 assert.deepEqual(Object.keys(dictionary.en).sort(),Object.keys(dictionary.id).sort(),'English and Indonesian interface keys must stay in sync.');
 for(const key of [
-  'heroOverline','heroTitle','heroBody','heroPrimary','choiceOne','choiceTwo','choiceThree','choiceFour','navSas','navTextBased',
-  'homePathsLabel','homeBrowseKicker','homeBrowseAll',
+  'heroOverline','heroTitle','heroBody','choiceOne','choiceTwo','choiceThree','choiceFour','navSas','navTextBased',
+  'homePathsLabel','homeBrowseAll',
   'homeRailGrammarTitle','homeRailSchoolTitle','homeRailUtbkTitle','homeRailTkaTitle','homeRailSasTitle','homeRailReadingTitle',
   'homeCarouselPrevious','homeCarouselNext','progressNav','backupTitle','backupHelp'
 ])assert.ok(dictionary.en[key]&&dictionary.id[key],`Missing homepage translation: ${key}`);

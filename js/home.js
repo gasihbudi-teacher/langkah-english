@@ -96,37 +96,7 @@ try{
     document.querySelector('#stats').innerHTML=[[attempts.length,'statExams'],[average,'statAverage']]
       .map(([value,key])=>`<div class="stat"><strong>${value}</strong><span>${t(key)}</span></div>`).join('');
 
-    const drafts=[...quizDrafts()].map(([id,draft])=>({resource:resources.find(r=>r.id===id&&r.type==='quiz'),draft}))
-      .filter(item=>item.resource).sort((a,b)=>b.draft.start-a.draft.start);
-    const lastLesson=resources.filter(r=>r.type==='lesson'&&lessonProgress[r.id])
-      .sort((a,b)=>lessonProgress[b.id]-lessonProgress[a.id])[0];
-    const lastAttempt=attempts[0];
-    const continueSection=document.querySelector('#continue-section');
-    const continuePanel=document.querySelector('#continue');
-    const hasProgress=Boolean(drafts.length||lastLesson||lastAttempt||p.activity?.length);
-    continueSection.hidden=!hasProgress;
-    if(hasProgress){
-      let title,href,description,action;
-      if(drafts.length){
-        const {resource}=drafts[0];title=resource.title;href=link(resource.id,'quiz')+'#resume';description='draftIntro';action='resume';
-      }else if(lastAttempt?.attemptId&&(!lastLesson||lastAttempt.at>=lessonProgress[lastLesson.id])){
-        title=lastAttempt.title;href='results.html?attempt='+encodeURIComponent(lastAttempt.attemptId);description='reviewIntro';action='openReview';
-      }else if(lastLesson){
-        const primary=lastLesson.placements[0];
-        const course=resources.filter(r=>r.type==='lesson'&&r.placements[0].pathway===primary.pathway&&r.placements[0].grade===primary.grade).sort(sorted);
-        const following=course.slice(course.findIndex(r=>r.id===lastLesson.id)+1).find(r=>!lessonProgress[r.id]);
-        const target=following||lastLesson;title=target.title;href=link(target.id);description=following?'lessonIntroNext':'lessonReopen';action=following?'continueAction':'reopen';
-      }else{
-        const item=resources.find(r=>r.id===lastAttempt?.resourceId||r.title===p.activity?.[0]?.title)||resources.find(r=>r.id==='parts-of-speech');
-        title=item.title;href=link(item.id,item.type);action='continueAction';
-      }
-      continuePanel.innerHTML=`<a class="dashboard-action" href="${esc(href)}">
-        <span class="dashboard-action-icon">${icon('history')}</span>
-        <span class="dashboard-action-copy"><small>${t(action)}</small><strong>${esc(title)}</strong>${description?`<small>${t(description)}</small>`:''}</span>
-        <span class="dashboard-arrow">${icon('arrow')}</span>
-      </a>`;
-    }else continuePanel.replaceChildren();
-
+    const drafts=quizDrafts();
     const activity=document.querySelector('#activity');
     if(activity){
       const items=Array.isArray(p.activity)?p.activity:[];
@@ -134,7 +104,7 @@ try{
         ?items.slice(0,6).map(item=>`<div class="activity-row"><span class="activity-marker">${item.kind?.startsWith('Lesson')?'✓':'◎'}</span><div><strong>${esc(item.title)}</strong><small>${item.kind?.startsWith('Lesson')?t('lessonCompleted'):t('examActivity')}${item.kind?.startsWith('Examination:')?' · '+esc(item.kind.slice('Examination:'.length).trim()):''} · ${new Date(item.at).toLocaleDateString(language()==='id'?'id-ID':'en-US')}</small></div></div>`).join('')
         :`<p class="muted home-no-activity">${t('noActivity')}</p>`;
     }
-    renderRails({...p,lessons:lessonProgress,attempts},new Map(drafts.map(item=>[item.resource.id,item.draft])));
+    renderRails({...p,lessons:lessonProgress,attempts},drafts);
   }
 
   setupBackup(renderHome);
