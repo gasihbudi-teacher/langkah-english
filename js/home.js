@@ -32,15 +32,14 @@ try{
     return `<a class="home-rail-card" data-track="${esc(path)}" data-thumbnail="${esc(thumbnail)}" href="${esc(href)}" aria-label="${esc(accessibleDescription)}">
       <span class="home-card-art">
         <img src="assets/home-thumbnails/${esc(thumbnail)}.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" width="640" height="360">
-        <span class="home-card-shade" aria-hidden="true"></span>
         <span class="home-card-topline">
           <span class="home-card-category">${t(railLabelKeys[path]||'lesson')}</span>
           <span class="home-card-type">${t(resource.type==='quiz'?'quiz':'lesson')}</span>
         </span>
-        <span class="home-card-content">
-          <span class="home-card-title">${esc(resource.title)}</span>
-          ${hasProgress ? `<span class="home-card-status">${resourceStatus(resource,record,drafts)}</span>` : ''}
-        </span>
+      </span>
+      <span class="home-card-content">
+        <span class="home-card-title">${esc(resource.title)}</span>
+        ${hasProgress ? `<span class="home-card-status">${resourceStatus(resource,record,drafts)}</span>` : ''}
       </span>
     </a>`;
   }

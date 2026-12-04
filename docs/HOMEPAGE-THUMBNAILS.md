@@ -5,7 +5,7 @@ The homepage catalogue uses 25 original, locally stored SVG illustrations in `as
 ## Design and behaviour
 
 - The images use a shared 16:9 artboard, muted editorial colour palettes, and a consistent illustration style.
-- The art is decorative; lesson titles remain visible over the lower image gradient.
+- The art is decorative; lesson titles appear on a separate dark panel below the image.
 - Card descriptions remain available as the link's accessible name but are not repeated as visible body copy.
 - Images are local SVG files, lazy-loaded and decoded asynchronously. The homepage does not depend on a third-party image host.
 - Assignments are stable. Related lesson/practice pairs share artwork, and the same item keeps the same image between visits.
