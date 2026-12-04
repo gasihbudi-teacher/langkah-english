@@ -10,7 +10,7 @@ if (reducedMotion?.matches || !('IntersectionObserver' in window)) {
     '.site-header .logo', '.site-header .nav-actions', '.site-header .nav-toggle',
     '.dashboard-welcome', '.home-search', '.home-pathway-nav', '.home-browse-heading', '.home-rail', '#learning-choices', '.dashboard-grid > *',
     '.home-choice-section', '.pathway-hero', '.path-library',
-    '.pathway-sections > *', '.catalog-group', '.topic-fold', '.tka-directory',
+    '.pathway-sections > *', '.catalog-group', '.topic-fold', '.playlist-album', '.playlist-sublist', '.tka-directory',
     '.tka-overview', '.search-intro', '.search-screen', '.reading-intro',
     '.lesson-tools', '.concept-definition', '.concept-synthesis', '.scaffold-guide',
     '.guided-checkpoint', '.reflection', '.lesson-summary', '.lesson-vocabulary',

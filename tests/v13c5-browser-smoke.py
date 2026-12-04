@@ -3,7 +3,7 @@ import json,re,asyncio
 from playwright.async_api import async_playwright
 ROOT=Path(__file__).resolve().parent.parent
 JS=ROOT/'js'
-MODS=['i18n.js','question-types.mjs','core.js','translations.js']
+MODS=['i18n.js','question-types.mjs','core.js','translations.js','playlist-ui.js','quiz-glossary.js']
 
 def module_wrap(name):
  raw=(JS/name).read_text()
@@ -65,7 +65,7 @@ async def setup(page,pathname,entry,query=''):
 async def check_lesson(page,lesson_id,expected_steps):
  await setup(page,'lesson.html','lesson.js','?id='+lesson_id)
  await page.locator('[data-lesson-view="full"]').click()
- await page.wait_for_selector('.scaffold-step')
+ await page.wait_for_selector('.scaffold-step',state='attached')
  steps=await page.locator('.scaffold-step').count()
  examples=await page.locator('.worked-example').count()
  words=len((await page.locator('.scaffold-model .example-english').inner_text()).split())
@@ -91,9 +91,9 @@ async def main():
   errors=[]
   page.on('pageerror',lambda e:errors.append(str(e)))
   await setup(page,'tka.html','tka.js')
-  lessons=await page.locator('#tka-module-list .tka-available a[href^="lesson.html"]').count()
-  quizzes=await page.locator('#tka-new-quizzes .simple-resource').count()
-  modules=await page.locator('#tka-module-list .tka-module').count()
+  lessons=await page.locator('#tka-module-list .playlist-track[href^="lesson.html"]').count()
+  quizzes=await page.locator('#tka-new-quizzes .playlist-track').count()
+  modules=await page.locator('#tka-module-list .playlist-track[href^="quiz.html"]').count()
   stage=await page.locator('.tka-stage').inner_text()
   overflow=await page.evaluate('Math.max(document.body.scrollWidth,document.documentElement.scrollWidth)-innerWidth')
   assert (lessons,quizzes,modules)==(10,10,10),(lessons,quizzes,modules,errors)
@@ -111,7 +111,7 @@ async def main():
   q09=await check_quiz(page,'tka-five-text-genres-practice',15)
   q10=await check_quiz(page,'tka-question-formats-independent-practice-practice')
   assert not errors,errors
-  print(json.dumps({'tka_lessons':lessons,'tka_quizzes':quizzes,'roadmap_modules':modules,'mobile_overflow':overflow,'tka05_lesson':l05,'tka06_lesson':l06,'tka05_quiz_controls':q05,'tka06_quiz_controls':q06,'tka07_lesson':l07,'tka08_lesson':l08,'tka07_quiz_controls':q07,'tka08_quiz_controls':q08,'tka09_lesson':l09,'tka10_lesson':l10,'tka09_quiz_controls':q09,'tka10_quiz_controls':q10,'page_errors':errors},ensure_ascii=False,indent=2))
+  print(json.dumps({'tka_lessons':lessons,'tka_quizzes':quizzes,'grouped_quizzes':modules,'mobile_overflow':overflow,'tka05_lesson':l05,'tka06_lesson':l06,'tka05_quiz_controls':q05,'tka06_quiz_controls':q06,'tka07_lesson':l07,'tka08_lesson':l08,'tka07_quiz_controls':q07,'tka08_quiz_controls':q08,'tka09_lesson':l09,'tka10_lesson':l10,'tka09_quiz_controls':q09,'tka10_quiz_controls':q10,'page_errors':errors},ensure_ascii=False,indent=2))
   await browser.close()
 
 asyncio.run(main())

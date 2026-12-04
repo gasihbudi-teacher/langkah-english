@@ -1,5 +1,24 @@
 # Langkah English --- Changelog
 
+## Unreleased — Spotify-inspired pathway catalogues
+
+### Platform and learning experience
+
+- Reworked Grammar, Materi Sekolah, UTBK, TKA, SAS, and Soal Berbasis Teks catalogues into a dark, Spotify-inspired nested playlist layout.
+- Added square gradient album covers without numbered markers and circular play controls for individual resource rows.
+- Added independent Materi and Latihan disclosures; both may remain open simultaneously. All parent and child disclosures start collapsed.
+- Preserved existing resource IDs, destinations, progress/draft storage, content, scoring, homepage design, and language controls.
+- Added bilingual playlist labels, responsive styling, anchor-aware disclosure opening, and Chromium browser smoke coverage.
+
+### Verification
+
+- `python3 tools/validate.py`: PASS (160 resources, 1,360 questions).
+- All 34 Node regression suites: PASS.
+- Python unit tests: PASS (17 tests).
+- `tests/pathway-playlist-browser-smoke.py`: PASS across six pathway pages and 390px mobile.
+- SAS functional-language and homepage browser smoke tests: PASS.
+- No deployment or Git operations performed.
+
 ## Unreleased — Separate lesson practice panel
 
 ### Platform and learning experience

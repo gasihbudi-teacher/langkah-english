@@ -3,7 +3,7 @@ import json,re,asyncio
 from playwright.async_api import async_playwright
 ROOT=Path(__file__).resolve().parent.parent
 JS=ROOT/'js'
-MODS=['i18n.js','question-types.mjs','core.js','translations.js']
+MODS=['i18n.js','question-types.mjs','core.js','translations.js','playlist-ui.js','quiz-glossary.js']
 
 def module_wrap(name):
  raw=(JS/name).read_text()
@@ -69,10 +69,10 @@ async def main():
   errors=[]
   page.on('pageerror',lambda e:errors.append(str(e)))
   await setup(page,'tka.html','tka.js')
-  lessons=await page.locator('#tka-module-list .tka-available a[href^="lesson.html"]').count()
-  topic_quizzes=await page.locator('#tka-new-quizzes .simple-resource').count()
-  modules=await page.locator('#tka-module-list .tka-module').count()
-  mocks=await page.locator('#tka-mock-list .simple-resource').count()
+  lessons=await page.locator('#tka-module-list .playlist-track[href^="lesson.html"]').count()
+  topic_quizzes=await page.locator('#tka-new-quizzes .playlist-track').count()
+  modules=await page.locator('#tka-module-list .playlist-track[href^="quiz.html"]').count()
+  mocks=await page.locator('#tka-mock-list .playlist-track').count()
   stage=await page.locator('.tka-stage').inner_text()
   overflow=await page.evaluate('Math.max(document.body.scrollWidth,document.documentElement.scrollWidth)-innerWidth')
   assert (lessons,topic_quizzes,modules,mocks)==(10,10,10,3),(lessons,topic_quizzes,modules,mocks,errors)
@@ -86,6 +86,7 @@ async def main():
    navigator=await page.locator('#numbers button').count()
    first_choices=await page.locator('#question .choice').count()
    timer=await page.locator('#timer').inner_text()
+   await page.locator('#passage summary').click()
    passage=await page.locator('#passage').inner_text()
    await page.locator('#next').click()
    multi=await page.locator('#question [data-multi]').count()

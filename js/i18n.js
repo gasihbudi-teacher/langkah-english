@@ -431,7 +431,18 @@ const dictionary={
     homeRailReadingTitle:"Text-Based Questions",
     homeRailReadingDesc:"Practise finding meaning, details, purpose, and evidence in texts.",
     homeCarouselPrevious:"Scroll to previous items",
-    homeCarouselNext:"Scroll to next items"
+    homeCarouselNext:"Scroll to next items",
+    playlistCount:"{n} items",
+    playlistLessonsDescription:"Lessons and explanations",
+    playlistPracticeDescription:"Quizzes and practice",
+    playlistSimulationDescription:"Full practice simulations",
+    playlistLevelBeginnerDescription:"Basic grammar and sentence patterns",
+    playlistLevelIntermediateDescription:"Build on core grammar knowledge",
+    playlistLevelAdvancedDescription:"Advanced grammar structures and usage",
+    playlistGradeDescription:"English materials and practice for Grade {grade}",
+    playlistSemesterDescription:"Practice for Semester {n}",
+    playlistUtbkDescription:"Reading lessons, practice and full simulations",
+    semesterLabel:"Semester {n}",
   },
   id:{
     resultEmptyTitle:"Hasil kuis belum tersedia",
@@ -864,7 +875,19 @@ const dictionary={
     homeRailReadingTitle:"Soal Berbasis Teks",
     homeRailReadingDesc:"Berlatih menemukan makna, detail, tujuan, dan bukti dalam teks.",
     homeCarouselPrevious:"Geser ke materi sebelumnya",
-    homeCarouselNext:"Geser ke materi berikutnya"
+    homeCarouselNext:"Geser ke materi berikutnya",
+    playlistCount:"{n} item",
+    playlistLessonsDescription:"Pelajaran dan pembahasan",
+    playlistPracticeDescription:"Kuis dan soal latihan",
+    playlistSimulationDescription:"Simulasi latihan lengkap",
+    playlistLevelBeginnerDescription:"Dasar tata bahasa dan pola kalimat",
+    playlistLevelIntermediateDescription:"Penggunaan struktur tata bahasa tingkat menengah",
+    playlistLevelAdvancedDescription:"Struktur dan penggunaan tata bahasa tingkat lanjut",
+    playlistGradeDescription:"Materi dan latihan bahasa Inggris kelas {grade}",
+    playlistSemesterDescription:"Latihan untuk Semester {n}",
+    playlistUtbkDescription:"Materi membaca, latihan, dan simulasi UTBK",
+    semesterLabel:"Semester {n}",
+
   }
 };
 let current='id';

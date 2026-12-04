@@ -1,3 +1,9 @@
+# Latest UI update — Spotify-inspired pathway catalogues
+
+This source package also includes the playlist-style catalogue redesign for Grammar, Materi Sekolah, UTBK, TKA, SAS, and Soal Berbasis Teks. Parent album sections and nested Materi/Latihan lists are collapsed by default; Materi and Latihan can remain expanded simultaneously. Each resource row uses a play control and retains its existing destination and progress status.
+
+This is a presentation/navigation update only. Lesson and quiz IDs, authored content, scoring, progress storage, and homepage changes are preserved. See [the playlist catalogue handoff](HANDOFF-PLAYLIST-CATALOGUE-UPDATE.md) and [design/implementation notes](docs/PLAYLIST-CATALOGUE-REDESIGN.md).
+
 # Langkah English V13-E1 — Grade 9 Lesson 1 teaching-quality release (31 October 2026)
 
 **Current source: V13-E1, based on the prepared V13-D complete-site source.** This release improves only Grade 9 Lesson 1 (`grade9-reading`) and adds a dedicated Grade 9 assessment. It preserves the V13-D site, all unrelated lessons and quizzes, existing progress keys, and the Grade 10 recount lesson.
