@@ -342,8 +342,8 @@ progress::-moz-progress-bar { background: var(--forest); }
 .search-screen { margin-top: 1.5rem; }
 .search-screen > label { color: var(--ink); font-size: var(--body-size); font-weight: 650; }
 .search-field { position: relative; margin-top: .35rem; }
-.search-field .icon { position: absolute; top: 50%; left: 1rem; transform: translateY(-50%); color: var(--muted); }
-.search-field input[type=search] { display: block; width: 100%; padding-left: 2.9rem; min-height: 52px; font-size: 1.05rem; border-radius: var(--radius-sm); }
+.search-field .icon { position: absolute; top: 50%; inset-inline-start: 1rem; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.search-field #search-input { display: block; width: 100%; padding-inline-start: 2.9rem; min-height: 52px; font-size: 1.05rem; border-radius: var(--radius-sm); }
 .search-chips { display: flex; flex-wrap: wrap; gap: .45rem; margin: .65rem 0 1rem; }
 .search-chips button { background: var(--paper); }
 .search-screen #search-count { margin: 1.4rem 0 .75rem; font: 600 1.35rem/1.4 var(--display); color: var(--ink); }
@@ -898,7 +898,7 @@ body {
 .search-screen .resource-card { border-radius: 18px; }
 .result-link { padding: .85rem 1rem; }
 .result-link:hover { background: var(--wash); border-radius: inherit; }
-.search-field input[type=search] { background: var(--paper); border-radius: 999px; }
+.search-field #search-input { background: var(--paper); border-radius: 999px; }
 
 /* Reader and assessment */
 .reading { width: min(100%, 74ch); }
