@@ -9,7 +9,6 @@ try{
   const priority=r=>Number.isInteger(r.order)?r.order:1000;
   const sorted=(a,b)=>priority(a)-priority(b)||a.title.localeCompare(b.title,language(),{numeric:true,sensitivity:'base'});
   const rails=[
-    {id:'start',path:'grammar',title:'homeRailStartTitle',description:'homeRailStartDesc',href:'grammar.html',filter:r=>r.type==='lesson'&&r.difficulty==='Beginner'},
     {id:'grammar',path:'grammar',title:'homeRailGrammarTitle',description:'homeRailGrammarDesc',href:'grammar.html',filter:r=>r.type==='lesson'&&r.placements.some(p=>p.pathway==='grammar')},
     {id:'school',path:'school',title:'homeRailSchoolTitle',description:'homeRailSchoolDesc',href:'school.html',filter:r=>r.placements.some(p=>p.pathway==='school')},
     {id:'utbk',path:'utbk',title:'homeRailUtbkTitle',description:'homeRailUtbkDesc',href:'utbk.html',filter:r=>r.placements.some(p=>p.pathway==='utbk')},

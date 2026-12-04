@@ -117,19 +117,19 @@ async def run():
         results["featured_href"] = await page.locator("#home-primary-link").get_attribute("href")
         results["new_learner_continue_hidden"] = await page.locator("#continue-section").evaluate("el => el.hidden")
 
-        track = page.locator("#track-start")
+        track = page.locator("#track-grammar")
         results["start_rail_overflows"] = await track.evaluate("el => el.scrollWidth > el.clientWidth")
-        await page.locator('[data-target="track-start"][data-rail-scroll="1"]').click()
-        await page.wait_for_function("document.querySelector('#track-start').scrollLeft > 0")
+        await page.locator('[data-target="track-grammar"][data-rail-scroll="1"]').click()
+        await page.wait_for_function("document.querySelector('#track-grammar').scrollLeft > 0")
         results["next_control_scrolls"] = await track.evaluate("el => el.scrollLeft > 0")
         await page.wait_for_timeout(500)
-        await page.locator('[data-target="track-start"][data-rail-scroll="-1"]').click()
+        await page.locator('[data-target="track-grammar"][data-rail-scroll="-1"]').click()
         await page.wait_for_timeout(1200)
         results["previous_control_returns"] = await track.evaluate("el => el.scrollLeft <= 8")
 
         await page.locator('.lang-button[data-lang="en"]').click()
         results["english_toggle"] = "Learn English" in await page.locator("#hero-title").inner_text()
-        results["english_rail_title"] = await page.locator("#rail-start-title").inner_text()
+        results["english_rail_title"] = await page.locator("#rail-grammar-title").inner_text()
         await page.locator('.lang-button[data-lang="id"]').click()
 
         saved = {
@@ -145,10 +145,10 @@ async def run():
 
         await track.evaluate("el => { el.scrollLeft = 0; }")
         await track.press("ArrowRight")
-        await page.wait_for_function("document.querySelector('#track-start').scrollLeft > 0")
+        await page.wait_for_function("document.querySelector('#track-grammar').scrollLeft > 0")
         await page.wait_for_timeout(500)
         await track.press("ArrowLeft")
-        await page.wait_for_function("document.querySelector('#track-start').scrollLeft <= 8")
+        await page.wait_for_function("document.querySelector('#track-grammar').scrollLeft <= 8")
         results["keyboard_arrow_navigation"] = await track.evaluate("el => el.scrollLeft <= 8")
 
         await page.set_viewport_size({"width": 390, "height": 844})
@@ -170,14 +170,14 @@ async def run():
         await browser.close()
 
         assert results["pathway_links"] == 6
-        assert results["catalog_rails"] == 7
+        assert results["catalog_rails"] == 6
         assert results["catalog_cards"] >= 50
         assert results["featured_href"] == "lesson.html?id=parts-of-speech"
         assert results["new_learner_continue_hidden"]
         assert results["start_rail_overflows"]
         assert results["next_control_scrolls"] and results["previous_control_returns"]
         assert results["keyboard_arrow_navigation"]
-        assert results["english_toggle"] and results["english_rail_title"] == "Start with the basics"
+        assert results["english_toggle"] and results["english_rail_title"] == "Grammar"
         assert results["returning_learner_continue_visible"] and results["continue_link_present"]
         assert results["progress_stats"] == 2
         assert results["mobile_horizontal_overflow"] == 0

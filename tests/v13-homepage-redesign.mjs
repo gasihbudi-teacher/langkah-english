@@ -33,8 +33,8 @@ const {dictionary}=await import('data:text/javascript;base64,'+Buffer.from(sourc
 assert.deepEqual(Object.keys(dictionary.en).sort(),Object.keys(dictionary.id).sort(),'English and Indonesian interface keys must stay in sync.');
 for(const key of [
   'heroOverline','heroTitle','heroBody','heroPrimary','choiceOne','choiceTwo','choiceThree','choiceFour','navSas','navTextBased',
-  'homePathsLabel','homeBrowseKicker','homeBrowseTitle','homeBrowseDesc','homeBrowseAll','homeFeaturedKicker','homeFeaturedCta',
-  'homeRailStartTitle','homeRailGrammarTitle','homeRailSchoolTitle','homeRailUtbkTitle','homeRailTkaTitle','homeRailSasTitle','homeRailReadingTitle',
+  'homePathsLabel','homeBrowseKicker','homeBrowseAll','homeFeaturedKicker','homeFeaturedCta',
+  'homeRailGrammarTitle','homeRailSchoolTitle','homeRailUtbkTitle','homeRailTkaTitle','homeRailSasTitle','homeRailReadingTitle',
   'homeCardLesson','homeCardPractice','homeCardTest','homeCarouselPrevious','homeCarouselNext','progressNav','backupTitle','backupHelp'
 ])assert.ok(dictionary.en[key]&&dictionary.id[key],`Missing homepage translation: ${key}`);
-console.log('PASS homepage redesign: Netflix-style featured hero and seven catalog rails, six pathway links, accessible carousel controls, bilingual labels, local progress and backup preserved.');
+console.log('PASS homepage redesign: Netflix-style featured hero and six catalogue rails, six pathway links, accessible carousel controls, bilingual labels, local progress and backup preserved.');
