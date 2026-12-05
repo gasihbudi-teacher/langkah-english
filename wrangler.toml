@@ -2,6 +2,14 @@ name = "langkah-english"
 pages_build_output_dir = "."
 compatibility_date = "2026-12-05"
 
+[env.production.ai]
+binding = "AI"
+
+[[env.production.d1_databases]]
+binding = "TANYA_QUOTA"
+database_name = "tanya-ai-production"
+database_id = "1aa17d32-7ab5-4fc7-88b1-586cc10131db"
+
 [env.preview.ai]
 binding = "AI"
 
