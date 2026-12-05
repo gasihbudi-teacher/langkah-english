@@ -26,7 +26,7 @@ async function refreshQuota() {
     if (response.ok) {
       const { remaining, limit } = await response.json();
       if (Number.isInteger(remaining) && Number.isInteger(limit)) {
-        message = `Sisa kuota bersama hari ini: ${remaining} dari ${limit} respons.`;
+        message = `Sisa pertanyaan hari ini · kuota bersama: ${remaining} dari ${limit}`;
       }
     }
   } catch {
@@ -61,7 +61,7 @@ form.addEventListener('submit', async event => {
     });
     if (!response.ok) {
       status.textContent = response.status === 429
-        ? 'Sudah terlalu banyak pertanyaan. Coba lagi nanti.'
+        ? 'Kuota bersama hari ini sudah habis. Kuota terisi lagi pukul 07.00 WIB / 08.00 WITA / 09.00 WIT.'
         : 'Tanya AI sedang tidak tersedia. Coba lagi nanti.';
       return;
     }

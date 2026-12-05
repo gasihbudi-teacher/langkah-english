@@ -1,4 +1,4 @@
-const DAILY_LIMIT = 20;
+const DAILY_LIMIT = 50;
 const CLAIM_REQUEST = `
   INSERT INTO tanya_daily_usage (day, requests) VALUES (?1, 1)
   ON CONFLICT(day) DO UPDATE SET requests = requests + 1
