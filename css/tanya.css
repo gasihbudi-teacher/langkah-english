@@ -1,0 +1,7 @@
+.tanya-page { max-width: 740px; padding-block: 28px 48px; }
+.tanya-page h1 { margin: .65rem 0 .35rem; }
+.tanya-page label { display: block; font-weight: 700; margin-bottom: .35rem; }
+.tanya-page form p { margin: .35rem 0 .75rem; }
+.tanya-page button[type="submit"] { background: #45d4cf; color: #102329; border-color: transparent; }
+.tanya-answer { margin-top: 1rem; border-inline-start: 4px solid #168984; }
+#tanya-answer-text { white-space: pre-wrap; overflow-wrap: anywhere; }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanya AI · Langkah English</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tanya.css">
+  <script type="module" src="js/tanya.js"></script>
+</head>
+<body>
+  <main class="shell page-main tanya-page">
+    <a class="page-back" href="index.html">← Kembali ke beranda</a>
+    <h1>Tanya AI</h1>
+    <form id="tanya-form">
+      <label for="question">Pertanyaanmu</label>
+      <textarea id="question" name="question" rows="4" maxlength="400" required aria-describedby="tanya-privacy"></textarea>
+      <p id="tanya-privacy" class="muted">Hindari menulis nama lengkap, nomor telepon, atau data pribadi lainnya.</p>
+      <button type="submit">Kirim</button>
+    </form>
+    <p id="tanya-status" role="status"></p>
+    <section class="panel tanya-answer" id="tanya-answer" aria-labelledby="tanya-answer-title" hidden>
+      <h2 id="tanya-answer-title">Jawaban AI</h2>
+      <p id="tanya-answer-text"></p>
+    </section>
+  </main>
+</body>
+</html>
