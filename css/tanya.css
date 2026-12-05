@@ -5,3 +5,24 @@
 .tanya-page button[type="submit"] { background: #45d4cf; color: #102329; border-color: transparent; }
 .tanya-answer { margin-top: 1rem; border-inline-start: 4px solid #168984; }
 #tanya-answer-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+.tanya-mode {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+  border: 0;
+  padding: 0;
+  margin: 0 0 .9rem;
+}
+.tanya-mode legend { font-weight: 700; margin-bottom: .35rem; }
+.tanya-mode label {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 44px;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+.tanya-mode input { accent-color: #168984; }
+.tanya-grade { margin-bottom: .9rem; }
+#tanya-quota { margin-bottom: 1rem; }
