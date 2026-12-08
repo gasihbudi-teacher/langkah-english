@@ -210,10 +210,10 @@ body {
   .home-search button { padding-inline: 12px; }
   .home-pathway-label { display: none; }
   .home-pathway-nav a { min-height: 36px; padding-inline: .78rem; font-size: .77rem; }
-  .home-rail-heading { align-items: center; }
+  .home-rail-heading { align-items: center; flex-wrap: wrap; gap: 4px 12px; }
   .home-rail-heading p { max-width: 31ch; font-size: .72rem; }
   .home-rail-controls { gap: 5px; }
-  .home-rail-all { display: none; }
+  .home-rail-all { min-height: 44px; white-space: nowrap; }
   .home-rail-control { width: 31px; min-height: 31px; }
   .home-rail-track { grid-auto-columns: 168px; gap: 9px; }
   .home-card-content { padding: 8px 9px 9px; gap: 4px; }

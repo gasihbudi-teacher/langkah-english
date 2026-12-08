@@ -159,6 +159,16 @@ async def run():
         await page.wait_for_function("document.querySelector('#track-grammar').scrollLeft <= 8")
         results["keyboard_arrow_navigation"] = await track.evaluate("el => el.scrollLeft <= 8")
 
+        links = page.get_by_role("link", name="Lihat semua", exact=True)
+        expected_paths = ["grammar.html", "school.html", "utbk.html", "tka.html", "sas.html", "text-based.html"]
+        for width in (320, 360, 390, 480, 481, 768, 1440):
+            await page.set_viewport_size({"width": width, "height": 844})
+            assert await links.evaluate_all("links => links.map(link => link.getAttribute('href'))") == expected_paths
+            for link in await links.all():
+                assert await link.evaluate("""link => {
+                    const rect = link.getBoundingClientRect();
+                    return rect.width > 0 && rect.left >= 0 && rect.right <= innerWidth;
+                }"""), f"Lihat semua is outside the viewport at {width}px"
         await page.set_viewport_size({"width": 390, "height": 844})
         results["mobile_horizontal_overflow"] = await page.evaluate(
             "Math.max(document.documentElement.scrollWidth, document.body.scrollWidth) - innerWidth"
