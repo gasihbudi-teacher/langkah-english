@@ -45,7 +45,7 @@ def verify_lesson(page, url, resource):
                 value = re.sub(r"^(\d+)\. ", r"\1 ", value)
             if block["type"] != "text" or value.strip() != "---":
                 expected.append(value)
-        assert panel.inner_text().split() == " ".join(expected).split()
+        assert panel.locator(".summary-sections").inner_text().split() == " ".join(expected).split()
         if resource["id"] == "grade12-discussion-text":
             cards = panel.locator(".summary-section")
             expect(cards).to_have_count(4)
@@ -54,6 +54,19 @@ def verify_lesson(page, url, resource):
             assert all(card.is_visible() for card in cards.all())
     else:
         expect(panel.locator(".summary-example")).to_have_text(data["rangkuman"]["example"])
+    faq = panel.locator(".summary-faq")
+    items = data["rangkuman"].get("faq", [])
+    if items:
+        expect(faq).to_be_visible()
+        disclosures = faq.locator("details")
+        expect(disclosures).to_have_count(len(items))
+        for item in disclosures.all():
+            answer = item.locator("p")
+            expect(answer).to_be_hidden()
+            item.locator("summary").press("Enter")
+            expect(answer).to_be_visible()
+    else:
+        expect(faq).to_have_count(0)
     summary.press("Enter")
     assert_view(page, None)
     full.click()

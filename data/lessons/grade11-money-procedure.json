@@ -3,7 +3,17 @@
   "rangkuman": {
     "idea": "Untuk membuat anggaran, tulis uang yang tersedia. Kurangi kebutuhan dan tabungan yang sudah direncanakan. Bandingkan sisa uang dengan harga barang pilihanmu.",
     "example": "I have Rp20,000. I need Rp12,000 for lunch. I have Rp8,000 left.",
-    "exampleExplanation": "Artinya “Aku punya Rp20.000. Aku perlu Rp12.000 untuk makan siang. Sisaku Rp8.000.” Kata [[left]] berarti tersisa. Harga barang tambahan harus dibandingkan dengan Rp8.000."
+    "exampleExplanation": "Artinya “Aku punya Rp20.000. Aku perlu Rp12.000 untuk makan siang. Sisaku Rp8.000.” Kata [[left]] berarti tersisa. Harga barang tambahan harus dibandingkan dengan Rp8.000.",
+    "faq": [
+      {
+        "question": "Apa arti [[left]] saat membahas uang?",
+        "answer": "Artinya tersisa setelah uang untuk kebutuhan atau rencana dikurangi."
+      },
+      {
+        "question": "Bagaimana tahu uangnya cukup?",
+        "answer": "Bandingkan harga dengan sisa uang. Jika harga lebih besar, uangnya kurang."
+      }
+    ]
   },
   "objectives": [
     "Membedakan kebutuhan, tabungan, dan belanja pilihan dalam anggaran Dini.",

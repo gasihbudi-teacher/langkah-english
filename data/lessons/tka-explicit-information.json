@@ -3,7 +3,17 @@
   "rangkuman": {
     "idea": "Informasi tersurat langsung tertulis di bacaan. Tentukan dulu yang ditanyakan. [[When]] meminta waktu dan [[where]] meminta tempat. Cocokkan jawaban dengan kalimat bukti, meskipun pilihan jawabannya memakai kata yang berbeda.",
     "example": "The shop opens at eight.\nWhen does the shop open?",
-    "exampleExplanation": "Artinya “Toko buka pukul delapan” dan “Pukul berapa toko itu buka?” Jawabannya [[at eight]], yaitu pukul delapan. Informasi waktunya langsung tertulis."
+    "exampleExplanation": "Artinya “Toko buka pukul delapan” dan “Pukul berapa toko itu buka?” Jawabannya [[at eight]], yaitu pukul delapan. Informasi waktunya langsung tertulis.",
+    "faq": [
+      {
+        "question": "Apa itu informasi tersurat?",
+        "answer": "Jawaban yang tertulis langsung, meski memakai kata yang berbeda dari pilihan jawaban."
+      },
+      {
+        "question": "Apa beda “tidak disebut” dan “bertentangan”?",
+        "answer": "“Tidak disebut” berarti teks tidak memberi jawabannya. “Bertentangan” berarti teks mengatakan hal sebaliknya."
+      }
+    ]
   },
   "objectives": [
     "Menemukan informasi tersurat berdasarkan jenis pertanyaan.",

@@ -7,7 +7,17 @@
     "extra": {
       "label": "Menguji pilihan secara terpisah",
       "text": "Untuk soal kategori, periksa tiap baris. Pada contoh tadi, pena dan tas masuk kategori “dibawa”. Jika ada pilihan buku, bacaan tidak menyebut buku, jadi jangan masukkan ke kategori itu."
-    }
+    },
+    "faq": [
+      {
+        "question": "Kapan aku boleh memilih lebih dari satu jawaban?",
+        "answer": "Saat perintah meminta semua pilihan yang benar. Uji setiap pilihan dengan bukti."
+      },
+      {
+        "question": "Bagaimana mengerjakan soal kategori?",
+        "answer": "Baca label kategorinya, lalu tentukan kategori setiap baris dari bukti yang sesuai."
+      }
+    ]
   },
   "objectives": [
     "Mengenali kata tugas pada pertanyaan dan menentukan bentuk respons yang diminta.",

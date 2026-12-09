@@ -1033,6 +1033,7 @@ body {
 .lesson-summary-view .summary-example {
   white-space: pre-line; padding: .75rem; border-radius: 10px; background: var(--paper);
 }
+.summary-faq { display: grid; gap: .5rem; margin-top: 1.25rem; }
 .summary-disclosure { padding: 0 .75rem; background: var(--wash, var(--paper)); border-radius: 10px; }
 .summary-disclosure > summary { min-height: 44px; padding: .65rem 0; cursor: pointer; }
 .summary-disclosure > p { padding-bottom: .75rem; }

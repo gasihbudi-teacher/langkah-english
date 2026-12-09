@@ -3,7 +3,17 @@
   "rangkuman": {
     "idea": "Saat membaca poster atau grafik, mulai dari judul. Cocokkan nama kegiatan dengan waktu dan tempatnya. Baca angka bersama label dan catatannya. Bandingkan angka yang mengukur hal yang sama.",
     "example": "Book Fair\nFriday, 10 a.m.\nLibrary\n20 students signed up.",
-    "exampleExplanation": "Pameran buku ada di perpustakaan pada Jumat pukul 10 pagi. [[Signed up]] berarti mendaftar. Angka 20 menunjukkan jumlah pendaftar."
+    "exampleExplanation": "Pameran buku ada di perpustakaan pada Jumat pukul 10 pagi. [[Signed up]] berarti mendaftar. Angka 20 menunjukkan jumlah pendaftar.",
+    "faq": [
+      {
+        "question": "Angkanya besar. Apakah artinya banyak yang hadir?",
+        "answer": "Cek labelnya. Jika angka menunjukkan pendaftar, jumlah yang hadir masih belum diketahui."
+      },
+      {
+        "question": "Bagaimana mencari jadwal yang tepat?",
+        "answer": "Cocokkan nama kegiatan dengan hari, jam, dan lokasi pada baris yang sama."
+      }
+    ]
   },
   "objectives": [
     "Menemukan kegiatan, hari, waktu, dan lokasi dengan menggabungkan judul, label, angka, dan keterangan pada poster.",

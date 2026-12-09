@@ -3,7 +3,17 @@
   "rangkuman": {
     "idea": "Saat membaca pesan, cari pengirim, penerima, dan permintaannya. Jawab informasi yang diminta dengan jelas. Jika akun meragukan, periksa identitasnya lewat saluran resmi. Simpan kata sandi dan kode masuk untuk dirimu sendiri.",
     "example": "What time is our club meeting?\nIt starts at three.",
-    "exampleExplanation": "Artinya “Pukul berapa rapat klub kita?” dan “Mulainya pukul tiga.” Balasan menyebut waktu yang diminta dan [[it]] merujuk pada rapat."
+    "exampleExplanation": "Artinya “Pukul berapa rapat klub kita?” dan “Mulainya pukul tiga.” Balasan menyebut waktu yang diminta dan [[it]] merujuk pada rapat.",
+    "faq": [
+      {
+        "question": "Bagaimana tahu balasanku sudah menjawab pesan?",
+        "answer": "Cek apakah balasan memberi informasi yang diminta, misalnya jam mulai atau lokasi."
+      },
+      {
+        "question": "Apa yang kulakukan jika pengirimnya meragukan?",
+        "answer": "Hubungi orang itu lewat saluran resmi yang sudah kamu kenal."
+      }
+    ]
   },
   "objectives": [
     "Menemukan tujuan permintaan dan memilih balasan yang menjawabnya.",

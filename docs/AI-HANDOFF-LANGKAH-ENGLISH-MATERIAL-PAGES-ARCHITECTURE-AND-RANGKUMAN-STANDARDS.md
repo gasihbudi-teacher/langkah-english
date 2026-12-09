@@ -82,6 +82,8 @@ Untuk menerbitkan contoh seperti ini, buat entri `type: "lesson"` di katalog den
 
 Gunakan satu format per Rangkuman. Jika naskah satu bagian tidak memiliki susunan gagasan, contoh, dan penjelasan, pakai format `blocks` dalam satu kotak sesuai naskah. Bentuk berbagian memakai perender teks aman yang sama dengan materi penuh. Bentuk ini tidak memuat kontrol latihan, scaffold, atau salinan navigasi.
 
+Kedua format dapat menambahkan `rangkuman.faq`, sebuah daftar objek dengan `question` dan `answer`. Pertanyaan tampil di akhir Rangkuman. Jawaban terbuka saat pertanyaan dipilih. Utamakan dua pertanyaan yang membantu siswa memahami materi, dengan jawaban singkat dalam bahasa Indonesia.
+
 ## Urutan Penjelasan Bertahap dan bidang blok
 
 `js/lesson.js` menampilkan alat baca, lalu mengelompokkan blok `definition` sebagai pembuka. Sesudahnya muncul tujuan yang bisa dibuka, prasyarat jika ada, dan blok isi dalam urutan penulis. Satu glosarium pembuka opsional memakai blok `vocabulary` dengan `"position":"opening"` dan tampil sebelum definisi. Blok `vocabulary` penutup diletakkan terakhir dalam JSON dan tampil sesudah isi. Latihan ditampilkan dalam panel ketiga yang berdiri sendiri. Tindakan selesai, kuis lanjutan, navigasi materi, dan materi terkait tetap berada di bagian bersama setelah panel yang dipilih. `js/core.js` memetakan data blok ke HTML.

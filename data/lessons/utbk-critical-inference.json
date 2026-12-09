@@ -3,7 +3,17 @@
   "rangkuman": {
     "idea": "Mulai dari fakta yang tertulis. Gabungkan beberapa petunjuk untuk memilih dugaan yang masuk akal. Gunakan [[may]] (“mungkin”) jika penyebabnya masih belum pasti.",
     "example": "The door was locked. Lia took out her key.",
-    "exampleExplanation": "Artinya “Pintunya terkunci. Lia mengeluarkan kuncinya.” Ia mungkin ingin membuka pintu. Kalimat itu belum memberi tahu apakah kuncinya cocok."
+    "exampleExplanation": "Artinya “Pintunya terkunci. Lia mengeluarkan kuncinya.” Ia mungkin ingin membuka pintu. Kalimat itu belum memberi tahu apakah kuncinya cocok.",
+    "faq": [
+      {
+        "question": "Apa beda informasi tersurat dan inferensi?",
+        "answer": "Informasi tersurat disebut langsung. Inferensi adalah simpulan yang kamu tarik dari petunjuk teks."
+      },
+      {
+        "question": "Kalau dua jawaban tampak mungkin, pilih yang mana?",
+        "answer": "Pilih yang didukung lebih banyak petunjuk dan membutuhkan lebih sedikit asumsi."
+      }
+    ]
   },
   "objectives": [
     "Menyusun inferensi yang didukung petunjuk serta menolak kesimpulan yang terlalu pasti.",

@@ -3,7 +3,17 @@
   "rangkuman": {
     "idea": "Laporan hewan memberi fakta umum tentang suatu jenis hewan. Pembuka memperkenalkan hewannya. Bagian berikutnya bisa menjelaskan ciri tubuh, tempat hidup, makanan, dan kebiasaan.",
     "example": "Penguins are birds. They eat fish.",
-    "exampleExplanation": "Artinya “Pinguin adalah burung. Mereka makan ikan.” Kalimat pertama memperkenalkan kelompoknya. [[They]] merujuk pada pinguin, dan kalimat kedua memberi fakta tentang makanannya."
+    "exampleExplanation": "Artinya “Pinguin adalah burung. Mereka makan ikan.” Kalimat pertama memperkenalkan kelompoknya. [[They]] merujuk pada pinguin, dan kalimat kedua memberi fakta tentang makanannya.",
+    "faq": [
+      {
+        "question": "Apa beda laporan hewan dan cerita hewan?",
+        "answer": "Laporan menjelaskan fakta umum tentang jenis hewan. Cerita mengikuti kejadian yang dialami tokohnya."
+      },
+      {
+        "question": "Kata [[they]] merujuk pada apa?",
+        "answer": "Dalam laporan hewan, [[they]] sering merujuk pada hewan yang baru disebut. Cek kalimat sebelumnya."
+      }
+    ]
   },
   "objectives": [
     "Mengidentifikasi [[general classification]] yang memperkenalkan spesies dan wilayah asalnya.",

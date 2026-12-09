@@ -68,7 +68,13 @@ try{
       <p lang="id">${formatIdText(summary.exampleExplanation)}</p>
       ${summary.extra?`<details class="summary-disclosure"><summary lang="id">${esc(summary.extra.label)}</summary><p lang="id">${formatIdText(summary.extra.text)}</p></details>`:''}
     `;
-    return `<section id="lesson-summary-view" class="lesson-summary-view${summary.blocks ? ' lesson-summary-sectioned' : ''}" data-lesson-view-panel="summary" aria-label="${t('lessonSummaryView')}" hidden>${content}</section>`;
+    const faq=summary.faq?.length ? `<section class="summary-faq" lang="id" aria-labelledby="summary-faq-title">
+      <h2 id="summary-faq-title" lang="${language()}">${t('summaryFaq')}</h2>
+      ${summary.faq.map(({question,answer})=>`<details class="summary-disclosure">
+        <summary>${formatIdText(question)}</summary><p>${formatIdText(answer)}</p>
+      </details>`).join('')}
+    </section>` : '';
+    return `<section id="lesson-summary-view" class="lesson-summary-view${summary.blocks ? ' lesson-summary-sectioned' : ''}" data-lesson-view-panel="summary" aria-label="${t('lessonSummaryView')}" hidden>${content}${faq}</section>`;
   }
 
   function render(){
