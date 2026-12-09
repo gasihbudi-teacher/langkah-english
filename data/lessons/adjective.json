@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Kata mana yang menunjukkan warna dalam “Gelas biru itu ada di sini”?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which word tells us the size in “I see a small dog”?",
+      "choices": [
+        "small",
+        "dog",
+        "see"
+      ],
+      "answer": 0,
+      "explanation": "[[Small]] berarti kecil dan menjelaskan ukuran anjing.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan ukuran dalam “Aku melihat anjing kecil”?"
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Which word describes the bag in “The bag is heavy”?",
+      "choices": [
+        "is",
+        "heavy",
+        "bag"
+      ],
+      "answer": 1,
+      "explanation": "[[Heavy]] berarti berat. Di sini kata sifat muncul sesudah [[is]].",
+      "translationId": {
+        "prompt": "Kata mana yang memberi ciri tas dalam “Tas itu berat”?"
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Choose the correct phrase for a cup that is red.",
+      "choices": [
+        "a cup red",
+        "a cup is red",
+        "a red cup"
+      ],
+      "answer": 2,
+      "explanation": "Untuk menyebut sebuah gelas merah dengan satu frasa, taruh [[red]] sebelum [[cup]]. [[A cup is red]] adalah kalimat lengkap.",
+      "translationId": {
+        "prompt": "Pilih susunan yang tepat untuk “sebuah gelas merah”."
+      }
     }
   ],
   "assessments": []

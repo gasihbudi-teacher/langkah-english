@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Kata mana yang menamai hewan dalam “Anjing itu berlari”?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which word names a place in “We walk to school”?",
+      "choices": [
+        "walk",
+        "school",
+        "we"
+      ],
+      "answer": 1,
+      "explanation": "[[School]] berarti sekolah, yaitu nama tempat. [[Walk]] menyebut tindakan.",
+      "translationId": {
+        "prompt": "Kata mana yang menamai tempat dalam “Kami berjalan kaki ke sekolah”?"
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Which word names a thing in “Lia opens the bag”?",
+      "choices": [
+        "opens",
+        "the",
+        "bag"
+      ],
+      "answer": 2,
+      "explanation": "[[Bag]] berarti tas. [[Opens]] berarti membuka dan menyatakan tindakan.",
+      "translationId": {
+        "prompt": "Kata mana yang menamai benda dalam “Lia membuka tas”?"
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Which word can complete “The ___ helps us learn” if we mean a person?",
+      "choices": [
+        "teacher",
+        "book",
+        "school"
+      ],
+      "answer": 0,
+      "explanation": "[[Teacher]] berarti guru dan menamai orang. [[Book]] menamai benda, sedangkan [[school]] menamai tempat dalam soal ini.",
+      "translationId": {
+        "prompt": "Kata mana yang melengkapi “___ itu membantu kami belajar” jika yang dimaksud adalah orang?"
+      }
     }
   ],
   "assessments": []

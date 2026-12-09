@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Bagian mana yang dapat berdiri sendiri dalam “Aku tersenyum ketika Lia datang”?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which group has both a subject and a verb?",
+      "choices": [
+        "the red bag",
+        "after lunch",
+        "Lia sings"
+      ],
+      "answer": 2,
+      "explanation": "[[Lia]] adalah subjek dan [[sings]] berarti bernyanyi. Keduanya membentuk klausa.",
+      "translationId": {
+        "prompt": "Kelompok kata mana yang memiliki subjek dan kata kerja?"
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Which part gives a reason in “I stayed home because it rained”?",
+      "choices": [
+        "I stayed home",
+        "because it rained",
+        "home"
+      ],
+      "answer": 1,
+      "explanation": "[[Because it rained]] berarti “karena hujan”. Bagian ini memiliki subjek [[it]] dan kata kerja [[rained]].",
+      "translationId": {
+        "prompt": "Bagian mana yang memberi alasan dalam “Aku di rumah karena hujan”?"
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Which part tells us when Lia left in “Lia left when the bell rang”?",
+      "choices": [
+        "when the bell rang",
+        "Lia left",
+        "the bell"
+      ],
+      "answer": 0,
+      "explanation": "[[When the bell rang]] berarti “ketika bel berbunyi”. Klausa ini menjelaskan waktu Lia pergi.",
+      "translationId": {
+        "prompt": "Bagian mana yang memberi tahu kapan Lia pergi dalam “Lia pergi ketika bel berbunyi”?"
+      }
     }
   ],
   "assessments": []

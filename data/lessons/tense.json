@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Kata mana yang cocok untuk “Aku bermain kemarin”?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which sentence describes a habit?",
+      "choices": [
+        "I play every day.",
+        "I played yesterday.",
+        "I played on Monday."
+      ],
+      "answer": 0,
+      "explanation": "[[Every day]] berarti setiap hari. [[I play]] memakai bentuk sekarang untuk menyatakan kebiasaan itu.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menyatakan kebiasaan?"
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Which verb shows past time in “Lia walked to school”?",
+      "choices": [
+        "school",
+        "to",
+        "walked"
+      ],
+      "answer": 2,
+      "explanation": "[[Walked]] adalah bentuk lampau dari [[walk]] dan berarti berjalan kaki dalam kalimat ini.",
+      "translationId": {
+        "prompt": "Kata kerja mana yang menunjukkan waktu lampau dalam “Lia berjalan kaki ke sekolah”?"
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Which sentence fits a walk that ended yesterday?",
+      "choices": [
+        "I walk home every day.",
+        "I walked home yesterday.",
+        "I walk home yesterday."
+      ],
+      "answer": 1,
+      "explanation": "[[Yesterday]] berarti kemarin. [[Walked]] menandai kegiatan yang sudah selesai di masa lampau.",
+      "translationId": {
+        "prompt": "Kalimat mana yang cocok untuk kegiatan berjalan kaki yang sudah selesai kemarin?"
+      }
     }
   ],
   "assessments": []

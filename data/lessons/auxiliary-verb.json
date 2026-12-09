@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Kata mana yang membantu membentuk pertanyaan “Apakah kamu bermain”?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which word helps show an action in progress in “Lia is reading”?",
+      "choices": [
+        "reading",
+        "Lia",
+        "is"
+      ],
+      "answer": 2,
+      "explanation": "[[Is]] membantu [[reading]] menunjukkan bahwa kegiatan membaca sedang berlangsung.",
+      "translationId": {
+        "prompt": "Kata mana yang membantu menunjukkan kegiatan yang sedang berlangsung dalam “Lia sedang membaca”?"
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Which word shows ability in “Ari can swim”?",
+      "choices": [
+        "can",
+        "Ari",
+        "swim"
+      ],
+      "answer": 0,
+      "explanation": "[[Can]] berarti bisa dan menunjukkan kemampuan Ari. [[Swim]] menyebut tindakannya.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan kemampuan dalam “Ari bisa berenang”?"
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete the question “___ Lia sing?”",
+      "choices": [
+        "Is",
+        "Does",
+        "Has"
+      ],
+      "answer": 1,
+      "explanation": "Gunakan [[does]] untuk membuat pertanyaan dengan subjek [[Lia]] dan kata kerja dasar [[sing]].",
+      "translationId": {
+        "prompt": "Lengkapi pertanyaan “Apakah Lia bernyanyi?”"
+      }
     }
   ],
   "assessments": []

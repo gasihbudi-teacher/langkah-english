@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Dalam “Budi punya buku. Ia membacanya”, kata “it” merujuk pada apa?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Complete “Lia has a pen. ___ writes with it.”",
+      "choices": [
+        "They",
+        "She",
+        "It"
+      ],
+      "answer": 1,
+      "explanation": "[[She]] merujuk pada Lia. [[It]] pada bagian akhir merujuk pada pena.",
+      "translationId": {
+        "prompt": "Lengkapi “Lia punya pena. Ia menulis dengan pena itu.” Pilih kata ganti untuk Lia."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "In “The cups are clean. They are on the table”, what does “they” mean?",
+      "choices": [
+        "the table",
+        "the room",
+        "the cups"
+      ],
+      "answer": 2,
+      "explanation": "[[They]] merujuk pada beberapa benda, yaitu gelas-gelas tadi.",
+      "translationId": {
+        "prompt": "Dalam “Gelas-gelas itu bersih. Semuanya ada di atas meja”, apa yang dimaksud dengan “they”?"
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Choose a pronoun for “my brother” in the second sentence. “My brother has a key. My brother opens the door.”",
+      "choices": [
+        "He opens the door.",
+        "It opens the door.",
+        "They open the door."
+      ],
+      "answer": 0,
+      "explanation": "[[He]] menggantikan [[my brother]], yaitu saudara laki-laki pembicara.",
+      "translationId": {
+        "prompt": "Pilih kata ganti untuk “saudara laki-lakiku” pada kalimat kedua. “Saudara laki-lakiku punya kunci. Saudara laki-lakiku membuka pintu.”"
+      }
     }
   ],
   "assessments": []

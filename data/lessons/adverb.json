@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Kata mana yang menjelaskan cara Budi berbicara dalam “Budi berbicara pelan”?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which word tells us when Lia walks in “Lia walks today”?",
+      "choices": [
+        "walks",
+        "Lia",
+        "today"
+      ],
+      "answer": 2,
+      "explanation": "[[Today]] berarti hari ini dan menjelaskan kapan Lia berjalan.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan kapan Lia berjalan dalam kalimat ini?"
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Which word tells us how often Ari sings in “Ari often sings”?",
+      "choices": [
+        "often",
+        "Ari",
+        "sings"
+      ],
+      "answer": 0,
+      "explanation": "[[Often]] berarti sering. Kata ini memberi tahu seberapa sering Ari bernyanyi.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan seberapa sering Ari bernyanyi dalam kalimat ini?"
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Which sentence tells us how Lia walks?",
+      "choices": [
+        "Lia walks today.",
+        "Lia walks slowly.",
+        "Lia walks every day."
+      ],
+      "answer": 1,
+      "explanation": "[[Slowly]] berarti perlahan dan menjawab “bagaimana?”. [[Today]] dan [[every day]] memberi keterangan waktu.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menjelaskan cara Lia berjalan?"
+      }
     }
   ],
   "assessments": []

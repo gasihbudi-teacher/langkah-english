@@ -28,6 +28,48 @@
       "translationId": {
         "prompt": "Kata mana yang cocok untuk “Aku punya pena ___ buku” jika aku punya keduanya?"
       }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which word shows a choice in “Tea or water”?",
+      "choices": [
+        "tea",
+        "or",
+        "water"
+      ],
+      "answer": 1,
+      "explanation": "[[Or]] berarti atau dan menghubungkan dua pilihan.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan pilihan dalam “Teh atau air”?"
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Complete “The bag is small, ___ it is heavy.” Show a contrast.",
+      "choices": [
+        "and",
+        "or",
+        "but"
+      ],
+      "answer": 2,
+      "explanation": "[[But]] berarti tetapi. Di sini kata itu menunjukkan bahwa tas kecil itu ternyata berat.",
+      "translationId": {
+        "prompt": "Lengkapi “Tasnya kecil, ___ tasnya berat.” Tunjukkan pertentangan."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Complete “I wore a coat ___ it was cold.” Give a reason.",
+      "choices": [
+        "because",
+        "or",
+        "but"
+      ],
+      "answer": 0,
+      "explanation": "[[Because]] berarti karena. Cuaca dingin menjadi alasan memakai mantel.",
+      "translationId": {
+        "prompt": "Lengkapi “Aku memakai mantel ___ cuacanya dingin.” Tunjukkan alasannya."
+      }
     }
   ],
   "assessments": []
