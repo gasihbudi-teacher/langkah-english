@@ -18,75 +18,40 @@
     },
     {
       "type": "scaffold",
-      "intro": "Fokus materi: Menemukan perubahan sudut pandang dan dampaknya terhadap pemahaman cerita. Amati contoh pada setiap langkah, lalu gunakan bagian latihan berikutnya untuk menerapkan keterampilan tersebut.",
+      "intro": "Bandingkan dua versi cerita tentang rubah yang mengambil makanan petani. Perhatikan apa yang diketahui masing-masing tokoh.",
       "steps": [
         {
-          "title": "Kenali cerita sumber",
-          "explanation": "Pahami cerita dasar sebelum melihat versi perubahan agar perbandingannya adil.",
-          "english": "The fox ran into the forest.",
-          "indonesian": "Rubah itu berlari ke hutan.",
-          "why": "Kalimat menyatakan kejadian."
+          "title": "Temukan kejadian bersama",
+          "explanation": "Cari tindakan yang muncul dalam kedua versi.",
+          "english": "A young fox took food from a farmer and ran away.",
+          "indonesian": "Seekor rubah muda mengambil makanan petani lalu melarikan diri.",
+          "why": "Kita tahu apa yang dilakukan rubah. Alasannya belum disebut."
         },
         {
-          "title": "Tokoh dan konflik",
-          "explanation": "Tentukan siapa yang terlibat dan apa masalah utama pada versi asli.",
-          "english": "The fox ran into the forest.",
-          "indonesian": "Rubah itu berlari ke hutan.",
-          "why": "Kalimat menyatakan kejadian."
+          "title": "Baca penilaian petani",
+          "explanation": "Perhatikan sebutan yang dipilih petani.",
+          "english": "The farmer called the fox a thief.",
+          "indonesian": "Petani menyebut rubah itu pencuri.",
+          "why": "[[A thief]] memperlihatkan bagaimana petani menilai tindakan mengambil makanan."
         },
         {
-          "title": "Siapa bercerita?",
-          "explanation": "[[Narrator]] menentukan informasi apa yang dapat diketahui pembaca.",
-          "english": "The fox ran into the forest.",
-          "indonesian": "Rubah itu berlari ke hutan.",
-          "why": "Kalimat menyatakan kejadian."
+          "title": "Temukan informasi dari sisi rubah",
+          "explanation": "Cari apa yang dialami rubah sebelum mengambil makanan.",
+          "english": "The fox had not eaten for two days.",
+          "indonesian": "Rubah itu sudah dua hari tidak makan.",
+          "why": "Rasa lapar membantu pembaca memahami mengapa rubah menginginkan makanan."
         },
         {
-          "title": "Sudut pandang",
-          "explanation": "Kenali [[I]] pada penceritaan orang pertama dan [[he/she]] pada orang ketiga.",
-          "english": "I was afraid of the fox.",
-          "indonesian": "Saya takut pada rubah itu.",
-          "why": "Kata “I” menunjukkan pandangan tokoh pertama."
-        },
-        {
-          "title": "Sudut pandang baru",
-          "explanation": "Baca kembali peristiwa yang sama melalui tokoh lain; perhatikan detail yang sekarang lebih menonjol.",
-          "english": "Mira called the giant cruel.",
-          "indonesian": "Mira menyebut raksasa itu kejam.",
-          "why": "Label “cruel” berasal dari penilaian Mira."
-        },
-        {
-          "title": "Apa yang berubah?",
-          "explanation": "Pisahkan perubahan fakta kejadian dari perubahan pendapat atau pengetahuan narator.",
-          "english": "The giant said he was lonely.",
-          "indonesian": "Raksasa itu berkata bahwa ia kesepian.",
-          "why": "Pencerita lain memberikan kemungkinan alasan yang berbeda."
-        },
-        {
-          "title": "Latar atau akhir berbeda",
-          "explanation": "Perubahan tempat atau akhir dapat mengubah konflik dan akibat tindakan tokoh.",
-          "english": "In the princess's version, the locked door kept everyone safe.",
-          "indonesian": "Dalam versi sang putri, pintu yang terkunci itu menjaga semua orang tetap aman.",
-          "why": "Frasa [[in the princess's version]] mengingatkan bahwa penafsiran ini milik satu pencerita, bukan fakta netral."
-        },
-        {
-          "title": "Bandingkan interpretasi",
-          "explanation": "Jelaskan bagaimana pembaca memandang tokoh secara berbeda setelah sudut pandang diganti.",
-          "english": "The giant called the noise a warning, while the villagers called it a threat.",
-          "indonesian": "Raksasa itu menyebut bunyi tersebut peringatan, sedangkan penduduk desa menyebutnya ancaman.",
-          "why": "Dua narator memberi penafsiran berbeda atas satu kejadian; itulah inti perubahan perspektif."
-        },
-        {
-          "title": "Tulis versi alternatif",
-          "explanation": "Ubah satu unsur cerita dengan sengaja dan pertahankan hubungan peristiwa yang masuk akal.",
-          "english": "When the story was retold by the giant, the frightening footsteps became a request for help.",
-          "indonesian": "Ketika kisah diceritakan ulang oleh raksasa, langkah kaki yang menakutkan berubah makna menjadi permintaan bantuan.",
-          "why": "Sudut pandang baru mengubah penafsiran tanpa mengubah suara langkah."
+          "title": "Ceritakan kembali dari sudut pandang rubah",
+          "explanation": "Bayangkan rubah menceritakan sendiri alasan ia melarikan diri.",
+          "english": "I took the food and ran away. I was afraid of the farmer.",
+          "indonesian": "Aku mengambil makanan itu lalu melarikan diri. Aku takut kepada petani itu.",
+          "why": "[[I]] kini merujuk pada rubah. Tindakannya tetap sama, tetapi pembaca mendengar rasa takutnya secara langsung."
         }
       ],
       "modelTitle": "Teks model yang akan kita pelajari bersama",
-      "modelEnglish": "Original story: A young fox took food from a farmer and ran away. The farmer called the fox a thief. In the fox’s version, it had not eaten for two days and feared the farmer. Both versions describe the same action but reveal different concerns.",
-      "modelIndonesian": "Cerita asli: Seekor rubah muda mengambil makanan petani dan melarikan diri. Petani menyebut rubah itu pencuri. Dalam versi rubah, hewan itu belum makan selama dua hari dan takut pada petani. Kedua versi menggambarkan tindakan yang sama tetapi menunjukkan kekhawatiran berbeda."
+      "modelEnglish": "The farmer said, “A young fox took my food and ran away. I called it a thief.”\n\nThe fox said, “I had not eaten for two days. I took the food and ran away because I was afraid of the farmer.”",
+      "modelIndonesian": "Petani berkata, “Seekor rubah muda mengambil makananku lalu melarikan diri. Aku menyebutnya pencuri.”\n\nRubah berkata, “Aku sudah dua hari tidak makan. Aku mengambil makanan itu lalu melarikan diri karena takut kepada petani itu.”"
     },
     {
       "type": "synthesis",

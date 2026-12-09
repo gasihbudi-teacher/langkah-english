@@ -18,49 +18,42 @@
     },
     {
       "type": "scaffold",
-      "intro": "Fokus materi: Membaca rangkaian pertandingan dan memisahkan hasil dari refleksi penulis. Amati contoh pada setiap langkah, lalu gunakan bagian latihan berikutnya untuk menerapkan keterampilan tersebut.",
+      "intro": "Ikuti pertandingan voli tim sekolah dari set pertama sampai tanggapan pelatih.",
       "steps": [
         {
-          "title": "Siapa bertanding?",
-          "explanation": "Identifikasi cabang olahraga, tim, atau atlet agar laporan punya konteks.",
-          "english": "The match began at three.",
-          "indonesian": "Pertandingan dimulai pukul tiga.",
-          "why": "Waktu menunjukkan kejadian tertentu di masa lalu."
+          "title": "Kenali peserta dan waktunya",
+          "explanation": "Cari siapa yang bermain, olahraga apa, dan kapan.",
+          "english": "Our school played a volleyball match on Saturday.",
+          "indonesian": "Tim sekolah kami bermain voli pada hari Sabtu.",
+          "why": "[[Our school]] merujuk pada tim sekolah penulis. [[On Saturday]] memberi waktu pertandingan."
         },
         {
-          "title": "Kapan dan di mana?",
-          "explanation": "Tentukan waktu serta lokasi pertandingan untuk memahami latarnya.",
-          "english": "The match began at three.",
-          "indonesian": "Pertandingan dimulai pukul tiga.",
-          "why": "Waktu menunjukkan kejadian tertentu di masa lalu."
+          "title": "Ikuti awal pertandingan",
+          "explanation": "Cari tim yang unggul pada set pertama.",
+          "english": "In the first set, the other team scored more points.",
+          "indonesian": "Pada set pertama, tim lawan memperoleh lebih banyak poin.",
+          "why": "[[The other team]] menunjukkan bahwa tim lawan yang unggul saat itu."
         },
         {
-          "title": "Pertandingan dimulai",
-          "explanation": "Periksa peristiwa awal dan bagaimana penulis mengenalkan pertandingan.",
-          "english": "Our team scored first.",
-          "indonesian": "Tim kami mencetak skor lebih dulu.",
-          "why": "Kata “first” menyatakan urutan."
+          "title": "Temukan perubahan permainan",
+          "explanation": "Perhatikan apa yang diperbaiki tim sekolah.",
+          "english": "Our team improved its defence in the second set.",
+          "indonesian": "Tim kami memperbaiki pertahanannya pada set kedua.",
+          "why": "Pertahanan membaik. Kalimat ini belum memberi tahu skor set kedua."
         },
         {
-          "title": "Momen penentu",
-          "explanation": "Temukan tindakan atau perubahan skor yang memengaruhi hasil.",
-          "english": "We felt proud afterward.",
-          "indonesian": "Kami merasa bangga setelahnya.",
-          "why": "Ini perasaan narator, bukan hasil pertandingan."
+          "title": "Baca hasil set terakhir",
+          "explanation": "Bedakan selisih poin dari skor lengkap.",
+          "english": "We won the final set by two points.",
+          "indonesian": "Kami menang pada set terakhir dengan selisih dua poin.",
+          "why": "[[By two points]] menunjukkan jarak antara skor kedua tim."
         },
         {
-          "title": "Hasil dan kronologi",
-          "explanation": "Bedakan skor akhir dari kejadian di tengah pertandingan; urutkan informasi sesuai teks.",
-          "english": "It was the best match ever.",
-          "indonesian": "Itu pertandingan terbaik sepanjang masa.",
-          "why": "Ini penilaian pribadi penulis."
-        },
-        {
-          "title": "Fakta atau reaksi?",
-          "explanation": "Pisahkan hasil terverifikasi dari komentar seperti [[the fans were thrilled]] sebelum merangkum.",
-          "english": "After the referee ended the match, both teams thanked the volunteers who had prepared the field.",
-          "indonesian": "Setelah wasit mengakhiri pertandingan, kedua tim berterima kasih kepada relawan yang menyiapkan lapangan.",
-          "why": "“After” membantu melacak urutan kegiatan."
+          "title": "Pisahkan hasil dari tanggapan",
+          "explanation": "Cari perasaan pemain dan pesan pelatih setelah pertandingan.",
+          "english": "The players were delighted, but the coach reminded us to keep practising.",
+          "indonesian": "Para pemain gembira, tetapi pelatih mengingatkan kami untuk terus berlatih.",
+          "why": "[[Delighted]] menyatakan perasaan pemain. Setelah [[but]], pelatih mengarahkan perhatian pada latihan berikutnya."
         }
       ],
       "modelTitle": "Teks model yang akan kita pelajari bersama",
