@@ -1,0 +1,34 @@
+{
+  "id": "adjective",
+  "rangkuman": {
+    "idea": "[[Adjective]] adalah kata sifat. Kata ini memberi ciri seperti warna, ukuran, atau keadaan. Dalam bahasa Inggris, kata sifat sering muncul sebelum kata benda atau setelah [[am/is/are]].",
+    "example": "It is a red bag.\nThe bag is red.",
+    "exampleExplanation": "Keduanya menjelaskan tas berwarna merah. [[Red]] muncul sebelum [[bag]] pada kalimat pertama dan sesudah [[is]] pada kalimat kedua."
+  },
+  "objectives": [
+    "Mengenali kata yang memberi ciri pada orang atau benda."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "Which word tells us the colour in “The blue cup is here”?",
+      "choices": [
+        "cup",
+        "here",
+        "blue"
+      ],
+      "answer": 2,
+      "explanation": "[[Blue]] berarti biru. Kata itu menunjukkan warna gelas.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan warna dalam “Gelas biru itu ada di sini”?"
+      }
+    }
+  ],
+  "assessments": []
+}

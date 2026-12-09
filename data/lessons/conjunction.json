@@ -1,0 +1,34 @@
+{
+  "id": "conjunction",
+  "rangkuman": {
+    "idea": "[[Conjunction]] adalah kata penghubung. [[And]] menambah informasi, [[or]] memberi pilihan, [[but]] menunjukkan perbedaan, dan [[because]] memberi alasan.",
+    "example": "I want tea or water.\nI stayed home because it rained.",
+    "exampleExplanation": "Artinya “Aku mau teh atau air” dan “Aku di rumah karena hujan.” [[Or]] menghubungkan dua pilihan. [[Because]] menghubungkan kejadian dengan alasannya."
+  },
+  "objectives": [
+    "Memilih kata penghubung untuk menambah informasi, memberi pilihan, atau menjelaskan alasan."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "Which word fits “I have a pen ___ a book” if I have both?",
+      "choices": [
+        "and",
+        "or",
+        "because"
+      ],
+      "answer": 0,
+      "explanation": "[[And]] berarti “dan”. Kata itu menunjukkan bahwa pena dan buku sama-sama dimiliki.",
+      "translationId": {
+        "prompt": "Kata mana yang cocok untuk “Aku punya pena ___ buku” jika aku punya keduanya?"
+      }
+    }
+  ],
+  "assessments": []
+}

@@ -1,0 +1,34 @@
+{
+  "id": "pronoun",
+  "rangkuman": {
+    "idea": "[[Pronoun]] adalah kata ganti. Misalnya [[she]] bisa menggantikan nama seorang perempuan, [[he]] nama seorang laki-laki, [[it]] satu benda, dan [[they]] beberapa orang atau benda. Saat membaca, cari siapa atau apa yang dimaksud.",
+    "example": "Lia has a bag. She puts it on the chair.",
+    "exampleExplanation": "Artinya “Lia punya tas. Ia meletakkannya di kursi.” [[She]] menggantikan Lia. [[It]] menggantikan tas."
+  },
+  "objectives": [
+    "Menggunakan kata ganti sederhana agar nama orang atau benda tidak terus diulang."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "In “Budi has a book. He reads it”, what does “it” mean?",
+      "choices": [
+        "Budi",
+        "the book",
+        "the writer"
+      ],
+      "answer": 1,
+      "explanation": "[[It]] merujuk pada buku yang dibaca Budi.",
+      "translationId": {
+        "prompt": "Dalam “Budi punya buku. Ia membacanya”, kata “it” merujuk pada apa?"
+      }
+    }
+  ],
+  "assessments": []
+}

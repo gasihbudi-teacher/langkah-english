@@ -1,0 +1,34 @@
+{
+  "id": "auxiliary-verb",
+  "rangkuman": {
+    "idea": "[[Auxiliary verb]] membantu kata kerja utama. Misalnya [[do/does]] membantu membuat pertanyaan, [[is]] membantu menunjukkan kegiatan yang sedang berlangsung, dan [[can]] menunjukkan kemampuan.",
+    "example": "Does Lia swim?\nLia is swimming.\nLia can swim.",
+    "exampleExplanation": "Artinya “Apakah Lia berenang?”, “Lia sedang berenang”, dan “Lia bisa berenang”. Kata kerja utamanya tetap tentang berenang. [[Does]], [[is]], dan [[can]] membantu memberi makna yang berbeda."
+  },
+  "objectives": [
+    "Membedakan kata kerja bantu dari kata kerja utama."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "Which word helps form the question “Do you play”?",
+      "choices": [
+        "you",
+        "do",
+        "play"
+      ],
+      "answer": 1,
+      "explanation": "[[Do]] membantu membentuk pertanyaan. [[Play]] adalah kata kerja utama.",
+      "translationId": {
+        "prompt": "Kata mana yang membantu membentuk pertanyaan “Apakah kamu bermain”?"
+      }
+    }
+  ],
+  "assessments": []
+}

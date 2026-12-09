@@ -1,0 +1,34 @@
+{
+  "id": "tense",
+  "rangkuman": {
+    "idea": "[[Tense]] berkaitan dengan bentuk kata kerja yang menunjukkan waktu. Untuk kebiasaan, pakai bentuk sekarang. Untuk kejadian yang sudah selesai, pakai bentuk lampau. Keterangan seperti [[every day]] dan [[yesterday]] membantu kita mengenali waktunya.",
+    "example": "I play every day.\nI played yesterday.",
+    "exampleExplanation": "Artinya “Aku bermain setiap hari” dan “Aku bermain kemarin.” [[Play]] menunjukkan kebiasaan. [[Played]] menyebut kejadian yang sudah lewat."
+  },
+  "objectives": [
+    "Mengenali hubungan antara bentuk kata kerja dan waktu kejadian."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "Which word fits “I ___ yesterday”?",
+      "choices": [
+        "play",
+        "plays",
+        "played"
+      ],
+      "answer": 2,
+      "explanation": "[[Yesterday]] berarti kemarin. Gunakan [[played]] untuk kejadian lampau.",
+      "translationId": {
+        "prompt": "Kata mana yang cocok untuk “Aku bermain kemarin”?"
+      }
+    }
+  ],
+  "assessments": []
+}

@@ -1,0 +1,34 @@
+{
+  "id": "clause",
+  "rangkuman": {
+    "idea": "[[Clause]] atau klausa adalah bagian kalimat yang biasanya punya subjek dan kata kerja. Sebagian klausa sudah memberi pesan lengkap. Sebagian lain perlu disambung ke pesan utama.",
+    "example": "I stayed home because it rained.",
+    "exampleExplanation": "Artinya “Aku di rumah karena hujan.” [[I stayed home]] punya subjek [[I]] dan kata kerja [[stayed]]. [[Because it rained]] juga punya subjek [[it]] dan kata kerja [[rained]], tetapi bagian ini memberi alasan bagi pesan utama."
+  },
+  "objectives": [
+    "Menemukan subjek dan kata kerja dalam satu klausa."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "Which part can stand alone in “I smiled when Lia came”?",
+      "choices": [
+        "when Lia came",
+        "I smiled",
+        "when Lia"
+      ],
+      "answer": 1,
+      "explanation": "[[I smiled]] berarti “Aku tersenyum” dan sudah memberi pesan lengkap.",
+      "translationId": {
+        "prompt": "Bagian mana yang dapat berdiri sendiri dalam “Aku tersenyum ketika Lia datang”?"
+      }
+    }
+  ],
+  "assessments": []
+}

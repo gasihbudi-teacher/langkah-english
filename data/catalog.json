@@ -825,6 +825,254 @@
       "prerequisites": []
     },
     {
+      "id": "noun",
+      "title": "Noun (Kata Benda)",
+      "description": "Mengenali kata yang menamai orang, tempat, benda, atau hewan.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Noun"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "parts-of-speech",
+        "grade9-noun-groups"
+      ],
+      "file": "data/lessons/noun.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 11,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "adjective",
+      "title": "Adjective (Kata Sifat)",
+      "description": "Mengenali kata yang memberi ciri pada orang atau benda.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Adjective"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "parts-of-speech",
+        "grade9-noun-groups"
+      ],
+      "file": "data/lessons/adjective.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 12,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "adverb",
+      "title": "Adverb (Kata Keterangan)",
+      "description": "Mengenali kata yang menjelaskan cara, waktu, atau frekuensi suatu tindakan.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Adverb"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "parts-of-speech",
+        "sentence-structure"
+      ],
+      "file": "data/lessons/adverb.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 13,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "clause",
+      "title": "Clause (Klausa)",
+      "description": "Menemukan subjek dan kata kerja dalam satu klausa.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Clause"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "sentence-structure",
+        "complex-sentences"
+      ],
+      "file": "data/lessons/clause.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 14,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "tense",
+      "title": "Tense (Bentuk Waktu Kata Kerja)",
+      "description": "Mengenali hubungan antara bentuk kata kerja dan waktu kejadian.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Tense"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "simple-present",
+        "simple-past"
+      ],
+      "file": "data/lessons/tense.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 15,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "conjunction",
+      "title": "Conjunction (Kata Penghubung)",
+      "description": "Memilih kata penghubung untuk menambah informasi, memberi pilihan, atau menjelaskan alasan.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Conjunction"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "parts-of-speech",
+        "complex-sentences"
+      ],
+      "file": "data/lessons/conjunction.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 16,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "auxiliary-verb",
+      "title": "Auxiliary Verb (Kata Kerja Bantu)",
+      "description": "Membedakan kata kerja bantu dari kata kerja utama.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Auxiliary Verb"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "basic-questions-negatives",
+        "modal-verbs"
+      ],
+      "file": "data/lessons/auxiliary-verb.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 17,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "pronoun",
+      "title": "Pronoun (Kata Ganti)",
+      "description": "Menggunakan kata ganti sederhana agar nama orang atau benda tidak terus diulang.",
+      "type": "lesson",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Pronoun"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "grammar",
+        "pemula",
+        "tata bahasa"
+      ],
+      "relatedLessons": [
+        "parts-of-speech",
+        "reading-bridge"
+      ],
+      "file": "data/lessons/pronoun.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "order": 18,
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
       "id": "quiz-parts-of-speech",
       "title": "Latihan: Parts of Speech (Jenis Kata)",
       "description": "8 soal latihan untuk mengukur pemahaman tentang Parts of Speech. Pembahasan tersedia dalam bahasa Indonesia.",

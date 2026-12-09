@@ -1,0 +1,34 @@
+{
+  "id": "adverb",
+  "rangkuman": {
+    "idea": "[[Adverb]] adalah kata keterangan. Kata ini bisa menjelaskan bagaimana, kapan, atau seberapa sering sesuatu terjadi. Misalnya [[slowly]] berarti perlahan, [[today]] berarti hari ini, dan [[often]] berarti sering.",
+    "example": "Lia walks slowly.",
+    "exampleExplanation": "Artinya “Lia berjalan perlahan.” [[Walks]] adalah tindakan. [[Slowly]] menjelaskan bagaimana Lia berjalan."
+  },
+  "objectives": [
+    "Mengenali kata yang menjelaskan cara, waktu, atau frekuensi suatu tindakan."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "Which word tells us how Budi speaks in “Budi speaks quietly”?",
+      "choices": [
+        "Budi",
+        "quietly",
+        "speaks"
+      ],
+      "answer": 1,
+      "explanation": "[[Quietly]] berarti dengan suara pelan. Kata itu menjelaskan cara Budi berbicara.",
+      "translationId": {
+        "prompt": "Kata mana yang menjelaskan cara Budi berbicara dalam “Budi berbicara pelan”?"
+      }
+    }
+  ],
+  "assessments": []
+}

@@ -1,0 +1,34 @@
+{
+  "id": "noun",
+  "rangkuman": {
+    "idea": "[[Noun]] adalah kata benda. Kata ini bisa menamai orang ([[teacher]], guru), tempat ([[school]], sekolah), benda ([[book]], buku), atau hewan ([[cat]], kucing).",
+    "example": "The cat is on the chair.",
+    "exampleExplanation": "Artinya “Kucing itu ada di atas kursi.” [[Cat]] menamai hewan, dan [[chair]] menamai benda. Keduanya kata benda."
+  },
+  "objectives": [
+    "Mengenali kata yang menamai orang, tempat, benda, atau hewan."
+  ],
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+    }
+  ],
+  "practice": [
+    {
+      "id": "q1",
+      "prompt": "Which word names an animal in “The dog runs”?",
+      "choices": [
+        "dog",
+        "runs",
+        "the"
+      ],
+      "answer": 0,
+      "explanation": "[[Dog]] berarti anjing. Kata ini menamai hewan.",
+      "translationId": {
+        "prompt": "Kata mana yang menamai hewan dalam “Anjing itu berlari”?"
+      }
+    }
+  ],
+  "assessments": []
+}
