@@ -1,9 +1,13 @@
 {
   "id": "tka-question-formats-independent-practice",
   "rangkuman": {
-    "idea": "Baca perintah sebelum memilih jawaban. Ada soal dengan satu jawaban, beberapa jawaban, atau kategori untuk setiap pernyataan. Cari bukti sesuai tugasnya.",
+    "idea": "Baca kata tugas sebelum memilih jawaban. Pada pilihan tunggal, pilih satu jawaban yang paling kuat buktinya. Pada pilihan jamak, uji setiap pilihan karena lebih dari satu bisa benar. Pada soal kategori, tentukan kategori setiap baris secara terpisah. Cocokkan kembali jawaban dengan satuan, waktu, atau syarat dalam bacaan.",
     "example": "The repair took fifteen minutes.\nHow long did Maya’s repair take?",
-    "exampleExplanation": "[[How long]] menanyakan durasi, jadi cari lamanya perbaikan. [[Fifteen minutes]] menjawabnya langsung. Jam mulai acara akan menjawab pertanyaan yang berbeda."
+    "exampleExplanation": "[[How long]] menanyakan durasi, jadi cari lamanya perbaikan. [[Fifteen minutes]] menjawabnya langsung. Jam mulai acara akan menjawab pertanyaan yang berbeda.",
+    "extra": {
+      "label": "Menguji pilihan secara terpisah",
+      "text": "Jika dua pilihan sama-sama menyebut waktu, periksa dulu apakah soal menanyakan jam mulai atau lama kegiatan. Bukti tentang jam buka acara belum menjawab berapa menit yang dibutuhkan untuk memperbaiki tas Maya."
+    }
   },
   "objectives": [
     "Mengenali kata tugas pada pertanyaan dan menentukan bentuk respons yang diminta.",

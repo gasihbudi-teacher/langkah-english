@@ -1,9 +1,13 @@
 {
   "id": "reduced-relative-clauses",
   "rangkuman": {
-    "idea": "Klausa yang menjelaskan kata benda kadang bisa dipersingkat. Jika kata bendanya melakukan tindakan, bentuk [[-ing]] dapat mempertahankan hubungan itu.",
+    "idea": "Mulailah dari klausa lengkap yang menerangkan kata benda. Jika benda atau orang itu melakukan tindakan, bentuk ringkasnya dapat memakai [[-ing]]. Jika menerima tindakan, bentuk ringkasnya dapat memakai [[V3]]. Pertahankan kata kerja utama kalimat dan periksa apakah makna aktif atau pasifnya masih sama.",
     "example": "The girl who is reading is my friend.\nThe girl reading is my friend.",
-    "exampleExplanation": "[[Who is reading]] menjadi [[reading]]. Yang sedang membaca tetap anak perempuan itu, dan [[is my friend]] tetap menjadi bagian utama kalimat."
+    "exampleExplanation": "[[Who is reading]] menjadi [[reading]]. Yang sedang membaca tetap anak perempuan itu, dan [[is my friend]] tetap menjadi bagian utama kalimat.",
+    "extra": {
+      "label": "Bagaimana jika bendanya menerima tindakan?",
+      "text": "[[The books that were donated yesterday]] bisa dipendekkan menjadi [[the books donated yesterday]]. Bukulah yang disumbangkan, sehingga yang dipertahankan ialah [[donated]], bentuk ketiga dari kata kerjanya."
+    }
   },
   "objectives": [
     "Memendekkan beberapa [[relative clause]] tanpa mengubah hubungan makna dasar antara [[noun]] dan [[verb]].",

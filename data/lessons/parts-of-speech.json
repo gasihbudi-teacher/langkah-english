@@ -1,9 +1,13 @@
 {
   "id": "parts-of-speech",
   "rangkuman": {
-    "idea": "Kenali jenis kata dari tugasnya dalam kalimat. Cari siapa yang bertindak, apa tindakannya, dan kata yang menerangkannya.",
+    "idea": "Tentukan jenis kata dari tugasnya di kalimat. [[Noun]] menamai orang atau benda, [[pronoun]] menggantikan penyebutannya, dan [[verb]] menyatakan tindakan atau keadaan. [[Adjective]] memberi ciri pada kata benda. [[Adverb]] bisa menjelaskan cara melakukan tindakan. Periksa kata yang diterangkan sebelum memilih jenisnya.",
     "example": "Mira quickly opens the small box.",
-    "exampleExplanation": "[[Opens]] adalah tindakan Mira. [[Quickly]] menerangkan cara ia membuka, sedangkan [[small]] menerangkan ukuran kotaknya."
+    "exampleExplanation": "[[Opens]] adalah tindakan Mira. [[Quickly]] menerangkan cara ia membuka, sedangkan [[small]] menerangkan ukuran kotaknya.",
+    "extra": {
+      "label": "Jika satu kata punya dua tugas",
+      "text": "Dalam [[after lunch]], [[after]] adalah kata depan yang diikuti kata benda. Dalam [[after lunch ended]], kata itu menghubungkan klausa yang memiliki subjek dan kata kerja. Demikian pula, [[book]] menamai benda dalam [[a book]], tetapi berarti “memesan” dalam [[book a seat]]."
+    }
   },
   "objectives": [
     "Mengenali fungsi [[noun]], [[pronoun]], [[verb]], [[adjective]], dan [[adverb]] dalam kalimat.",

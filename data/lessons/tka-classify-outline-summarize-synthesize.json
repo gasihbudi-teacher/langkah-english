@@ -1,7 +1,7 @@
 {
   "id": "tka-classify-outline-summarize-synthesize",
   "rangkuman": {
-    "idea": "Untuk merangkum, temukan gagasan yang menaungi beberapa rincian. Jika ada dua sumber, hubungkan informasi dari keduanya sesuai bukti.",
+    "idea": "Topik menyebut apa yang dibahas, sedangkan gagasan utama mengatakan sesuatu tentang topik itu. Untuk membuat kerangka, tulis fungsi tiap paragraf dan pasangkan dengan rincian pentingnya. Dalam ringkasan, gabungkan gagasan yang berulang. Saat menyintesis, jelaskan hubungan antarbagian tanpa menambahkan hasil yang belum dilaporkan.",
     "example": "The school opened a seed library to share seeds. Students can borrow seeds and return new ones after harvest.",
     "exampleExplanation": "Kedua kalimat menjelaskan cara sekolah berbagi benih. Meminjam dan mengembalikan benih adalah rincian yang mendukung gagasan itu."
   },
