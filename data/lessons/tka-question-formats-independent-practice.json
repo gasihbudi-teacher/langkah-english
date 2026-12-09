@@ -1,12 +1,12 @@
 {
   "id": "tka-question-formats-independent-practice",
   "rangkuman": {
-    "idea": "Baca kata tugas sebelum memilih jawaban. Pada pilihan tunggal, pilih satu jawaban yang paling kuat buktinya. Pada pilihan jamak, uji setiap pilihan karena lebih dari satu bisa benar. Pada soal kategori, tentukan kategori setiap baris secara terpisah. Cocokkan kembali jawaban dengan satuan, waktu, atau syarat dalam bacaan.",
-    "example": "The repair took fifteen minutes.\nHow long did Maya’s repair take?",
-    "exampleExplanation": "[[How long]] menanyakan durasi, jadi cari lamanya perbaikan. [[Fifteen minutes]] menjawabnya langsung. Jam mulai acara akan menjawab pertanyaan yang berbeda.",
+    "idea": "Baca perintah soal dulu. Pilihan tunggal meminta satu jawaban. Pilihan jamak meminta semua pilihan yang benar. Dalam soal kategori, periksa setiap baris sendiri. Gunakan bukti dari bacaan, termasuk waktu dan kata pembatas.",
+    "example": "Lia brought a pen and a bag.\nWhich items did Lia bring?",
+    "exampleExplanation": "Artinya “Lia membawa pena dan tas. Benda apa saja yang Lia bawa?” Jika perintahnya memilih semua jawaban yang benar, tandai pena dan tas karena keduanya tertulis.",
     "extra": {
       "label": "Menguji pilihan secara terpisah",
-      "text": "Jika dua pilihan sama-sama menyebut waktu, periksa dulu apakah soal menanyakan jam mulai atau lama kegiatan. Bukti tentang jam buka acara belum menjawab berapa menit yang dibutuhkan untuk memperbaiki tas Maya."
+      "text": "Untuk soal kategori, periksa tiap baris. Pada contoh tadi, pena dan tas masuk kategori “dibawa”. Jika ada pilihan buku, bacaan tidak menyebut buku, jadi jangan masukkan ke kategori itu."
     }
   },
   "objectives": [
