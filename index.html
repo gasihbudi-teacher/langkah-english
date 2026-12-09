@@ -46,6 +46,58 @@
       </form>
       <a class="home-tanya-link" href="tanya.html">Tanya AI <span aria-hidden="true">→</span></a>
     </div>
+    <div class="home-hero-visual">
+      <div class="home-art-stage" aria-hidden="true">
+        <svg class="home-cinematic-art" viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <defs>
+            <radialGradient id="art-halo"><stop stop-color="currentColor" stop-opacity=".32"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
+            <linearGradient id="book-face" x2="1" y2="1"><stop stop-color="currentColor" stop-opacity=".30"/><stop offset="1" stop-color="#111722"/></linearGradient>
+            <linearGradient id="paper-face" x2=".8" y2="1"><stop stop-color="#fff8e8"/><stop offset="1" stop-color="#afc9c5"/></linearGradient>
+            <pattern id="art-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="currentColor" opacity=".22"/></pattern>
+            <filter id="art-shadow" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#070b12" flood-opacity=".65"/></filter>
+          </defs>
+          <ellipse cx="286" cy="178" rx="265" ry="173" fill="url(#art-halo)"/>
+          <rect x="35" y="28" width="490" height="310" rx="18" fill="url(#art-grid)" opacity=".62"/>
+          <g fill="none" stroke="currentColor" transform="rotate(-24 280 185)">
+            <ellipse cx="280" cy="185" rx="235" ry="108" opacity=".21"/><ellipse cx="280" cy="185" rx="207" ry="83" opacity=".35" stroke-dasharray="2 8"/><ellipse cx="280" cy="185" rx="172" ry="66" opacity=".16"/>
+            <circle cx="73" cy="185" r="5" fill="currentColor"/><circle cx="493" cy="139" r="3" fill="currentColor"/>
+          </g>
+          <g class="home-art-secondary" transform="translate(372 223) rotate(13)" filter="url(#art-shadow)">
+            <rect x="-55" y="-78" width="132" height="154" rx="11" fill="#101722" stroke="currentColor" stroke-opacity=".45"/>
+            <rect x="-49" y="-72" width="120" height="142" rx="7" fill="url(#paper-face)"/>
+            <path d="M-32 -42H49 M-32 -26H39 M-32 -10H49 M-32 15H25 M-32 31H44" stroke="#375a60" stroke-width="5" stroke-linecap="round" opacity=".64"/>
+            <rect x="-31" y="46" width="40" height="9" rx="3" fill="currentColor"/><circle cx="49" cy="51" r="8" fill="#375a60"/>
+          </g>
+          <g class="home-art-primary" transform="translate(241 174) rotate(-13)" filter="url(#art-shadow)">
+            <rect x="-96" y="-112" width="180" height="239" rx="17" fill="#0b111a" stroke="currentColor" stroke-opacity=".45"/>
+            <rect x="-89" y="-106" width="180" height="228" rx="13" fill="url(#paper-face)"/>
+            <rect x="-95" y="-113" width="178" height="225" rx="12" fill="#17212b" stroke="currentColor" stroke-width="1.8"/>
+            <rect x="-95" y="-113" width="178" height="225" rx="12" fill="url(#book-face)"/>
+            <path d="M-77 -101V100" stroke="currentColor" opacity=".5"/><path d="M-66 -76H50 M-66 -67H-19" stroke="currentColor" opacity=".56" stroke-linecap="round" stroke-width="2"/>
+            <g fill="currentColor" text-anchor="middle" font-family="Georgia, serif" font-size="76" font-weight="bold">
+              <text class="home-art-symbol" x="-5" y="28">Aa</text>
+            </g>
+            <path d="M-58 52H50 M-58 67H22 M-58 82H36" stroke="currentColor" stroke-opacity=".54" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="58" cy="91" r="7" fill="none" stroke="currentColor"/>
+          </g>
+          <g transform="translate(410 78) rotate(12)"><rect x="-26" y="-26" width="52" height="52" rx="13" fill="#131b26" stroke="currentColor" stroke-opacity=".6"/><text class="home-art-detail" x="0" y="11" font-size="34" text-anchor="middle" fill="currentColor" font-family="Georgia,serif">?</text></g>
+          <g transform="translate(101 252) rotate(-10)"><rect x="-23" y="-23" width="46" height="46" rx="12" fill="#131b26" stroke="currentColor" stroke-opacity=".6"/><path d="M-9 0H9 M0 -9V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+          <g fill="currentColor"><circle cx="105" cy="82" r="2"/><circle cx="463" cy="254" r="3"/><circle cx="152" cy="321" r="2"/><path d="M477 53v18m-9-9h18" stroke="currentColor" stroke-width="1.5"/></g>
+        </svg>
+      </div>
+      <div class="home-atmosphere">
+        <span class="home-atmosphere-label" data-i18n="homeAtmosphere">Nuansa jalur</span>
+        <div class="home-atmosphere-options" role="group" data-i18n-aria="homeAtmosphere" aria-label="Nuansa jalur">
+          <button type="button" data-atmosphere="grammar" data-track="grammar" data-i18n-aria="choiceOne" aria-label="Grammar" aria-pressed="true">G</button>
+          <button type="button" data-atmosphere="school" data-track="school" data-i18n-aria="choiceTwo" aria-label="Materi Sekolah" aria-pressed="false">S</button>
+          <button type="button" data-atmosphere="utbk" data-track="utbk" data-i18n-aria="choiceThree" aria-label="Persiapan UTBK" aria-pressed="false">UTBK</button>
+          <button type="button" data-atmosphere="tka" data-track="tka" data-i18n-aria="choiceFour" aria-label="Persiapan TKA" aria-pressed="false">TKA</button>
+          <button type="button" data-atmosphere="sas" data-track="sas" data-i18n-aria="navSas" aria-label="Persiapan SAS" aria-pressed="false">SAS</button>
+          <button type="button" data-atmosphere="text-based" data-track="text-based" data-i18n-aria="navTextBased" aria-label="Soal Berbasis Teks" aria-pressed="false">R</button>
+        </div>
+        <span class="home-atmosphere-name" id="home-atmosphere-name" aria-live="polite">Grammar</span>
+      </div>
+    </div>
   </section>
 
   <nav id="learning-choices" class="home-pathway-nav" aria-label="Jalur belajar" data-i18n-aria="pathNav">
@@ -62,6 +114,10 @@
     <a href="search.html" class="home-browse-link"><span data-i18n="homeBrowseAll">Jelajahi semua materi</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
   </div>
   <div id="home-rails" class="home-rails"></div>
+  <dialog id="home-preview" class="home-preview" aria-labelledby="home-preview-title">
+    <form method="dialog" class="home-preview-close-form"><button class="home-preview-close" type="submit" data-i18n="homePreviewClose" autofocus>Tutup</button></form>
+    <div id="home-preview-content"></div>
+  </dialog>
 
 </main>
 </div>

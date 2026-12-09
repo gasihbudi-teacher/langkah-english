@@ -1,6 +1,14 @@
 // Interface-only translations. Educational content remains as authored.
 const dictionary={
   en:{
+    homeAtmosphere:"Pathway atmosphere",
+    homePreview:"Preview",
+    homePreviewLabel:"Preview {title}",
+    homePreviewClose:"Close",
+    homePreviewExample:"Example from the lesson",
+    homePreviewTopics:"Learning topics",
+    homePreviewLesson:"Lesson",
+    homePreviewQuiz:"Practice",
     resultEmptyTitle:"Quiz result unavailable",
     resultsHome:"Back to home",
     resultsMissing:"This result is unavailable in this browser. Open your history on the device where you took the quiz.",
@@ -445,6 +453,14 @@ const dictionary={
     semesterLabel:"Semester {n}",
   },
   id:{
+    homeAtmosphere:"Nuansa jalur",
+    homePreview:"Pratinjau",
+    homePreviewLabel:"Pratinjau {title}",
+    homePreviewClose:"Tutup",
+    homePreviewExample:"Contoh dari materi",
+    homePreviewTopics:"Topik pembelajaran",
+    homePreviewLesson:"Materi",
+    homePreviewQuiz:"Latihan",
     resultEmptyTitle:"Hasil kuis belum tersedia",
     resultsHome:"Kembali ke beranda",
     resultsMissing:"Hasil ini belum tersedia di peramban ini. Buka kuis dari riwayat pada perangkat tempat kamu mengerjakannya.",
