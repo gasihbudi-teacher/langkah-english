@@ -40,7 +40,7 @@
       "questionType": "single",
       "passageId": "paragraph-1",
       "skill": "Main Idea",
-      "prompt": "What does paragraph 1 mainly explain?",
+      "prompt": "[Main Idea] What does paragraph 1 mainly explain?",
       "choices": [
         "How fog forms as air near the ground cools",
         "Why most fields stay warm after sunset",
@@ -51,7 +51,7 @@
       "evidence": "The ground cools first, then cools the air just above it.",
       "explanation": "Paragraf ini mengikuti proses dari tanah yang mendingin hingga tetesan air membentuk kabut.",
       "translationId": {
-        "prompt": "Apa yang terutama dijelaskan paragraf 1?",
+        "prompt": "[Gagasan Utama] Apa yang terutama dijelaskan paragraf 1?",
         "choices": [
           "Bagaimana kabut terbentuk saat udara dekat tanah mendingin",
           "Mengapa kebanyakan lapangan tetap hangat setelah matahari terbenam",
@@ -65,7 +65,7 @@
       "questionType": "single",
       "passageId": "paragraph-1",
       "skill": "Explicit Information",
-      "prompt": "Which cools first?",
+      "prompt": "[Explicit Information] Which cools first?",
       "choices": [
         "The air above the field",
         "The ground",
@@ -76,7 +76,7 @@
       "evidence": "The ground cools first",
       "explanation": "Teks menyebut tanah mendingin lebih dulu, lalu tanah mendinginkan udara tepat di atasnya.",
       "translationId": {
-        "prompt": "Mana yang mendingin lebih dulu?",
+        "prompt": "[Informasi Tersurat] Mana yang mendingin lebih dulu?",
         "choices": [
           "Udara di atas lapangan",
           "Permukaan tanah",
@@ -90,7 +90,7 @@
       "questionType": "single",
       "passageId": "paragraph-1",
       "skill": "Vocabulary in Context",
-      "prompt": "What does “drop” mean in “the drop in temperature”?",
+      "prompt": "[Vocabulary in Context] What does “drop” mean in “the drop in temperature”?",
       "choices": [
         "A small amount of water",
         "A long period of heat",
@@ -101,7 +101,7 @@
       "evidence": "the drop in temperature",
       "explanation": "Di sini [[drop]] berarti penurunan suhu. Kalimatnya membahas udara yang mendingin.",
       "translationId": {
-        "prompt": "Apa arti “drop” dalam “the drop in temperature”?",
+        "prompt": "[Kosakata dalam Konteks] Apa arti “drop” dalam “the drop in temperature”?",
         "choices": [
           "Sedikit air",
           "Masa panas yang lama",
@@ -115,7 +115,7 @@
       "questionType": "single",
       "passageId": "paragraph-2",
       "skill": "Main Idea",
-      "prompt": "What is the main point of paragraph 2?",
+      "prompt": "[Main Idea] What is the main point of paragraph 2?",
       "choices": [
         "Rain makes the ground cool on every clear night.",
         "Wind carries droplets away from the field.",
@@ -126,7 +126,7 @@
       "evidence": "Cool air alone is not enough.",
       "explanation": "Udara bisa dingin tetapi terlalu kering untuk membentuk kabut.",
       "translationId": {
-        "prompt": "Apa gagasan utama paragraf 2?",
+        "prompt": "[Gagasan Utama] Apa gagasan utama paragraf 2?",
         "choices": [
           "Hujan membuat tanah mendingin setiap malam cerah.",
           "Angin membawa tetesan menjauh dari lapangan.",
@@ -140,7 +140,7 @@
       "questionType": "single",
       "passageId": "paragraph-2",
       "skill": "Making Inferences",
-      "prompt": "What can we infer about a cold but very dry night?",
+      "prompt": "[Making Inferences] What can we infer about a cold but very dry night?",
       "choices": [
         "Fog may fail to form.",
         "Rain will soon fall.",
@@ -151,7 +151,7 @@
       "evidence": "the air near the field stays too dry, even though the ground becomes cold.",
       "explanation": "Suhu rendah saja belum cukup. Udara juga perlu mengandung cukup uap air.",
       "translationId": {
-        "prompt": "Apa yang dapat disimpulkan tentang malam yang dingin tetapi sangat kering?",
+        "prompt": "[Membuat Inferensi] Apa yang dapat disimpulkan tentang malam yang dingin tetapi sangat kering?",
         "choices": [
           "Kabut mungkin tidak terbentuk.",
           "Hujan akan segera turun.",
@@ -165,7 +165,7 @@
       "questionType": "single",
       "passageId": "paragraph-2",
       "skill": "Reference and Cohesion",
-      "prompt": "What contrast does “however” signal?",
+      "prompt": "[Reference and Cohesion] What contrast does “however” signal?",
       "choices": [
         "Clear nights versus calm nights",
         "Air that stays dry versus moister air after rain",
@@ -176,7 +176,7 @@
       "evidence": "After rain, however, there is often more moisture near the surface.",
       "explanation": "[[However]] menghubungkan keadaan yang terlalu kering dengan keadaan yang lebih lembap setelah hujan.",
       "translationId": {
-        "prompt": "Pertentangan apa yang ditandai oleh “however”?",
+        "prompt": "[Rujukan dan Kepaduan] Pertentangan apa yang ditandai oleh “however”?",
         "choices": [
           "Malam cerah dibanding malam tenang",
           "Udara yang tetap kering dibanding udara yang lebih lembap setelah hujan",
@@ -190,7 +190,7 @@
       "questionType": "single",
       "passageId": "paragraph-3",
       "skill": "Cause and Effect",
-      "prompt": "How can strong wind prevent fog from forming?",
+      "prompt": "[Cause and Effect] How can strong wind prevent fog from forming?",
       "choices": [
         "It makes the soil release more water vapour.",
         "It keeps moist air in a shallow layer.",
@@ -201,7 +201,7 @@
       "evidence": "A stronger wind can mix that air with warmer, drier air above it.",
       "explanation": "Campuran itu dapat membuat udara dekat tanah kurang dingin dan kurang lembap.",
       "translationId": {
-        "prompt": "Bagaimana angin kuat bisa menghambat pembentukan kabut?",
+        "prompt": "[Sebab dan Akibat] Bagaimana angin kuat bisa menghambat pembentukan kabut?",
         "choices": [
           "Angin membuat tanah melepaskan lebih banyak uap air.",
           "Angin menahan udara lembap di lapisan tipis.",
@@ -215,7 +215,7 @@
       "questionType": "single",
       "passageId": "paragraph-3",
       "skill": "Reference Questions",
-      "prompt": "What does “that air” in sentence 3 refer to?",
+      "prompt": "[Reference Questions] What does “that air” in sentence 3 refer to?",
       "choices": [
         "The warmer air high above the field",
         "The dry air inside the soil",
@@ -226,7 +226,7 @@
       "evidence": "A light breeze may spread the cool, moist air across the field",
       "explanation": "Frasa itu merujuk pada udara sejuk dan lembap yang disebut pada kalimat sebelumnya.",
       "translationId": {
-        "prompt": "Apa acuan “that air” pada kalimat ketiga?",
+        "prompt": "[Rujukan Kata] Apa acuan “that air” pada kalimat ketiga?",
         "choices": [
           "Udara lebih hangat di atas lapangan",
           "Udara kering di dalam tanah",
@@ -240,7 +240,7 @@
       "questionType": "single",
       "passageId": "paragraph-3",
       "skill": "Vocabulary in Context",
-      "prompt": "What does “shallow” describe in “a shallow layer of fog”?",
+      "prompt": "[Vocabulary in Context] What does “shallow” describe in “a shallow layer of fog”?",
       "choices": [
         "The layer does not extend far upward.",
         "The layer does not contain any water.",
@@ -251,7 +251,7 @@
       "evidence": "a shallow layer of fog",
       "explanation": "[[Shallow]] menunjukkan lapisan yang tipis dari bawah ke atas.",
       "translationId": {
-        "prompt": "Apa arti “shallow” dalam “a shallow layer of fog”?",
+        "prompt": "[Kosakata dalam Konteks] Apa arti “shallow” dalam “a shallow layer of fog”?",
         "choices": [
           "Lapisan itu tidak menjulang tinggi.",
           "Lapisan itu tidak mengandung air.",
@@ -265,7 +265,7 @@
       "questionType": "single",
       "passageId": "paragraph-4",
       "skill": "Explicit Information",
-      "prompt": "What typically happens to some droplets after sunrise?",
+      "prompt": "[Explicit Information] What typically happens to some droplets after sunrise?",
       "choices": [
         "They sink into the wet ground.",
         "They turn back into water vapour.",
@@ -276,7 +276,7 @@
       "evidence": "Some of the droplets turn back into water vapour",
       "explanation": "Saat udara menghangat, sebagian tetesan berubah kembali menjadi uap air.",
       "translationId": {
-        "prompt": "Apa yang biasanya terjadi pada sebagian tetesan setelah matahari terbit?",
+        "prompt": "[Informasi Tersurat] Apa yang biasanya terjadi pada sebagian tetesan setelah matahari terbit?",
         "choices": [
           "Tetesan meresap ke tanah basah.",
           "Tetesan kembali menjadi uap air.",
@@ -290,7 +290,7 @@
       "questionType": "single",
       "passageId": "paragraph-4",
       "skill": "Cause and Effect",
-      "prompt": "Why might fog remain longer in a shaded area?",
+      "prompt": "[Cause and Effect] Why might fog remain longer in a shaded area?",
       "choices": [
         "The shade always brings rain.",
         "The sun warms the shaded ground first.",
@@ -301,7 +301,7 @@
       "evidence": "The process can take longer if the field is shaded or if the sun is weak.",
       "explanation": "Tanah yang menerima lebih sedikit sinar matahari dapat menghangat lebih lambat, sehingga kabut menipis lebih lama.",
       "translationId": {
-        "prompt": "Mengapa kabut dapat bertahan lebih lama di tempat teduh?",
+        "prompt": "[Sebab dan Akibat] Mengapa kabut dapat bertahan lebih lama di tempat teduh?",
         "choices": [
           "Tempat teduh selalu mendatangkan hujan.",
           "Matahari lebih dulu menghangatkan tanah yang teduh.",
@@ -315,7 +315,7 @@
       "questionType": "single",
       "passageId": "paragraph-4",
       "skill": "Text Organization",
-      "prompt": "What does paragraph 4 explain after the earlier discussion of fog formation?",
+      "prompt": "[Text Organization] What does paragraph 4 explain after the earlier discussion of fog formation?",
       "choices": [
         "How to measure moisture near the ground",
         "How clouds form high above the valley",
@@ -326,7 +326,7 @@
       "evidence": "the fog gradually becomes thinner.",
       "explanation": "Paragraf ini beralih dari pembentukan kabut ke proses kabut menipis dan menjelaskan pengaruh sinar matahari.",
       "translationId": {
-        "prompt": "Apa yang dijelaskan paragraf 4 setelah pembahasan tentang pembentukan kabut?",
+        "prompt": "[Organisasi Teks] Apa yang dijelaskan paragraf 4 setelah pembahasan tentang pembentukan kabut?",
         "choices": [
           "Cara mengukur kelembapan dekat tanah",
           "Bagaimana awan terbentuk jauh di atas lembah",
@@ -340,7 +340,7 @@
       "questionType": "single",
       "passageId": "full-passage",
       "skill": "Author’s Purpose",
-      "prompt": "What is the author’s primary purpose?",
+      "prompt": "[Author’s Purpose] What is the author’s primary purpose?",
       "choices": [
         "To explain how a type of fog forms and clears",
         "To recommend how farmers should water a field",
@@ -351,7 +351,7 @@
       "evidence": "When many of these droplets hang near the ground, we see fog.",
       "explanation": "Teks menjelaskan proses terbentuk dan hilangnya kabut. Urutan sebab dan akibat menjadi ciri teks eksplanasi ini.",
       "translationId": {
-        "prompt": "Apa tujuan utama penulis?",
+        "prompt": "[Tujuan Penulis] Apa tujuan utama penulis?",
         "choices": [
           "Menjelaskan bagaimana suatu jenis kabut terbentuk dan menghilang",
           "Menyarankan cara petani menyiram lapangan",
@@ -365,7 +365,7 @@
       "questionType": "single",
       "passageId": "full-passage",
       "skill": "Text Organization",
-      "prompt": "Which sequence best matches the whole passage?",
+      "prompt": "[Text Organization] Which sequence best matches the whole passage?",
       "choices": [
         "Morning warming → causes of rain → effects of shade",
         "Initial cooling → moisture and wind → warming after sunrise",
@@ -376,7 +376,7 @@
       "evidence": "Wind can change what happens next.",
       "explanation": "Teks mulai dari pendinginan, membahas kelembapan dan angin, lalu menjelaskan pengaruh pemanasan pagi.",
       "translationId": {
-        "prompt": "Urutan mana yang paling sesuai dengan keseluruhan bacaan?",
+        "prompt": "[Organisasi Teks] Urutan mana yang paling sesuai dengan keseluruhan bacaan?",
         "choices": [
           "Pemanasan pagi → penyebab hujan → dampak tempat teduh",
           "Pendinginan awal → kelembapan dan angin → pemanasan setelah matahari terbit",
@@ -390,7 +390,7 @@
       "questionType": "single",
       "passageId": "full-passage",
       "skill": "Making Inferences",
-      "prompt": "Which evening is most likely to produce fog of the kind described?",
+      "prompt": "[Making Inferences] Which evening is most likely to produce fog of the kind described?",
       "choices": [
         "A clear, windy evening over very dry ground",
         "A clear, calm evening with warm, dry air",
@@ -401,7 +401,7 @@
       "evidence": "If the night is also clear and calm, the air just above the wet ground may cool enough",
       "explanation": "Tanah basah memberi kelembapan. Malam cerah dan angin lemah membantu udara dekat tanah tetap cukup dingin.",
       "translationId": {
-        "prompt": "Malam mana yang paling mungkin menghasilkan jenis kabut yang dijelaskan?",
+        "prompt": "[Membuat Inferensi] Malam mana yang paling mungkin menghasilkan jenis kabut yang dijelaskan?",
         "choices": [
           "Malam cerah dan berangin dengan tanah sangat kering",
           "Malam cerah dan tenang dengan udara hangat dan kering",
@@ -415,7 +415,7 @@
       "questionType": "single",
       "passageId": "full-passage",
       "skill": "Supporting Evidence",
-      "prompt": "Which statement best supports the idea that fog can clear unevenly even within one valley?",
+      "prompt": "[Supporting Evidence] Which statement best supports the idea that fog can clear unevenly even within one valley?",
       "choices": [
         "The ground cools first, then cools the air just above it.",
         "After rain, there is often more moisture near the surface.",
@@ -426,7 +426,7 @@
       "evidence": "The process can take longer if the field is shaded or if the sun is weak.",
       "explanation": "Daerah teduh dan cerah menerima panas berbeda. Karena itu, kabut tidak selalu hilang bersamaan.",
       "translationId": {
-        "prompt": "Pernyataan mana yang paling mendukung gagasan bahwa kabut bisa hilang pada waktu berbeda dalam satu lembah?",
+        "prompt": "[Bukti Pendukung] Pernyataan mana yang paling mendukung gagasan bahwa kabut bisa hilang pada waktu berbeda dalam satu lembah?",
         "choices": [
           "Tanah mendingin lebih dulu, lalu mendinginkan udara di atasnya.",
           "Setelah hujan, biasanya ada lebih banyak kelembapan dekat permukaan.",
