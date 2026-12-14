@@ -1,0 +1,439 @@
+{
+  "id": "utbk-shoe-size-scaffolding-5",
+  "questionCount": 16,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "paragraph-1",
+      "title": "When a Standard Size Does Not Fit · Paragraph 1",
+      "text": "A regional school district used to order sports shoes from a separate supplier for each campus. A single contract promised lower prices and a simpler ordering process, but it also required all schools to use the same size chart. The procurement team welcomed the change. Since each supplier's chart had assigned a different number to the same foot length, a common scale seemed to remove an arbitrary difference. Yet the labels did more than name lengths. Some suppliers had offered two widths under the same number, while others sold only one. Standardising the number therefore made orders easier to compare without necessarily making the shoes themselves interchangeable.",
+      "original": true
+    },
+    {
+      "id": "paragraph-2",
+      "title": "When a Standard Size Does Not Fit · Paragraph 2",
+      "text": "In the first term under the contract, the proportion of shoes returned for a different size fell. The district initially took this as evidence of a better fit. A school nurse, however, noticed that several pupils had started leaving their shoes unlaced during practice. The pupils said the shoes pressed against the sides of their feet, but the new exchange form asked only for a larger or smaller number. A larger number gave them extra length, whereas their problem was width. For those pupils, keeping an uncomfortable pair was easier than exchanging it for one that would be too long.",
+      "original": true
+    },
+    {
+      "id": "paragraph-3",
+      "title": "When a Standard Size Does Not Fit · Paragraph 3",
+      "text": "The district then compared two approaches at four campuses. Both sets of schools continued using the common length chart. At two campuses, the supplier offered a second width and pupils tried on sample pairs before ordering. At the other two, schools kept the original ordering system but allowed pupils to describe fit problems in their own words. Reports of tight shoes were lower at campuses that offered the second width and a fitting session. The district could not tell whether the choice of widths, the chance to try shoes on, or both accounted for the difference. The trial nevertheless revealed options that the first exchange records had failed to distinguish.",
+      "original": true
+    },
+    {
+      "id": "paragraph-4",
+      "title": "When a Standard Size Does Not Fit · Paragraph 4",
+      "text": "For the following year, the district kept the common chart, added a width field to the form, and made sample shoes available at selected schools. It also followed up with a group of pupils who had never requested an exchange. The purchasing officer admitted that the revised system would take more staff time than the original contract. Even so, she argued that a quick transaction was a poor measure of success if the pupil could not run comfortably in the shoes. The district would still monitor costs and returns, but would use each figure for the narrower question it could actually answer.",
+      "original": true
+    },
+    {
+      "id": "full-passage",
+      "title": "When a Standard Size Does Not Fit",
+      "text": "A regional school district used to order sports shoes from a separate supplier for each campus. A single contract promised lower prices and a simpler ordering process, but it also required all schools to use the same size chart. The procurement team welcomed the change. Since each supplier's chart had assigned a different number to the same foot length, a common scale seemed to remove an arbitrary difference. Yet the labels did more than name lengths. Some suppliers had offered two widths under the same number, while others sold only one. Standardising the number therefore made orders easier to compare without necessarily making the shoes themselves interchangeable.\n\nIn the first term under the contract, the proportion of shoes returned for a different size fell. The district initially took this as evidence of a better fit. A school nurse, however, noticed that several pupils had started leaving their shoes unlaced during practice. The pupils said the shoes pressed against the sides of their feet, but the new exchange form asked only for a larger or smaller number. A larger number gave them extra length, whereas their problem was width. For those pupils, keeping an uncomfortable pair was easier than exchanging it for one that would be too long.\n\nThe district then compared two approaches at four campuses. Both sets of schools continued using the common length chart. At two campuses, the supplier offered a second width and pupils tried on sample pairs before ordering. At the other two, schools kept the original ordering system but allowed pupils to describe fit problems in their own words. Reports of tight shoes were lower at campuses that offered the second width and a fitting session. The district could not tell whether the choice of widths, the chance to try shoes on, or both accounted for the difference. The trial nevertheless revealed options that the first exchange records had failed to distinguish.\n\nFor the following year, the district kept the common chart, added a width field to the form, and made sample shoes available at selected schools. It also followed up with a group of pupils who had never requested an exchange. The purchasing officer admitted that the revised system would take more staff time than the original contract. Even so, she argued that a quick transaction was a poor measure of success if the pupil could not run comfortably in the shoes. The district would still monitor costs and returns, but would use each figure for the narrower question it could actually answer.",
+      "original": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Main Idea",
+      "prompt": "[Main Idea] Which distinction is central to paragraph 1?",
+      "choices": [
+        "A single supplier makes shoes cheaper, but it makes orders harder to compare.",
+        "A common label reduces variation in shoe width, but it leaves foot length hard to compare.",
+        "A common label makes sizes easier to compare, but it does not capture every feature of fit.",
+        "A common scale makes stock easier to count, but it prevents schools from ordering the same lengths."
+      ],
+      "answer": 2,
+      "evidence": "Standardising the number therefore made orders easier to compare without necessarily making the shoes themselves interchangeable.",
+      "explanation": "Angka ukuran menjadi sebanding. Sepatu dengan angka sama masih bisa berbeda lebar, sehingga belum tentu cocok untuk orang yang sama.",
+      "translationId": {
+        "prompt": "[Gagasan Utama] Perbedaan mana yang menjadi inti paragraf 1?",
+        "choices": [
+          "Satu pemasok membuat sepatu lebih murah, tetapi pesanan lebih sulit dibandingkan.",
+          "Label seragam mengurangi variasi lebar sepatu, tetapi panjang kaki tetap sulit dibandingkan.",
+          "Label seragam memudahkan perbandingan ukuran, tetapi tidak mencakup semua hal yang menentukan kecocokan sepatu.",
+          "Skala seragam memudahkan penghitungan stok, tetapi menghalangi sekolah memesan ukuran panjang yang sama."
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Vocabulary in Context",
+      "prompt": "[Vocabulary in Context] What does “arbitrary” suggest about the difference in size numbers?",
+      "choices": [
+        "It reflected suppliers’ conventions rather than a difference in foot length.",
+        "It arose from differences in how quickly children grew.",
+        "It was introduced to account for differences in foot width.",
+        "It could only be detected once the shoes were worn."
+      ],
+      "answer": 0,
+      "evidence": "each supplier's chart had assigned a different number to the same foot length",
+      "explanation": "[[Arbitrary]] di sini berarti angka bergantung pada cara masing-masing pemasok memberi label.",
+      "translationId": {
+        "prompt": "[Kosakata dalam Konteks] Apa makna “arbitrary” tentang perbedaan angka ukuran?",
+        "choices": [
+          "Angkanya berbeda karena aturan penamaan pemasok, walaupun panjang kakinya sama.",
+          "Perbedaan itu muncul karena kecepatan pertumbuhan anak berbeda-beda.",
+          "Perbedaan itu dibuat untuk memperhitungkan variasi lebar kaki.",
+          "Perbedaan itu baru bisa diketahui setelah sepatunya dipakai."
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] Why might two shoes with the same number still fit differently?",
+      "choices": [
+        "Their prices may reflect different order sizes.",
+        "A supplier may print a campus name beside the shoe size.",
+        "A campus may count a pair as two items instead of one.",
+        "The number can match in length even if the shoes differ in width."
+      ],
+      "answer": 3,
+      "evidence": "Some suppliers had offered two widths under the same number",
+      "explanation": "Nomor yang sama bisa mencakup lebih dari satu lebar. Itulah sebabnya pengalaman memakai sepatu bisa berbeda.",
+      "translationId": {
+        "prompt": "[Membuat Inferensi] Mengapa dua sepatu dengan angka ukuran sama masih bisa terasa berbeda?",
+        "choices": [
+          "Harganya mungkin dipengaruhi jumlah pesanan yang berbeda.",
+          "Pemasok mungkin mencetak nama sekolah di samping angka ukuran.",
+          "Sekolah mungkin menghitung sepasang sepatu sebagai dua barang.",
+          "Angkanya bisa menunjukkan panjang yang sama walaupun lebar sepatunya berbeda."
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] What can reasonably be inferred from the fall in returns?",
+      "choices": [
+        "The new shoes fit more pupils in both length and width.",
+        "Fewer pairs were formally exchanged, but some problems went unrecorded.",
+        "Pupils now prefer to choose a larger size instead of returning a pair.",
+        "The nurse’s observations show that most pupils had difficulty finding a fit."
+      ],
+      "answer": 1,
+      "evidence": "keeping an uncomfortable pair was easier than exchanging it for one that would be too long.",
+      "explanation": "Siswa yang tetap memakai sepatu sempit tidak muncul dalam angka penukaran.",
+      "translationId": {
+        "prompt": "[Membuat Inferensi] Apa yang masuk akal untuk disimpulkan dari turunnya jumlah pengembalian?",
+        "choices": [
+          "Sepatu baru lebih cocok untuk lebih banyak siswa dari segi panjang dan lebar.",
+          "Lebih sedikit sepatu ditukar secara resmi, tetapi beberapa masalah tidak tercatat.",
+          "Siswa kini lebih suka memilih ukuran lebih besar daripada mengembalikan sepatu.",
+          "Pengamatan perawat menunjukkan bahwa sebagian besar siswa kesulitan mendapat sepatu yang cocok."
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Reference and Cohesion",
+      "prompt": "[Reference and Cohesion] What contrast does “whereas” establish?",
+      "choices": [
+        "What the available exchange would change and what the pupils needed changed",
+        "What the district recorded before the contract and what it recorded after",
+        "What the nurse observed and what the pupils told her",
+        "What pupils did at practice and what they did during a match"
+      ],
+      "answer": 0,
+      "evidence": "A larger number gave them extra length, whereas their problem was width.",
+      "explanation": "Ukuran lebih besar menambah panjang. Masalah siswa justru ada pada lebar sepatu.",
+      "translationId": {
+        "prompt": "[Rujukan dan Kepaduan] Perbedaan apa yang ditandai oleh “whereas”?",
+        "choices": [
+          "Hal yang bisa diubah lewat penukaran dan hal yang sebenarnya perlu diubah",
+          "Data yang dicatat distrik sebelum dan sesudah kontrak",
+          "Hal yang dilihat perawat dan hal yang diceritakan siswa",
+          "Tindakan siswa saat latihan dan tindakan mereka saat pertandingan"
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Critical Reading",
+      "prompt": "[Critical Reading] Which information would most directly test the district’s interpretation of the return rate?",
+      "choices": [
+        "The number of orders the supplier completed on time",
+        "Records of how often schools ordered several sizes together",
+        "Reports of fit from pupils who kept their original shoes, as well as those who exchanged them",
+        "A list of suppliers that had used a different size chart"
+      ],
+      "answer": 2,
+      "evidence": "The district initially took this as evidence of a better fit.",
+      "explanation": "Untuk menguji kecocokan, tanyakan juga kepada siswa yang tidak menukar sepatu. Tingkat pengembalian saja tidak mencatat pengalaman mereka.",
+      "translationId": {
+        "prompt": "[Membaca Kritis] Informasi mana yang paling langsung menguji tafsiran distrik tentang tingkat pengembalian?",
+        "choices": [
+          "Jumlah pesanan yang diselesaikan pemasok tepat waktu",
+          "Catatan seberapa sering sekolah memesan beberapa ukuran sekaligus",
+          "Laporan kecocokan dari siswa yang tetap memakai sepatu awal maupun yang menukarnya",
+          "Daftar pemasok yang pernah memakai tabel ukuran berbeda"
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Text Organization",
+      "prompt": "[Text Organization] Why does paragraph 3 describe what both groups continued to use?",
+      "choices": [
+        "To imply that both groups had the same choices about how a shoe should fit",
+        "To identify a feature that stayed constant while the ordering approaches differed",
+        "To show why the district could calculate the savings at each campus",
+        "To explain why the original suppliers used several separate charts"
+      ],
+      "answer": 1,
+      "evidence": "Both sets of schools continued using the common length chart.",
+      "explanation": "Tabel panjang kaki sama. Perbedaan yang diuji ada pada pilihan lebar, kesempatan mencoba, dan cara melaporkan masalah.",
+      "translationId": {
+        "prompt": "[Organisasi Teks] Mengapa paragraf 3 menyebut hal yang tetap dipakai kedua kelompok?",
+        "choices": [
+          "Untuk menyiratkan bahwa kedua kelompok mendapat pilihan kecocokan sepatu yang sama",
+          "Untuk menunjukkan satu unsur yang tetap sama saat cara pemesanannya berbeda",
+          "Untuk menunjukkan mengapa distrik bisa menghitung penghematan di tiap sekolah",
+          "Untuk menjelaskan mengapa pemasok lama memakai beberapa tabel berbeda"
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Critical Reading",
+      "prompt": "[Critical Reading] What limitation prevents the district from crediting the result specifically to the second width?",
+      "choices": [
+        "The common chart was removed at the schools offering a second width.",
+        "The schools offering the second width stopped recording reports of tight shoes.",
+        "The comparison was based entirely on the number of returns from the first term.",
+        "The same campuses offered both the second width and a chance to try on the shoes."
+      ],
+      "answer": 3,
+      "evidence": "the choice of widths, the chance to try shoes on, or both",
+      "explanation": "Dua perubahan diterapkan bersama. Hasilnya belum menunjukkan pengaruh masing-masing perubahan.",
+      "translationId": {
+        "prompt": "[Membaca Kritis] Keterbatasan apa yang membuat distrik belum bisa mengaitkan hasilnya khusus dengan pilihan lebar kedua?",
+        "choices": [
+          "Tabel umum dihapus di sekolah yang menawarkan lebar kedua.",
+          "Sekolah yang menawarkan lebar kedua berhenti mencatat laporan sepatu sempit.",
+          "Perbandingan sepenuhnya didasarkan pada jumlah pengembalian pada periode pertama.",
+          "Sekolah yang sama menawarkan lebar kedua sekaligus kesempatan mencoba sepatu."
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Vocabulary in Context",
+      "prompt": "[Vocabulary in Context] What does “accounted for” mean in this paragraph?",
+      "choices": [
+        "Explained",
+        "Recorded",
+        "Paid for",
+        "Made up a stated share of"
+      ],
+      "answer": 0,
+      "evidence": "or both accounted for the difference.",
+      "explanation": "Frasa [[accounted for]] menanyakan faktor mana yang menjelaskan perbedaan hasil.",
+      "translationId": {
+        "prompt": "[Kosakata dalam Konteks] Apa arti “accounted for” dalam paragraf ini?",
+        "choices": [
+          "Menjelaskan",
+          "Mencatat",
+          "Membayar",
+          "Membentuk persentase tertentu dari"
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Author’s Tone and Attitude",
+      "prompt": "[Author’s Tone and Attitude] Which description best fits the purchasing officer's position?",
+      "choices": [
+        "She is convinced that monitoring costs is irrelevant once fit is improved.",
+        "She doubts pupils can give accurate feedback about the shoes they wear.",
+        "She supports the revised system only if it cuts staff time.",
+        "She accepts some extra work because quick ordering alone overlooks an important outcome."
+      ],
+      "answer": 3,
+      "evidence": "a quick transaction was a poor measure of success if the pupil could not run comfortably in the shoes.",
+      "explanation": "Baginya, waktu transaksi perlu dilihat bersama hasil yang penting bagi siswa, yaitu kenyamanan memakai sepatu.",
+      "translationId": {
+        "prompt": "[Sikap Penulis] Deskripsi mana yang paling tepat menggambarkan sikap petugas pengadaan?",
+        "choices": [
+          "Ia yakin memantau biaya tidak lagi berguna setelah kecocokan membaik.",
+          "Ia meragukan kemampuan siswa memberi tanggapan akurat tentang sepatu yang mereka pakai.",
+          "Ia mendukung sistem revisi hanya jika sistem itu mengurangi waktu kerja staf.",
+          "Ia menerima pekerjaan tambahan karena kecepatan pemesanan saja melewatkan hasil yang penting."
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] Why did the district contact pupils who had never requested an exchange?",
+      "choices": [
+        "To compare how much schools had spent under different contracts",
+        "To find out whether those pupils still had access to their old supplier",
+        "To learn about their experience of fit even though it was absent from exchange records",
+        "To confirm that pupils who did exchange shoes had completed the correct form"
+      ],
+      "answer": 2,
+      "evidence": "It also followed up with a group of pupils who had never requested an exchange.",
+      "explanation": "Menghubungi mereka membantu distrik menemukan masalah yang mungkin tidak terlihat dari angka penukaran.",
+      "translationId": {
+        "prompt": "[Membuat Inferensi] Mengapa distrik menghubungi siswa yang belum pernah meminta penukaran?",
+        "choices": [
+          "Untuk membandingkan pengeluaran sekolah di bawah kontrak berbeda",
+          "Untuk mengetahui apakah siswa itu masih bisa membeli dari pemasok lama",
+          "Untuk mengetahui pengalaman mereka memakai sepatu walaupun tidak tercatat dalam data penukaran",
+          "Untuk memastikan siswa yang menukar sudah mengisi formulir dengan benar"
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Reference and Cohesion",
+      "prompt": "[Reference and Cohesion] What does “the narrower question” imply about the number of returns?",
+      "choices": [
+        "Returns can establish which option best fits each individual pupil.",
+        "Returns can show how often shoes were exchanged, but cannot capture every problem with fit.",
+        "Returns are useful only if every campus orders the same number of shoes.",
+        "Returns show how much staff time each campus spends on fittings."
+      ],
+      "answer": 1,
+      "evidence": "would use each figure for the narrower question it could actually answer.",
+      "explanation": "Setiap angka punya cakupan. Data penukaran menjawab seberapa sering sepatu ditukar, sementara kenyamanan perlu bukti tambahan.",
+      "translationId": {
+        "prompt": "[Rujukan dan Kepaduan] Apa yang tersirat dari “the narrower question” tentang jumlah pengembalian?",
+        "choices": [
+          "Pengembalian dapat menentukan pilihan yang paling cocok untuk setiap siswa.",
+          "Pengembalian bisa menunjukkan seberapa sering sepatu ditukar, tetapi tidak mencakup semua masalah kecocokan.",
+          "Pengembalian hanya berguna jika tiap sekolah memesan jumlah sepatu yang sama.",
+          "Pengembalian menunjukkan jumlah waktu kerja staf untuk mencoba sepatu di tiap sekolah."
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Main Idea",
+      "prompt": "[Main Idea] Which statement best expresses the author’s argument across the passage?",
+      "choices": [
+        "A fitting programme works mainly by convincing more pupils to request exchanges promptly.",
+        "A uniform size chart should be abandoned whenever pupils report problems that were previously unrecorded.",
+        "Returns are a better guide to fit than reports obtained through conversations with pupils.",
+        "A uniform system can help with ordering, provided its measures are supplemented when judging fit."
+      ],
+      "answer": 3,
+      "evidence": "The district would still monitor costs and returns, but would use each figure for the narrower question it could actually answer.",
+      "explanation": "Teks mempertahankan manfaat sistem bersama sambil menambahkan cara untuk memeriksa kecocokan secara lebih langsung.",
+      "translationId": {
+        "prompt": "[Gagasan Utama] Pernyataan mana yang paling tepat merangkum argumen penulis dalam bacaan ini?",
+        "choices": [
+          "Program mencoba sepatu bekerja terutama dengan mendorong lebih banyak siswa segera meminta penukaran.",
+          "Tabel ukuran seragam sebaiknya ditinggalkan setiap kali siswa melaporkan masalah yang sebelumnya tidak tercatat.",
+          "Pengembalian menjadi petunjuk kecocokan yang lebih baik daripada laporan dari percakapan dengan siswa.",
+          "Sistem seragam dapat membantu pemesanan jika ukurannya dilengkapi dengan bukti lain saat menilai kecocokan."
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Critical Reading",
+      "prompt": "[Critical Reading] Which follow-up design would help distinguish the effects of a second width and a fitting session?",
+      "choices": [
+        "Offer both changes at every campus and compare total shoe costs across terms.",
+        "Use comparable groups with only a second width, only a fitting session, both, or neither. Measure fit the same way for all.",
+        "Offer neither change and allow more space for comments on the exchange form.",
+        "Repeat the original trial but track the number of shoes each school orders rather than reported fit."
+      ],
+      "answer": 1,
+      "evidence": "The district could not tell whether the choice of widths, the chance to try shoes on, or both accounted for the difference.",
+      "explanation": "Menerapkan perubahan secara terpisah dan bersama-sama membantu melihat pengaruh masing-masing dengan ukuran hasil yang sama.",
+      "translationId": {
+        "prompt": "[Membaca Kritis] Rancangan tindak lanjut mana yang membantu membedakan pengaruh pilihan lebar kedua dan sesi mencoba sepatu?",
+        "choices": [
+          "Terapkan kedua perubahan di semua sekolah dan bandingkan total biaya sepatu antarperiode.",
+          "Gunakan kelompok sebanding yang mendapat pilihan lebar kedua saja, sesi mencoba saja, keduanya, atau tanpa keduanya. Ukur kecocokan dengan cara yang sama.",
+          "Jangan terapkan kedua perubahan dan sediakan lebih banyak ruang untuk komentar pada formulir penukaran.",
+          "Ulangi uji awal tetapi catat jumlah sepatu yang dipesan tiap sekolah, bukan kecocokan yang dilaporkan."
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Text Organization",
+      "prompt": "[Text Organization] Which sequence best captures the structure of the passage?",
+      "choices": [
+        "New contract → proof that the chart worked → expansion of the original system",
+        "Complaint about shoe prices → comparison of suppliers → decision to reduce orders",
+        "Standardisation → a misleading indicator → a limited trial → revised evaluation",
+        "Fitting trial → discovery of a supplier error → replacement of the common chart"
+      ],
+      "answer": 2,
+      "evidence": "The district then compared two approaches at four campuses.",
+      "explanation": "Uji coba muncul setelah data awal dipertanyakan. Hasilnya ikut membentuk cara distrik mengevaluasi sistem.",
+      "translationId": {
+        "prompt": "[Organisasi Teks] Urutan mana yang paling sesuai dengan susunan bacaan?",
+        "choices": [
+          "Kontrak baru → bukti tabel ukuran berhasil → perluasan sistem awal",
+          "Keluhan harga sepatu → perbandingan pemasok → keputusan mengurangi pesanan",
+          "Penyeragaman → petunjuk yang menyesatkan → uji coba dengan keterbatasan → cara penilaian yang diperbaiki",
+          "Uji coba pemakaian → penemuan kesalahan pemasok → penggantian tabel umum"
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Making Inferences",
+      "prompt": "[Making Inferences] Which example applies the same principle about measures to another setting?",
+      "choices": [
+        "A help desk with fewer complaints checks whether visitors gave up before reaching the complaint form.",
+        "A clinic switches to one booking form to replace three versions requesting the same information.",
+        "A shop compares the price of identical notebooks from several suppliers.",
+        "A library adds its daily checkout totals to calculate borrowing over a week."
+      ],
+      "answer": 0,
+      "evidence": "keeping an uncomfortable pair was easier than exchanging it for one that would be too long.",
+      "explanation": "Kedua contoh menunjukkan bahwa sedikit laporan belum tentu berarti sedikit masalah. Proses pelaporan bisa membuat sebagian masalah tidak tercatat.",
+      "translationId": {
+        "prompt": "[Membuat Inferensi] Contoh mana yang menerapkan prinsip serupa tentang ukuran keberhasilan di tempat lain?",
+        "choices": [
+          "Pusat bantuan yang menerima lebih sedikit keluhan memeriksa apakah pengunjung menyerah sebelum sampai ke formulir keluhan.",
+          "Klinik mengganti tiga formulir pendaftaran yang meminta informasi sama dengan satu formulir.",
+          "Toko membandingkan harga buku tulis yang sama dari beberapa pemasok.",
+          "Perpustakaan menjumlahkan peminjaman harian untuk menghitung peminjaman selama seminggu."
+        ]
+      }
+    }
+  ]
+}
