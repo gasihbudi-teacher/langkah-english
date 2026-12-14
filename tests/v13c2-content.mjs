@@ -78,7 +78,7 @@ if(fs.existsSync(c2docPath)){
  assert.match(c2doc,/TKA-04/);
 }
 const home=read('index.html').toString();
-assert.match(home,/id="learning-choices"/);
+assert.match(home,/<nav class="portal-direct"[^>]*>[\s\S]*?href="tka\.html" data-direct="tka"[\s\S]*?<\/nav>/);
 assert.match(home,/href="tka.html"/); // The redesigned homepage routes learners to the TKA page; module availability is verified on that page above.
 for(const id of ['tka-classify-outline-summarize-synthesize','tka-context-vocabulary-reference-connectors'])assert(tka.includes(id),`TKA page does not publish ${id}`);
 console.log('PASS V13-C2 historical milestone: TKA-03/TKA-04 content, 21 steps, 20 explained cards, 6 embedded items, 24 mixed-format quiz questions, A2/B1 passages, evidence, answer balance, scoring and all non-remediated V13-C1 files remain intact.');

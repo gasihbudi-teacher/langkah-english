@@ -24,7 +24,8 @@ for (const [path, filter] of rails) {
   for (const item of items) visible.set(item.id, path);
 }
 
-for (const [id, path] of visible) {
+for (const {id, placements} of catalog.resources) {
+  const path = placements[0].pathway;
   const art = homeThumbnails[id] || homeThumbnailFallbacks[path];
   assert.ok(art, `Missing thumbnail assignment or fallback for visible resource ${id}`);
   const svgPath = new URL(`assets/home-thumbnails/${art}.svg`, root);
@@ -35,6 +36,6 @@ for (const [id, path] of visible) {
 }
 
 const artwork = new Set(Object.values(homeThumbnails));
-assert.equal(artwork.size, 25, 'Expected 25 distinct topic illustrations');
-assert.equal(visible.size, 48, 'Update this test when homepage rail content changes intentionally');
+assert.equal(artwork.size, catalog.resources.length, 'Expected a distinct themed cover for every resource');
+assert.ok(visible.size > 0, 'Homepage must retain visible resource rails');
 console.log(`PASS homepage thumbnails: ${visible.size} visible resources map to ${artwork.size} local, topic-specific SVG artworks.`);

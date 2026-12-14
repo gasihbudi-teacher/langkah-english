@@ -3,27 +3,7 @@ import {t,initI18n,onLanguageChange,language} from './i18n.js';
 import {homeThumbnails,homeThumbnailFallbacks} from './home-thumbnails.mjs';
 
 initI18n();
-// Atmosphere is a visual preference only; direct pathway links still navigate.
-const scene=document.querySelector('.home-scene');
-const atmosphereButtons=[...document.querySelectorAll('button[data-atmosphere]')];
-const motifs={grammar:['Aa','?'],school:['Ab','✦'],utbk:['↗','∑'],tka:['?','≡'],sas:['✓','✦'],'text-based':['¶','“']};
-let activeAtmosphere='grammar';
-function setAtmosphere(path){
-  if(!Object.hasOwn(motifs,path))return;
-  activeAtmosphere=path;
-  scene.dataset.atmosphere=path;
-  const selected=atmosphereButtons.find(button=>button.dataset.atmosphere===path);
-  for(const button of atmosphereButtons){
-    button.setAttribute('aria-pressed',String(button===selected));
-    button.title=t(button.dataset.i18nAria);
-  }
-  document.querySelector('.home-art-symbol').textContent=motifs[path][0];
-  document.querySelector('.home-art-detail').textContent=motifs[path][1];
-  document.querySelector('#home-atmosphere-name').textContent=t(selected.dataset.i18nAria);
-}
-for(const button of atmosphereButtons)button.addEventListener('click',()=>setAtmosphere(button.dataset.atmosphere));
-setAtmosphere(activeAtmosphere);
-onLanguageChange(()=>setAtmosphere(activeAtmosphere));
+// Homepage atmosphere replaced with a labelled pathway selector.
 try{
   const catalog=await getCatalog();
   const resources=catalog.resources;

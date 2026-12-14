@@ -77,7 +77,7 @@ assert.match(tkaPage,/data-i18n="tkaModulesKicker"/);
 assert.match(tkaPage,/data-i18n="tkaPracticeKicker"/);
 assert.match(tkaPage,/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);
 const home=read('index.html').toString();
-assert.match(home,/id="learning-choices"/);
+assert.match(home,/<nav class="portal-direct"[^>]*>[\s\S]*?href="tka\.html" data-direct="tka"[\s\S]*?<\/nav>/);
 assert.match(home,/href="tka.html"/);
 assert.match(i18n,/Ten TKA modules and three practice simulations are available/);
 assert.match(i18n,/Sepuluh modul TKA dan tiga simulasi latihan tersedia/);

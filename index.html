@@ -1,11 +1,16 @@
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101014">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101a1e">
 <meta name="description" content="Langkah English: tempat belajar bahasa Inggris dengan penjelasan sabar, latihan, dan persiapan UTBK dan TKA untuk pelajar Indonesia.">
 <title>Langkah English — Mulai dari yang kamu pahami</title>
 <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/home.css"><script type="module" src="js/home.js"></script><script type="module" src="js/shell.js"></script>
 <link rel="stylesheet" href="css/motion.css">
+<script src="js/skin-init.js"></script>
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/skins.css">
+<script type="module" src="js/skins.js"></script>
+<link rel="stylesheet" href="css/portal.css"><script type="module" src="js/portal.js"></script>
 </head>
 <body class="home-page"><a class="skip" href="#main" data-i18n="skip">Lewati ke konten</a>
 <header class="site-header">
@@ -26,7 +31,7 @@
         </ul>
       </div>
     </div>
-    <div class="nav-actions">
+    <div class="nav-actions"><select class="skin-select" id="site-skin" aria-label="Tema warna" title="Tema warna"><option value="signal">SIGNAL</option><option value="line">LINE</option><option value="fold">FOLD</option><option value="poster">POSTER</option></select>
       <a href="search.html" class="nav-search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#search"/></svg><span data-i18n="navSearch">Cari materi</span></a>
       <div class="lang-switch" role="group" data-i18n-aria="interfaceLanguage" aria-label="Bahasa tampilan"><button class="lang-button" type="button" data-lang="id" aria-pressed="true" lang="id" aria-label="Bahasa Indonesia">ID</button><button class="lang-button" type="button" data-lang="en" aria-pressed="false" lang="en" aria-label="English">EN</button></div>
     </div>
@@ -34,86 +39,13 @@
 </header>
 <div class="home-scene">
 <main id="main" class="shell home-main">
-  <section class="dashboard-welcome home-hero" aria-labelledby="hero-title">
-    <div class="home-hero-copy">
-      <p class="dashboard-kicker" data-i18n="heroOverline">Ruang belajar kelas 9–12</p>
-      <h1 id="hero-title" data-i18n="heroTitle">Portal Belajar Bahasa Inggris</h1>
-      <p class="home-hero-description" data-i18n="heroBody">Kumpulan materi dan latihan bahasa Inggris SMP, SMA, TKA, UTBK</p>
-      <form class="home-search" role="search" action="search.html" method="get">
-        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#search"/></svg>
-        <input type="search" name="q" aria-label="Cari materi atau latihan" data-i18n-aria="homeQuery" placeholder="Cari materi atau latihan…" data-i18n-placeholder="homeQueryHint" enterkeyhint="search">
-        <button type="submit" data-i18n="searchSubmit">Cari</button>
-      </form>
-      <a class="home-tanya-link" href="tanya.html">Tanya AI <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="home-hero-visual">
-      <div class="home-art-stage" aria-hidden="true">
-        <svg class="home-cinematic-art" viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-          <defs>
-            <radialGradient id="art-halo"><stop stop-color="currentColor" stop-opacity=".32"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
-            <linearGradient id="book-face" x2="1" y2="1"><stop stop-color="currentColor" stop-opacity=".30"/><stop offset="1" stop-color="#111722"/></linearGradient>
-            <linearGradient id="paper-face" x2=".8" y2="1"><stop stop-color="#fff8e8"/><stop offset="1" stop-color="#afc9c5"/></linearGradient>
-            <pattern id="art-grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="currentColor" opacity=".22"/></pattern>
-            <filter id="art-shadow" x="-40%" y="-40%" width="180%" height="200%"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#070b12" flood-opacity=".65"/></filter>
-          </defs>
-          <ellipse cx="286" cy="178" rx="265" ry="173" fill="url(#art-halo)"/>
-          <rect x="35" y="28" width="490" height="310" rx="18" fill="url(#art-grid)" opacity=".62"/>
-          <g fill="none" stroke="currentColor" transform="rotate(-24 280 185)">
-            <ellipse cx="280" cy="185" rx="235" ry="108" opacity=".21"/><ellipse cx="280" cy="185" rx="207" ry="83" opacity=".35" stroke-dasharray="2 8"/><ellipse cx="280" cy="185" rx="172" ry="66" opacity=".16"/>
-            <circle cx="73" cy="185" r="5" fill="currentColor"/><circle cx="493" cy="139" r="3" fill="currentColor"/>
-          </g>
-          <g class="home-art-secondary" transform="translate(372 223) rotate(13)" filter="url(#art-shadow)">
-            <rect x="-55" y="-78" width="132" height="154" rx="11" fill="#101722" stroke="currentColor" stroke-opacity=".45"/>
-            <rect x="-49" y="-72" width="120" height="142" rx="7" fill="url(#paper-face)"/>
-            <path d="M-32 -42H49 M-32 -26H39 M-32 -10H49 M-32 15H25 M-32 31H44" stroke="#375a60" stroke-width="5" stroke-linecap="round" opacity=".64"/>
-            <rect x="-31" y="46" width="40" height="9" rx="3" fill="currentColor"/><circle cx="49" cy="51" r="8" fill="#375a60"/>
-          </g>
-          <g class="home-art-primary" transform="translate(241 174) rotate(-13)" filter="url(#art-shadow)">
-            <rect x="-96" y="-112" width="180" height="239" rx="17" fill="#0b111a" stroke="currentColor" stroke-opacity=".45"/>
-            <rect x="-89" y="-106" width="180" height="228" rx="13" fill="url(#paper-face)"/>
-            <rect x="-95" y="-113" width="178" height="225" rx="12" fill="#17212b" stroke="currentColor" stroke-width="1.8"/>
-            <rect x="-95" y="-113" width="178" height="225" rx="12" fill="url(#book-face)"/>
-            <path d="M-77 -101V100" stroke="currentColor" opacity=".5"/><path d="M-66 -76H50 M-66 -67H-19" stroke="currentColor" opacity=".56" stroke-linecap="round" stroke-width="2"/>
-            <g fill="currentColor" text-anchor="middle" font-family="Georgia, serif" font-size="76" font-weight="bold">
-              <text class="home-art-symbol" x="-5" y="28">Aa</text>
-            </g>
-            <path d="M-58 52H50 M-58 67H22 M-58 82H36" stroke="currentColor" stroke-opacity=".54" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="58" cy="91" r="7" fill="none" stroke="currentColor"/>
-          </g>
-          <g transform="translate(410 78) rotate(12)"><rect x="-26" y="-26" width="52" height="52" rx="13" fill="#131b26" stroke="currentColor" stroke-opacity=".6"/><text class="home-art-detail" x="0" y="11" font-size="34" text-anchor="middle" fill="currentColor" font-family="Georgia,serif">?</text></g>
-          <g transform="translate(101 252) rotate(-10)"><rect x="-23" y="-23" width="46" height="46" rx="12" fill="#131b26" stroke="currentColor" stroke-opacity=".6"/><path d="M-9 0H9 M0 -9V9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
-          <g fill="currentColor"><circle cx="105" cy="82" r="2"/><circle cx="463" cy="254" r="3"/><circle cx="152" cy="321" r="2"/><path d="M477 53v18m-9-9h18" stroke="currentColor" stroke-width="1.5"/></g>
-        </svg>
-      </div>
-      <div class="home-atmosphere">
-        <span class="home-atmosphere-label" data-i18n="homeAtmosphere">Nuansa jalur</span>
-        <div class="home-atmosphere-options" role="group" data-i18n-aria="homeAtmosphere" aria-label="Nuansa jalur">
-          <button type="button" data-atmosphere="grammar" data-track="grammar" data-i18n-aria="choiceOne" aria-label="Grammar" aria-pressed="true">G</button>
-          <button type="button" data-atmosphere="school" data-track="school" data-i18n-aria="choiceTwo" aria-label="Materi Sekolah" aria-pressed="false">S</button>
-          <button type="button" data-atmosphere="utbk" data-track="utbk" data-i18n-aria="choiceThree" aria-label="Persiapan UTBK" aria-pressed="false">UTBK</button>
-          <button type="button" data-atmosphere="tka" data-track="tka" data-i18n-aria="choiceFour" aria-label="Persiapan TKA" aria-pressed="false">TKA</button>
-          <button type="button" data-atmosphere="sas" data-track="sas" data-i18n-aria="navSas" aria-label="Persiapan SAS" aria-pressed="false">SAS</button>
-          <button type="button" data-atmosphere="text-based" data-track="text-based" data-i18n-aria="navTextBased" aria-label="Soal Berbasis Teks" aria-pressed="false">R</button>
-        </div>
-        <span class="home-atmosphere-name" id="home-atmosphere-name" aria-live="polite">Grammar</span>
-      </div>
-    </div>
-  </section>
-
-  <nav id="learning-choices" class="home-pathway-nav" aria-label="Jalur belajar" data-i18n-aria="pathNav">
-    <span class="home-pathway-label" data-i18n="homePathsLabel">Jelajahi jalur</span>
-    <a href="grammar.html" data-track="grammar" data-i18n="choiceOne" data-i18n-aria="choiceOne">Grammar</a>
-    <a href="school.html" data-track="school" data-i18n="choiceTwo" data-i18n-aria="choiceTwo">Materi Sekolah</a>
-    <a href="utbk.html" data-track="utbk" data-i18n="choiceThree" data-i18n-aria="choiceThree">Persiapan UTBK</a>
-    <a href="tka.html" aria-label="Persiapan TKA" data-track="tka" data-i18n="choiceFour" data-i18n-aria="choiceFour">Persiapan TKA</a>
-    <a href="sas.html" data-track="sas" data-i18n="navSas" data-i18n-aria="navSas">Persiapan SAS</a>
-    <a href="text-based.html" data-track="text-based" data-i18n="navTextBased" data-i18n-aria="navTextBased">Soal Berbasis Teks</a>
-  </nav>
-
+<section class="portal portal-line" aria-labelledby="portal-title"><div class="portal-header"><div><p class="portal-kicker" data-i18n="heroOverline">Ruang belajar kelas 9–12</p><h1 id="portal-title" data-i18n="heroTitle">Portal Belajar Bahasa Inggris</h1><p class="portal-intro" data-i18n="heroBody">Kumpulan materi dan latihan bahasa Inggris SMP, SMA, TKA, UTBK</p></div><div class="portal-tools"><form class="home-search" role="search" action="search.html" method="get"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#search"/></svg><input type="search" name="q" aria-label="Cari materi atau latihan" data-i18n-aria="homeQuery" placeholder="Cari materi atau latihan…" data-i18n-placeholder="homeQueryHint" enterkeyhint="search"><button type="submit" data-i18n="searchSubmit">Cari</button></form><a class="home-tanya-link" href="tanya.html">Tanya AI <span aria-hidden="true">↗</span></a></div></div><div class="portal-stage"><div class="portal-art junction-map" role="group" aria-label="Peta jalur belajar"><p class="portal-caption" data-portal-id="Peta jalur belajar" data-portal-en="Learning network">Peta jalur belajar</p><svg class="map-drawing" viewBox="0 0 600 460" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M55 105H145Q180 105 180 150V195Q180 230 240 230H300" stroke="var(--p-grammar)"/><path d="M260 101V165Q260 185 300 205V230" stroke="var(--p-school)"/><path d="M300 230H365Q405 230 405 165H560" stroke="var(--p-utbk)"/><path d="M300 230H360Q405 230 405 335H560" stroke="var(--p-tka)"/><path d="M300 230V345Q300 395 250 395H225" stroke="var(--p-sas)"/><path d="M300 230H242Q155 230 155 342H35" stroke="var(--p-text-based)"/></g><circle cx="300" cy="230" r="19" fill="var(--theme-bg)" stroke="var(--theme-ink)" stroke-width="3"/><circle cx="300" cy="230" r="7" fill="var(--p-grammar)"/></svg><svg class="map-drawing map-mobile" viewBox="0 0 360 385" preserveAspectRatio="none" aria-hidden="true"><g stroke-width="4" fill="none" stroke-linecap="round"><path d="M95 78V135Q95 165 140 170L180 190" stroke="var(--p-grammar)"/><path d="M270 78V135Q270 165 220 170L180 190" stroke="var(--p-school)"/><path d="M180 190H268V177" stroke="var(--p-utbk)"/><path d="M180 190H245Q270 190 270 250V290" stroke="var(--p-tka)"/><path d="M180 190V300Q180 339 92 339" stroke="var(--p-sas)"/><path d="M180 190H95V216" stroke="var(--p-text-based)"/></g><circle cx="180" cy="190" r="10" fill="var(--theme-bg)" stroke="var(--theme-ink)" stroke-width="3"/></svg><div class="junction-center"><strong>LE</strong><span class="" data-portal-id="JALUR BELAJAR" data-portal-en="LEARNING PATHS">JALUR BELAJAR</span></div><button class="portal-choice station" type="button" data-select="grammar" aria-pressed="true"><span class="portal-route-number">01</span><span class="portal-route-name">Grammar</span><span class="portal-route-desc">Pola, struktur & tata bahasa</span></button><button class="portal-choice station" type="button" data-select="school" aria-pressed="false"><span class="portal-route-number">02</span><span class="portal-route-name">Materi Sekolah</span><span class="portal-route-desc">Materi kelas 9–12</span></button><button class="portal-choice station" type="button" data-select="utbk" aria-pressed="false"><span class="portal-route-number">03</span><span class="portal-route-name">UTBK</span><span class="portal-route-desc">Literasi Inggris</span></button><button class="portal-choice station" type="button" data-select="tka" aria-pressed="false"><span class="portal-route-number">04</span><span class="portal-route-name">TKA</span><span class="portal-route-desc">Bahasa Inggris Wajib</span></button><button class="portal-choice station" type="button" data-select="sas" aria-pressed="false"><span class="portal-route-number">05</span><span class="portal-route-name">SAS</span><span class="portal-route-desc">Persiapan semester</span></button><button class="portal-choice station" type="button" data-select="text-based" aria-pressed="false"><span class="portal-route-number">06</span><span class="portal-route-name">Soal Berbasis Teks</span><span class="portal-route-desc">Pahami bacaan & bukti</span></button></div><section class="portal-selection" aria-labelledby="selection-title"><div class="selection-number">01</div><div class="selection-symbol" aria-hidden="true">Aa</div><h2 class="selection-title" id="selection-title">Grammar</h2><p class="selection-desc">Pola, struktur & tata bahasa</p><p class="selection-count" aria-live="polite"></p><ul class="selection-list"></ul><a class="selection-open" href="grammar.html"><span>Buka jalur</span><span aria-hidden="true">↗</span></a></section></div><nav class="portal-direct" aria-label="Jalur belajar langsung"><strong class="" data-portal-id="Langsung ke:" data-portal-en="Go directly:">Langsung ke:</strong><a href="grammar.html" data-direct="grammar">Grammar</a><a href="school.html" data-direct="school">Materi Sekolah</a><a href="utbk.html" data-direct="utbk">UTBK</a><a href="tka.html" data-direct="tka">TKA</a><a href="sas.html" data-direct="sas">SAS</a><a href="text-based.html" data-direct="text-based">Soal Berbasis Teks</a></nav><script type="application/json" id="portal-definitions">[{"id": "grammar", "idLabel": "Grammar", "enLabel": "Grammar", "idDesc": "Pola, struktur & tata bahasa", "enDesc": "Patterns, structure & grammar", "symbol": "Aa"}, {"id": "school", "idLabel": "Materi Sekolah", "enLabel": "School English", "idDesc": "Materi kelas 9–12", "enDesc": "Grades 9–12", "symbol": "09"}, {"id": "utbk", "idLabel": "UTBK", "enLabel": "UTBK", "idDesc": "Literasi Inggris", "enDesc": "English literacy", "symbol": "U"}, {"id": "tka", "idLabel": "TKA", "enLabel": "TKA", "idDesc": "Bahasa Inggris Wajib", "enDesc": "Compulsory English", "symbol": "T"}, {"id": "sas", "idLabel": "SAS", "enLabel": "SAS", "idDesc": "Persiapan semester", "enDesc": "Semester assessments", "symbol": "S"}, {"id": "text-based", "idLabel": "Soal Berbasis Teks", "enLabel": "Text-based Reading", "idDesc": "Pahami bacaan & bukti", "enDesc": "Reading & evidence", "symbol": "¶"}]</script></section>
+<details class="portal-all"><summary data-i18n="homeBrowseAll">Jelajahi semua materi</summary>
   <div class="home-browse-heading">
     <a href="search.html" class="home-browse-link"><span data-i18n="homeBrowseAll">Jelajahi semua materi</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
   </div>
   <div id="home-rails" class="home-rails"></div>
+</details>
   <dialog id="home-preview" class="home-preview" aria-labelledby="home-preview-title">
     <form method="dialog" class="home-preview-close-form"><button class="home-preview-close" type="submit" data-i18n="homePreviewClose" autofocus>Tutup</button></form>
     <div id="home-preview-content"></div>

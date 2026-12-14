@@ -7,10 +7,14 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/tanya.css">
   <script type="module" src="js/tanya.js"></script>
+<script src="js/skin-init.js"></script>
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/skins.css">
+<script type="module" src="js/skins.js"></script>
 </head>
 <body>
   <main class="shell page-main tanya-page">
-    <a class="page-back" href="index.html">← Kembali ke beranda</a>
+    <div class="tanya-skin-tools"><a class="page-back" href="index.html">← Kembali ke beranda</a><select class="skin-select" id="site-skin" aria-label="Tema warna" title="Tema warna"><option value="signal">SIGNAL</option><option value="line">LINE</option><option value="fold">FOLD</option><option value="poster">POSTER</option></select></div>
     <h1>Tanya AI</h1>
     <p id="tanya-quota" class="muted" role="status">Memuat kuota bersama…</p>
     <form id="tanya-form">

@@ -1,0 +1,1 @@
+(()=>{const key='langkah-skin';const valid=['signal','line','fold','poster'];let value='signal';try{const saved=localStorage.getItem(key);if(valid.includes(saved))value=saved}catch{}document.documentElement.dataset.skin=value})();
