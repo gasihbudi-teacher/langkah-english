@@ -14,7 +14,7 @@ NUMBERED_TITLE = re.compile(r"^\s*(?:[0-9]+[.)]|\([0-9]+\))\s+")
 # These published assessments have explicit bilingual four-choice contracts in
 # tests/v5-quality.mjs and tests/v12-caption-cv.mjs.
 FOUR_CHOICE_QUIZZES = {
-    "utbk-mock-a", "utbk-mock-b", "utbk-mock-c", "utbk-mock-d", "utbk-reading-lab",
+    "utbk-mock-a", "utbk-mock-b", "utbk-mock-c", "utbk-mock-d", "utbk-mock-e", "utbk-reading-lab",
     "grade12-caption-text-practice", "grade12-curriculum-vitae-practice",
 }
 SCHEMAS = {

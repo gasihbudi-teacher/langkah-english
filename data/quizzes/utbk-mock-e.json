@@ -1,0 +1,519 @@
+{
+  "id": "utbk-mock-e",
+  "questionCount": 20,
+  "durationSeconds": 1200,
+  "referenceFormat": {
+    "year": 2026,
+    "questionCount": 20,
+    "durationSeconds": 1200,
+    "source": "https://snpmb.id/fr/"
+  },
+  "passages": [
+    {
+      "id": "urban-shade",
+      "title": "What a cooler street actually measures",
+      "text": "When a coastal city planted trees along two shopping streets, its environmental office announced that summer temperatures there had fallen by nearly four degrees. The figure came from thermal images taken on clear afternoons. In these images, shaded paving was substantially cooler than comparable areas of paving exposed to direct sunlight. The images did not, however, establish that the air people breathed had cooled by the same amount. The distinction mattered because the council was deciding whether to prioritise tree planting on streets where older pedestrians had reported discomfort.\n\nA second team measured air temperature and asked pedestrians about their experience. Air temperatures differed little between shaded and exposed sections, yet people standing in shade generally reported feeling less hot. This was consistent with a reduction in radiant heat: people received less direct sunlight and absorbed less heat from nearby surfaces. The team also watched where and when people chose to cross the street. Many walked farther than necessary to stay under the trees, which suggested that the shaded route offered a benefit they considered worth the extra effort.\n\nThe findings presented an awkward choice for the city. Mapping the temperature of paving was relatively cheap, and the resulting images made it possible to compare a large number of streets. Measuring people's exposure was slower, but it showed that pavement temperature was only one part of the experience. A heavily shaded street could still be unpleasant in humid, still air, while a short shaded stretch near a bus stop might make a meaningful difference to people who could not avoid waiting there.\n\nThe researchers proposed using thermal maps as a screening tool. Streets that looked promising on a map would then be assessed during the hours when they were used most. The proposal kept the speed of the original method while changing the claim officials could reasonably make from it.",
+      "original": true
+    },
+    {
+      "id": "archive-access",
+      "title": "Two views on a digital archive",
+      "text": "Text 1\n\nA regional archive has placed thousands of handwritten letters online. Project manager Elena Sari argues that access should come before a full transcription programme. For families who live far from the archive, even an imperfect digital image may offer the first chance to see a relative's handwriting or discover a name omitted from a catalogue. Staff can improve the descriptions in stages, she says, and reports from readers can reveal which collections need attention first. She objects to treating a document as inaccessible until it can be searched like a modern web page.\n\nSari acknowledges that initially the collection will be easier to browse for people who already know a district, family name or approximate date. She proposes a public list of what has been uploaded and what has been indexed so visitors can tell how far a search actually reaches.\n\nText 2\n\nHistorian Daniel Holt agrees that scans are valuable, but he worries about the impression of completeness they create. A search engine may return results only for indexed items while listing them beside collections that remain hard to navigate. A student who finds many digital records of landowners and few from tenants might infer a historical imbalance from a cataloguing imbalance. Adding more images does little to correct that particular error if the search interface gives the same appearance to well-indexed and barely indexed collections.\n\nHolt does not propose withholding scans until every letter has been transcribed. He instead recommends that search results show which collections were included, which are still largely unindexed and where other finding aids exist. A visible gap, he argues, can itself guide research by prompting readers to look in the right place.",
+      "original": true
+    },
+    {
+      "id": "coastal-survey",
+      "title": "The minutes between counts",
+      "text": "For five years, a volunteer group had counted shorebirds at the same coastal reserve on the first Saturday of each month. The organisers compared the new numbers with those in older notebooks and came to a worrying conclusion. Fewer birds seemed to be visiting the mudflats in autumn. For the local conservation office, this appeared to be a reason to restrict access to a path where joggers regularly passed the feeding areas.\n\nLeena, a former volunteer, asked to see when the counts had started. The digital record listed the date and the total, but the notebooks sometimes included a brief remark about the tide. She noticed that the newer counts usually began at eight in the morning, whereas the older volunteers had started when a particular stretch of mud became exposed. Because the tide shifted from one day to the next, those starting times were rarely the same. The birds moved with the water, feeding in the mud when it emerged and gathering on a distant bank when it was covered.\n\nThe office arranged for two teams to visit simultaneously. One followed the newer schedule and counted birds on the mudflats. The other checked the distant bank when high water covered the feeding area. On several mornings, low numbers at the first site coincided with large groups at the second. On other mornings, however, the combined count remained below the older totals. Leena therefore resisted the suggestion that the apparent decline could be dismissed as a mistake.\n\nThe office decided to record tide height and count both sites in future surveys. It also postponed the proposed path restriction while it gathered evidence about how birds reacted to nearby runners. The temporary delay frustrated some volunteers, who felt the path was an obvious source of disturbance. Leena maintained that a change in procedure was worth making even if it ultimately confirmed their concern.",
+      "original": true
+    },
+    {
+      "id": "signwriter",
+      "title": "A letter left in the glass",
+      "text": "At nineteen, I spent my last weeks in my mother's sign shop trying to finish the lettering for a bakery window. I had been accepted into a design course in another city, and I wanted this job to prove I could leave without being treated as someone who had merely helped out. On a full-size paper plan, I drew the bakery's name as neatly as I could. Each letter followed the measurements I had worked out on the table.\n\nMy mother watched me tape the plan to the glass. Without putting down her tea, she asked me to stand across the street. From there I could see that the second letter seemed to lean away from the others, although the gaps between them were mathematically equal. A drainpipe near the window divided the view, and at the angle most customers approached from, its dark edge made one gap look much wider. I expected her to tell me exactly how far to move the letter. Instead, she suggested asking the baker where he wanted people to notice the name. I took the suggestion as a polite way of saying my plan was unfinished.\n\nSeveral years later, the bakery moved and asked me to design the sign for its new shop. The baker mentioned that he had once changed the queue so waiting customers would see the old lettering from farther along the pavement. My mother had talked it through with him while I was packing, but she had left the paintbrush work to me the next morning. I had thought she had stepped away because the job was mine to finish. Now I understood how much the finished work had depended on a conversation I had barely known about.\n\nAt the new shop I brought two paper plans, both of them unpainted. Before placing either against the glass, I asked the baker to show me where the queue would form.",
+      "original": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which statement best captures the passage’s main argument?",
+      "choices": [
+        "Thermal maps help identify candidate streets, but decisions about comfort need evidence of pedestrian exposure.",
+        "Pedestrian reports should replace thermal maps whenever air temperature stays nearly constant.",
+        "Because shade lowers radiant heat, pavement temperature can be used to rank streets by pedestrian comfort.",
+        "Pedestrian behaviour is useful mainly because it confirms the temperature changes measured by thermal maps."
+      ],
+      "answer": 0,
+      "explanation": "Peta membantu menyaring lokasi. Paparan panas dan pengalaman pejalan kaki tetap perlu dinilai langsung.",
+      "skill": "Main Idea",
+      "evidence": "The researchers proposed using thermal maps as a screening tool.",
+      "passageId": "urban-shade",
+      "translationId": {
+        "prompt": "Pernyataan mana yang paling tepat merangkum argumen utama bacaan?",
+        "choices": [
+          "Peta termal membantu memilih lokasi awal, tetapi keputusan tentang kenyamanan memerlukan bukti mengenai paparan panas pejalan kaki.",
+          "Laporan pejalan kaki sebaiknya menggantikan peta termal setiap kali suhu udara hampir tetap.",
+          "Karena naungan mengurangi panas radiasi, suhu permukaan jalan bisa dipakai untuk mengurutkan kenyamanan jalan.",
+          "Perilaku pejalan kaki terutama berguna karena mengonfirmasi perubahan suhu yang diukur dengan peta termal."
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "What does the pedestrians’ willingness to walk farther add to the study?",
+      "choices": [
+        "It shows that the air under the trees was cooler when the routes were busiest.",
+        "It offers behavioural evidence that shade had practical value even without a large change in air temperature.",
+        "It identifies the maximum distance pedestrians are willing to add to a journey.",
+        "It establishes that the painted crossings were less accessible than the shaded routes."
+      ],
+      "answer": 1,
+      "explanation": "Mereka menambah jarak untuk tetap teduh. Pilihan itu mendukung laporan kenyamanan tanpa membuktikan suhu udara turun banyak.",
+      "skill": "Making Inferences",
+      "evidence": "Many walked farther than necessary to stay under the trees",
+      "passageId": "urban-shade",
+      "translationId": {
+        "prompt": "Apa yang ditambahkan kesediaan pejalan kaki berjalan lebih jauh pada penelitian?",
+        "choices": [
+          "Hal itu menunjukkan bahwa suhu udara di bawah pohon lebih rendah ketika rute paling ramai.",
+          "Hal itu memberi bukti dari perilaku bahwa naungan bermanfaat walaupun suhu udara hanya sedikit berubah.",
+          "Hal itu menentukan jarak tambahan maksimum yang bersedia ditempuh pejalan kaki.",
+          "Hal itu membuktikan bahwa penyeberangan yang ditandai cat lebih sulit diakses daripada rute teduh."
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "How does paragraph 3 prepare for the recommendation in paragraph 4?",
+      "choices": [
+        "It establishes that the two teams measured the same benefit at different scales.",
+        "It explains why assessing pedestrian comfort during busy hours would be less reliable.",
+        "It weighs the coverage of one method against the practical relevance of the other.",
+        "It separates the streets that already have trees from those where planting is impossible."
+      ],
+      "answer": 2,
+      "explanation": "Paragraf 3 menunjukkan kelebihan cakupan peta dan manfaat pemeriksaan langsung. Paragraf 4 menggabungkan keduanya.",
+      "skill": "Text Organization",
+      "evidence": "Mapping the temperature of paving was relatively cheap",
+      "passageId": "urban-shade",
+      "translationId": {
+        "prompt": "Bagaimana paragraf 3 mengantar pembaca pada rekomendasi paragraf 4?",
+        "choices": [
+          "Paragraf 3 menunjukkan bahwa kedua tim mengukur manfaat yang sama pada skala berbeda.",
+          "Paragraf 3 menjelaskan mengapa menilai kenyamanan pada jam ramai kurang andal.",
+          "Paragraf 3 menimbang jangkauan satu metode dan kegunaan praktis metode lain.",
+          "Paragraf 3 membedakan jalan yang sudah berpohon dan jalan yang tidak dapat ditanami."
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Which finding would most directly challenge the usefulness of thermal maps as an initial screening tool?",
+      "choices": [
+        "Some respondents report less discomfort after a short period in shade.",
+        "A shaded bus stop remains humid during the afternoon.",
+        "Air temperature differs less between streets than surface temperature does.",
+        "Across many comparable streets, cooler pavement on the maps seldom coincides with lower pedestrian heat exposure."
+      ],
+      "answer": 3,
+      "explanation": "Jika suhu di peta jarang berkaitan dengan paparan pejalan kaki, peta akan sulit dipakai untuk memilih lokasi awal.",
+      "skill": "Critical Reading",
+      "evidence": "Streets that looked promising on a map would then be assessed during the hours when they were used most.",
+      "passageId": "urban-shade",
+      "translationId": {
+        "prompt": "Temuan mana yang paling langsung menggugat kegunaan peta termal untuk penyaringan awal?",
+        "choices": [
+          "Sebagian responden melaporkan rasa kurang gerah setelah sebentar berada di tempat teduh.",
+          "Halte teduh tetap lembap pada sore hari.",
+          "Suhu udara antarjalan berbeda lebih sedikit daripada suhu permukaannya.",
+          "Di banyak jalan yang sebanding, permukaan yang lebih dingin di peta jarang bertepatan dengan paparan panas lebih rendah pada pejalan kaki."
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "What does “screening” most nearly mean in the last paragraph?",
+      "choices": [
+        "A preliminary selection for further review",
+        "A final ranking based on direct measurements",
+        "A public display of all collected images",
+        "A method of blocking sunlight from the paving"
+      ],
+      "answer": 0,
+      "explanation": "[[Screening]] di sini berarti menyaring lokasi sebelum melakukan pemeriksaan langsung.",
+      "skill": "Vocabulary in Context",
+      "evidence": "using thermal maps as a screening tool",
+      "passageId": "urban-shade",
+      "translationId": {
+        "prompt": "Apa makna “screening” yang paling dekat pada paragraf terakhir?",
+        "choices": [
+          "Pemilihan awal untuk pemeriksaan lanjutan",
+          "Pemeringkatan akhir berdasarkan pengukuran langsung",
+          "Penayangan semua gambar yang dikumpulkan kepada publik",
+          "Cara menghalangi sinar matahari mengenai permukaan jalan"
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "What point would both authors most likely endorse?",
+      "choices": [
+        "Readers' reports are the quickest way to decide which documents to transcribe.",
+        "Visitors should be able to tell which parts of the archive a search covers.",
+        "Photographs of documents are more useful to families than to historians.",
+        "Archives should prioritise collections already easy to search."
+      ],
+      "answer": 1,
+      "explanation": "Sari ingin pengunjung tahu jangkauan pencarian. Holt mengusulkan informasi cakupan itu ditampilkan di hasil pencarian.",
+      "skill": "Critical Reading",
+      "evidence": "search results show which collections were included",
+      "passageId": "archive-access",
+      "translationId": {
+        "prompt": "Pernyataan mana yang kemungkinan disetujui kedua penulis?",
+        "choices": [
+          "Laporan pembaca adalah cara tercepat menentukan dokumen mana yang perlu ditranskripsikan.",
+          "Pengunjung perlu bisa mengetahui bagian arsip mana yang dicakup pencarian.",
+          "Foto dokumen lebih berguna bagi keluarga daripada sejarawan.",
+          "Arsip sebaiknya memprioritaskan koleksi yang sudah mudah dicari."
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "What would Holt most likely say about publishing another thousand scans under the existing interface?",
+      "choices": [
+        "Doing so would help most if the new images came mainly from landowners.",
+        "It should be delayed until handwritten names can be transcribed accurately.",
+        "Access would expand, but readers could still mistake the limits of a search for a pattern in history.",
+        "The new images would make the distinction between indexed and unindexed collections less important."
+      ],
+      "answer": 2,
+      "explanation": "Bertambahnya pindai membuka akses, tetapi antarmuka yang sama masih bisa menyembunyikan batas hasil pencarian.",
+      "skill": "Making Inferences",
+      "evidence": "Adding more images does little to correct that particular error",
+      "passageId": "archive-access",
+      "translationId": {
+        "prompt": "Apa yang kemungkinan dikatakan Holt tentang menerbitkan seribu pindai lagi dengan antarmuka yang sama?",
+        "choices": [
+          "Hal itu paling membantu jika gambar baru terutama berasal dari pemilik tanah.",
+          "Penerbitan perlu ditunda sampai nama tulisan tangan dapat ditranskripsikan dengan akurat.",
+          "Akses akan bertambah, tetapi pembaca masih bisa salah mengira batas pencarian sebagai pola sejarah.",
+          "Gambar baru akan membuat perbedaan koleksi berindeks dan tanpa indeks kurang penting."
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "prompt": "Why does Sari mention a relative’s handwriting?",
+      "choices": [
+        "To show that handwritten letters can be indexed more easily by relatives",
+        "To explain why existing catalogues were arranged by district",
+        "To argue that provenance matters more than a letter’s content",
+        "To illustrate a benefit visitors can gain before transcription is complete"
+      ],
+      "answer": 3,
+      "explanation": "Contoh itu menunjukkan manfaat melihat pindai asli walaupun dokumennya belum ditranskripsikan.",
+      "skill": "Author’s Purpose",
+      "evidence": "even an imperfect digital image may offer the first chance to see a relative's handwriting",
+      "passageId": "archive-access",
+      "translationId": {
+        "prompt": "Mengapa Sari menyebut tulisan tangan kerabat?",
+        "choices": [
+          "Untuk menunjukkan bahwa surat tulisan tangan lebih mudah diindeks oleh kerabat",
+          "Untuk menjelaskan mengapa katalog yang ada disusun menurut wilayah",
+          "Untuk menyatakan bahwa asal dokumen lebih penting daripada isi surat",
+          "Untuk menunjukkan manfaat yang bisa diperoleh pengunjung sebelum transkripsi selesai"
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "prompt": "Which option best describes the relationship between the two texts?",
+      "choices": [
+        "Text 2 qualifies the case for early access by stressing what search results should disclose.",
+        "Text 2 rejects early access and provides a plan for completing transcription first.",
+        "Text 2 accepts the archive's current design but proposes a different order for digitising letters.",
+        "Text 2 agrees that coverage is visible and instead challenges the usefulness of readers' reports."
+      ],
+      "answer": 0,
+      "explanation": "Holt tetap mendukung akses pindai. Ia menekankan agar pembaca diberi tahu bagian mana yang tercakup dalam pencarian.",
+      "skill": "Text Organization",
+      "evidence": "Holt does not propose withholding scans until every letter has been transcribed.",
+      "passageId": "archive-access",
+      "translationId": {
+        "prompt": "Pilihan mana yang paling tepat menggambarkan hubungan kedua teks?",
+        "choices": [
+          "Teks 2 memberi batasan pada usulan akses awal dengan menekankan informasi yang perlu tersedia di hasil pencarian.",
+          "Teks 2 menolak akses awal dan memberi rencana menyelesaikan transkripsi terlebih dahulu.",
+          "Teks 2 menerima desain arsip saat ini tetapi mengusulkan urutan berbeda untuk mendigitalkan surat.",
+          "Teks 2 setuju bahwa cakupan sudah terlihat dan mempertanyakan manfaat laporan pembaca."
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "prompt": "Which change would best address Holt’s concern without giving up Sari’s main goal?",
+      "choices": [
+        "Show the best-indexed collections first and hide titles of the others from browsing.",
+        "Keep scans open and identify excluded or partly indexed collections beside the search results.",
+        "Require researchers to request a scan by family name before viewing the image.",
+        "Add a notice about indexing only on each individual document’s page."
+      ],
+      "answer": 1,
+      "explanation": "Akses awal tetap tersedia, dan batas pencarian terlihat tepat saat pembaca menafsirkan hasilnya.",
+      "skill": "Critical Reading",
+      "evidence": "which collections were included, which are still largely unindexed and where other finding aids exist.",
+      "passageId": "archive-access",
+      "translationId": {
+        "prompt": "Perubahan mana yang paling tepat menanggapi kekhawatiran Holt sekaligus mempertahankan tujuan utama Sari?",
+        "choices": [
+          "Tampilkan koleksi dengan indeks terbaik lebih dulu dan sembunyikan judul koleksi lain dari peramban.",
+          "Biarkan pindai terbuka dan tandai koleksi yang dikecualikan atau baru diindeks sebagian di samping hasil pencarian.",
+          "Wajibkan peneliti meminta pindai berdasarkan nama keluarga sebelum melihat gambar.",
+          "Tambahkan catatan tentang pengindeksan hanya di halaman tiap dokumen."
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "prompt": "What is the best summary of the passage?",
+      "choices": [
+        "A new survey proves that runners caused the autumn decline in shorebirds.",
+        "A change in count timing explains all the variation in bird numbers at the reserve.",
+        "A review of counting methods makes the decline harder to interpret and leads to a more informative survey.",
+        "Volunteers use older data to design a new path that avoids the birds’ feeding area."
+      ],
+      "answer": 2,
+      "explanation": "Perbedaan cara mencatat membuat tren awal sulit ditafsirkan. Survei berikutnya akan memperhitungkan pasang dan dua lokasi.",
+      "skill": "Main Idea",
+      "evidence": "The office decided to record tide height and count both sites in future surveys.",
+      "passageId": "coastal-survey",
+      "translationId": {
+        "prompt": "Apa ringkasan terbaik untuk bacaan ini?",
+        "choices": [
+          "Survei baru membuktikan bahwa pelari menyebabkan penurunan burung pantai pada musim gugur.",
+          "Perubahan waktu penghitungan menjelaskan semua variasi jumlah burung di kawasan konservasi.",
+          "Peninjauan metode penghitungan memperumit tafsiran tentang penurunan dan menghasilkan rencana survei yang lebih informatif.",
+          "Relawan memakai data lama untuk merancang jalur baru yang menghindari area makan burung."
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "prompt": "Why might an 8 a.m. count underestimate bird use of the reserve?",
+      "choices": [
+        "Volunteers typically counted only birds that were feeding, even when the birds stayed within sight.",
+        "Runners passed the path at eight every morning.",
+        "The mudflats were always exposed before the teams arrived.",
+        "At some tides, birds in the reserve were gathered outside the counting site."
+      ],
+      "answer": 3,
+      "explanation": "Ketika air menutupi lumpur, burung berkumpul di tepi yang jauh dan dapat terlewat dalam hitungan lokasi pertama.",
+      "skill": "Making Inferences",
+      "evidence": "gathering on a distant bank when it was covered.",
+      "passageId": "coastal-survey",
+      "translationId": {
+        "prompt": "Mengapa penghitungan pukul 8 pagi bisa menghasilkan perkiraan yang terlalu rendah tentang jumlah burung yang memakai kawasan itu?",
+        "choices": [
+          "Relawan biasanya hanya menghitung burung yang sedang makan, bahkan ketika burung masih terlihat.",
+          "Pelari melewati jalur itu setiap pagi pukul delapan.",
+          "Dataran berlumpur selalu muncul sebelum tim tiba.",
+          "Pada kondisi pasang tertentu, burung di kawasan itu berkumpul di luar lokasi penghitungan."
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "prompt": "Which evidence best explains why Leena would not dismiss the possibility of a real decline?",
+      "choices": [
+        "Even after counts from both sites were added, some results were lower than the older totals.",
+        "Some notebooks recorded when the mud became exposed.",
+        "The path ran alongside a feeding area.",
+        "Large groups appeared on the distant bank during some high tides."
+      ],
+      "answer": 0,
+      "explanation": "Perpindahan burung menjelaskan sebagian hitungan rendah. Pada beberapa pagi jumlah gabungan tetap rendah.",
+      "skill": "Supporting Evidence",
+      "evidence": "On other mornings, however, the combined count remained below the older totals.",
+      "passageId": "coastal-survey",
+      "translationId": {
+        "prompt": "Bukti mana yang paling menjelaskan mengapa Leena tetap mempertimbangkan kemungkinan penurunan yang sungguh terjadi?",
+        "choices": [
+          "Bahkan setelah hitungan dua lokasi dijumlahkan, beberapa hasil masih di bawah jumlah lama.",
+          "Sebagian buku catatan mencatat kapan lumpur mulai terlihat.",
+          "Jalur itu berada di dekat area makan burung.",
+          "Kelompok besar muncul di tepi yang jauh saat pasang pada beberapa kesempatan."
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "prompt": "Which additional observation would be most useful for testing the claim about runners specifically?",
+      "choices": [
+        "The number of notebooks in which a date and time were both recorded",
+        "Bird behaviour before and after runners pass, compared with quiet periods at similar tides",
+        "The total number of birds counted at different tides when running activity is not recorded",
+        "The distance between the path and the distant bank at low tide"
+      ],
+      "answer": 1,
+      "explanation": "Perbandingan pada kondisi pasang serupa membantu membedakan pengaruh pelari dari perpindahan biasa karena pasang.",
+      "skill": "Critical Reading",
+      "evidence": "while it gathered evidence about how birds reacted to nearby runners.",
+      "passageId": "coastal-survey",
+      "translationId": {
+        "prompt": "Pengamatan tambahan mana yang paling berguna untuk menguji klaim khusus tentang pelari?",
+        "choices": [
+          "Jumlah buku catatan yang memuat tanggal sekaligus waktu",
+          "Perilaku burung sebelum dan sesudah pelari lewat, dibandingkan dengan waktu sepi pada kondisi pasang serupa",
+          "Jumlah burung pada kondisi pasang berbeda ketika kegiatan lari tidak dicatat",
+          "Jarak antara jalur dan tepi yang jauh ketika air surut"
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "prompt": "What attitude does Leena express in the final sentence?",
+      "choices": [
+        "She doubts that a more complete count could change public opinion.",
+        "She expects further surveys to rule out the volunteers’ concern.",
+        "She supports improving the method while leaving the outcome open.",
+        "She treats the method mainly as a way of defending the volunteers’ interpretation."
+      ],
+      "answer": 2,
+      "explanation": "Leena mendukung metode yang lebih baik apa pun hasilnya, termasuk jika temuan itu mendukung kekhawatiran relawan.",
+      "skill": "Author’s Tone and Attitude",
+      "evidence": "even if it ultimately confirmed their concern.",
+      "passageId": "coastal-survey",
+      "translationId": {
+        "prompt": "Sikap apa yang ditunjukkan Leena pada kalimat terakhir?",
+        "choices": [
+          "Ia ragu penghitungan yang lebih lengkap bisa mengubah pendapat masyarakat.",
+          "Ia memperkirakan survei lanjutan akan membantah kekhawatiran relawan.",
+          "Ia mendukung perbaikan metode sambil tetap terbuka terhadap hasilnya.",
+          "Ia menganggap metode itu terutama sebagai cara membela tafsiran relawan."
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "prompt": "Why does the narrator mention wanting to prove they had done more than help out?",
+      "choices": [
+        "To explain why independence mattered so much to them at the time",
+        "To establish that the baker had refused to pay for earlier work",
+        "To imply that the design course required a painted sign for admission",
+        "To show why their mother wanted to close the shop before they left"
+      ],
+      "answer": 0,
+      "explanation": "Narator ingin karya itu diakui sebagai pekerjaannya sendiri sebelum ia pergi belajar desain.",
+      "skill": "Reading Between the Lines",
+      "evidence": "I wanted this job to prove I could leave without being treated as someone who had merely helped out.",
+      "passageId": "signwriter",
+      "translationId": {
+        "prompt": "Mengapa narator menyebut keinginannya untuk membuktikan bahwa ia melakukan lebih dari sekadar membantu?",
+        "choices": [
+          "Untuk menjelaskan mengapa kemandirian sangat penting baginya saat itu",
+          "Untuk menunjukkan bahwa pembuat roti pernah menolak membayar pekerjaan sebelumnya",
+          "Untuk menyiratkan bahwa program desain mensyaratkan sebuah papan bercat untuk pendaftaran",
+          "Untuk menunjukkan mengapa ibunya ingin menutup toko sebelum ia pergi"
+        ]
+      }
+    },
+    {
+      "id": "q17",
+      "prompt": "Why does the narrator initially take the mother’s suggestion as criticism?",
+      "choices": [
+        "The mother had already given the baker permission to change the shop name.",
+        "The narrator judged the design by its measurements and took the need for another conversation as a sign it was incomplete.",
+        "The narrator thought the mother wanted to paint the letters herself.",
+        "The mother had asked the narrator to return to the design course."
+      ],
+      "answer": 1,
+      "explanation": "Narator sudah menyiapkan tata letak yang rapi. Saran untuk bertanya lagi terdengar baginya seperti penilaian bahwa rencananya belum matang.",
+      "skill": "Making Inferences",
+      "evidence": "I took the suggestion as a polite way of saying my plan was unfinished.",
+      "passageId": "signwriter",
+      "translationId": {
+        "prompt": "Mengapa narator awalnya menganggap saran ibu sebagai kritik?",
+        "choices": [
+          "Ibu sudah mengizinkan pemilik toko roti mengganti nama toko.",
+          "Narator menilai desain dari ukurannya dan menganggap perlunya percakapan lanjutan sebagai tanda desain belum selesai.",
+          "Narator mengira ibu ingin mengecat sendiri huruf-huruf itu.",
+          "Ibu meminta narator kembali ke program desain."
+        ]
+      }
+    },
+    {
+      "id": "q18",
+      "prompt": "What is the main function of the later conversation with the baker?",
+      "choices": [
+        "It introduces a new problem with spacing that exceeds the skill of both signwriters.",
+        "It confirms that the letters only looked uneven because the narrator stood in the wrong place.",
+        "It reveals an earlier contribution the narrator did not fully recognise at the time.",
+        "It explains why the baker no longer trusts anyone to decide where customers should stand."
+      ],
+      "answer": 2,
+      "explanation": "Pemilik toko roti mengungkap percakapan dengan ibu narator yang ikut membentuk hasil pekerjaan lama.",
+      "skill": "Text Organization",
+      "evidence": "how much the finished work had depended on a conversation I had barely known about.",
+      "passageId": "signwriter",
+      "translationId": {
+        "prompt": "Apa fungsi utama percakapan berikutnya dengan pemilik toko roti?",
+        "choices": [
+          "Percakapan itu memperkenalkan masalah jarak huruf yang tidak dapat diatasi kedua pembuat tanda.",
+          "Percakapan itu memastikan huruf tampak tidak rata hanya karena narator berdiri di tempat yang salah.",
+          "Percakapan itu mengungkap kontribusi sebelumnya yang belum dipahami narator saat itu.",
+          "Percakapan itu menjelaskan mengapa pemilik toko roti tidak lagi memercayai orang lain menentukan tempat pelanggan berdiri."
+        ]
+      }
+    },
+    {
+      "id": "q19",
+      "prompt": "What do the unpainted plans and the final question suggest about the narrator’s new approach?",
+      "choices": [
+        "The narrator now relies on the baker to make the design without help.",
+        "The narrator plans to reuse the old lettering no matter where the queue is.",
+        "The narrator treats the spelling of the shop name as the only remaining decision.",
+        "The narrator leaves room to revise the layout after learning how customers will see it."
+      ],
+      "answer": 3,
+      "explanation": "Narator mencari tahu posisi antrean sebelum memilih rencana. Letak pelanggan kini menjadi pertimbangan awal.",
+      "skill": "Making Inferences",
+      "evidence": "Before placing either against the glass, I asked the baker to show me where the queue would form.",
+      "passageId": "signwriter",
+      "translationId": {
+        "prompt": "Apa yang ditunjukkan oleh rencana yang belum dicat dan pertanyaan terakhir tentang cara kerja baru narator?",
+        "choices": [
+          "Narator sekarang mengandalkan pemilik toko roti untuk membuat desain tanpa bantuan.",
+          "Narator berencana memakai kembali susunan huruf lama di mana pun antrean berada.",
+          "Narator menganggap ejaan nama toko sebagai satu-satunya keputusan yang tersisa.",
+          "Narator memberi ruang untuk menyesuaikan tata letak setelah tahu bagaimana pelanggan akan melihatnya."
+        ]
+      }
+    },
+    {
+      "id": "q20",
+      "prompt": "Which theme is best supported by the narrator’s experience?",
+      "choices": [
+        "Working independently means letting the client decide all matters of layout.",
+        "A craft is learned best when instructors never intervene in a student’s project.",
+        "A designer should protect every original plan from changes requested after installation.",
+        "Good design depends on understanding how people encounter the work as well as on technical precision."
+      ],
+      "answer": 3,
+      "explanation": "Jarak yang tepat di atas kertas tampak berbeda dari jalan. Di akhir, narator memasukkan sudut pandang pelanggan ke dalam proses desain.",
+      "skill": "Main Idea",
+      "evidence": "From there I could see that the second letter seemed to lean away from the others, although the gaps between them were mathematically equal.",
+      "passageId": "signwriter",
+      "translationId": {
+        "prompt": "Tema mana yang paling didukung oleh pengalaman narator?",
+        "choices": [
+          "Bekerja mandiri berarti membiarkan klien menentukan semua urusan tata letak.",
+          "Keterampilan paling baik dipelajari ketika pengajar tidak pernah ikut campur dalam karya siswa.",
+          "Perancang sebaiknya melindungi setiap rencana awal dari perubahan yang diminta sesudah pemasangan.",
+          "Desain yang baik memerlukan ketelitian teknis dan pemahaman tentang bagaimana orang akan melihat karya itu."
+        ]
+      }
+    }
+  ]
+}

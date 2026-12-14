@@ -2493,6 +2493,48 @@
       "examFormat": "full"
     },
     {
+      "id": "utbk-mock-e",
+      "title": "Simulasi UTBK E · 20 soal",
+      "description": "Paket lanjutan 20 soal / 20 menit. Hubungkan gagasan, bandingkan dua teks, dan nilai bukti. Latihan tidak resmi.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "utbk"
+        },
+        {
+          "pathway": "school",
+          "grade": 12
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea",
+        "Making Inferences",
+        "Text Organization",
+        "Critical Reading",
+        "Vocabulary in Context",
+        "Author’s Purpose",
+        "Supporting Evidence",
+        "Author’s Tone and Attitude",
+        "Reading Between the Lines"
+      ],
+      "tags": [
+        "UTBK",
+        "simulasi",
+        "reading",
+        "literasi bahasa inggris"
+      ],
+      "relatedLessons": [
+        "reading-strategies"
+      ],
+      "file": "data/quizzes/utbk-mock-e.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "test",
+      "examFormat": "full"
+    },
+    {
       "id": "grade9-report-animals",
       "type": "lesson",
       "relatedLessons": [
