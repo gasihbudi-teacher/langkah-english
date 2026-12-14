@@ -1,0 +1,438 @@
+{
+  "quizId": "utbk-how-fog-forms-scaffolding-3",
+  "sections": [
+    {
+      "passageId": "paragraph-1",
+      "entries": [
+        {
+          "expression": "grass field",
+          "meaningId": "lapangan berumput",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "after sunset",
+          "meaningId": "setelah matahari terbenam",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "lose heat",
+          "meaningId": "kehilangan panas",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "water vapour",
+          "meaningId": "uap air",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "drop in temperature",
+          "meaningId": "penurunan suhu",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "tiny water droplets",
+          "meaningId": "tetes-tetes air yang sangat kecil",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "hang near the ground",
+          "meaningId": "melayang dekat tanah",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "fog",
+          "meaningId": "kabut",
+          "level": "A2",
+          "priority": true
+        }
+      ]
+    },
+    {
+      "passageId": "paragraph-2",
+      "entries": [
+        {
+          "expression": "water vapour",
+          "meaningId": "uap air",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "too dry",
+          "meaningId": "terlalu kering",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "even though",
+          "meaningId": "meskipun",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "however",
+          "meaningId": "namun",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "moisture",
+          "meaningId": "kelembapan",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "near the surface",
+          "meaningId": "dekat permukaan",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "clear and calm",
+          "meaningId": "cerah dan tenang",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "wet ground",
+          "meaningId": "tanah basah",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "turn into droplets",
+          "meaningId": "berubah menjadi tetesan",
+          "level": "A2",
+          "priority": true
+        }
+      ]
+    },
+    {
+      "passageId": "paragraph-3",
+      "entries": [
+        {
+          "expression": "fog",
+          "meaningId": "kabut",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "light breeze",
+          "meaningId": "angin sepoi-sepoi",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "spread",
+          "meaningId": "menyebarkan",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "moist air",
+          "meaningId": "udara lembap",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "shallow layer",
+          "meaningId": "lapisan tipis dari bawah ke atas",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "stronger wind",
+          "meaningId": "angin yang lebih kuat",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "mix",
+          "meaningId": "mencampur",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "As a result",
+          "meaningId": "akibatnya",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "no longer",
+          "meaningId": "tidak lagi",
+          "level": "A2",
+          "priority": true
+        }
+      ]
+    },
+    {
+      "passageId": "paragraph-4",
+      "entries": [
+        {
+          "expression": "water vapour",
+          "meaningId": "uap air",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "fog",
+          "meaningId": "kabut",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "After sunrise",
+          "meaningId": "setelah matahari terbit",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "warms",
+          "meaningId": "menghangatkan",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "turn back into",
+          "meaningId": "berubah kembali menjadi",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "gradually",
+          "meaningId": "perlahan-lahan",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "thinner",
+          "meaningId": "lebih tipis",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "shaded",
+          "meaningId": "berada di tempat teduh",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "valley",
+          "meaningId": "lembah",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "has cleared",
+          "meaningId": "kabutnya sudah hilang",
+          "level": "B1",
+          "priority": false
+        }
+      ]
+    },
+    {
+      "passageId": "full-passage",
+      "entries": [
+        {
+          "expression": "grass field",
+          "meaningId": "lapangan berumput",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "after sunset",
+          "meaningId": "setelah matahari terbenam",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "lose heat",
+          "meaningId": "kehilangan panas",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "water vapour",
+          "meaningId": "uap air",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "drop in temperature",
+          "meaningId": "penurunan suhu",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "tiny water droplets",
+          "meaningId": "tetes-tetes air yang sangat kecil",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "hang near the ground",
+          "meaningId": "melayang dekat tanah",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "fog",
+          "meaningId": "kabut",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "too dry",
+          "meaningId": "terlalu kering",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "even though",
+          "meaningId": "meskipun",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "however",
+          "meaningId": "namun",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "moisture",
+          "meaningId": "kelembapan",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "near the surface",
+          "meaningId": "dekat permukaan",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "clear and calm",
+          "meaningId": "cerah dan tenang",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "wet ground",
+          "meaningId": "tanah basah",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "turn into droplets",
+          "meaningId": "berubah menjadi tetesan",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "light breeze",
+          "meaningId": "angin sepoi-sepoi",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "spread",
+          "meaningId": "menyebarkan",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "moist air",
+          "meaningId": "udara lembap",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "shallow layer",
+          "meaningId": "lapisan tipis dari bawah ke atas",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "stronger wind",
+          "meaningId": "angin yang lebih kuat",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "mix",
+          "meaningId": "mencampur",
+          "level": "A1",
+          "priority": true
+        },
+        {
+          "expression": "As a result",
+          "meaningId": "akibatnya",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "no longer",
+          "meaningId": "tidak lagi",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "After sunrise",
+          "meaningId": "setelah matahari terbit",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "warms",
+          "meaningId": "menghangatkan",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "turn back into",
+          "meaningId": "berubah kembali menjadi",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "gradually",
+          "meaningId": "perlahan-lahan",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "thinner",
+          "meaningId": "lebih tipis",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "shaded",
+          "meaningId": "berada di tempat teduh",
+          "level": "B1",
+          "priority": false
+        },
+        {
+          "expression": "valley",
+          "meaningId": "lembah",
+          "level": "A2",
+          "priority": true
+        },
+        {
+          "expression": "has cleared",
+          "meaningId": "kabutnya sudah hilang",
+          "level": "B1",
+          "priority": false
+        }
+      ]
+    }
+  ]
+}
