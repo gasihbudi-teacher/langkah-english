@@ -10,9 +10,9 @@
   },
   "passages": [
     {
-      "id": "urban-shade",
-      "title": "What a cooler street actually measures",
-      "text": "When a coastal city planted trees along two shopping streets, its environmental office announced that summer temperatures there had fallen by nearly four degrees. The figure came from thermal images taken on clear afternoons. In these images, shaded paving was substantially cooler than comparable areas of paving exposed to direct sunlight. The images did not, however, establish that the air people breathed had cooled by the same amount. The distinction mattered because the council was deciding whether to prioritise tree planting on streets where older pedestrians had reported discomfort.\n\nA second team measured air temperature and asked pedestrians about their experience. Air temperatures differed little between shaded and exposed sections, yet people standing in shade generally reported feeling less hot. This was consistent with a reduction in radiant heat: people received less direct sunlight and absorbed less heat from nearby surfaces. The team also watched where and when people chose to cross the street. Many walked farther than necessary to stay under the trees, which suggested that the shaded route offered a benefit they considered worth the extra effort.\n\nThe findings presented an awkward choice for the city. Mapping the temperature of paving was relatively cheap, and the resulting images made it possible to compare a large number of streets. Measuring people's exposure was slower, but it showed that pavement temperature was only one part of the experience. A heavily shaded street could still be unpleasant in humid, still air, while a short shaded stretch near a bus stop might make a meaningful difference to people who could not avoid waiting there.\n\nThe researchers proposed using thermal maps as a screening tool. Streets that looked promising on a map would then be assessed during the hours when they were used most. The proposal kept the speed of the original method while changing the claim officials could reasonably make from it.",
+      "id": "documentary-subtitles",
+      "title": "What a subtitle can carry",
+      "text": "When filmmaker Nadia Rahim screened her documentary about a village theatre group outside the region where it was filmed, audiences followed the plot but missed some of the jokes. The first subtitles had been prepared by translating each line as closely as possible. In one scene an actor described a broken prop as fit for a royal procession. In the local performance tradition, that extravagant comparison signalled a gentle insult. Several viewers at the screening, however, took the subtitle as praise. A test of literal accuracy had missed a difference in how the same words were understood.\n\nFor the next screening, the team tried subtitles that made each joke's target explicit. Viewers recognised the insults more often, but some noticed a new problem. The dialogue on screen sounded friendlier than the words they were reading. As one audience member put it, the actors appeared to enjoy teasing one another, while the subtitles made them sound angry. The revised lines had clarified what kind of statement was being made while changing the impression it left of the speakers.\n\nRather than settle on one rule for the whole film, Rahim and her editor examined what each scene needed to communicate. In the broken-prop scene they chose a short, exaggerated phrase that kept the teasing indirect. Elsewhere they kept an unfamiliar expression because a character's reaction made its meaning clear. They also checked that viewers had enough time to read each line without missing the performers' gestures.\n\nRahim later argued that a subtitle works within a scene, alongside timing, voice and movement. Her team kept records of the literal meanings for later translators, but used screenings to discover where an accurate line on paper could mislead an audience. What mattered was what viewers could reasonably understand while watching.",
       "original": true
     },
     {
@@ -37,121 +37,121 @@
   "questions": [
     {
       "id": "q1",
-      "prompt": "Which statement best captures the passage’s main argument?",
+      "prompt": "Which statement best captures Rahim’s approach to subtitling?",
       "choices": [
-        "Thermal maps help identify candidate streets, but decisions about comfort need evidence of pedestrian exposure.",
-        "Pedestrian reports should replace thermal maps whenever air temperature stays nearly constant.",
-        "Because shade lowers radiant heat, pavement temperature can be used to rank streets by pedestrian comfort.",
-        "Pedestrian behaviour is useful mainly because it confirms the temperature changes measured by thermal maps."
+        "Use the dialogue and the rest of the scene together to judge what viewers will understand.",
+        "Keep the literal wording whenever audience members correctly follow the overall plot.",
+        "Explain each joke so viewers from different regions always reach the same interpretation.",
+        "Rely on the actors’ gestures wherever a local expression is difficult to translate."
       ],
       "answer": 0,
-      "explanation": "Peta membantu menyaring lokasi. Paparan panas dan pengalaman pejalan kaki tetap perlu dinilai langsung.",
+      "explanation": "Rahim menilai makna yang diterima penonton dari takarir bersama suara, gerak, dan waktu tampilnya.",
       "skill": "Main Idea",
-      "evidence": "The researchers proposed using thermal maps as a screening tool.",
-      "passageId": "urban-shade",
+      "evidence": "a subtitle works within a scene, alongside timing, voice and movement.",
+      "passageId": "documentary-subtitles",
       "translationId": {
-        "prompt": "Pernyataan mana yang paling tepat merangkum argumen utama bacaan?",
+        "prompt": "Pernyataan mana yang paling tepat menggambarkan pendekatan Rahim terhadap takarir?",
         "choices": [
-          "Peta termal membantu memilih lokasi awal, tetapi keputusan tentang kenyamanan memerlukan bukti mengenai paparan panas pejalan kaki.",
-          "Laporan pejalan kaki sebaiknya menggantikan peta termal setiap kali suhu udara hampir tetap.",
-          "Karena naungan mengurangi panas radiasi, suhu permukaan jalan bisa dipakai untuk mengurutkan kenyamanan jalan.",
-          "Perilaku pejalan kaki terutama berguna karena mengonfirmasi perubahan suhu yang diukur dengan peta termal."
+          "Gunakan dialog dan unsur adegan lain untuk menilai apa yang akan dipahami penonton.",
+          "Pertahankan kata-kata harfiah setiap kali penonton memahami alur utama.",
+          "Jelaskan setiap lelucon agar penonton dari berbagai daerah selalu menafsirkannya dengan cara yang sama.",
+          "Andalkan gerak pemain setiap kali ungkapan daerah sulit diterjemahkan."
         ]
       }
     },
     {
       "id": "q2",
-      "prompt": "What does the pedestrians’ willingness to walk farther add to the study?",
+      "prompt": "What can be inferred from the feedback at the second screening?",
       "choices": [
-        "It shows that the air under the trees was cooler when the routes were busiest.",
-        "It offers behavioural evidence that shade had practical value even without a large change in air temperature.",
-        "It identifies the maximum distance pedestrians are willing to add to a journey.",
-        "It establishes that the painted crossings were less accessible than the shaded routes."
+        "Viewers who recognised the jokes understood the relationships between the actors more accurately.",
+        "A subtitle can make the target of a joke clearer while making its tone less accurate.",
+        "The actors needed to speak less warmly to help viewers recognise the insults.",
+        "Literal wording had made the performers sound angrier than the revised wording did."
       ],
       "answer": 1,
-      "explanation": "Mereka menambah jarak untuk tetap teduh. Pilihan itu mendukung laporan kenyamanan tanpa membuktikan suhu udara turun banyak.",
+      "explanation": "Sindiran menjadi lebih jelas, tetapi penonton mendapat kesan bahwa para pemain marah.",
       "skill": "Making Inferences",
-      "evidence": "Many walked farther than necessary to stay under the trees",
-      "passageId": "urban-shade",
+      "evidence": "The revised lines had clarified what kind of statement was being made while changing the impression it left of the speakers.",
+      "passageId": "documentary-subtitles",
       "translationId": {
-        "prompt": "Apa yang ditambahkan kesediaan pejalan kaki berjalan lebih jauh pada penelitian?",
+        "prompt": "Apa yang dapat disimpulkan dari tanggapan pada pemutaran kedua?",
         "choices": [
-          "Hal itu menunjukkan bahwa suhu udara di bawah pohon lebih rendah ketika rute paling ramai.",
-          "Hal itu memberi bukti dari perilaku bahwa naungan bermanfaat walaupun suhu udara hanya sedikit berubah.",
-          "Hal itu menentukan jarak tambahan maksimum yang bersedia ditempuh pejalan kaki.",
-          "Hal itu membuktikan bahwa penyeberangan yang ditandai cat lebih sulit diakses daripada rute teduh."
+          "Penonton yang mengenali lelucon memahami hubungan antarpemain dengan lebih tepat.",
+          "Takarir bisa memperjelas sasaran lelucon tetapi membuat nadanya kurang tepat.",
+          "Pemain perlu berbicara dengan nada kurang ramah agar penonton mengenali sindiran.",
+          "Terjemahan harfiah membuat pemain terdengar lebih marah daripada terjemahan revisi."
         ]
       }
     },
     {
       "id": "q3",
-      "prompt": "How does paragraph 3 prepare for the recommendation in paragraph 4?",
+      "prompt": "How does paragraph 3 respond to the problems described earlier?",
       "choices": [
-        "It establishes that the two teams measured the same benefit at different scales.",
-        "It explains why assessing pedestrian comfort during busy hours would be less reliable.",
-        "It weighs the coverage of one method against the practical relevance of the other.",
-        "It separates the streets that already have trees from those where planting is impossible."
+        "It rejects audience feedback and returns to the wording used at the first screening.",
+        "It settles on direct wording for every joke while shortening the remaining lines.",
+        "It shows how the team adjusted its choices to what each scene already communicated.",
+        "It separates scenes with visible gestures from scenes where the literal meaning was disputed."
       ],
       "answer": 2,
-      "explanation": "Paragraf 3 menunjukkan kelebihan cakupan peta dan manfaat pemeriksaan langsung. Paragraf 4 menggabungkan keduanya.",
+      "explanation": "Tim menimbang kebutuhan setiap adegan. Ekspresi atau reaksi tokoh kadang sudah cukup untuk menjelaskan makna.",
       "skill": "Text Organization",
-      "evidence": "Mapping the temperature of paving was relatively cheap",
-      "passageId": "urban-shade",
+      "evidence": "Rahim and her editor examined what each scene needed to communicate.",
+      "passageId": "documentary-subtitles",
       "translationId": {
-        "prompt": "Bagaimana paragraf 3 mengantar pembaca pada rekomendasi paragraf 4?",
+        "prompt": "Bagaimana paragraf 3 menanggapi masalah pada bagian sebelumnya?",
         "choices": [
-          "Paragraf 3 menunjukkan bahwa kedua tim mengukur manfaat yang sama pada skala berbeda.",
-          "Paragraf 3 menjelaskan mengapa menilai kenyamanan pada jam ramai kurang andal.",
-          "Paragraf 3 menimbang jangkauan satu metode dan kegunaan praktis metode lain.",
-          "Paragraf 3 membedakan jalan yang sudah berpohon dan jalan yang tidak dapat ditanami."
+          "Paragraf itu menolak tanggapan penonton dan kembali ke kata-kata pada pemutaran pertama.",
+          "Paragraf itu menetapkan ungkapan langsung untuk setiap lelucon sambil memendekkan baris lainnya.",
+          "Paragraf itu menunjukkan bagaimana tim menyesuaikan pilihannya dengan informasi yang sudah disampaikan tiap adegan.",
+          "Paragraf itu memisahkan adegan yang menampilkan gerak dari adegan yang makna harfiahnya diperdebatkan."
         ]
       }
     },
     {
       "id": "q4",
-      "prompt": "Which finding would most directly challenge the usefulness of thermal maps as an initial screening tool?",
+      "prompt": "Which audience response would best support the editor’s final choice for the broken-prop scene?",
       "choices": [
-        "Some respondents report less discomfort after a short period in shade.",
-        "A shaded bus stop remains humid during the afternoon.",
-        "Air temperature differs less between streets than surface temperature does.",
-        "Across many comparable streets, cooler pavement on the maps seldom coincides with lower pedestrian heat exposure."
+        "Viewers can report the dictionary meaning of the phrase without recalling the scene.",
+        "Viewers believe the actor seriously admires the damaged prop.",
+        "Viewers notice the insult but describe the exchange as openly hostile.",
+        "Viewers hear the remark as a dig at the prop and still see the exchange as playful."
       ],
       "answer": 3,
-      "explanation": "Jika suhu di peta jarang berkaitan dengan paparan pejalan kaki, peta akan sulit dipakai untuk memilih lokasi awal.",
+      "explanation": "Takarir itu bertujuan mempertahankan dua hal sekaligus, yaitu sasaran sindiran dan suasana bercanda.",
       "skill": "Critical Reading",
-      "evidence": "Streets that looked promising on a map would then be assessed during the hours when they were used most.",
-      "passageId": "urban-shade",
+      "evidence": "they chose a short, exaggerated phrase that kept the teasing indirect.",
+      "passageId": "documentary-subtitles",
       "translationId": {
-        "prompt": "Temuan mana yang paling langsung menggugat kegunaan peta termal untuk penyaringan awal?",
+        "prompt": "Tanggapan penonton mana yang paling mendukung pilihan akhir penyunting untuk adegan properti rusak?",
         "choices": [
-          "Sebagian responden melaporkan rasa kurang gerah setelah sebentar berada di tempat teduh.",
-          "Halte teduh tetap lembap pada sore hari.",
-          "Suhu udara antarjalan berbeda lebih sedikit daripada suhu permukaannya.",
-          "Di banyak jalan yang sebanding, permukaan yang lebih dingin di peta jarang bertepatan dengan paparan panas lebih rendah pada pejalan kaki."
+          "Penonton bisa menyebut makna kamus ungkapan itu tanpa mengingat adegannya.",
+          "Penonton mengira si pemain sungguh mengagumi properti yang rusak.",
+          "Penonton menangkap sindirannya tetapi menggambarkan percakapan itu sebagai pertengkaran terbuka.",
+          "Penonton menangkap sindiran tentang properti itu sambil tetap menganggap percakapannya bercanda."
         ]
       }
     },
     {
       "id": "q5",
-      "prompt": "What does “screening” most nearly mean in the last paragraph?",
+      "prompt": "What does “extravagant” most nearly mean in paragraph 1?",
       "choices": [
-        "A preliminary selection for further review",
-        "A final ranking based on direct measurements",
-        "A public display of all collected images",
-        "A method of blocking sunlight from the paving"
+        "Deliberately exaggerated",
+        "Unusually costly",
+        "Polite in a formal way",
+        "Vague about the object"
       ],
       "answer": 0,
-      "explanation": "[[Screening]] di sini berarti menyaring lokasi sebelum melakukan pemeriksaan langsung.",
+      "explanation": "Perbandingan properti rusak dengan perlengkapan arak-arakan kerajaan sengaja dibuat berlebihan.",
       "skill": "Vocabulary in Context",
-      "evidence": "using thermal maps as a screening tool",
-      "passageId": "urban-shade",
+      "evidence": "an actor described a broken prop as fit for a royal procession.",
+      "passageId": "documentary-subtitles",
       "translationId": {
-        "prompt": "Apa makna “screening” yang paling dekat pada paragraf terakhir?",
+        "prompt": "Apa makna “extravagant” yang paling dekat pada paragraf 1?",
         "choices": [
-          "Pemilihan awal untuk pemeriksaan lanjutan",
-          "Pemeringkatan akhir berdasarkan pengukuran langsung",
-          "Penayangan semua gambar yang dikumpulkan kepada publik",
-          "Cara menghalangi sinar matahari mengenai permukaan jalan"
+          "Sengaja dilebih-lebihkan",
+          "Luar biasa mahal",
+          "Sopan secara resmi",
+          "Samar tentang bendanya"
         ]
       }
     },
