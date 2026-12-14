@@ -1,0 +1,439 @@
+{
+  "id": "utbk-borrowed-chess-clock-scaffolding-4",
+  "questionCount": 16,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "paragraph-1",
+      "title": "The Borrowed Chess Clock · Paragraph 1",
+      "text": "On the morning of the school chess tournament, Dimas carried his grandfather's chess clock into the hall. It was the only spare clock the club had, and the final could not start without one for each board. His grandfather had trusted him to bring it home in good condition. Dimas set it beside the score sheets, still wrapped in the cloth he had brought from home.",
+      "original": true
+    },
+    {
+      "id": "paragraph-2",
+      "title": "The Borrowed Chess Clock · Paragraph 2",
+      "text": "When the judge tested the clock, one of its buttons stuck. Dimas had pressed both buttons at home and had noticed nothing wrong. He looked at the other players, who were already taking their seats. For a moment, he considered saying that someone must have dropped the clock in the hall. Instead, he told the judge that he did not know why it had stopped working properly.",
+      "original": true
+    },
+    {
+      "id": "paragraph-3",
+      "title": "The Borrowed Chess Clock · Paragraph 3",
+      "text": "Mira, another club member, offered to look at the clock. Dimas started to hand it over, then pulled it back when she reached for a screwdriver. He pictured taking home a box of loose parts. Mira explained that she only wanted to check the outside of the clock. While Dimas held it steady, she brushed a hard crumb from the edge of the button. The button moved again, and the judge tested it twice before calling the players to their boards.",
+      "original": true
+    },
+    {
+      "id": "paragraph-4",
+      "title": "The Borrowed Chess Clock · Paragraph 4",
+      "text": "That evening, his grandfather asked how the final had gone. Dimas could have said that the clock had worked in the end and left it at that. Instead, he showed his grandfather the button and told him about the test, the crumb and Mira's help. His grandfather fetched a small brush. Together they cleaned around both buttons. The next time the club asked for a spare clock, Dimas packed the brush with it.",
+      "original": true
+    },
+    {
+      "id": "full-passage",
+      "title": "The Borrowed Chess Clock",
+      "text": "On the morning of the school chess tournament, Dimas carried his grandfather's chess clock into the hall. It was the only spare clock the club had, and the final could not start without one for each board. His grandfather had trusted him to bring it home in good condition. Dimas set it beside the score sheets, still wrapped in the cloth he had brought from home.\n\nWhen the judge tested the clock, one of its buttons stuck. Dimas had pressed both buttons at home and had noticed nothing wrong. He looked at the other players, who were already taking their seats. For a moment, he considered saying that someone must have dropped the clock in the hall. Instead, he told the judge that he did not know why it had stopped working properly.\n\nMira, another club member, offered to look at the clock. Dimas started to hand it over, then pulled it back when she reached for a screwdriver. He pictured taking home a box of loose parts. Mira explained that she only wanted to check the outside of the clock. While Dimas held it steady, she brushed a hard crumb from the edge of the button. The button moved again, and the judge tested it twice before calling the players to their boards.\n\nThat evening, his grandfather asked how the final had gone. Dimas could have said that the clock had worked in the end and left it at that. Instead, he showed his grandfather the button and told him about the test, the crumb and Mira's help. His grandfather fetched a small brush. Together they cleaned around both buttons. The next time the club asked for a spare clock, Dimas packed the brush with it.",
+      "original": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Explicit Information",
+      "prompt": "Why did Dimas bring the clock?",
+      "choices": [
+        "His grandfather wanted to watch the match.",
+        "The club needed a spare clock for the final.",
+        "The players needed a clock to open the hall.",
+        "He wanted to exchange it for a newer one."
+      ],
+      "answer": 1,
+      "evidence": "It was the only spare clock the club had",
+      "explanation": "Klub memerlukan jam tambahan agar babak final bisa dimulai.",
+      "translationId": {
+        "prompt": "Mengapa Dimas membawa jam itu?",
+        "choices": [
+          "Kakeknya ingin menyaksikan pertandingan.",
+          "Klub membutuhkan jam cadangan untuk babak final.",
+          "Para pemain memerlukan jam untuk membuka aula.",
+          "Ia ingin menukarnya dengan jam yang lebih baru."
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Vocabulary in Context",
+      "prompt": "What does “spare” mean here?",
+      "choices": [
+        "Valuable",
+        "Used for practice only",
+        "Newly repaired",
+        "Extra and available if needed"
+      ],
+      "answer": 3,
+      "evidence": "the only spare clock",
+      "explanation": "[[Spare]] berarti cadangan, yaitu barang tambahan yang tersedia saat dibutuhkan.",
+      "translationId": {
+        "prompt": "Apa arti “spare” di sini?",
+        "choices": [
+          "Berharga",
+          "Hanya dipakai untuk latihan",
+          "Baru diperbaiki",
+          "Cadangan yang bisa dipakai jika diperlukan"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "paragraph-1",
+      "skill": "Making Inferences",
+      "prompt": "Why does the writer mention the cloth?",
+      "choices": [
+        "To show that Dimas is careful with the borrowed clock",
+        "To explain why the club could not read the clock",
+        "To show that Dimas intends to hide the clock from the club",
+        "To suggest that the players need to clean each board"
+      ],
+      "answer": 0,
+      "evidence": "still wrapped in the cloth he had brought from home.",
+      "explanation": "Dimas membungkus jam agar terlindungi. Tindakan ini sesuai dengan pesan kakeknya.",
+      "translationId": {
+        "prompt": "Mengapa penulis menyebut kain itu?",
+        "choices": [
+          "Untuk menunjukkan bahwa Dimas berhati-hati menjaga jam pinjaman",
+          "Untuk menjelaskan mengapa klub tidak bisa membaca jamnya",
+          "Untuk menunjukkan bahwa Dimas berniat menyembunyikan jam dari klub",
+          "Untuk memberi kesan bahwa para pemain perlu membersihkan tiap papan"
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Explicit Information",
+      "prompt": "What problem does the judge find?",
+      "choices": [
+        "The clock goes missing when the players arrive.",
+        "Both buttons are loose.",
+        "One button gets stuck.",
+        "The display shows the wrong time."
+      ],
+      "answer": 2,
+      "evidence": "one of its buttons stuck.",
+      "explanation": "Teks menyebut satu tombol macet ketika juri menguji jam.",
+      "translationId": {
+        "prompt": "Masalah apa yang ditemukan juri?",
+        "choices": [
+          "Jam hilang saat para pemain datang.",
+          "Kedua tombolnya longgar.",
+          "Salah satu tombol tersangkut.",
+          "Layarnya menunjukkan waktu yang salah."
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Making Inferences",
+      "prompt": "What does Dimas’s first impulse suggest?",
+      "choices": [
+        "He thinks the other players want to cancel the final.",
+        "He has seen another player drop the clock.",
+        "He suspects the judge tested the wrong clock.",
+        "He is tempted to give an explanation that shifts blame from him."
+      ],
+      "answer": 3,
+      "evidence": "he considered saying that someone must have dropped the clock in the hall.",
+      "explanation": "Ia sempat ingin mengatakan orang lain menjatuhkannya, padahal ia belum tahu penyebabnya.",
+      "translationId": {
+        "prompt": "Apa yang ditunjukkan oleh dorongan pertama Dimas?",
+        "choices": [
+          "Ia mengira pemain lain ingin membatalkan babak final.",
+          "Ia melihat pemain lain menjatuhkan jam.",
+          "Ia menduga juri menguji jam yang salah.",
+          "Ia tergoda memberi penjelasan yang mengalihkan kesalahan dari dirinya."
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "paragraph-2",
+      "skill": "Reference and Cohesion",
+      "prompt": "What contrast does “Instead” introduce?",
+      "choices": [
+        "The judge’s test versus the players’ test",
+        "An excuse Dimas considered versus the honest answer he gave",
+        "Two possible places where Dimas tested the clock",
+        "The clock at home versus a different clock in the hall"
+      ],
+      "answer": 1,
+      "evidence": "Instead, he told the judge that he did not know why it had stopped working properly.",
+      "explanation": "[[Instead]] menandai apa yang ia pilih untuk dilakukan sebagai ganti menyalahkan orang lain.",
+      "translationId": {
+        "prompt": "Pertentangan apa yang ditandai oleh “Instead”?",
+        "choices": [
+          "Uji juri dibanding uji para pemain",
+          "Alasan yang sempat dipikirkan Dimas dibanding jawaban jujur yang ia berikan",
+          "Dua tempat yang mungkin dipakai Dimas untuk menguji jam",
+          "Jam di rumah dibanding jam lain di aula"
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Making Inferences",
+      "prompt": "Why does Dimas pull the clock back?",
+      "choices": [
+        "He thinks Mira wants to use it on another board.",
+        "He wants to hide the fact that one button is stuck.",
+        "He worries that Mira might take the clock apart.",
+        "He believes the judge has already fixed the problem."
+      ],
+      "answer": 2,
+      "evidence": "He pictured taking home a box of loose parts.",
+      "explanation": "Ia membayangkan pulang membawa bagian-bagian jam yang terlepas setelah jam dibongkar.",
+      "translationId": {
+        "prompt": "Mengapa Dimas menarik kembali jam itu?",
+        "choices": [
+          "Ia mengira Mira ingin memakainya di papan lain.",
+          "Ia ingin menyembunyikan bahwa satu tombol macet.",
+          "Ia khawatir Mira akan membongkar jam itu.",
+          "Ia yakin juri sudah memperbaiki masalahnya."
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Supporting Evidence",
+      "prompt": "Which action shows that Dimas accepts Mira’s help?",
+      "choices": [
+        "He holds the clock steady while she checks the button.",
+        "He asks the judge to call the players.",
+        "He fetches the screwdriver for her.",
+        "He pulls the clock away from her."
+      ],
+      "answer": 0,
+      "evidence": "While Dimas held it steady, she brushed a hard crumb from the edge of the button.",
+      "explanation": "Dimas ikut membantu dengan menahan jam saat Mira membersihkan tombol.",
+      "translationId": {
+        "prompt": "Tindakan mana yang menunjukkan bahwa Dimas menerima bantuan Mira?",
+        "choices": [
+          "Ia menahan jam agar tidak bergerak saat Mira memeriksa tombolnya.",
+          "Ia meminta juri memanggil pemain.",
+          "Ia mengambilkan obeng untuk Mira.",
+          "Ia menjauhkan jam dari Mira."
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "paragraph-3",
+      "skill": "Explicit Information",
+      "prompt": "What was stopping the button from moving freely?",
+      "choices": [
+        "The cloth under the clock",
+        "A loose screw inside the clock",
+        "A hard crumb at its edge",
+        "A damaged spring"
+      ],
+      "answer": 2,
+      "evidence": "she brushed a hard crumb from the edge of the button.",
+      "explanation": "Tombol bergerak lagi setelah remah di tepinya disingkirkan.",
+      "translationId": {
+        "prompt": "Apa yang menghalangi tombol bergerak bebas?",
+        "choices": [
+          "Kain di bawah jam",
+          "Sekrup longgar di dalam jam",
+          "Remah keras di tepi tombol",
+          "Pegas yang rusak"
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Explicit Information",
+      "prompt": "What does Dimas pack the next time the clock is needed?",
+      "choices": [
+        "A spare button",
+        "A small brush",
+        "A second clock",
+        "A screwdriver"
+      ],
+      "answer": 1,
+      "evidence": "Dimas packed the brush with it.",
+      "explanation": "Dimas membawa sikat bersama jam itu.",
+      "translationId": {
+        "prompt": "Apa yang dibawa Dimas ketika jam diperlukan lagi?",
+        "choices": [
+          "Tombol cadangan",
+          "Sikat kecil",
+          "Jam kedua",
+          "Obeng"
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Making Inferences",
+      "prompt": "Why does Dimas tell his grandfather about Mira’s help?",
+      "choices": [
+        "He wants his grandfather to ask Mira to keep the clock.",
+        "He is unsure whether the final took place.",
+        "He hopes to show that he fixed the button by himself.",
+        "He chooses to report what happened, including how the problem was solved."
+      ],
+      "answer": 3,
+      "evidence": "he showed his grandfather the button and told him about the test, the crumb and Mira's help.",
+      "explanation": "Dimas menjelaskan masalah dan penyelesaiannya, termasuk bantuan yang ia terima.",
+      "translationId": {
+        "prompt": "Mengapa Dimas memberi tahu kakeknya tentang bantuan Mira?",
+        "choices": [
+          "Ia ingin kakeknya meminta Mira menyimpan jam itu.",
+          "Ia tidak yakin apakah babak final jadi berlangsung.",
+          "Ia berharap menunjukkan bahwa ia memperbaiki tombol sendirian.",
+          "Ia memilih menceritakan kejadian yang sebenarnya, termasuk bagaimana masalahnya teratasi."
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "paragraph-4",
+      "skill": "Text Organization",
+      "prompt": "How does packing the brush help end the story?",
+      "choices": [
+        "It shows how Dimas uses what he learned to prepare for next time.",
+        "It explains why the first tournament had to end early.",
+        "It shows that Dimas now expects the club to repair all borrowed items.",
+        "It introduces a second broken clock to be fixed later."
+      ],
+      "answer": 0,
+      "evidence": "The next time the club asked for a spare clock, Dimas packed the brush with it.",
+      "explanation": "Sikat menghubungkan masalah sebelumnya dengan tindakan pencegahan untuk peminjaman berikutnya.",
+      "translationId": {
+        "prompt": "Bagaimana tindakan membawa sikat berfungsi sebagai penutup cerita?",
+        "choices": [
+          "Tindakan itu menunjukkan bagaimana Dimas memakai pengalamannya untuk mempersiapkan diri lain kali.",
+          "Tindakan itu menjelaskan alasan turnamen pertama harus berhenti lebih awal.",
+          "Tindakan itu menunjukkan Dimas kini berharap klub memperbaiki semua barang pinjaman.",
+          "Tindakan itu memperkenalkan jam rusak kedua untuk diperbaiki nanti."
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Main Idea",
+      "prompt": "Which statement best expresses a theme of the story?",
+      "choices": [
+        "People earn trust by solving every problem without help.",
+        "A borrowed item should only be used by the person who owns it.",
+        "Avoiding a delay matters more than explaining how a problem happened.",
+        "Taking care of something includes being honest about problems and learning how to prevent them."
+      ],
+      "answer": 3,
+      "evidence": "he showed his grandfather the button and told him about the test, the crumb and Mira's help.",
+      "explanation": "Dimas bertanggung jawab dengan menceritakan masalah, menerima bantuan, dan membawa sikat untuk lain kali.",
+      "translationId": {
+        "prompt": "Pernyataan mana yang paling tepat menyampaikan tema cerita?",
+        "choices": [
+          "Orang mendapat kepercayaan dengan menyelesaikan semua masalah sendiri.",
+          "Barang pinjaman sebaiknya hanya dipakai oleh pemiliknya.",
+          "Menghindari keterlambatan lebih penting daripada menjelaskan bagaimana masalah terjadi.",
+          "Menjaga barang juga mencakup bersikap jujur tentang masalah dan belajar mencegahnya."
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Text Organization",
+      "prompt": "Which event changes the story from a delayed start to a possible solution?",
+      "choices": [
+        "Mira offers to examine the clock and explains what she wants to check.",
+        "Dimas sets the wrapped clock beside the score sheets.",
+        "The grandfather asks how the final went.",
+        "The club asks to borrow the clock again."
+      ],
+      "answer": 0,
+      "evidence": "Mira explained that she only wanted to check the outside of the clock.",
+      "explanation": "Penjelasan Mira membuat Dimas bersedia membantunya memeriksa jam.",
+      "translationId": {
+        "prompt": "Peristiwa mana yang mengubah cerita dari awal yang tertunda menjadi upaya penyelesaian?",
+        "choices": [
+          "Mira menawarkan untuk memeriksa jam dan menjelaskan bagian yang ingin ia periksa.",
+          "Dimas menaruh jam yang terbungkus di dekat lembar skor.",
+          "Kakek bertanya bagaimana babak final berlangsung.",
+          "Klub meminta meminjam jam lagi."
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Supporting Evidence",
+      "prompt": "Which pair of actions best shows that Dimas chooses honesty before and after the final?",
+      "choices": [
+        "Wrapping the clock and helping clean it",
+        "Looking at the players and holding the clock steady",
+        "Telling the judge he does not know the cause and giving his grandfather the full account",
+        "Thinking of an excuse and later packing the brush"
+      ],
+      "answer": 2,
+      "evidence": "he told the judge that he did not know why it had stopped working properly.",
+      "explanation": "Sebelum final ia mengakui bahwa ia belum tahu penyebabnya. Sesudah final ia menjelaskan seluruh kejadian.",
+      "translationId": {
+        "prompt": "Pasangan tindakan mana yang paling menunjukkan bahwa Dimas bersikap jujur sebelum dan sesudah final?",
+        "choices": [
+          "Membungkus jam dan membantu membersihkannya",
+          "Melihat para pemain dan menahan jam agar tetap diam",
+          "Mengatakan kepada juri bahwa ia tidak tahu penyebabnya dan menceritakan kejadian lengkap kepada kakeknya",
+          "Memikirkan alasan dan kemudian membawa sikat"
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "full-passage",
+      "skill": "Making Inferences",
+      "prompt": "Which description best fits Dimas by the end of the story?",
+      "choices": [
+        "He sees borrowing as too risky to do again.",
+        "He becomes more willing to accept help and better prepared for a repeat problem.",
+        "He believes protecting the clock means keeping others away from it.",
+        "He trusts the judge to solve any future trouble."
+      ],
+      "answer": 1,
+      "evidence": "Together they cleaned around both buttons.",
+      "explanation": "Ia menerima bantuan Mira dan kakeknya. Ia juga membawa sikat untuk peminjaman berikutnya.",
+      "translationId": {
+        "prompt": "Deskripsi mana yang paling sesuai untuk Dimas pada akhir cerita?",
+        "choices": [
+          "Ia menganggap meminjam terlalu berisiko untuk dilakukan lagi.",
+          "Ia lebih mau menerima bantuan dan lebih siap jika masalah yang sama terjadi lagi.",
+          "Ia yakin menjaga jam berarti menjauhkan semua orang dari jam itu.",
+          "Ia memercayakan semua masalah berikutnya kepada juri."
+        ]
+      }
+    }
+  ]
+}
