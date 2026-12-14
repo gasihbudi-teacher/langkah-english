@@ -2450,6 +2450,49 @@
       "examFormat": "full"
     },
     {
+      "id": "utbk-mock-d",
+      "title": "Simulasi UTBK D · 20 soal",
+      "description": "Paket latihan mandiri 20 soal / 20 menit tentang reparasi, akses penyeberangan, rekaman sungai, dan bank benih. Bukan soal resmi.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "utbk"
+        },
+        {
+          "pathway": "school",
+          "grade": 12
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea",
+        "Supporting Details",
+        "Making Inferences",
+        "Vocabulary in Context",
+        "Reference Questions",
+        "Author’s Purpose",
+        "Author’s Tone and Attitude",
+        "Reading Between the Lines",
+        "Text Organization",
+        "Critical Reading"
+      ],
+      "tags": [
+        "UTBK",
+        "simulasi",
+        "reading",
+        "literasi bahasa inggris"
+      ],
+      "relatedLessons": [
+        "reading-strategies"
+      ],
+      "file": "data/quizzes/utbk-mock-d.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "test",
+      "examFormat": "full"
+    },
+    {
       "id": "grade9-report-animals",
       "type": "lesson",
       "relatedLessons": [

@@ -1,0 +1,519 @@
+{
+  "id": "utbk-mock-d",
+  "questionCount": 20,
+  "durationSeconds": 1200,
+  "referenceFormat": {
+    "year": 2026,
+    "questionCount": 20,
+    "durationSeconds": 1200,
+    "source": "https://snpmb.id/fr/"
+  },
+  "passages": [
+    {
+      "id": "repair-cafe",
+      "title": "What a repair café counts",
+      "text": "On Saturday mornings, volunteers at a community hall help visitors mend broken items. In its first month, the repair café reported that it had fixed 72 of the 100 items brought in. The figure attracted praise from the council, which was considering whether to fund another hall.\n\nA volunteer named Maya noticed that the count left out visitors who arrived after all the appointments had been taken. Most of those visitors went home without registering. Maya also pointed out that a working lamp at the end of an appointment could stop working again a week later. The repair count measured what happened at the hall, not whether the repair lasted.\n\nFor the next month, the team kept the original count but added two records. Greeters counted people they turned away, and volunteers sent consenting visitors a short message two weeks after a repair. Some visitors did not reply, so the team published the number of replies alongside the results.\n\nThe council used the new records to extend opening hours before deciding whether to fund a second location. The repair rate was still useful, but it could no longer stand in for every question the council wanted to answer.",
+      "original": true
+    },
+    {
+      "id": "quiet-crossing",
+      "title": "Listening for a safe crossing",
+      "text": "A school painted bright arrows on the pavement to direct students to a crossing on their way to the bus stop. Teachers expected the arrows to make the route clearer. During the first week, most students followed them, but several students with low vision said they still found it difficult to tell when they had reached the crossing.\n\nThe school invited a mobility instructor and asked students to walk the route with her. One student explained that she used the sound of cars to locate the road, but the noise of idling buses sometimes masked it. Another student said that the pavement felt the same underfoot on both sides of the crossing.\n\nThe school asked the city to install a strip with raised bumps near the kerb. It also asked bus drivers to switch off their engines while waiting. The arrows stayed in place. A month later, students who had tested the route said it was easier to recognise the crossing, though some still wanted clearer signs at the bus stop.\n\nThe project changed how the school reviewed its improvements. Instead of asking whether a feature had been installed, staff began asking who could use it and which difficulties remained.",
+      "original": true
+    },
+    {
+      "id": "river-recording",
+      "title": "The sound behind the door",
+      "text": "Rani wanted to record the sound of the river for a class project. By the footbridge, she held her recorder close to the water, but passing motorbikes covered the sound each time she tried. She went home with three files and disliked them all.\n\nThe next morning, her grandfather listened to the recordings. He recognised the motorbikes at once. Then he pointed to a faint knock that Rani had barely noticed. It came from a wooden gate that used to mark the entrance to a ferry landing. People no longer took a ferry there, but neighbours still lifted the gate when they needed to reach the riverbank.\n\nRani returned at dawn, when there were fewer motorbikes. She recorded the water and then asked a neighbour to open the gate while she held the recorder nearby. Back at school, she put a piece of the first recording between the two quieter ones.\n\nA classmate asked why she had kept a recording with traffic in it. Rani explained that she had first wanted the river to sound like a place with nobody in it. Now she wanted her listeners to hear how people still used it.",
+      "original": true
+    },
+    {
+      "id": "seed-bank",
+      "title": "A seed bank that remembers its sources",
+      "text": "A farming group began saving seeds from plants that grew well in the village. Volunteers labelled each packet with the plant name and the year of collection. At the end of the first season, they were pleased to have many packets of a bean variety that had produced large harvests.\n\nWhen the group planned to distribute the beans across several villages, a farmer named Siti raised a concern. Most packets came from gardens on the sunny side of the valley, where soil drained quickly after rain. The group had little information about how the beans would grow in wetter soil. The labels made the seeds easy to identify but did not explain the conditions under which their parent plants had grown.\n\nThe volunteers tested the beans in several small plots. Some plots drained quickly and others stayed wet. The beans did well in most dry plots but failed to produce many pods in several wet ones. Because the growers could not keep all conditions the same, they treated the results as a guide for further trials.\n\nThe group decided to record where seeds had been collected and describe the site on each new packet. It also began saving seeds from a wider range of gardens. This gave growers more options and helped them decide which varieties to test first.",
+      "original": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "What is the passage mainly about?",
+      "choices": [
+        "The café added measures to show what its repair rate could not explain.",
+        "The café found a faster way to repair a larger number of objects.",
+        "The council used repair costs to choose a second location.",
+        "The council decided to fund a new hall after seeing the first report."
+      ],
+      "answer": 0,
+      "explanation": "Angka awal tetap berguna, tetapi data tambahan diperlukan untuk melihat permintaan layanan dan daya tahan reparasi.",
+      "skill": "Main Idea",
+      "evidence": "The repair rate was still useful, but it could no longer stand in for every question the council wanted to answer.",
+      "passageId": "repair-cafe",
+      "translationId": {
+        "prompt": "Apa pokok bahasan bacaan ini?",
+        "choices": [
+          "Kafe reparasi menambah ukuran untuk menunjukkan hal yang belum dijelaskan angka perbaikannya.",
+          "Kafe reparasi menemukan cara lebih cepat untuk memperbaiki lebih banyak barang.",
+          "Dewan memakai biaya reparasi untuk memilih lokasi kedua.",
+          "Dewan memutuskan mendanai aula baru setelah melihat laporan pertama."
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Who was missing from the original count?",
+      "choices": [
+        "Visitors whose repairs took longer than expected",
+        "People who arrived when no appointments were left",
+        "Volunteers who worked outside the hall",
+        "Visitors who agreed to receive a message"
+      ],
+      "answer": 1,
+      "explanation": "Pengunjung yang datang saat jadwal penuh umumnya pulang tanpa mendaftar.",
+      "skill": "Supporting Details",
+      "evidence": "Most of those visitors went home without registering.",
+      "passageId": "repair-cafe",
+      "translationId": {
+        "prompt": "Siapa yang tidak tercatat dalam hitungan awal?",
+        "choices": [
+          "Pengunjung yang reparasinya lebih lama dari perkiraan",
+          "Orang yang datang ketika jadwal reparasi sudah penuh",
+          "Relawan yang bekerja di luar aula",
+          "Pengunjung yang setuju menerima pesan"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "What does “those visitors” in paragraph 2 refer to?",
+      "choices": [
+        "The visitors who brought lamps",
+        "The visitors whose items were counted",
+        "The visitors who arrived after all slots were taken",
+        "The visitors who did not answer the message"
+      ],
+      "answer": 2,
+      "explanation": "Frasa itu merujuk pada kelompok yang disebut tepat sebelumnya, yaitu pengunjung yang tidak mendapat jadwal.",
+      "skill": "Reference Questions",
+      "evidence": "the count left out visitors who arrived after all the appointments had been taken. Most of those visitors went home without registering.",
+      "passageId": "repair-cafe",
+      "translationId": {
+        "prompt": "Apa acuan “those visitors” di paragraf 2?",
+        "choices": [
+          "Pengunjung yang membawa lampu",
+          "Pengunjung yang barangnya dihitung",
+          "Pengunjung yang tiba setelah semua jadwal terisi",
+          "Pengunjung yang tidak membalas pesan"
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Why did the team publish the number of replies?",
+      "choices": [
+        "To show how many visitors registered for repairs",
+        "To calculate the total number of items brought in",
+        "To show how often the volunteers sent reminders",
+        "To show how much follow-up information the results were based on"
+      ],
+      "answer": 3,
+      "explanation": "Jumlah balasan menunjukkan seberapa banyak pengunjung yang memberi informasi tentang kondisi barang setelah reparasi.",
+      "skill": "Critical Reading",
+      "evidence": "Some visitors did not reply, so the team published the number of replies alongside the results.",
+      "passageId": "repair-cafe",
+      "translationId": {
+        "prompt": "Mengapa tim menerbitkan jumlah balasan?",
+        "choices": [
+          "Untuk menunjukkan jumlah pengunjung yang mendaftar reparasi",
+          "Untuk menghitung semua barang yang dibawa",
+          "Untuk menunjukkan seberapa sering relawan mengirim pengingat",
+          "Untuk menunjukkan seberapa banyak informasi tindak lanjut yang mendasari hasil"
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Which question can the new follow-up record help answer?",
+      "choices": [
+        "Which hours are easiest for volunteers?",
+        "Did repaired items still work two weeks later?",
+        "Which parts cost the most to replace?",
+        "How far did visitors travel to reach the hall?"
+      ],
+      "answer": 1,
+      "explanation": "Pesan setelah dua minggu dapat memberi tahu apakah hasil reparasi masih bertahan.",
+      "skill": "Making Inferences",
+      "evidence": "volunteers sent consenting visitors a short message two weeks after a repair.",
+      "passageId": "repair-cafe",
+      "translationId": {
+        "prompt": "Pertanyaan mana yang bisa dibantu oleh catatan tindak lanjut?",
+        "choices": [
+          "Jam berapa yang paling nyaman bagi relawan?",
+          "Apakah barang yang direparasi masih berfungsi dua minggu kemudian?",
+          "Suku cadang mana yang paling mahal diganti?",
+          "Seberapa jauh pengunjung menempuh perjalanan ke aula?"
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "What does “masked” mean in paragraph 2?",
+      "choices": [
+        "Made harder to hear",
+        "Made easier to identify",
+        "Made louder than usual",
+        "Made stop for a short time"
+      ],
+      "answer": 0,
+      "explanation": "Suara mesin bus yang menyala menutupi suara mobil, sehingga suara mobil lebih sulit terdengar.",
+      "skill": "Vocabulary in Context",
+      "evidence": "she used the sound of cars to locate the road, but the noise of idling buses sometimes masked it.",
+      "passageId": "quiet-crossing",
+      "translationId": {
+        "prompt": "Apa arti “masked” di paragraf 2?",
+        "choices": [
+          "Membuat lebih sulit terdengar",
+          "Membuat lebih mudah dikenali",
+          "Membuat lebih keras daripada biasanya",
+          "Membuat berhenti sebentar"
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Which change provided a cue students could feel underfoot?",
+      "choices": [
+        "Painting the arrows",
+        "Switching off bus engines",
+        "Installing a strip with raised bumps",
+        "Adding clearer signs at the stop"
+      ],
+      "answer": 2,
+      "explanation": "Tonjolan bisa dirasakan melalui telapak kaki saat siswa berjalan.",
+      "skill": "Supporting Details",
+      "evidence": "The school asked the city to install a strip with raised bumps near the kerb.",
+      "passageId": "quiet-crossing",
+      "translationId": {
+        "prompt": "Perubahan mana yang memberi tanda yang bisa dirasakan lewat telapak kaki?",
+        "choices": [
+          "Mengecat tanda panah",
+          "Mematikan mesin bus",
+          "Memasang jalur dengan tonjolan",
+          "Menambahkan papan petunjuk yang lebih jelas di halte"
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "prompt": "Why might the school have kept the arrows?",
+      "choices": [
+        "The city needed them to place the bus stop.",
+        "The instructor used them to mark engine noise.",
+        "Students with low vision preferred them to the raised strip.",
+        "They helped many students even though other cues were needed."
+      ],
+      "answer": 3,
+      "explanation": "Sebagian besar siswa mengikuti tanda panah. Petunjuk tambahan membantu siswa yang kesulitan mengandalkan tanda visual.",
+      "skill": "Making Inferences",
+      "evidence": "During the first week, most students followed them, but several students with low vision said they still found it difficult to tell when they had reached the crossing.",
+      "passageId": "quiet-crossing",
+      "translationId": {
+        "prompt": "Mengapa sekolah mungkin tetap mempertahankan tanda panah?",
+        "choices": [
+          "Kota membutuhkannya untuk menentukan letak halte.",
+          "Instruktur memakainya untuk menandai suara mesin.",
+          "Siswa dengan penglihatan terbatas lebih menyukainya daripada jalur bertonjolan.",
+          "Tanda itu membantu banyak siswa walaupun masih diperlukan petunjuk lain."
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "prompt": "How does paragraph 3 relate to paragraph 2?",
+      "choices": [
+        "It explains why the instructor first chose that school.",
+        "It describes changes that address difficulties students reported.",
+        "It compares the route with one at a different school.",
+        "It shows that the students disagreed about which route to take."
+      ],
+      "answer": 1,
+      "explanation": "Paragraf 2 menjelaskan kesulitan mengenali penyeberangan. Paragraf 3 memberi tindakan untuk mengatasinya.",
+      "skill": "Text Organization",
+      "evidence": "The school asked the city to install a strip with raised bumps near the kerb. It also asked bus drivers to switch off their engines while waiting.",
+      "passageId": "quiet-crossing",
+      "translationId": {
+        "prompt": "Apa hubungan paragraf 3 dengan paragraf 2?",
+        "choices": [
+          "Paragraf itu menjelaskan mengapa instruktur awalnya memilih sekolah tersebut.",
+          "Paragraf itu menjelaskan perubahan untuk mengatasi kesulitan yang disampaikan siswa.",
+          "Paragraf itu membandingkan rute ini dengan rute di sekolah lain.",
+          "Paragraf itu menunjukkan bahwa siswa berbeda pendapat tentang rute yang harus ditempuh."
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "prompt": "Why does the author mention the request for clearer signs at the bus stop?",
+      "choices": [
+        "To argue that painting the arrows caused more confusion",
+        "To explain why the mobility instructor tested the route",
+        "To show that the school had already solved the bus stop problem",
+        "To show that an improvement can leave other needs unmet"
+      ],
+      "answer": 3,
+      "explanation": "Penyeberangan lebih mudah dikenali, tetapi sebagian siswa masih memerlukan petunjuk yang lebih jelas di halte.",
+      "skill": "Author’s Purpose",
+      "evidence": "it was easier to recognise the crossing, though some still wanted clearer signs at the bus stop.",
+      "passageId": "quiet-crossing",
+      "translationId": {
+        "prompt": "Mengapa penulis menyebut permintaan untuk papan petunjuk yang lebih jelas di halte?",
+        "choices": [
+          "Untuk menyatakan bahwa tanda panah membuat siswa semakin bingung",
+          "Untuk menjelaskan mengapa instruktur mobilitas menguji rute itu",
+          "Untuk menunjukkan bahwa sekolah sudah menyelesaikan masalah di halte",
+          "Untuk menunjukkan bahwa perbaikan masih bisa menyisakan kebutuhan lain"
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "prompt": "How does Rani’s goal change?",
+      "choices": [
+        "She shifts from a class project to a family interview.",
+        "She shifts from recording sound to taking photographs.",
+        "She shifts from recording the river alone to showing its connection with people.",
+        "She shifts from recording the present to recreating the ferry journey."
+      ],
+      "answer": 2,
+      "explanation": "Pada akhirnya, Rani ingin suara dalam rekamannya menunjukkan cara warga masih menggunakan sungai.",
+      "skill": "Main Idea",
+      "evidence": "Now she wanted her listeners to hear how people still used it.",
+      "passageId": "river-recording",
+      "translationId": {
+        "prompt": "Bagaimana tujuan Rani berubah?",
+        "choices": [
+          "Ia beralih dari tugas kelas ke wawancara keluarga.",
+          "Ia beralih dari merekam suara ke mengambil foto.",
+          "Ia beralih dari merekam suara sungai saja ke menunjukkan kaitannya dengan kehidupan warga.",
+          "Ia beralih dari merekam keadaan sekarang ke membuat ulang perjalanan feri."
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "prompt": "What made the faint knock?",
+      "choices": [
+        "A motorbike passing the bridge",
+        "A boat touching the riverbank",
+        "The recorder touching the bridge",
+        "A wooden gate near the old ferry landing"
+      ],
+      "answer": 3,
+      "explanation": "Kakek mengenali bunyi pintu kayu yang dulu menandai jalan masuk tempat naik feri.",
+      "skill": "Supporting Details",
+      "evidence": "It came from a wooden gate that used to mark the entrance to a ferry landing.",
+      "passageId": "river-recording",
+      "translationId": {
+        "prompt": "Apa yang menghasilkan bunyi ketukan pelan?",
+        "choices": [
+          "Sepeda motor yang melintasi jembatan",
+          "Perahu yang menyentuh tepi sungai",
+          "Alat perekam yang menyentuh jembatan",
+          "Pintu kayu di dekat tempat naik feri yang lama"
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "prompt": "What does “faint” suggest about the knock?",
+      "choices": [
+        "It was hard to hear.",
+        "It repeated at regular times.",
+        "It seemed to come from far away.",
+        "It was louder than the other sounds."
+      ],
+      "answer": 0,
+      "explanation": "Rani hampir tidak menyadari bunyi itu karena terdengar pelan.",
+      "skill": "Vocabulary in Context",
+      "evidence": "a faint knock that Rani had barely noticed.",
+      "passageId": "river-recording",
+      "translationId": {
+        "prompt": "Apa arti “faint” saat menjelaskan bunyi ketukan itu?",
+        "choices": [
+          "Bunyinya sulit didengar.",
+          "Bunyinya berulang secara teratur.",
+          "Bunyinya seperti berasal dari tempat yang jauh.",
+          "Bunyinya lebih keras dari suara lain."
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "prompt": "Why does Rani likely return at dawn?",
+      "choices": [
+        "She wants to catch the last ferry.",
+        "There is less traffic to cover the other sounds.",
+        "Her grandfather has agreed to meet her there.",
+        "The gate can only be opened at that time."
+      ],
+      "answer": 1,
+      "explanation": "Jumlah motor lebih sedikit saat fajar, sehingga suaranya lebih jarang menutupi bunyi lain.",
+      "skill": "Making Inferences",
+      "evidence": "Rani returned at dawn, when there were fewer motorbikes.",
+      "passageId": "river-recording",
+      "translationId": {
+        "prompt": "Mengapa Rani kemungkinan kembali pada saat fajar?",
+        "choices": [
+          "Ia ingin naik feri terakhir.",
+          "Lalu lintas lebih sepi sehingga suara lain lebih mudah terdengar.",
+          "Kakeknya sudah setuju menemuinya di sana.",
+          "Pintu kayu hanya bisa dibuka pada waktu itu."
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "prompt": "What does keeping part of the first recording show?",
+      "choices": [
+        "Rani now sees everyday sounds as part of the place’s story.",
+        "Rani believes the first recording captured the clearest sound of water.",
+        "Rani wants to remove all traces of traffic from the project.",
+        "Rani wants to prove the gate is still used to reach the ferry."
+      ],
+      "answer": 0,
+      "explanation": "Dengan mempertahankan sebagian rekaman yang ramai, Rani memasukkan suara kehidupan di sekitar sungai.",
+      "skill": "Reading Between the Lines",
+      "evidence": "Back at school, she put a piece of the first recording between the two quieter ones.",
+      "passageId": "river-recording",
+      "translationId": {
+        "prompt": "Apa yang ditunjukkan oleh keputusan menyimpan sebagian rekaman pertama?",
+        "choices": [
+          "Rani kini melihat suara sehari-hari sebagai bagian dari cerita tempat itu.",
+          "Rani menganggap rekaman pertama paling jelas menangkap suara air.",
+          "Rani ingin menghapus semua suara lalu lintas dari tugasnya.",
+          "Rani ingin membuktikan pintu kayu masih dipakai untuk mencapai feri."
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "prompt": "Which statement best captures the main point?",
+      "choices": [
+        "Seed packets should list the earliest date when beans can be planted.",
+        "Information about growing conditions makes a seed collection more useful.",
+        "The most productive bean is the safest choice in every village.",
+        "A seed bank should use the same test plot for every variety."
+      ],
+      "answer": 1,
+      "explanation": "Catatan lokasi dan kondisi asal benih membantu petani memilih benih yang layak diuji lebih dulu.",
+      "skill": "Main Idea",
+      "evidence": "This gave growers more options and helped them decide which varieties to test first.",
+      "passageId": "seed-bank",
+      "translationId": {
+        "prompt": "Pernyataan mana yang paling tepat merangkum gagasan utama?",
+        "choices": [
+          "Kemasan benih perlu mencantumkan tanggal paling awal untuk menanam kacang.",
+          "Informasi tentang kondisi tumbuh membuat koleksi benih lebih berguna.",
+          "Jenis kacang paling produktif adalah pilihan paling aman di setiap desa.",
+          "Bank benih sebaiknya memakai petak uji yang sama untuk setiap jenis."
+        ]
+      }
+    },
+    {
+      "id": "q17",
+      "prompt": "What did the group originally record on each packet?",
+      "choices": [
+        "The plant name and collection year",
+        "The harvest weight and village name",
+        "The type of soil and the plot size",
+        "The farmer’s name and the collection site"
+      ],
+      "answer": 0,
+      "explanation": "Di awal, label berisi nama tanaman dan tahun pengumpulan.",
+      "skill": "Supporting Details",
+      "evidence": "Volunteers labelled each packet with the plant name and the year of collection.",
+      "passageId": "seed-bank",
+      "translationId": {
+        "prompt": "Apa yang awalnya dicatat pada setiap kemasan?",
+        "choices": [
+          "Nama tanaman dan tahun pengumpulan",
+          "Berat panen dan nama desa",
+          "Jenis tanah dan ukuran petak",
+          "Nama petani dan lokasi pengumpulan"
+        ]
+      }
+    },
+    {
+      "id": "q18",
+      "prompt": "Which phrase best describes the growers’ approach to the results?",
+      "choices": [
+        "Dismissive of the differences",
+        "Certain about the cause",
+        "Reluctant to test any more seeds",
+        "Cautious about what they could conclude"
+      ],
+      "answer": 3,
+      "explanation": "Petani memakai hasil uji sebagai panduan awal karena kondisi antarpetak belum sepenuhnya sama.",
+      "skill": "Author’s Tone and Attitude",
+      "evidence": "they treated the results as a guide for further trials.",
+      "passageId": "seed-bank",
+      "translationId": {
+        "prompt": "Frasa mana yang paling tepat menggambarkan sikap petani terhadap hasil uji?",
+        "choices": [
+          "Mengabaikan perbedaan hasil",
+          "Yakin akan penyebabnya",
+          "Enggan menguji benih lagi",
+          "Berhati-hati dalam menarik kesimpulan"
+        ]
+      }
+    },
+    {
+      "id": "q19",
+      "prompt": "Which finding would most directly strengthen the idea that soil drainage affected the harvest?",
+      "choices": [
+        "Packets from sunny gardens are easier to label.",
+        "Farmers find more beans to save after dry weather.",
+        "Bean plants in otherwise similar plots yield less when water drains slowly.",
+        "Some villages prefer to collect seeds later in the year."
+      ],
+      "answer": 2,
+      "explanation": "Perbandingan petak yang setara mengurangi kemungkinan bahwa perbedaan panen berasal dari faktor lain.",
+      "skill": "Critical Reading",
+      "evidence": "Because the growers could not keep all conditions the same, they treated the results as a guide for further trials.",
+      "passageId": "seed-bank",
+      "translationId": {
+        "prompt": "Temuan mana yang paling langsung memperkuat dugaan bahwa kemampuan tanah mengalirkan air memengaruhi panen?",
+        "choices": [
+          "Kemasan dari kebun yang cerah lebih mudah diberi label.",
+          "Petani menemukan lebih banyak kacang untuk disimpan setelah cuaca kering.",
+          "Tanaman kacang di petak yang kondisinya setara menghasilkan lebih sedikit saat air mengalir lebih lambat.",
+          "Beberapa desa lebih suka mengumpulkan benih menjelang akhir tahun."
+        ]
+      }
+    },
+    {
+      "id": "q20",
+      "prompt": "What does “This” in the final sentence refer to?",
+      "choices": [
+        "The decision to distribute beans immediately",
+        "The large harvest in the first season alone",
+        "Keeping better site records and collecting from more gardens",
+        "Using only the plots that drained quickly"
+      ],
+      "answer": 2,
+      "explanation": "[[This]] merangkum dua tindakan sebelumnya, yaitu mencatat asal benih dan menambah keragaman sumbernya.",
+      "skill": "Reference Questions",
+      "evidence": "The group decided to record where seeds had been collected and describe the site on each new packet. It also began saving seeds from a wider range of gardens.",
+      "passageId": "seed-bank",
+      "translationId": {
+        "prompt": "Apa acuan “This” pada kalimat terakhir?",
+        "choices": [
+          "Keputusan untuk langsung membagikan benih kacang",
+          "Hasil panen besar pada musim pertama saja",
+          "Memperbaiki catatan lokasi dan mengambil benih dari lebih banyak kebun",
+          "Hanya memakai petak yang cepat mengalirkan air"
+        ]
+      }
+    }
+  ]
+}
