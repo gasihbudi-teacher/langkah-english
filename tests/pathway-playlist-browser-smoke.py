@@ -109,13 +109,15 @@ async def main():
         results.append('Materi Sekolah: grade albums contain independent Materi and Latihan accordions.')
 
         await setup(page,'utbk.html','pathway.js')
-        await page.locator('#utbk').wait_for()
-        await page.locator('#utbk > summary').click()
+        await page.locator('#utbk-lessons').wait_for()
+        assert await page.locator('#utbk').count()==0
+        assert not await page.locator('#utbk-lessons').evaluate('(el)=>el.open')
+        assert not await page.locator('#utbk-practice').evaluate('(el)=>el.open')
+        assert not await page.locator('#utbk-mocks').evaluate('(el)=>el.open')
         await page.locator('#utbk-lessons > summary').click()
-        assert await page.locator('#utbk').evaluate('(el)=>el.open')
         assert await page.locator('#utbk-lessons').evaluate('(el)=>el.open')
         assert not await page.locator('#utbk-practice').evaluate('(el)=>el.open')
-        results.append('UTBK: one playlist album with separate Materi, Latihan and Simulasi sublists.')
+        results.append('UTBK: direct collapsed Materi, Latihan and Simulasi sublists without outer album wrapper.')
 
         await setup(page,'sas.html','pathway.js')
         await page.locator('#grade-9 > summary').click()

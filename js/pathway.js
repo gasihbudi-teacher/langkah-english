@@ -83,15 +83,11 @@ try{
    const quizzes=resources.filter(r=>r.type==='quiz');
    const practice=quizzes.filter(r=>r.examFormat!=='full');
    const mocks=quizzes.filter(r=>r.examFormat==='full');
-   const body=[
+   html=[
     sublist('utbk-lessons',t('groupLessons'),t('playlistLessonsDescription'),lessons),
     sublist('utbk-practice',t('groupPractice'),t('playlistPracticeDescription'),practice),
     sublist('utbk-mocks',t('groupMocks'),t('playlistSimulationDescription'),mocks)
    ].join('');
-   html=playlistAlbum({
-    id:'utbk',title:t('navUtbk'),description:t('playlistUtbkDescription'),
-    count:resources.length,tone:'rose',body
-   });
   }
 
   target.innerHTML=html;
