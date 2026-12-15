@@ -1,0 +1,429 @@
+{
+  "id": "text-inference-l4",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "inference-l4-p01",
+      "title": "Text 01",
+      "text": "When the new community garden opened on an empty corner lot, only five families signed up for planting beds. Six months later, however, twenty-two families were on the waiting list, and neighbors had built wooden benches around the fence so elderly residents could sit and chat in the shade."
+    },
+    {
+      "id": "inference-l4-p02",
+      "title": "Text 02",
+      "text": "Dina applied for a part-time library assistant role at school. During the interview, she noticed the supervisor glancing repeatedly at a tall stack of unsorted returned books on the cart. Dina mentioned that she had spent last summer organizing her uncle's small bookshop by subject and author."
+    },
+    {
+      "id": "inference-l4-p03",
+      "title": "Text 03",
+      "text": "A local café switched from paper loyalty cards to a phone app that rewards customers after ten coffees. Within two months, younger office workers visited more often, while several older regulars who had visited every morning for years stopped asking for stamps altogether."
+    },
+    {
+      "id": "inference-l4-p04",
+      "title": "Text 04",
+      "text": "Before the school play began, the stage lights dimmed and the curtain stayed closed for an extra ten minutes. Behind the curtain, hurried footsteps and quiet hammering could be heard, while the principal stepped out to tell a quick joke to the audience."
+    },
+    {
+      "id": "inference-l4-p05",
+      "title": "Text 05",
+      "text": "Every Wednesday, Mr. Hendra brings a cloth tote bag and two clean glass jars to the neighborhood zero-waste shop. While other shoppers take plastic scoops and paper bags for dry rice and spices, Mr. Hendra weighs his empty jars at the counter first."
+    },
+    {
+      "id": "inference-l4-p06",
+      "title": "Text 06",
+      "text": "After the town installed speed bumps along Maple Street, traffic apps began directing drivers onto narrow Oak Lane instead. Within weeks, Oak Lane residents noticed twice as many delivery vans speeding past their front gates during rush hour."
+    },
+    {
+      "id": "inference-l4-p07",
+      "title": "Text 07",
+      "text": "Tari used to buy a new planner every January, fill in the first two weeks neatly with colored pens, and abandon it by February. This year, she bought a plain pocket notebook, wrote only three daily tasks in black ink, and is still using it in October."
+    },
+    {
+      "id": "inference-l4-p08",
+      "title": "Text 08",
+      "text": "When the museum's dinosaur hall opened after renovation, staff placed the tallest skeleton near the back instead of right inside the doorway. Visitors now walk smoothly through the first three rooms instead of stopping in a crowd at the entrance."
+    },
+    {
+      "id": "inference-l4-p09",
+      "title": "Text 09",
+      "text": "Budi noticed that his houseplants near the west window always leaned sharply toward the glass by Friday. Every Saturday morning, he began rotating each pot a quarter turn while watering them."
+    },
+    {
+      "id": "inference-l4-p10",
+      "title": "Text 10",
+      "text": "During a group presentation, Riko's slide projector suddenly froze on slide two. Rather than staring silently at the screen, Riko turned to the class, drew a quick diagram on the whiteboard, and finished his explanation right on time."
+    },
+    {
+      "id": "inference-l4-p11",
+      "title": "Text 11",
+      "text": "A neighborhood restaurant prints its daily menu on a chalkboard instead of glossy paper booklets. Some mornings, the owner crosses out one fish dish before noon and writes 'Sold Out' beside it, while adding a new vegetable soup."
+    },
+    {
+      "id": "inference-l4-p12",
+      "title": "Text 12",
+      "text": "When Maya received an email claiming she had won a free smartphone from a store she had never visited, she noticed the sender's address ended in a random string of numbers and the link asked for her bank PIN. She deleted the email without clicking anything."
+    },
+    {
+      "id": "inference-l4-p13",
+      "title": "Text 13",
+      "text": "Although the new library study pods look sleek with their glass walls, students rarely sit in the ones facing the main corridor. Almost everyone chooses the corner pods behind the tall bookshelves, even though the chairs are older."
+    },
+    {
+      "id": "inference-l4-p14",
+      "title": "Text 14",
+      "text": "Last year, a coastal hotel replaced its small single-use shampoo bottles with refillable wall dispensers in every bathroom. Housekeeping staff noticed fewer plastic bottles in the bins, though a few guests still asked at the front desk whether small travel bottles were available to take home."
+    },
+    {
+      "id": "inference-l4-p15",
+      "title": "Text 15",
+      "text": "When Arif started his internship at a design studio, he spent his first week quietly watching how senior designers named their project files and organized shared folders. By week two, his teammates praised how easily they could find his drafts."
+    },
+    {
+      "id": "inference-l4-p16",
+      "title": "Text 16",
+      "text": "The school's lost-and-found box overflowed every semester with plain black umbrellas that nobody came to claim. This term, the student council tied bright yellow ribbons to the school's loaner umbrellas so students could tell them apart from their own."
+    },
+    {
+      "id": "inference-l4-p17",
+      "title": "Text 17",
+      "text": "Siti's grandmother never uses a kitchen scale when baking banana cake. Instead, she judges the batter by how slowly it falls from a wooden spoon and stops adding flour the moment the scent turns sweet."
+    },
+    {
+      "id": "inference-l4-p18",
+      "title": "Text 18",
+      "text": "During the city's annual book sale, prices dropped by half on the final Sunday afternoon. Even so, serious collectors arrived at 8:00 a.m. on opening Friday and paid full price without hesitation."
+    },
+    {
+      "id": "inference-l4-p19",
+      "title": "Text 19",
+      "text": "After our class visited the local water-treatment plant, several students stopped leaving the tap running while brushing their teeth and began reporting leaky school faucets to the caretaker right away."
+    },
+    {
+      "id": "inference-l4-p20",
+      "title": "Text 20",
+      "text": "When the new train line opened, commuters expected the biggest benefit to be speed. Yet in interviews, many passengers mentioned that having a predictable arrival time—so they no longer missed daycare pickups or morning meetings—mattered even more than saving ten minutes."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "inference-l4-p01",
+      "prompt": "What can be inferred about the community garden over time?",
+      "choices": [
+        "It became a popular social gathering place as well as a gardening space.",
+        "Most families stopped gardening after the first six months.",
+        "Only elderly residents are allowed to use the planting beds.",
+        "The corner lot was too small for five families."
+      ],
+      "answer": 0,
+      "evidence": "twenty-two families were on the waiting list, and neighbors had built wooden benches around the fence so elderly residents could sit and chat",
+      "explanation": "Daftar tunggu yang melonjak dan pembangunan bangku untuk mengobrol menunjukkan taman itu berkembang menjadi pusat interaksi sosial warga.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "inference-l4-p02",
+      "prompt": "Why did Dina likely share that detail from her summer?",
+      "choices": [
+        "She wanted to complain about the messy library cart.",
+        "She realized her organizing experience matched an immediate need at the library.",
+        "She planned to ask the supervisor to buy books from her uncle.",
+        "She had no other work experience to talk about."
+      ],
+      "answer": 1,
+      "evidence": "noticed the supervisor glancing repeatedly at a tall stack of unsorted returned books",
+      "explanation": "Melihat tumpukan buku yang belum tertata, Dina menonjolkan pengalaman menata toko buku pamannya karena relevan dengan kebutuhan perpustakaan.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "inference-l4-p03",
+      "prompt": "What is the most reasonable inference about the older regulars?",
+      "choices": [
+        "They stopped drinking coffee completely.",
+        "They preferred visiting the café only in the afternoon.",
+        "They may find the app inconvenient or prefer not to use it.",
+        "They were given free coffee without needing ten stamps."
+      ],
+      "answer": 2,
+      "evidence": "several older regulars who had visited every morning for years stopped asking for stamps",
+      "explanation": "Berbeda dengan pekerja muda, pelanggan tetap lansia berhenti mengumpulkan poin setelah sistem berpindah ke aplikasi ponsel.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "inference-l4-p04",
+      "prompt": "Why did the principal likely tell a joke to the audience?",
+      "choices": [
+        "To announce that the play had been moved to another day",
+        "To test whether the stage microphone was broken",
+        "To introduce the main actor before the curtain opened",
+        "To keep the audience entertained while the crew fixed a last-minute stage issue"
+      ],
+      "answer": 3,
+      "evidence": "hurried footsteps and quiet hammering could be heard, while the principal stepped out to tell a quick joke",
+      "explanation": "Suara langkah terburu-buru dan palu di balik tirai menunjukkan ada perbaikan mendadak, sehingga kepala sekolah menghibur penonton agar sabar menunggu.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "inference-l4-p05",
+      "prompt": "Why does Mr. Hendra weigh his empty jars before filling them?",
+      "choices": [
+        "So the cashier can subtract the jar weight from the final price.",
+        "Because the shop charges extra for heavy glass jars.",
+        "To check whether the jars are clean enough for rice.",
+        "Because his cloth tote bag cannot hold paper bags."
+      ],
+      "answer": 0,
+      "evidence": "weighs his empty jars at the counter first.",
+      "explanation": "Menimbang stoples kosong terlebih dahulu (tare) memastikan pembeli hanya membayar berat isi bahan yang dibeli, bukan berat kaca stoplesnya.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "inference-l4-p06",
+      "prompt": "What unintended effect did the speed bumps on Maple Street cause?",
+      "choices": [
+        "Delivery vans stopped visiting the town.",
+        "Heavy traffic shifted onto a quiet nearby street.",
+        "Drivers began driving faster over the speed bumps.",
+        "Oak Lane was widened to fit more vans."
+      ],
+      "answer": 1,
+      "evidence": "traffic apps began directing drivers onto narrow Oak Lane instead. Within weeks, Oak Lane residents noticed twice as many delivery vans",
+      "explanation": "Polisi tidur di Maple Street membuat aplikasi navigasi mengalihkan arus kendaraan ke jalan kecil Oak Lane di dekatnya.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "inference-l4-p07",
+      "prompt": "What can we infer helped Tari stick with her planner this year?",
+      "choices": [
+        "She bought more expensive colored pens.",
+        "Her teacher checked her notebook every Friday.",
+        "Keeping the system simple made it easier to maintain.",
+        "She had fewer tasks to do from January to October."
+      ],
+      "answer": 2,
+      "evidence": "bought a plain pocket notebook, wrote only three daily tasks in black ink, and is still using it in October.",
+      "explanation": "Beralih ke sistem sederhana (buku saku polos dan tiga tugas harian) membuat Tari konsisten memakainya hingga Oktober.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "inference-l4-p08",
+      "prompt": "Why did the museum likely move the tallest skeleton to the back?",
+      "choices": [
+        "The skeleton was too heavy for the entrance floor.",
+        "Visitors were no longer interested in dinosaurs.",
+        "The first three rooms had no lighting.",
+        "To prevent bottlenecks at the entrance and spread visitors through the hall"
+      ],
+      "answer": 3,
+      "evidence": "Visitors now walk smoothly through the first three rooms instead of stopping in a crowd at the entrance.",
+      "explanation": "Menempatkan daya tarik utama di bagian belakang mendorong pengunjung berjalan menyebar dan menghindari penumpukan di pintu masuk.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "inference-l4-p09",
+      "prompt": "Why did Budi start turning the pots every Saturday?",
+      "choices": [
+        "To help the plants grow straighter toward the light on all sides",
+        "To keep the soil from drying out on one side",
+        "To check for insects under the leaves",
+        "To move the plants away from the west window"
+      ],
+      "answer": 0,
+      "evidence": "leaned sharply toward the glass by Friday. Every Saturday morning, he began rotating each pot a quarter turn",
+      "explanation": "Karena tanaman condong ke arah cahaya jendela, memutar pot seperempat putaran tiap minggu membuat pertumbuhannya lebih seimbang dan tegak.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "inference-l4-p10",
+      "prompt": "What quality did Riko demonstrate?",
+      "choices": [
+        "He had not prepared slides for the rest of the talk.",
+        "He stayed calm and adapted quickly to a technical problem.",
+        "He preferred using whiteboards over projectors for every class.",
+        "He relied on his teammates to fix the projector."
+      ],
+      "answer": 1,
+      "evidence": "Riko turned to the class, drew a quick diagram on the whiteboard, and finished his explanation right on time.",
+      "explanation": "Saat proyektor macet, Riko tidak panik dan langsung menggambar diagram di papan tulis agar presentasi tetap selesai tepat waktu.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "inference-l4-p11",
+      "prompt": "What can we infer about the restaurant's cooking?",
+      "choices": [
+        "The owner forgets to order enough paper for menus.",
+        "Customers rarely order fish dishes before noon.",
+        "Meals are prepared in small, fresh batches that can change daily.",
+        "The restaurant only serves vegetable soup at dinner."
+      ],
+      "answer": 2,
+      "evidence": "prints its daily menu on a chalkboard instead of glossy paper booklets. Some mornings, the owner crosses out one fish dish before noon",
+      "explanation": "Menu papan tulis yang cepat berubah dan stok yang bisa habis sebelum siang menunjukkan masakan dibuat segar dalam jumlah terbatas setiap hari.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "inference-l4-p12",
+      "prompt": "What did Maya conclude about the email?",
+      "choices": [
+        "The store had typed her prize code incorrectly.",
+        "She needed to reply with her phone number first.",
+        "Her bank was giving away smartphones to customers.",
+        "The message was a scam trying to steal her private information."
+      ],
+      "answer": 3,
+      "evidence": "sender's address ended in a random string of numbers and the link asked for her bank PIN. She deleted the email without clicking anything.",
+      "explanation": "Alamat pengirim mencurigakan dan permintaan PIN bank membuat Maya menyimpulkan surel itu penipuan (phishing).",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "inference-l4-p13",
+      "prompt": "What do students appear to value more when choosing a study pod?",
+      "choices": [
+        "Quiet and privacy over modern furniture",
+        "Sitting close to friends in the main corridor",
+        "New chairs over quiet surroundings",
+        "Bright glass walls that face the entrance"
+      ],
+      "answer": 0,
+      "evidence": "Almost everyone chooses the corner pods behind the tall bookshelves, even though the chairs are older.",
+      "explanation": "Siswa memilih bilik sudut di balik rak buku meski kursinya lebih tua, menandakan mereka lebih mengutamakan ketenangan dan privasi.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "inference-l4-p14",
+      "prompt": "What does the guests' question suggest?",
+      "choices": [
+        "The wall dispensers were empty when guests arrived.",
+        "Some guests liked taking unused mini bottles as travel souvenirs.",
+        "Housekeeping staff preferred throwing away plastic bottles.",
+        "The hotel plans to remove all soap from bathrooms."
+      ],
+      "answer": 1,
+      "evidence": "asked at the front desk whether small travel bottles were available to take home.",
+      "explanation": "Pertanyaan tamu apakah botol kecil tersedia untuk dibawa pulang menunjukkan sebagian tamu terbiasa mengambil botol mini sebagai perlengkapan perjalanan.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "inference-l4-p15",
+      "prompt": "Why were Arif's teammates able to find his drafts easily?",
+      "choices": [
+        "He asked senior designers to rename all his files.",
+        "He kept his drafts on a private USB drive.",
+        "He observed and followed the studio's existing naming system.",
+        "He only worked on one file during week two."
+      ],
+      "answer": 2,
+      "evidence": "watching how senior designers named their project files and organized shared folders. By week two, his teammates praised how easily they could find his drafts.",
+      "explanation": "Karena mengamati kebiasaan penamaan dan pengelompokan folder sejak minggu pertama, Arif langsung menerapkan sistem yang sama.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "inference-l4-p16",
+      "prompt": "What problem was the student council trying to solve with the yellow ribbons?",
+      "choices": [
+        "Students were breaking the loaner umbrellas in the wind.",
+        "There were not enough black umbrellas in local shops.",
+        "Students did not know where the lost-and-found box was kept.",
+        "Similar-looking umbrellas were easy to mix up or forget to return."
+      ],
+      "answer": 3,
+      "evidence": "tied bright yellow ribbons to the school's loaner umbrellas so students could tell them apart from their own.",
+      "explanation": "Pita kuning membedakan payung pinjaman sekolah dari payung hitam polos milik pribadi agar tidak tertukar dan mudah dikembalikan.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "inference-l4-p17",
+      "prompt": "What can we infer about Siti's grandmother?",
+      "choices": [
+        "She relies on years of hands-on experience rather than exact measurements.",
+        "She only bakes banana cake once every few years.",
+        "She does not own any wooden spoons.",
+        "She follows printed recipes strictly for every ingredient."
+      ],
+      "answer": 0,
+      "evidence": "judges the batter by how slowly it falls from a wooden spoon and stops adding flour the moment the scent turns sweet.",
+      "explanation": "Mengandalkan kekentalan adonan dan aroma tanpa timbangan menunjukkan pengalaman memasak yang sudah sangat terbiasa.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "inference-l4-p18",
+      "prompt": "Why did collectors probably shop on Friday morning instead of waiting for Sunday's discount?",
+      "choices": [
+        "The book sale was closed to the public on Sundays.",
+        "They wanted the best selection before rare or popular titles sold out.",
+        "Full-price books came with free delivery.",
+        "Collectors were not allowed to buy discounted books."
+      ],
+      "answer": 1,
+      "evidence": "serious collectors arrived at 8:00 a.m. on opening Friday and paid full price without hesitation.",
+      "explanation": "Kolektor datang paling awal dan membayar penuh agar bisa mendapatkan judul langka atau incaran sebelum dibeli orang lain.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "inference-l4-p19",
+      "prompt": "What effect did the field trip most likely have on the students?",
+      "choices": [
+        "They decided to work at the water-treatment plant after school.",
+        "They stopped drinking tap water at the school canteen.",
+        "Seeing how water is treated made them value and conserve water more.",
+        "They learned how to repair broken faucets themselves."
+      ],
+      "answer": 2,
+      "evidence": "stopped leaving the tap running while brushing their teeth and began reporting leaky school faucets",
+      "explanation": "Perubahan kebiasaan sehari-hari setelah kunjungan menunjukkan siswa menjadi lebih sadar dan peduli untuk menghemat air.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "inference-l4-p20",
+      "prompt": "What does this suggest about what commuters value most?",
+      "choices": [
+        "They prefer slower trains over fast ones.",
+        "They only take the train for weekend trips.",
+        "They want trains to stop at fewer stations.",
+        "Reliability and predictable schedules can matter more than raw speed."
+      ],
+      "answer": 3,
+      "evidence": "having a predictable arrival time—so they no longer missed daycare pickups or morning meetings—mattered even more than saving ten minutes.",
+      "explanation": "Ketepatan waktu yang dapat diprediksi ternyata lebih penting bagi penumpang daripada sekadar menghemat sepuluh menit.",
+      "skill": "Making Inferences"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "text-writer-purpose-l3",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "writer-purpose-l3-p01",
+      "title": "Text 01",
+      "text": "Our school library has many interesting books, but very few students visit it after lunch. Starting next Monday, students may borrow two books instead of one for a full week. Come by Room 12 and discover something new!"
+    },
+    {
+      "id": "writer-purpose-l3-p02",
+      "title": "Text 02",
+      "text": "Hi Maya, I noticed you left your silver water bottle on the lab table after biology class. I gave it to Mrs. Rina at the front desk so nobody takes it by mistake. You can pick it up before four o'clock."
+    },
+    {
+      "id": "writer-purpose-l3-p03",
+      "title": "Text 03",
+      "text": "Attention all cyclists: the north bike gate will be repainted this Thursday from 8 a.m. to 2 p.m. Please lock your bicycles at the east rack near the garden during those hours. Normal access will resume on Friday morning."
+    },
+    {
+      "id": "writer-purpose-l3-p04",
+      "title": "Text 04",
+      "text": "Dear Mr. Anton, thank you for taking our class on the museum tour yesterday. Your stories about the old maps made history feel alive for all of us. We especially enjoyed seeing the compass collection."
+    },
+    {
+      "id": "writer-purpose-l3-p05",
+      "title": "Text 05",
+      "text": "Care instructions: wash this cotton shirt in cold water with similar colors. Do not use bleach, as it can fade the print. Hang it in the shade rather than direct sunlight."
+    },
+    {
+      "id": "writer-purpose-l3-p06",
+      "title": "Text 06",
+      "text": "Are you free this Saturday afternoon? Our neighborhood youth group is baking banana muffins for the community shelter. No baking experience is needed—just bring an apron and a cheerful spirit!"
+    },
+    {
+      "id": "writer-purpose-l3-p07",
+      "title": "Text 07",
+      "text": "Before you buy a new phone charger, check whether your old cable is simply dusty inside the plug. Turning off the phone and gently cleaning the port with a dry wooden toothpick often fixes slow charging right away."
+    },
+    {
+      "id": "writer-purpose-l3-p08",
+      "title": "Text 08",
+      "text": "Reminder for Grade 9 science fair teams: please submit your poster title by Wednesday at noon so we can print the room labels. Late titles may not appear on the printed hall map."
+    },
+    {
+      "id": "writer-purpose-l3-p09",
+      "title": "Text 09",
+      "text": "I tried the new noodle stall near the bus station yesterday. The broth was flavorful and the portion was generous for the price, though the seating area was quite small. If you go at lunch, arriving before twelve helps."
+    },
+    {
+      "id": "writer-purpose-l3-p10",
+      "title": "Text 10",
+      "text": "Please keep the study corner quiet after 3 p.m. Several students use this space to prepare for their speaking tests and read without distractions. Group discussions can move to the tables outside."
+    },
+    {
+      "id": "writer-purpose-l3-p11",
+      "title": "Text 11",
+      "text": "Hi Edo, sorry I cannot join our badminton practice today. My younger sister caught a fever this morning, and I need to stay home to help my parents. Let's reschedule for Friday after school!"
+    },
+    {
+      "id": "writer-purpose-l3-p12",
+      "title": "Text 12",
+      "text": "To keep classroom markers from drying out, always press the cap until you hear a soft click. Leaving markers uncapped for even ten minutes ruins the tip for the next class."
+    },
+    {
+      "id": "writer-purpose-l3-p13",
+      "title": "Text 13",
+      "text": "Looking for a weekend hobby that gets you outdoors? Our town's birdwatching club welcomes beginners every first Sunday at City Park. We lend binoculars for free, and our guides help you spot local species."
+    },
+    {
+      "id": "writer-purpose-l3-p14",
+      "title": "Text 14",
+      "text": "Caution: the stairs near the garden are slippery when wet. Please hold the handrail and walk slowly during rainy weather."
+    },
+    {
+      "id": "writer-purpose-l3-p15",
+      "title": "Text 15",
+      "text": "Dear Neighbors, our street will hold a book swap this Sunday from 9 to 11 a.m. at the community hall. Bring up to five clean books you have finished, and take home the same number of new ones to read."
+    },
+    {
+      "id": "writer-purpose-l3-p16",
+      "title": "Text 16",
+      "text": "When I first moved to this town, I felt lost on the bus routes. Then a driver showed me the free pocket map at the station desk. Pick one up if you are new here—it saves a lot of guesswork!"
+    },
+    {
+      "id": "writer-purpose-l3-p17",
+      "title": "Text 17",
+      "text": "Notice: Lost and Found items from last semester will be displayed on the hallway tables until Friday afternoon. Any jackets, umbrellas, or lunch boxes not claimed by 4 p.m. will be donated to charity."
+    },
+    {
+      "id": "writer-purpose-l3-p18",
+      "title": "Text 18",
+      "text": "Hi Tari, could you check if I typed the date right on our presentation slide? I wrote '14 October', but I think the event might be on the 15th. Thanks for double-checking before I print the handout!"
+    },
+    {
+      "id": "writer-purpose-l3-p19",
+      "title": "Text 19",
+      "text": "Fresh mangoes are in season right now and taste great on their own. For a quick dessert, blend ripe mango pieces with plain yogurt and a spoonful of honey, then chill for twenty minutes."
+    },
+    {
+      "id": "writer-purpose-l3-p20",
+      "title": "Text 20",
+      "text": "Please remember to log out of your school email whenever you use a shared library computer. Leaving your account open allows the next user to read your messages or send emails in your name."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p01",
+      "prompt": "What is the main purpose of this notice?",
+      "choices": [
+        "To encourage more students to visit and borrow books from the library",
+        "To warn students about returning overdue books on Monday",
+        "To announce that Room 12 is moving to another floor",
+        "To explain why students are busy after lunch"
+      ],
+      "answer": 0,
+      "evidence": "Come by Room 12 and discover something new!",
+      "explanation": "Meskipun teks menyebut aturan baru (meminjam dua buku), tujuan utamanya adalah mengajak lebih banyak siswa datang ke perpustakaan.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p02",
+      "prompt": "Why did the writer send this message?",
+      "choices": [
+        "To ask Maya to lend a water bottle for biology class",
+        "To let Maya know where she can collect her lost bottle",
+        "To remind Maya about tomorrow's biology lab homework",
+        "To complain about bottles left on lab tables"
+      ],
+      "answer": 1,
+      "evidence": "I gave it to Mrs. Rina at the front desk so nobody takes it by mistake. You can pick it up",
+      "explanation": "Pesan ini bertujuan memberi tahu Maya bahwa botol minumnya diamankan di meja depan dan kapan bisa diambil.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p03",
+      "prompt": "Why was this announcement written?",
+      "choices": [
+        "To ask students to help paint the north gate",
+        "To ban bicycles from school on Thursdays and Fridays",
+        "To inform cyclists of a temporary gate closure and give an alternative",
+        "To advertise a new bike rack near the garden"
+      ],
+      "answer": 2,
+      "evidence": "Please lock your bicycles at the east rack near the garden during those hours.",
+      "explanation": "Pengumuman ini memberi tahu jadwal pengecatan gerbang utara sekaligus mengarahkan pesepeda ke rak timur sementara waktu.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p04",
+      "prompt": "What is the writer's main purpose?",
+      "choices": [
+        "To request another museum tour next month",
+        "To ask for photos of the compass collection",
+        "To explain what the class learned about map making",
+        "To express appreciation for a memorable museum tour"
+      ],
+      "answer": 3,
+      "evidence": "thank you for taking our class on the museum tour yesterday.",
+      "explanation": "Surat singkat ini ditulis untuk menyampaikan terima kasih kepada Pak Anton atas tur museum yang berkesan.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p05",
+      "prompt": "What is the purpose of this label?",
+      "choices": [
+        "To guide the owner on how to wash and dry the shirt properly",
+        "To persuade customers to buy more cotton shirts",
+        "To explain how cotton fabric is made in factories",
+        "To warn buyers not to wear the shirt outdoors"
+      ],
+      "answer": 0,
+      "evidence": "wash this cotton shirt in cold water with similar colors. Do not use bleach",
+      "explanation": "Label perawatan pakaian ini bertujuan memberi petunjuk pencucian dan pengeringan agar baju tidak rusak atau pudar.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p06",
+      "prompt": "Why did the writer post this message?",
+      "choices": [
+        "To sell banana muffins at a neighborhood market",
+        "To invite readers to join a weekend volunteer baking activity",
+        "To teach a complicated recipe for banana muffins",
+        "To ask for donations of aprons and ovens"
+      ],
+      "answer": 1,
+      "evidence": "No baking experience is needed—just bring an apron and a cheerful spirit!",
+      "explanation": "Pertanyaan pembuka dan ajakan membawa celemek menunjukkan tujuan untuk mengundang peserta bergabung dalam kegiatan bakti sosial membuat muffin.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p07",
+      "prompt": "What is the writer trying to do?",
+      "choices": [
+        "Advertise a brand of fast phone chargers",
+        "Warn readers never to charge phones overnight",
+        "Offer a simple troubleshooting tip before spending money",
+        "Explain how phone batteries are recycled"
+      ],
+      "answer": 2,
+      "evidence": "gently cleaning the port with a dry wooden toothpick often fixes slow charging right away.",
+      "explanation": "Penulis memberi saran praktis untuk mengecek dan membersihkan port pengisian daya sebelum buru-buru membeli pengisi daya baru.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p08",
+      "prompt": "What is the purpose of this reminder?",
+      "choices": [
+        "To cancel the Grade 9 science fair",
+        "To tell students how to design a science poster",
+        "To announce the winners of last year's science fair",
+        "To urge teams to send their poster titles before the deadline"
+      ],
+      "answer": 3,
+      "evidence": "please submit your poster title by Wednesday at noon so we can print the room labels.",
+      "explanation": "Pesan ini mengingatkan tim agar mengirim judul poster tepat waktu sebelum batas Rabu siang agar tercantum di peta aula.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p09",
+      "prompt": "Why did the writer share this text?",
+      "choices": [
+        "To review a local food stall and give a helpful tip",
+        "To complain that the noodle stall charged too much",
+        "To ask the bus station to build more seats",
+        "To share a recipe for homemade noodle broth"
+      ],
+      "answer": 0,
+      "evidence": "The broth was flavorful and the portion was generous for the price, though the seating area was quite small.",
+      "explanation": "Penulis mengulas kelebihan dan kekurangan warung mi baru serta memberi saran waktu berkunjung.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p10",
+      "prompt": "What is the main purpose of this sign?",
+      "choices": [
+        "To close the study corner after 3 p.m.",
+        "To ask students to maintain quiet and move group talk outside",
+        "To announce the schedule for speaking tests",
+        "To invite students to join a study group"
+      ],
+      "answer": 1,
+      "evidence": "Please keep the study corner quiet after 3 p.m.",
+      "explanation": "Tanda ini bertujuan meminta ketenangan di sudut belajar dan mengarahkan diskusi kelompok ke meja luar.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p11",
+      "prompt": "Why did the writer send this message to Edo?",
+      "choices": [
+        "To ask Edo to bring a badminton racket",
+        "To explain how to treat a fever at home",
+        "To apologize for missing practice and suggest another day",
+        "To invite Edo to visit the writer's house"
+      ],
+      "answer": 2,
+      "evidence": "Let's reschedule for Friday after school!",
+      "explanation": "Penulis meminta maaf tidak bisa ikut latihan hari ini karena urusan keluarga dan mengusulkan jadwal pengganti hari Jumat.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p12",
+      "prompt": "Why was this note written?",
+      "choices": [
+        "To ask students to buy new markers for the class",
+        "To explain what ink inside markers is made of",
+        "To punish students who forgot to bring pens",
+        "To remind users to close marker caps tightly after use"
+      ],
+      "answer": 3,
+      "evidence": "always press the cap until you hear a soft click.",
+      "explanation": "Catatan ini mengingatkan pengguna spidol agar selalu menutup rapat sampai berbunyi klik supaya tidak cepat kering.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p13",
+      "prompt": "What is the writer's purpose?",
+      "choices": [
+        "To attract beginners to join a free birdwatching club",
+        "To sell binoculars at City Park on Sundays",
+        "To list all bird species found in the town",
+        "To warn visitors not to disturb birds in the park"
+      ],
+      "answer": 0,
+      "evidence": "Our town's birdwatching club welcomes beginners every first Sunday at City Park.",
+      "explanation": "Teks mempromosikan klub pengamatan burung bagi pemula dengan fasilitas pinjam teropong gratis.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p14",
+      "prompt": "Why is this sign posted?",
+      "choices": [
+        "To tell visitors how to reach the garden",
+        "To warn people of a hazard and prevent falls",
+        "To announce that the stairs are under repair",
+        "To ask cleaners to mop the stairs"
+      ],
+      "answer": 1,
+      "evidence": "Caution: the stairs near the garden are slippery when wet.",
+      "explanation": "Papan peringatan ini bertujuan mengingatkan pejalan akan tangga licin saat hujan agar berhati-hati dan tidak terpeleset.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p15",
+      "prompt": "What is the main purpose of this flyer?",
+      "choices": [
+        "To collect old paper for recycling",
+        "To ask neighbors to donate money to the community hall",
+        "To invite residents to exchange books at a weekend event",
+        "To sell used textbooks at low prices"
+      ],
+      "answer": 2,
+      "evidence": "Bring up to five clean books you have finished, and take home the same number of new ones",
+      "explanation": "Selebaran ini mengundang warga mengikuti acara tukar buku gratis di balai warga pada hari Minggu.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p16",
+      "prompt": "Why did the writer write this short recommendation?",
+      "choices": [
+        "To complain about confusing bus drivers",
+        "To ask the station to print larger maps",
+        "To describe how long the writer has lived in town",
+        "To suggest that newcomers pick up a free bus pocket map"
+      ],
+      "answer": 3,
+      "evidence": "Pick one up if you are new here—it saves a lot of guesswork!",
+      "explanation": "Berdasarkan pengalaman pribadi, penulis menyarankan pendatang baru mengambil peta saku gratis di stasiun.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p17",
+      "prompt": "What is the purpose of this notice?",
+      "choices": [
+        "To urge owners to claim lost items before they are donated",
+        "To ask students to donate their old jackets to charity",
+        "To announce the start of the new school semester",
+        "To sell unclaimed umbrellas in the hallway"
+      ],
+      "answer": 0,
+      "evidence": "Any jackets, umbrellas, or lunch boxes not claimed by 4 p.m. will be donated to charity.",
+      "explanation": "Pengumuman ini memberi tahu pemilik barang hilang agar segera mengambil barangnya sebelum tenggat hari Jumat pukul 16.00.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p18",
+      "prompt": "Why did the writer message Tari?",
+      "choices": [
+        "To ask Tari to print the presentation handouts",
+        "To ask Tari to verify a date before printing",
+        "To invite Tari to an event on 14 October",
+        "To apologize for making a mistake during the presentation"
+      ],
+      "answer": 1,
+      "evidence": "could you check if I typed the date right on our presentation slide?",
+      "explanation": "Penulis meminta Tari memastikan kebenaran tanggal pada salindia sebelum selebaran dicetak.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p19",
+      "prompt": "What is the writer's purpose here?",
+      "choices": [
+        "To explain how farmers grow mangoes",
+        "To compare honey with white sugar",
+        "To share an easy dessert idea using fresh mangoes",
+        "To advertise a local fruit shop"
+      ],
+      "answer": 2,
+      "evidence": "For a quick dessert, blend ripe mango pieces with plain yogurt and a spoonful of honey",
+      "explanation": "Teks ini bertujuan membagikan resep hidangan penutup sederhana berbahan mangga segar.",
+      "skill": "Author’s Purpose"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "writer-purpose-l3-p20",
+      "prompt": "Why was this reminder written?",
+      "choices": [
+        "To stop students from using library computers",
+        "To explain how to create a new school email",
+        "To announce a change in library computer hours",
+        "To encourage safe account habits on shared computers"
+      ],
+      "answer": 3,
+      "evidence": "Please remember to log out of your school email whenever you use a shared library computer.",
+      "explanation": "Pesan ini mengingatkan siswa untuk keluar dari akun surel di komputer bersama demi keamanan privasi.",
+      "skill": "Author’s Purpose"
+    }
+  ]
+}

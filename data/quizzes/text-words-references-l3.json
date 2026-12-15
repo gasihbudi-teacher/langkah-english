@@ -1,0 +1,429 @@
+{
+  "id": "text-words-references-l3",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "words-references-l3-p01",
+      "title": "Text 01",
+      "text": "The school garden grew so many tomatoes this month that the students packed extra baskets for the local shelter. They delivered them before noon on Saturday."
+    },
+    {
+      "id": "words-references-l3-p02",
+      "title": "Text 02",
+      "text": "Unlike her older brother, who prefers loud team sports, Nadia enjoys solitary hobbies such as sketching trees and reading alone in the garden."
+    },
+    {
+      "id": "words-references-l3-p03",
+      "title": "Text 03",
+      "text": "Budi borrowed a wrench and two screwdrivers from his neighbor. After fixing his bicycle chain, he wiped the tools clean and returned them promptly."
+    },
+    {
+      "id": "words-references-l3-p04",
+      "title": "Text 04",
+      "text": "The old wooden bridge looked fragile, with loose planks and peeling paint, so hikers crossed it slowly one person at a time."
+    },
+    {
+      "id": "words-references-l3-p05",
+      "title": "Text 05",
+      "text": "Our science teacher showed the class a short video about sea turtles. Afterward, she asked us to summarize its main message in three sentences."
+    },
+    {
+      "id": "words-references-l3-p06",
+      "title": "Text 06",
+      "text": "During the dry season, water in the village well became scarce, so families had to collect rainwater and use every bucket carefully."
+    },
+    {
+      "id": "words-references-l3-p07",
+      "title": "Text 07",
+      "text": "Sari wrote down three phone numbers on a yellow sticky note and pressed it onto the fridge door so her parents could see them easily."
+    },
+    {
+      "id": "words-references-l3-p08",
+      "title": "Text 08",
+      "text": "The directions to the museum were vague—they only said 'walk past the market and turn somewhere near a big tree'—so we had to ask a shopkeeper for clearer help."
+    },
+    {
+      "id": "words-references-l3-p09",
+      "title": "Text 09",
+      "text": "Mr. Arman keeps a small toolbox under the sink. Whenever a kitchen drawer gets loose, he uses it to tighten the screws right away."
+    },
+    {
+      "id": "words-references-l3-p10",
+      "title": "Text 10",
+      "text": "Although the café was busy, the waiter remained courteous, greeting every guest with a warm smile and thanking them patiently."
+    },
+    {
+      "id": "words-references-l3-p11",
+      "title": "Text 11",
+      "text": "Maya and Tari practiced their dialogue five times before class. Because of that, they felt much calmer when the teacher called them to the front."
+    },
+    {
+      "id": "words-references-l3-p12",
+      "title": "Text 12",
+      "text": "To avoid wasting paper, the office switched to double-sided printing. This simple change reduced their monthly paper use by nearly half."
+    },
+    {
+      "id": "words-references-l3-p13",
+      "title": "Text 13",
+      "text": "The town park has three picnic tables near the pond. Families often eat lunch at those on Sunday mornings while watching the ducks."
+    },
+    {
+      "id": "words-references-l3-p14",
+      "title": "Text 14",
+      "text": "Don't throw away the instructions that came with the fan; keep them in a drawer in case we need to take the blades apart for cleaning later."
+    },
+    {
+      "id": "words-references-l3-p15",
+      "title": "Text 15",
+      "text": "Rafi bought a secondhand guitar from his cousin. It needed new strings, so he took the instrument to a music shop near the station."
+    },
+    {
+      "id": "words-references-l3-p16",
+      "title": "Text 16",
+      "text": "After months of heavy rain, the dirt path turned into thick mud, making it awkward for cyclists to keep their balance."
+    },
+    {
+      "id": "words-references-l3-p17",
+      "title": "Text 17",
+      "text": "Our class collected forty storybooks for the village reading corner. We packed them into two sturdy boxes and labeled each side clearly."
+    },
+    {
+      "id": "words-references-l3-p18",
+      "title": "Text 18",
+      "text": "Lina was hesitant to join the debate club at first because she feared speaking in front of strangers, though she later grew to enjoy it."
+    },
+    {
+      "id": "words-references-l3-p19",
+      "title": "Text 19",
+      "text": "The library's front door has a small metal drop box beside it. Students can return books there even when the building is closed."
+    },
+    {
+      "id": "words-references-l3-p20",
+      "title": "Text 20",
+      "text": "Before painting the wooden chair, sand the rough edges until they feel completely smooth under your fingers."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "words-references-l3-p01",
+      "prompt": "What does the word 'them' refer to?",
+      "choices": [
+        "The extra baskets of tomatoes",
+        "The school students",
+        "The local shelters",
+        "The garden tools"
+      ],
+      "answer": 0,
+      "evidence": "students packed extra baskets for the local shelter. They delivered them before noon",
+      "explanation": "Yang diantarkan oleh siswa ('They') ke tempat penampungan adalah keranjang tomat tambahan ('extra baskets').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "words-references-l3-p02",
+      "prompt": "In this sentence, what does 'solitary' mean?",
+      "choices": [
+        "Played with many teammates",
+        "Done alone without other people",
+        "Very noisy and active",
+        "Expensive to start"
+      ],
+      "answer": 1,
+      "evidence": "Unlike her older brother, who prefers loud team sports, Nadia enjoys solitary hobbies such as sketching trees and reading alone",
+      "explanation": "Kontras dengan 'team sports' serta contoh 'reading alone' menunjukkan 'solitary' berarti dilakukan seorang diri.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "words-references-l3-p03",
+      "prompt": "What does 'them' refer to?",
+      "choices": [
+        "The bicycle chains",
+        "His neighbors",
+        "The wrench and screwdrivers",
+        "The bicycle wheels"
+      ],
+      "answer": 2,
+      "evidence": "Budi borrowed a wrench and two screwdrivers from his neighbor. After fixing his bicycle chain, he wiped the tools clean and returned them promptly.",
+      "explanation": "Alat yang dibersihkan dan dikembalikan adalah kunci pas dan dua obeng ('a wrench and two screwdrivers').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "words-references-l3-p04",
+      "prompt": "What does 'fragile' mean here?",
+      "choices": [
+        "Built out of solid stone",
+        "Newly painted and wide",
+        "Impossible to see in fog",
+        "Weak and easily broken"
+      ],
+      "answer": 3,
+      "evidence": "looked fragile, with loose planks and peeling paint, so hikers crossed it slowly one person at a time.",
+      "explanation": "Papan yang longgar dan pendaki yang menyeberang satu per satu dengan hati-hati menunjukkan 'fragile' berarti rapuh atau mudah rusak.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "words-references-l3-p05",
+      "prompt": "What does 'its' refer to?",
+      "choices": [
+        "The short video's",
+        "The science teacher's",
+        "The sea turtle's",
+        "The classroom's"
+      ],
+      "answer": 0,
+      "evidence": "showed the class a short video about sea turtles. Afterward, she asked us to summarize its main message",
+      "explanation": "Kata ganti milik 'its' merujuk pada benda tunggal yang ditonton kelas, yaitu video pendek tersebut ('a short video').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "words-references-l3-p06",
+      "prompt": "What does 'scarce' mean?",
+      "choices": [
+        "Dirty and salty",
+        "Hard to find or in short supply",
+        "Flowing rapidly",
+        "Free for everyone"
+      ],
+      "answer": 1,
+      "evidence": "water in the village well became scarce, so families had to collect rainwater and use every bucket carefully.",
+      "explanation": "Keluarga harus menampung air hujan dan berhemat tiap ember, yang menunjukkan air sumur sangat sedikit/langka ('scarce').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "words-references-l3-p07",
+      "prompt": "What does 'it' refer to?",
+      "choices": [
+        "The fridge door",
+        "Her parents' phone",
+        "The yellow sticky note",
+        "One phone number"
+      ],
+      "answer": 2,
+      "evidence": "wrote down three phone numbers on a yellow sticky note and pressed it onto the fridge door",
+      "explanation": "Yang ditempelkan ke pintu kulkas adalah kertas tempel kuning ('a yellow sticky note').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "words-references-l3-p08",
+      "prompt": "What does 'vague' mean in this passage?",
+      "choices": [
+        "Written in neat handwriting",
+        "Very short and accurate",
+        "Easy to follow without a map",
+        "Unclear and lacking exact details"
+      ],
+      "answer": 3,
+      "evidence": "were vague—they only said 'walk past the market and turn somewhere near a big tree'—so we had to ask a shopkeeper for clearer help.",
+      "explanation": "Petunjuk yang tidak menyebut belokan pasti dan membuat mereka harus bertanya lagi berarti samar atau tidak jelas ('vague').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "words-references-l3-p09",
+      "prompt": "What does 'it' refer to?",
+      "choices": [
+        "The small toolbox",
+        "The kitchen drawer",
+        "The sink",
+        "A loose screw"
+      ],
+      "answer": 0,
+      "evidence": "keeps a small toolbox under the sink. Whenever a kitchen drawer gets loose, he uses it to tighten the screws",
+      "explanation": "Benda yang digunakan Pak Arman untuk mengencangkan sekrup adalah kotak perkakas kecil ('a small toolbox').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "words-references-l3-p10",
+      "prompt": "What does 'courteous' mean?",
+      "choices": [
+        "Tired and slow",
+        "Polite and respectful",
+        "Loud and hurried",
+        "Quiet and shy"
+      ],
+      "answer": 1,
+      "evidence": "remained courteous, greeting every guest with a warm smile and thanking them patiently.",
+      "explanation": "Menyambut tamu dengan senyum hangat dan berterima kasih dengan sabar menunjukkan 'courteous' berarti sopan dan ramah.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "words-references-l3-p11",
+      "prompt": "What does 'that' refer to?",
+      "choices": [
+        "The teacher calling their names",
+        "Standing at the front of the room",
+        "Practicing their dialogue five times",
+        "Feeling nervous before class"
+      ],
+      "answer": 2,
+      "evidence": "Maya and Tari practiced their dialogue five times before class. Because of that, they felt much calmer",
+      "explanation": "'Because of that' merujuk pada tindakan di kalimat sebelumnya, yaitu berlatih dialog lima kali sebelum pelajaran.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "words-references-l3-p12",
+      "prompt": "What does 'reduced' mean?",
+      "choices": [
+        "Doubled the amount of",
+        "Delayed until next month",
+        "Replaced with plastic",
+        "Made smaller or brought down"
+      ],
+      "answer": 3,
+      "evidence": "To avoid wasting paper, the office switched to double-sided printing. This simple change reduced their monthly paper use by nearly half.",
+      "explanation": "Untuk menghindari pemborosan kertas, pencetakan bolak-balik menurunkan/mengurangi ('reduced') pemakaian kertas hampir setengahnya.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "words-references-l3-p13",
+      "prompt": "What does 'those' refer to?",
+      "choices": [
+        "The three picnic tables",
+        "The ducks in the pond",
+        "Sunday mornings",
+        "The families"
+      ],
+      "answer": 0,
+      "evidence": "The town park has three picnic tables near the pond. Families often eat lunch at those",
+      "explanation": "Kata tunjuk jamak 'those' merujuk pada tempat keluarga makan siang, yaitu tiga meja piknik ('three picnic tables').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "words-references-l3-p14",
+      "prompt": "What does 'in case' mean here?",
+      "choices": [
+        "Inside a wooden box",
+        "As a preparation if something happens",
+        "Only after the fan breaks",
+        "Without reading the steps"
+      ],
+      "answer": 1,
+      "evidence": "keep them in a drawer in case we need to take the blades apart for cleaning later.",
+      "explanation": "Menyimpan petunjuk sebagai langkah berjaga-jaga apabila nanti perlu membongkar bilah kipas; 'in case' berarti sebagai antisipasi jika terjadi.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "words-references-l3-p15",
+      "prompt": "What does 'It' refer to?",
+      "choices": [
+        "The music shop",
+        "The station",
+        "The secondhand guitar",
+        "His cousin's house"
+      ],
+      "answer": 2,
+      "evidence": "Rafi bought a secondhand guitar from his cousin. It needed new strings",
+      "explanation": "Benda yang membutuhkan senar baru adalah gitar bekas ('a secondhand guitar') yang dibeli Rafi.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "words-references-l3-p16",
+      "prompt": "What does 'awkward' mean in this sentence?",
+      "choices": [
+        "Fast and exciting",
+        "Smooth and dry",
+        "Safe for beginners",
+        "Difficult and clumsy"
+      ],
+      "answer": 3,
+      "evidence": "turned into thick mud, making it awkward for cyclists to keep their balance.",
+      "explanation": "Lumpur tebal membuat pesepeda sulit menjaga keseimbangan, jadi 'awkward' di sini berarti sulit/canggung.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "words-references-l3-p17",
+      "prompt": "What does 'them' refer to?",
+      "choices": [
+        "The forty storybooks",
+        "The two sturdy boxes",
+        "The reading corners",
+        "The printed labels"
+      ],
+      "answer": 0,
+      "evidence": "collected forty storybooks for the village reading corner. We packed them into two sturdy boxes",
+      "explanation": "Yang dimasukkan ke dalam dua kotak kokoh adalah empat puluh buku cerita ('forty storybooks').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "words-references-l3-p18",
+      "prompt": "What does 'hesitant' mean?",
+      "choices": [
+        "Eager and impatient",
+        "Unsure and slow to decide",
+        "Angry at her teammates",
+        "Proud of her speech"
+      ],
+      "answer": 1,
+      "evidence": "hesitant to join the debate club at first because she feared speaking in front of strangers",
+      "explanation": "Karena takut berbicara di depan orang asing pada awalnya, Lina merasa ragu-ragu ('hesitant') sebelum akhirnya menyukainya.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "words-references-l3-p19",
+      "prompt": "What does 'there' refer to?",
+      "choices": [
+        "Inside the reading room",
+        "At the school gate",
+        "At the small metal drop box",
+        "In the librarian's office"
+      ],
+      "answer": 2,
+      "evidence": "has a small metal drop box beside it. Students can return books there even when the building is closed.",
+      "explanation": "Kata 'there' menunjuk pada kotak pengembalian logam kecil ('a small metal drop box') yang berada di samping pintu.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "words-references-l3-p20",
+      "prompt": "What does 'rough' mean here?",
+      "choices": [
+        "Painted bright blue",
+        "Soft like cotton",
+        "Very heavy to lift",
+        "Uneven and not smooth"
+      ],
+      "answer": 3,
+      "evidence": "sand the rough edges until they feel completely smooth under your fingers.",
+      "explanation": "Diamplas hingga terasa halus ('smooth') menunjukkan bahwa 'rough' adalah kebalikannya, yaitu kasar/tidak rata.",
+      "skill": "Vocabulary in Context"
+    }
+  ]
+}

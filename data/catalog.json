@@ -493,6 +493,386 @@
       "examFormat": "sample"
     },
     {
+      "id": "text-central-meaning-l3",
+      "title": "Gagasan Utama Teks — Level 3 (Menengah Awal / A2)",
+      "description": "20 soal tanpa batas waktu untuk menentukan gagasan utama, judul, dan ringkasan dari bacaan pendek bertopik beragam.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "central-meaning",
+          "level": 3
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "gagasan utama",
+        "main idea",
+        "a2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-central-meaning-l3.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-central-meaning-l4",
+      "title": "Gagasan Utama Teks — Level 4 (Menengah / B1)",
+      "description": "20 soal tanpa batas waktu untuk menyaring gagasan pokok dan simpulan menyeluruh dari teks yang lebih kompleks.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "central-meaning",
+          "level": 4
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "gagasan utama",
+        "main idea",
+        "b1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-central-meaning-l4.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-writer-purpose-l3",
+      "title": "Tujuan Penulis — Level 3 (Menengah Awal / A2)",
+      "description": "20 soal tanpa batas waktu untuk mengenali tujuan komunikatif utama dalam pengumuman, pesan, ulasan, dan imbauan.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "writer-purpose",
+          "level": 3
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Author’s Purpose"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "tujuan penulis",
+        "writer purpose",
+        "a2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-writer-purpose-l3.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-writer-purpose-l4",
+      "title": "Tujuan Penulis — Level 4 (Menengah / B1)",
+      "description": "20 soal tanpa batas waktu untuk menganalisis maksud penulis, sasaran pembaca, dan nada persuasif dalam teks.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "writer-purpose",
+          "level": 4
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Author’s Purpose"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "tujuan penulis",
+        "writer purpose",
+        "b1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-writer-purpose-l4.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-information-l3",
+      "title": "Informasi dalam Teks — Level 3 (Menengah Awal / A2)",
+      "description": "20 soal tanpa batas waktu untuk menemukan detail tersurat, syarat, dan pengecualian melalui parafrasa sederhana.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "information",
+          "level": 3
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Supporting Details"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "informasi dalam teks",
+        "supporting details",
+        "a2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-information-l3.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-information-l4",
+      "title": "Informasi dalam Teks — Level 4 (Menengah / B1)",
+      "description": "20 soal tanpa batas waktu untuk memverifikasi fakta, angka, syarat, dan pengecualian pada teks informatif.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "information",
+          "level": 4
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Supporting Details"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "informasi dalam teks",
+        "supporting details",
+        "b1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-information-l4.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-inference-l3",
+      "title": "Inferensi — Level 3 (Menengah Awal / A2)",
+      "description": "20 soal tanpa batas waktu untuk menyimpulkan makna tersirat dengan menggabungkan beberapa petunjuk dalam teks.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "inference",
+          "level": 3
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Making Inferences"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "inferensi",
+        "making inferences",
+        "a2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-inference-l3.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-inference-l4",
+      "title": "Inferensi — Level 4 (Menengah / B1)",
+      "description": "20 soal tanpa batas waktu untuk menarik kesimpulan paling didukung bukti dan menolak spekulasi yang lemah.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "inference",
+          "level": 4
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Making Inferences"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "inferensi",
+        "making inferences",
+        "b1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-inference-l4.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-words-references-l3",
+      "title": "Makna Kata dan Rujukan — Level 3 (Menengah Awal / A2)",
+      "description": "20 soal tanpa batas waktu untuk menafsirkan kosakata dari konteks dan melacak rujukan antarkalimat.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "words-references",
+          "level": 3
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Vocabulary in Context",
+        "Reference Questions"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "makna kata dan rujukan",
+        "vocabulary in context",
+        "reference questions",
+        "a2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-words-references-l3.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-words-references-l4",
+      "title": "Makna Kata dan Rujukan — Level 4 (Menengah / B1)",
+      "description": "20 soal tanpa batas waktu untuk memahami kata bernuansa dan rantai rujukan wacana dalam bacaan menengah.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "words-references",
+          "level": 4
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Vocabulary in Context",
+        "Reference Questions"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "makna kata dan rujukan",
+        "vocabulary in context",
+        "reference questions",
+        "b1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-words-references-l4.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-organization-l3",
+      "title": "Struktur dan Hubungan Ide — Level 3 (Menengah Awal / A2)",
+      "description": "20 soal tanpa batas waktu untuk mengenali fungsi kalimat, penanda transisi, dan hubungan logis dalam paragraf.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "organization",
+          "level": 3
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Text Organization",
+        "Sequence and Logical Relationships"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "struktur dan hubungan ide",
+        "text organization",
+        "sequence",
+        "a2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-organization-l3.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-organization-l4",
+      "title": "Struktur dan Hubungan Ide — Level 4 (Menengah / B1)",
+      "description": "20 soal tanpa batas waktu untuk menganalisis struktur argumen, peran bagian teks, dan hubungan sebab-akibat kompleks.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "organization",
+          "level": 4
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Text Organization",
+        "Sequence and Logical Relationships"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "struktur dan hubungan ide",
+        "text organization",
+        "sequence",
+        "b1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-organization-l4.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
       "id": "grammar-foundations",
       "title": "Grammar foundations: five-question check",
       "description": "Cek pemahaman simple present dan subject–verb agreement dalam lima soal.",

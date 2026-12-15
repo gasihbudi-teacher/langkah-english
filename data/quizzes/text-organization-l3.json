@@ -1,0 +1,429 @@
+{
+  "id": "text-organization-l3",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "organization-l3-p01",
+      "title": "Text 01",
+      "text": "Many students drink sweet bottled tea after sports practice. However, water hydrates the body without adding extra sugar. For this reason, our coach asks everyone to bring a refillable water bottle."
+    },
+    {
+      "id": "organization-l3-p02",
+      "title": "Text 02",
+      "text": "First, rinse the glass jar with warm water and remove any paper label. Next, dry the inside completely with a clean cloth. Only then should you pour in the roasted peanuts."
+    },
+    {
+      "id": "organization-l3-p03",
+      "title": "Text 03",
+      "text": "Our school library stayed open an extra hour before final exams. Consequently, more students finished their research projects without rushing home."
+    },
+    {
+      "id": "organization-l3-p04",
+      "title": "Text 04",
+      "text": "Keeping a small emergency kit in your backpack is smart. For example, a bandage, a spare pen, and a little cash can solve small problems during a long school trip."
+    },
+    {
+      "id": "organization-l3-p05",
+      "title": "Text 05",
+      "text": "Although the morning train was delayed by fifteen minutes, Nadia still reached her interview on time because she had left home early."
+    },
+    {
+      "id": "organization-l3-p06",
+      "title": "Text 06",
+      "text": "When writing a thank-you email, begin by naming the specific help you received. After that, explain how it helped you, and close with a warm sign-off."
+    },
+    {
+      "id": "organization-l3-p07",
+      "title": "Text 07",
+      "text": "The streetlamp outside our gate stopped working last week. Since then, neighbors have turned on their porch lights each evening so people walking home can see the steps clearly."
+    },
+    {
+      "id": "organization-l3-p08",
+      "title": "Text 08",
+      "text": "Cycling to school saves bus fare and gives you morning exercise. On the other hand, riding in heavy rain without proper gear can be uncomfortable."
+    },
+    {
+      "id": "organization-l3-p09",
+      "title": "Text 09",
+      "text": "Before you unplug a desktop computer, save your open files and use the Shut Down menu. Pulling the power cord directly can damage unsaved work."
+    },
+    {
+      "id": "organization-l3-p10",
+      "title": "Text 10",
+      "text": "We planted sunflowers along the fence in March. By May, tall yellow blooms attracted bees, which also helped pollinate our nearby tomato plants."
+    },
+    {
+      "id": "organization-l3-p11",
+      "title": "Text 11",
+      "text": "Check the weather forecast before washing heavy blankets. Otherwise, you might end up hanging wet laundry indoors for two days."
+    },
+    {
+      "id": "organization-l3-p12",
+      "title": "Text 12",
+      "text": "School uniforms reduce morning stress about what to wear. Moreover, they help students feel part of one shared community."
+    },
+    {
+      "id": "organization-l3-p13",
+      "title": "Text 13",
+      "text": "Dito checked his essay twice for spelling errors. Even so, his friend spotted one missing comma in the final paragraph."
+    },
+    {
+      "id": "organization-l3-p14",
+      "title": "Text 14",
+      "text": "First, sketch your poster layout lightly with a pencil. Once you like the spacing, trace the letters with a dark marker and erase the pencil lines."
+    },
+    {
+      "id": "organization-l3-p15",
+      "title": "Text 15",
+      "text": "A good summary leaves out minor examples and repeats no sentences word for word. Instead, it combines the main points briefly in your own words."
+    },
+    {
+      "id": "organization-l3-p16",
+      "title": "Text 16",
+      "text": "Because the community hall's air conditioner broke down, the organizer opened all the tall side windows and placed two fans near the doorway."
+    },
+    {
+      "id": "organization-l3-p17",
+      "title": "Text 17",
+      "text": "Reading aloud helps learners notice punctuation pauses. In the same way, listening to an audiobook trains the ear to hear natural sentence rhythm."
+    },
+    {
+      "id": "organization-l3-p18",
+      "title": "Text 18",
+      "text": "Pack fragile glass jars in the middle of your shopping bag, surrounded by soft bread or cloth towels. That way, they will not knock against each other on the walk home."
+    },
+    {
+      "id": "organization-l3-p19",
+      "title": "Text 19",
+      "text": "Rani missed Monday's science lab due to a dentist appointment. As soon as she returned on Tuesday, she copied the data table from her lab partner."
+    },
+    {
+      "id": "organization-l3-p20",
+      "title": "Text 20",
+      "text": "Many people think deserts are always hot. In fact, desert temperatures can drop sharply after sunset because dry air holds very little heat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "organization-l3-p01",
+      "prompt": "What is the role of the second sentence?",
+      "choices": [
+        "It contrasts water with sweet bottled tea to show water's benefit.",
+        "It gives an example of a sports practice drill.",
+        "It repeats the first sentence using different words.",
+        "It explains where to buy sweet bottled tea."
+      ],
+      "answer": 0,
+      "evidence": "However, water hydrates the body without adding extra sugar.",
+      "explanation": "Kata 'However' pada kalimat kedua mengontraskan air putih dengan teh botol manis dan menunjukkan keunggulan air.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "organization-l3-p02",
+      "prompt": "What must happen right before pouring in the peanuts?",
+      "choices": [
+        "Removing the paper label",
+        "Drying the inside of the jar completely",
+        "Rinsing the jar with warm water",
+        "Roasting the peanuts in a pan"
+      ],
+      "answer": 1,
+      "evidence": "Next, dry the inside completely with a clean cloth. Only then should you pour in the roasted peanuts.",
+      "explanation": "Penanda 'Only then' menunjukkan langkah mengeringkan bagian dalam stoples harus selesai tepat sebelum menuang kacang.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "organization-l3-p03",
+      "prompt": "What relationship does 'Consequently' show?",
+      "choices": [
+        "A contrast between two places",
+        "A list of library rules",
+        "An effect resulting from the extra hour",
+        "A sequence of exam dates"
+      ],
+      "answer": 2,
+      "evidence": "stayed open an extra hour before final exams. Consequently, more students finished their research projects",
+      "explanation": "'Consequently' (akibatnya) menghubungkan penyebab (jam buka ditambah) dengan dampaknya (lebih banyak siswa menyelesaikan proyek).",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "organization-l3-p04",
+      "prompt": "How does the second sentence support the first?",
+      "choices": [
+        "It warns against carrying a heavy backpack.",
+        "It explains where to buy a school backpack.",
+        "It disagrees with keeping cash in a bag.",
+        "It gives specific examples of useful kit items."
+      ],
+      "answer": 3,
+      "evidence": "For example, a bandage, a spare pen, and a little cash can solve small problems",
+      "explanation": "Frasa 'For example' memperkenalkan contoh nyata isi kotak darurat yang mendukung pernyataan pertama.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "organization-l3-p05",
+      "prompt": "Why did Nadia arrive on time despite the delay?",
+      "choices": [
+        "She had left home early.",
+        "The interview started fifteen minutes late.",
+        "She switched from the train to a bicycle.",
+        "The train skipped three stations."
+      ],
+      "answer": 0,
+      "evidence": "Nadia still reached her interview on time because she had left home early.",
+      "explanation": "Kata 'Although' menunjukkan kendala (kereta terlambat), sedangkan 'because' menjelaskan sebab keberhasilannya (berangkat lebih awal).",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "organization-l3-p06",
+      "prompt": "How is this short guide organized?",
+      "choices": [
+        "By comparing emails with handwritten letters",
+        "By giving step-by-step order for parts of an email",
+        "By listing common spelling mistakes",
+        "By telling a story about a thank-you note"
+      ],
+      "answer": 1,
+      "evidence": "begin by naming the specific help you received. After that, explain how it helped you, and close with a warm sign-off.",
+      "explanation": "Penanda 'begin by...', 'After that...', dan 'close with...' menyusun teks sebagai urutan langkah menulis surel.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "organization-l3-p07",
+      "prompt": "What happened first?",
+      "choices": [
+        "Neighbors turned on their porch lights.",
+        "People walked home in the morning.",
+        "The streetlamp stopped working.",
+        "The gate was repainted."
+      ],
+      "answer": 2,
+      "evidence": "The streetlamp outside our gate stopped working last week. Since then, neighbors have turned on their porch lights",
+      "explanation": "Lampu jalan mati terjadi lebih dulu, lalu sebagai responsnya ('Since then') warga menyalakan lampu teras.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "organization-l3-p08",
+      "prompt": "What is the function of 'On the other hand'?",
+      "choices": [
+        "To add another health benefit of cycling",
+        "To tell cyclists which road to take",
+        "To summarize the main idea",
+        "To introduce a drawback that balances the benefits"
+      ],
+      "answer": 3,
+      "evidence": "On the other hand, riding in heavy rain without proper gear can be uncomfortable.",
+      "explanation": "'On the other hand' (di sisi lain) menyajikan kekurangan bersepeda untuk menyeimbangkan sisi positif di kalimat pertama.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "organization-l3-p09",
+      "prompt": "Why does the writer include the second sentence?",
+      "choices": [
+        "To explain the risk of skipping the proper shutdown steps",
+        "To show where the power cord is located",
+        "To recommend buying a laptop instead",
+        "To describe how files are named"
+      ],
+      "answer": 0,
+      "evidence": "Pulling the power cord directly can damage unsaved work.",
+      "explanation": "Kalimat kedua memberi alasan/risiko mengapa pengguna tidak boleh langsung mencabut kabel listrik.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "organization-l3-p10",
+      "prompt": "How did the sunflowers help the tomato plants?",
+      "choices": [
+        "By blocking all sunlight from the tomatoes",
+        "By attracting bees that also pollinated the tomatoes",
+        "By keeping the fence dry in March",
+        "By growing faster than weeds"
+      ],
+      "answer": 1,
+      "evidence": "tall yellow blooms attracted bees, which also helped pollinate our nearby tomato plants.",
+      "explanation": "Rantai sebab-akibat: bunga matahari menarik lebah, lalu lebah ikut menyerbuki tanaman tomat di dekatnya.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "organization-l3-p11",
+      "prompt": "What does 'Otherwise' mean in this connection?",
+      "choices": [
+        "At the exact same time",
+        "In addition to washing blankets",
+        "If you do not follow that advice",
+        "For example, on rainy Sundays"
+      ],
+      "answer": 2,
+      "evidence": "Check the weather forecast before washing heavy blankets. Otherwise, you might end up hanging wet laundry indoors",
+      "explanation": "'Otherwise' (jika tidak) menunjukkan konsekuensi yang mungkin terjadi bila saran mengecek prakiraan cuaca diabaikan.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "organization-l3-p12",
+      "prompt": "Why does the writer use 'Moreover'?",
+      "choices": [
+        "To show a problem with school uniforms",
+        "To contrast uniforms with casual clothes",
+        "To explain when uniforms were invented",
+        "To add a second supporting benefit of uniforms"
+      ],
+      "answer": 3,
+      "evidence": "Moreover, they help students feel part of one shared community.",
+      "explanation": "'Moreover' (selain itu/terlebih lagi) menambahkan argumen pendukung kedua setelah manfaat pertama.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "organization-l3-p13",
+      "prompt": "What does 'Even so' show?",
+      "choices": [
+        "An unexpected result despite Dito's careful checking",
+        "That Dito's friend did not read the essay",
+        "The reason Dito wrote a short essay",
+        "The order of paragraphs in the essay"
+      ],
+      "answer": 0,
+      "evidence": "Dito checked his essay twice for spelling errors. Even so, his friend spotted one missing comma",
+      "explanation": "'Even so' (meski begitu) menandai hasil yang mengejutkan: meskipun sudah diperiksa dua kali, masih ada satu koma yang terlewat.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "organization-l3-p14",
+      "prompt": "When should you trace the letters with a marker?",
+      "choices": [
+        "Before sketching with a pencil",
+        "After you are satisfied with the pencil spacing",
+        "After erasing all the pencil lines",
+        "While buying new markers"
+      ],
+      "answer": 1,
+      "evidence": "Once you like the spacing, trace the letters with a dark marker",
+      "explanation": "Penanda waktu 'Once' menunjukkan penebalan dengan spidol dilakukan setelah tata letak pensil dirasa pas.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "organization-l3-p15",
+      "prompt": "How is the second sentence related to the first?",
+      "choices": [
+        "It gives a bad example of a summary.",
+        "It asks a question about main points.",
+        "It states what a good summary does do, contrasting with what it avoids.",
+        "It explains why summaries are difficult to grade."
+      ],
+      "answer": 2,
+      "evidence": "Instead, it combines the main points briefly in your own words.",
+      "explanation": "Kalimat pertama menjelaskan apa yang dihindari ringkasan, lalu 'Instead' memperkenalkan apa yang seharusnya dilakukan.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "organization-l3-p16",
+      "prompt": "What was the organizer's action a response to?",
+      "choices": [
+        "Too much wind from the tall windows",
+        "A crowd standing near the doorway",
+        "A noise complaint from neighbors",
+        "The broken air conditioner in the hall"
+      ],
+      "answer": 3,
+      "evidence": "Because the community hall's air conditioner broke down, the organizer opened all the tall side windows",
+      "explanation": "Klausa 'Because...' menyatakan penyebab langsung dari tindakan membuka jendela dan memasang kipas.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "organization-l3-p17",
+      "prompt": "What does 'In the same way' show?",
+      "choices": [
+        "A similarity between reading aloud and listening to audiobooks",
+        "A disagreement between two teachers",
+        "The order of steps in a reading lesson",
+        "A reason to stop reading paper books"
+      ],
+      "answer": 0,
+      "evidence": "In the same way, listening to an audiobook trains the ear to hear natural sentence rhythm.",
+      "explanation": "'In the same way' (dengan cara yang sama) membandingkan kesamaan manfaat dua aktivitas belajar tersebut.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "organization-l3-p18",
+      "prompt": "What does the second sentence explain?",
+      "choices": [
+        "Where to buy glass jars",
+        "The purpose of packing jars in the middle with soft items",
+        "How long the walk home takes",
+        "Why cloth towels are better than paper bags"
+      ],
+      "answer": 1,
+      "evidence": "That way, they will not knock against each other on the walk home.",
+      "explanation": "'That way' menjelaskan alasan atau tujuan dari cara menata stoples di kalimat pertama.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "organization-l3-p19",
+      "prompt": "Which happened last?",
+      "choices": [
+        "Rani went to the dentist.",
+        "The class held Monday's science lab.",
+        "Rani copied the data table from her partner.",
+        "Rani packed her science notebook on Sunday."
+      ],
+      "answer": 2,
+      "evidence": "As soon as she returned on Tuesday, she copied the data table from her lab partner.",
+      "explanation": "Janji dokter dan praktikum terjadi hari Senin, sedangkan menyalin tabel data dilakukan saat Rani kembali hari Selasa.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "organization-l3-p20",
+      "prompt": "How does the second sentence function?",
+      "choices": [
+        "It agrees with a common belief about deserts.",
+        "It lists animals that live in dry air.",
+        "It asks readers to visit a desert at night.",
+        "It corrects the common belief with an explanation."
+      ],
+      "answer": 3,
+      "evidence": "In fact, desert temperatures can drop sharply after sunset because dry air holds very little heat.",
+      "explanation": "Frasa 'In fact' mengoreksi anggapan umum di kalimat pertama dan menyertakan alasannya ('because dry air holds very little heat').",
+      "skill": "Text Organization"
+    }
+  ]
+}

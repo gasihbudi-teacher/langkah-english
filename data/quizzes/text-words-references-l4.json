@@ -1,0 +1,429 @@
+{
+  "id": "text-words-references-l4",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "words-references-l4-p01",
+      "title": "Text 01",
+      "text": "Several commuters noticed that the new bus shelter had a narrow roof that barely blocked sideways rain. When they reported this flaw to the transit office, engineers added wider side panels within two weeks."
+    },
+    {
+      "id": "words-references-l4-p02",
+      "title": "Text 02",
+      "text": "Although the museum's audio guide is optional, visitors who skip it often miss the stories behind the artifacts—such as why a cracked clay pot was buried beside a royal drum."
+    },
+    {
+      "id": "words-references-l4-p03",
+      "title": "Text 03",
+      "text": "When planting mangrove seedlings along the coast, volunteers tie each young stem loosely to a bamboo stake. These supports keep strong tides from washing the fragile roots away before they grip the mud."
+    },
+    {
+      "id": "words-references-l4-p04",
+      "title": "Text 04",
+      "text": "Rather than giving a rigid lecture with no pauses for questions, the guest speaker encouraged a lively discussion where students challenged his examples."
+    },
+    {
+      "id": "words-references-l4-p05",
+      "title": "Text 05",
+      "text": "City planners tested a car-free Sunday morning on Main Avenue and found that local cafés earned higher sales than usual. Encouraged by the result, they extended the trial to two neighboring streets."
+    },
+    {
+      "id": "words-references-l4-p06",
+      "title": "Text 06",
+      "text": "The trail looked deceptive from the parking lot: the first ten minutes were flat and shaded, giving hikers no hint of the steep, sunbaked climb waiting around the bend."
+    },
+    {
+      "id": "words-references-l4-p07",
+      "title": "Text 07",
+      "text": "Many learners keep a separate notebook for collocations—pairs of words that naturally go together, like 'make a decision' or 'heavy rain.' Reviewing these regularly prevents awkward phrasing in essays."
+    },
+    {
+      "id": "words-references-l4-p08",
+      "title": "Text 08",
+      "text": "Because the storm knocked out the main power line, the clinic relied on a backup generator to keep vaccine refrigerators running until electricity was restored."
+    },
+    {
+      "id": "words-references-l4-p09",
+      "title": "Text 09",
+      "text": "Dina's science project compared how quickly ice melts in metal, glass, and foam cups. She repeated each trial three times to make sure her measurements were consistent."
+    },
+    {
+      "id": "words-references-l4-p10",
+      "title": "Text 10",
+      "text": "Good editors do not rewrite an author's voice; instead, they trim redundant words—such as 'completely empty' or 'past history'—so the original idea shines clearly."
+    },
+    {
+      "id": "words-references-l4-p11",
+      "title": "Text 11",
+      "text": "Our neighborhood library recently added a seed-exchange cabinet near the entrance. Residents take a packet of vegetable seeds in spring and return harvested ones in the autumn."
+    },
+    {
+      "id": "words-references-l4-p12",
+      "title": "Text 12",
+      "text": "While the mayor praised the volunteers for their enthusiasm, she cautioned that building a permanent footbridge would still require months of safety inspections."
+    },
+    {
+      "id": "words-references-l4-p13",
+      "title": "Text 13",
+      "text": "Before uploading a shared spreadsheet, check that every column has a clear unit—such as 'kg' or 'rupiah.' Leaving those out forces teammates to guess what the numbers mean."
+    },
+    {
+      "id": "words-references-l4-p14",
+      "title": "Text 14",
+      "text": "The old train station had been neglected for decades, with broken benches and faded signs, until a local heritage group raised funds to restore it."
+    },
+    {
+      "id": "words-references-l4-p15",
+      "title": "Text 15",
+      "text": "Students often confuse 'affect' and 'effect' when writing essays. One helpful trick is to remember that the former is usually a verb, while the latter is most often a noun."
+    },
+    {
+      "id": "words-references-l4-p16",
+      "title": "Text 16",
+      "text": "Even a modest budget can support a lively school club if members share existing equipment and organize low-cost workshops instead of renting expensive venues."
+    },
+    {
+      "id": "words-references-l4-p17",
+      "title": "Text 17",
+      "text": "When boiling pasta, adding a spoonful of oil to the water is common advice, yet chefs note that it actually coats the noodles and stops sauce from clinging to them later."
+    },
+    {
+      "id": "words-references-l4-p18",
+      "title": "Text 18",
+      "text": "The committee sought a feasible solution—one that the town could actually afford and finish before the rainy season—rather than an ambitious five-year bridge plan."
+    },
+    {
+      "id": "words-references-l4-p19",
+      "title": "Text 19",
+      "text": "Tono read two articles about electric buses: the first praised their quiet engines, while the second examined how battery charging stations would be powered. Comparing both gave him a balanced view."
+    },
+    {
+      "id": "words-references-l4-p20",
+      "title": "Text 20",
+      "text": "Because the coastal road frequently floods during high tides, the village built a raised wooden boardwalk so children could still walk to school dry-shod."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "words-references-l4-p01",
+      "prompt": "What does 'this flaw' refer to?",
+      "choices": [
+        "The narrow roof that failed to block sideways rain",
+        "The engineers adding wider side panels",
+        "The two-week wait for repairs",
+        "Commuters complaining at the transit office"
+      ],
+      "answer": 0,
+      "evidence": "had a narrow roof that barely blocked sideways rain. When they reported this flaw",
+      "explanation": "'This flaw' (kekurangan ini) merujuk pada desain atap halte yang sempit sehingga hampir tidak menahan hujan menyamping.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "words-references-l4-p02",
+      "prompt": "What does 'optional' mean in this sentence?",
+      "choices": [
+        "Very expensive to rent",
+        "Available by choice, not required",
+        "Broken and under repair",
+        "Only offered to group tours"
+      ],
+      "answer": 1,
+      "evidence": "Although the museum's audio guide is optional, visitors who skip it often miss the stories",
+      "explanation": "Fakta bahwa sebagian pengunjung dapat melewatinya ('skip it') menunjukkan 'optional' berarti bersifat pilihan/tidak wajib.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "words-references-l4-p03",
+      "prompt": "What does 'These supports' refer to?",
+      "choices": [
+        "The coastal volunteers",
+        "The strong ocean tides",
+        "The bamboo stakes",
+        "The fragile mangrove roots"
+      ],
+      "answer": 2,
+      "evidence": "tie each young stem loosely to a bamboo stake. These supports keep strong tides from washing",
+      "explanation": "Penopang yang menahan batang muda dari ombak adalah ajir/batang bambu ('bamboo stake') yang disebut sebelumnya.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "words-references-l4-p04",
+      "prompt": "What does 'rigid' mean here?",
+      "choices": [
+        "Short and entertaining",
+        "Full of colorful slides",
+        "Spoken very quietly",
+        "Strict and unwilling to change or adapt"
+      ],
+      "answer": 3,
+      "evidence": "Rather than giving a rigid lecture with no pauses for questions, the guest speaker encouraged a lively discussion",
+      "explanation": "Kontras dengan diskusi interaktif dan frasa 'with no pauses for questions' menjelaskan bahwa 'rigid' berarti kaku dan tidak fleksibel.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "words-references-l4-p05",
+      "prompt": "Who does 'they' refer to?",
+      "choices": [
+        "The city planners",
+        "The local cafés",
+        "The neighboring streets",
+        "Sunday morning drivers"
+      ],
+      "answer": 0,
+      "evidence": "City planners tested a car-free Sunday morning on Main Avenue and found that local cafés earned higher sales than usual. Encouraged by the result, they extended the trial",
+      "explanation": "Subjek yang melakukan uji coba dan kemudian memperluasnya adalah perencana kota ('City planners').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "words-references-l4-p06",
+      "prompt": "What does 'deceptive' mean in this passage?",
+      "choices": [
+        "Well marked with signs",
+        "Giving a misleading impression",
+        "Closed for maintenance",
+        "Popular with families"
+      ],
+      "answer": 1,
+      "evidence": "looked deceptive from the parking lot: the first ten minutes were flat and shaded, giving hikers no hint of the steep, sunbaked climb",
+      "explanation": "Awal jalur yang datar dan teduh menipu pendaki karena tanjakan curam tersembunyi di tikungan; 'deceptive' berarti menipu/menyesatkan kesan.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "words-references-l4-p07",
+      "prompt": "What does 'these' refer to?",
+      "choices": [
+        "Separate notebooks",
+        "Awkward phrases",
+        "Collocations (natural word pairs)",
+        "Student essays"
+      ],
+      "answer": 2,
+      "evidence": "keep a separate notebook for collocations—pairs of words that naturally go together, like 'make a decision' or 'heavy rain.' Reviewing these regularly",
+      "explanation": "Yang ditinjau ulang secara rutin agar tulisan tidak kaku adalah kolokasi atau pasangan kata yang lazim ('collocations').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "words-references-l4-p08",
+      "prompt": "What does 'restored' mean?",
+      "choices": [
+        "Turned off permanently",
+        "Priced higher than before",
+        "Tested for safety",
+        "Brought back to working order"
+      ],
+      "answer": 3,
+      "evidence": "relied on a backup generator to keep vaccine refrigerators running until electricity was restored.",
+      "explanation": "Generator cadangan dipakai sampai aliran listrik kembali normal/pulih ('restored').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "words-references-l4-p09",
+      "prompt": "What does 'her measurements' refer to?",
+      "choices": [
+        "The melting-time results Dina recorded",
+        "The sizes of the three cups",
+        "The temperatures of the room",
+        "The weights of the ice cubes"
+      ],
+      "answer": 0,
+      "evidence": "compared how quickly ice melts in metal, glass, and foam cups. She repeated each trial three times to make sure her measurements",
+      "explanation": "Pengukuran yang diulang tiga kali agar konsisten adalah hasil waktu mencairnya es yang dicatat Dina.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "words-references-l4-p10",
+      "prompt": "What does 'redundant' mean?",
+      "choices": [
+        "Rare and poetic",
+        "Unnecessary because it repeats meaning",
+        "Spelled incorrectly",
+        "Too technical for readers"
+      ],
+      "answer": 1,
+      "evidence": "trim redundant words—such as 'completely empty' or 'past history'—so the original idea shines clearly.",
+      "explanation": "Contoh 'past history' (sejarah masa lalu) menunjukkan pengulangan makna yang tidak perlu; 'redundant' berarti berlebihan/mubazir.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "words-references-l4-p11",
+      "prompt": "What does 'ones' refer to?",
+      "choices": [
+        "Library cabinets",
+        "Neighborhood residents",
+        "Seeds",
+        "Entrances"
+      ],
+      "answer": 2,
+      "evidence": "take a packet of vegetable seeds in spring and return harvested ones in the autumn.",
+      "explanation": "Kata ganti 'ones' menggantikan kata benda jamak 'seeds' (benih) yang dipanen dan dikembalikan pada musim gugur.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "words-references-l4-p12",
+      "prompt": "What does 'cautioned' mean here?",
+      "choices": [
+        "Celebrated loudly",
+        "Promised immediately",
+        "Forgot to mention",
+        "Warned gently about a limit or challenge"
+      ],
+      "answer": 3,
+      "evidence": "While the mayor praised the volunteers for their enthusiasm, she cautioned that building a permanent footbridge would still require months of safety inspections.",
+      "explanation": "Setelah memuji, wali kota mengingatkan/memperingatkan ('cautioned') bahwa jembatan permanen tetap butuh inspeksi berbulan-bulan.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "words-references-l4-p13",
+      "prompt": "What does 'those' refer to?",
+      "choices": [
+        "Clear units like 'kg' or 'rupiah'",
+        "Shared spreadsheets",
+        "Teammates",
+        "The numbers in rows"
+      ],
+      "answer": 0,
+      "evidence": "check that every column has a clear unit—such as 'kg' or 'rupiah.' Leaving those out forces teammates to guess",
+      "explanation": "Jika satuan yang jelas ('clear unit') dihilangkan, rekan tim harus menebak arti angka tersebut.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "words-references-l4-p14",
+      "prompt": "What does 'neglected' mean?",
+      "choices": [
+        "Carefully guarded",
+        "Left uncared for and in poor condition",
+        "Built with modern glass",
+        "Visited by thousands daily"
+      ],
+      "answer": 1,
+      "evidence": "had been neglected for decades, with broken benches and faded signs, until a local heritage group raised funds to restore it.",
+      "explanation": "Bangku rusak, papan pudar, dan perlu dipugar menunjukkan stasiun itu lama terbengkalai/kurang terurus ('neglected').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "words-references-l4-p15",
+      "prompt": "What does 'the former' refer to?",
+      "choices": [
+        "Writing essays",
+        "The word 'effect'",
+        "The word 'affect'",
+        "A helpful trick"
+      ],
+      "answer": 2,
+      "evidence": "remember that the former is usually a verb, while the latter is most often a noun.",
+      "explanation": "Dalam pasangan A dan B ('affect' and 'effect'), 'the former' merujuk pada yang disebut pertama, yaitu 'affect'.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "words-references-l4-p16",
+      "prompt": "What does 'modest' mean in this context?",
+      "choices": [
+        "Unlimited and generous",
+        "Wasted on venues",
+        "Secret and private",
+        "Small or limited in amount"
+      ],
+      "answer": 3,
+      "evidence": "Even a modest budget can support a lively school club if members share existing equipment and organize low-cost workshops",
+      "explanation": "Berbagi alat dan menggelar lokakarya berbiaya rendah menunjukkan anggaran yang dimaksud tergolong kecil/sederhana ('modest').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "words-references-l4-p17",
+      "prompt": "What does 'them' at the end refer to?",
+      "choices": [
+        "The noodles",
+        "The chefs",
+        "The spoonfuls of oil",
+        "The pots of water"
+      ],
+      "answer": 0,
+      "evidence": "coats the noodles and stops sauce from clinging to them later.",
+      "explanation": "Saus seharusnya menempel pada mi/pasta ('the noodles'), jadi 'them' merujuk pada 'the noodles'.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "words-references-l4-p18",
+      "prompt": "What does 'feasible' mean?",
+      "choices": [
+        "Impossible to complete on time",
+        "Practical and possible to achieve",
+        "Ambitious and very expensive",
+        "Temporary and unsafe"
+      ],
+      "answer": 1,
+      "evidence": "sought a feasible solution—one that the town could actually afford and finish before the rainy season",
+      "explanation": "Penjelasan 'one that the town could actually afford and finish' mendefinisikan 'feasible' sebagai layak dan dapat dilaksanakan.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "words-references-l4-p19",
+      "prompt": "What does 'both' refer to?",
+      "choices": [
+        "Quiet engines and charging stations",
+        "Electric buses and diesel buses",
+        "The two articles Tono read",
+        "Tono's balanced views"
+      ],
+      "answer": 2,
+      "evidence": "Tono read two articles about electric buses: the first praised their quiet engines, while the second examined how battery charging stations would be powered. Comparing both gave him a balanced view.",
+      "explanation": "Yang dibandingkan Tono untuk memperoleh sudut pandang seimbang adalah kedua artikel ('two articles') yang ia baca.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "words-references-l4-p20",
+      "prompt": "What does 'frequently' mean?",
+      "choices": [
+        "Once every ten years",
+        "Never during high tides",
+        "Slowly and carefully",
+        "Often or many times"
+      ],
+      "answer": 3,
+      "evidence": "Because the coastal road frequently floods during high tides, the village built a raised wooden boardwalk",
+      "explanation": "Pembangunan jalan papan tinggi permanen karena jalan sering tergenang saat pasang menunjukkan 'frequently' berarti sering.",
+      "skill": "Vocabulary in Context"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "text-inference-l3",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "inference-l3-p01",
+      "title": "Text 01",
+      "text": "Dimas usually buys fried rice at the school canteen. This week, he has been bringing rice and eggs from home. He also told his friends that he is saving every rupiah for a new scientific calculator."
+    },
+    {
+      "id": "inference-l3-p02",
+      "title": "Text 02",
+      "text": "When Rika opened her bedroom window, cool air rushed in and the leaves on the mango tree outside were blowing sideways. Several neighbors hurried to pull their laundry off the lines."
+    },
+    {
+      "id": "inference-l3-p03",
+      "title": "Text 03",
+      "text": "The bakery display case was nearly empty by 10:00 a.m., even though the shop had baked twice its usual batch of cheese bread. A long line of customers still stood outside the door."
+    },
+    {
+      "id": "inference-l3-p04",
+      "title": "Text 04",
+      "text": "Tono checked his watch three times while pacing near the bus stop. When the blue bus finally turned the corner, he sighed with relief and started running toward the school gate as soon as he got off."
+    },
+    {
+      "id": "inference-l3-p05",
+      "title": "Text 05",
+      "text": "Before leaving the house, Mother placed a bowl of dog food by the back door, checked that the water dish was full, and asked Aunt Dewi to check on the puppy at noon."
+    },
+    {
+      "id": "inference-l3-p06",
+      "title": "Text 06",
+      "text": "Sari sat at the kitchen table with a dictionary, three sharpened pencils, and her English notebook open to a blank page. She turned off her phone and placed it in another room."
+    },
+    {
+      "id": "inference-l3-p07",
+      "title": "Text 07",
+      "text": "When Mr. Dani entered the classroom, nobody spoke. Every student was staring down at a sheet of paper, and the only sound was the scratching of pencils."
+    },
+    {
+      "id": "inference-l3-p08",
+      "title": "Text 08",
+      "text": "At the end of the basketball game, both teams shook hands. Even though Agus's team lost by two points, the coach patted Agus on the back and smiled as they walked off the court."
+    },
+    {
+      "id": "inference-l3-p09",
+      "title": "Text 09",
+      "text": "Maya tried on the green jacket in the shop mirror, checked the price tag, and quietly hung it back on the rack. Then she walked over to the table marked '50% Off'."
+    },
+    {
+      "id": "inference-l3-p10",
+      "title": "Text 10",
+      "text": "There were muddy paw prints leading from the open garden door straight to the living room sofa, where Tito the dog was pretending to be fast asleep."
+    },
+    {
+      "id": "inference-l3-p11",
+      "title": "Text 11",
+      "text": "Every seat in the school hall was taken ten minutes before the show began. Latecomers had to stand along the back wall, and extra folding chairs were carried in from next door."
+    },
+    {
+      "id": "inference-l3-p12",
+      "title": "Text 12",
+      "text": "Lina's desk is covered with folded paper cranes, rolls of colored tape, and a small sign reading 'Get Well Soon, Pak Budi'."
+    },
+    {
+      "id": "inference-l3-p13",
+      "title": "Text 13",
+      "text": "After riding his bicycle for an hour under the midday sun, Arif drank two glasses of water in a row and sat quietly under the big mango tree."
+    },
+    {
+      "id": "inference-l3-p14",
+      "title": "Text 14",
+      "text": "Nadia noticed that her little brother's toothbrush was completely dry at 8:30 p.m., even though he was already wearing his pajamas and climbing into bed."
+    },
+    {
+      "id": "inference-l3-p15",
+      "title": "Text 15",
+      "text": "The notice on the bookshop door had a faded piece of paper taped over the old hours, and boxes of books were stacked neatly near the counter."
+    },
+    {
+      "id": "inference-l3-p16",
+      "title": "Text 16",
+      "text": "When Kevin handed his essay back to the teacher, he noticed three green checkmarks and a note saying, 'Clear examples—keep this up!'"
+    },
+    {
+      "id": "inference-l3-p17",
+      "title": "Text 17",
+      "text": "At the bus terminal, almost everyone was wearing thick jackets, and small clouds of white mist appeared whenever people spoke."
+    },
+    {
+      "id": "inference-l3-p18",
+      "title": "Text 18",
+      "text": "Mrs. Laila picked up three ripe tomatoes, smelled the stems, and smiled before putting them in her basket. She put two soft, bruised ones back on the shelf."
+    },
+    {
+      "id": "inference-l3-p19",
+      "title": "Text 19",
+      "text": "Even though the street outside was noisy with scooters, Grandpa leaned back in his chair with his newspaper open, snoring softly."
+    },
+    {
+      "id": "inference-l3-p20",
+      "title": "Text 20",
+      "text": "When the power went out during dinner, nobody panicked. Dad immediately reached into the kitchen drawer and pulled out two flashlights with fresh batteries."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "inference-l3-p01",
+      "prompt": "Why has Dimas probably changed his lunch routine?",
+      "choices": [
+        "He wants to save money for the calculator.",
+        "The school canteen stopped selling fried rice.",
+        "He does not like eating with his friends.",
+        "His mother bought too much rice."
+      ],
+      "answer": 0,
+      "evidence": "he has been bringing rice and eggs from home. He also told his friends that he is saving every rupiah for a new scientific calculator.",
+      "explanation": "Perubahan membawa bekal dari rumah disertai rencana menabung untuk kalkulator menunjukkan Dimas ingin mengurangi pengeluaran makan siang.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "inference-l3-p02",
+      "prompt": "What can you infer about the weather?",
+      "choices": [
+        "It has been dry and sunny all week.",
+        "Strong wind and possibly rain are arriving.",
+        "It is midnight and everyone is asleep.",
+        "The afternoon is unusually hot and still."
+      ],
+      "answer": 1,
+      "evidence": "cool air rushed in and the leaves on the mango tree outside were blowing sideways. Several neighbors hurried to pull their laundry",
+      "explanation": "Angin kencang, udara dingin, dan tetangga yang buru-buru mengangkat jemuran menandakan cuaca berangin kencang dan berpotensi hujan.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "inference-l3-p03",
+      "prompt": "What is most likely true about the bakery's cheese bread?",
+      "choices": [
+        "It was too expensive for local shoppers.",
+        "The bakers forgot to turn on the oven.",
+        "It is extremely popular with customers.",
+        "The shop plans to stop making cheese bread."
+      ],
+      "answer": 2,
+      "evidence": "nearly empty by 10:00 a.m., even though the shop had baked twice its usual batch",
+      "explanation": "Meskipun sudah memanggang dua kali lipat, roti keju hampir habis pukul 10 pagi dan antrean masih panjang—menandakan roti itu sangat laris.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "inference-l3-p04",
+      "prompt": "How did Tono probably feel while waiting for the bus?",
+      "choices": [
+        "Relaxed because he had plenty of time",
+        "Disappointed that the bus was blue",
+        "Excited to take a long nap on the bus",
+        "Worried that he might be late for school"
+      ],
+      "answer": 3,
+      "evidence": "checked his watch three times while pacing",
+      "explanation": "Berulang kali melihat jam tangan dan langsung berlari menuju gerbang sekolah menunjukkan Tono cemas akan terlambat.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "inference-l3-p05",
+      "prompt": "What is probably true about Mother's plans?",
+      "choices": [
+        "She will be away from home until after noon.",
+        "She is giving the puppy to Aunt Dewi permanently.",
+        "She forgot to buy dog food this week.",
+        "The puppy only eats once a week."
+      ],
+      "answer": 0,
+      "evidence": "asked Aunt Dewi to check on the puppy at noon.",
+      "explanation": "Menyiapkan makanan, air, dan menitipkan pengecekan siang hari kepada Bibi Dewi menunjukkan Ibu akan pergi cukup lama.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "inference-l3-p06",
+      "prompt": "What is Sari most likely preparing to do?",
+      "choices": [
+        "Call a friend on her phone",
+        "Focus on writing an English assignment",
+        "Clean the kitchen table before dinner",
+        "Draw pictures for an art contest"
+      ],
+      "answer": 1,
+      "evidence": "with a dictionary, three sharpened pencils, and her English notebook open to a blank page. She turned off her phone and placed it in another room.",
+      "explanation": "Kamus, pensil, buku bahasa Inggris, dan menjauhkan ponsel menunjukkan Sari bersiap belajar atau menulis tugas dengan fokus.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "inference-l3-p07",
+      "prompt": "What was probably happening in the classroom?",
+      "choices": [
+        "The students were having a debate.",
+        "The class was watching a funny video.",
+        "The students were taking a quiet test or writing assignment.",
+        "Everyone had already left for break time."
+      ],
+      "answer": 2,
+      "evidence": "Every student was staring down at a sheet of paper, and the only sound was the scratching of pencils.",
+      "explanation": "Suasana hening dengan semua siswa menunduk menulis di kertas menunjukkan mereka sedang mengerjakan ujian atau tugas tertulis.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "inference-l3-p08",
+      "prompt": "What can be inferred about Agus's performance?",
+      "choices": [
+        "Agus refused to shake hands with the other team.",
+        "The coach was angry that Agus played.",
+        "Agus's team won the championship easily.",
+        "The coach was proud of Agus's effort despite the close loss."
+      ],
+      "answer": 3,
+      "evidence": "Even though Agus's team lost by two points, the coach patted Agus on the back and smiled",
+      "explanation": "Menepuk bahu dan tersenyum setelah kalah tipis menunjukkan pelatih menghargai usaha Agus di lapangan.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "inference-l3-p09",
+      "prompt": "Why did Maya probably put the green jacket back?",
+      "choices": [
+        "She thought the jacket was too expensive.",
+        "The jacket was too small for her.",
+        "She did not like the color green.",
+        "The shop was closing in five minutes."
+      ],
+      "answer": 0,
+      "evidence": "checked the price tag, and quietly hung it back on the rack. Then she walked over to the table marked '50% Off'.",
+      "explanation": "Melihat label harga lalu langsung menuju meja diskon 50% menandakan harga jaket itu melebihi anggaran Maya.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "inference-l3-p10",
+      "prompt": "What probably happened just before this?",
+      "choices": [
+        "Someone mopped the living room floor.",
+        "Tito ran inside from the muddy garden and got on the sofa.",
+        "A cat climbed through the bedroom window.",
+        "Tito had a bath in the bathroom."
+      ],
+      "answer": 1,
+      "evidence": "muddy paw prints leading from the open garden door straight to the living room sofa, where Tito the dog was",
+      "explanation": "Jejak kaki berlumpur dari pintu taman langsung menuju sofa tempat Tito berada menunjukkan Tito baru saja masuk dari luar dan naik ke sofa.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "inference-l3-p11",
+      "prompt": "What can we infer about the school show?",
+      "choices": [
+        "Very few students knew about the show.",
+        "The show was cancelled because of rain.",
+        "More people attended than the hall seats could hold.",
+        "The performers arrived ten minutes late."
+      ],
+      "answer": 2,
+      "evidence": "Every seat in the school hall was taken ten minutes before the show began. Latecomers had to stand along the back wall",
+      "explanation": "Kursi penuh sebelum acara mulai dan harus menambah kursi lipat menunjukkan penonton jauh lebih banyak dari kapasitas kursi yang ada.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "inference-l3-p12",
+      "prompt": "What is Lina probably making?",
+      "choices": [
+        "A birthday invitation for her sister",
+        "A science model of a bird",
+        "Decorations for a school sports day",
+        "A handmade gift for a sick teacher"
+      ],
+      "answer": 3,
+      "evidence": "folded paper cranes, rolls of colored tape, and a small sign reading 'Get Well Soon, Pak Budi'.",
+      "explanation": "Tulisan 'Get Well Soon, Pak Budi' bersama kerajinan kertas menunjukkan Lina membuat hadiah untuk guru yang sedang sakit.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "inference-l3-p13",
+      "prompt": "How did Arif most likely feel?",
+      "choices": [
+        "Very thirsty and tired from the heat",
+        "Cold and shivering from the wind",
+        "Eager to race another ten kilometers",
+        "Disappointed that the mango tree had no fruit"
+      ],
+      "answer": 0,
+      "evidence": "riding his bicycle for an hour under the midday sun, Arif drank two glasses of water in a row",
+      "explanation": "Bersepeda sejam di terik siang lalu langsung minum dua gelas air menunjukkan Arif sangat haus dan kelelahan.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "inference-l3-p14",
+      "prompt": "What can Nadia infer?",
+      "choices": [
+        "Her brother bought a new toothbrush.",
+        "Her brother had not brushed his teeth yet.",
+        "The bathroom water was turned off all day.",
+        "Her brother brushed his teeth twice."
+      ],
+      "answer": 1,
+      "evidence": "little brother's toothbrush was completely dry at 8:30 p.m., even though he was already wearing his pajamas",
+      "explanation": "Sikat gigi yang benar-benar kering menjelang tidur menunjukkan adiknya belum menggosok gigi.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "inference-l3-p15",
+      "prompt": "What might be happening at the bookshop?",
+      "choices": [
+        "The shop is giving away all its books for free.",
+        "A fire just damaged the bookshelves.",
+        "The shop may be changing its schedule, renovating, or moving.",
+        "Customers are reading inside the boxes."
+      ],
+      "answer": 2,
+      "evidence": "had a faded piece of paper taped over the old hours, and boxes of books were stacked neatly",
+      "explanation": "Jam buka lama yang ditutup kertas dan buku-buku yang sudah dikemas dalam kotak mengindikasikan toko sedang mengubah jadwal, merenovasi, atau pindah.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "inference-l3-p16",
+      "prompt": "What can we infer about Kevin's essay?",
+      "choices": [
+        "He forgot to include any examples.",
+        "The teacher asked him to rewrite the whole essay.",
+        "He submitted the essay after the deadline.",
+        "The teacher was pleased with his work."
+      ],
+      "answer": 3,
+      "evidence": "three green checkmarks and a note saying, 'Clear examples—keep this up!'",
+      "explanation": "Tanda centang hijau dan komentar pujian ('keep this up!') menunjukkan guru puas dengan esai Kevin.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "inference-l3-p17",
+      "prompt": "What can you infer about the place or time?",
+      "choices": [
+        "The air was very cold.",
+        "The terminal was filled with smoke from a fire.",
+        "It was noon on a hot summer day.",
+        "People were waiting for a boat."
+      ],
+      "answer": 0,
+      "evidence": "wearing thick jackets, and small clouds of white mist appeared whenever people spoke.",
+      "explanation": "Jaket tebal dan napas yang tampak seperti kabut putih hanya terjadi saat suhu udara sangat dingin.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "inference-l3-p18",
+      "prompt": "How does Mrs. Laila choose tomatoes?",
+      "choices": [
+        "She buys the softest ones she can find.",
+        "She checks freshness carefully and avoids damaged ones.",
+        "She picks tomatoes without looking at them.",
+        "She only buys green, unripe tomatoes."
+      ],
+      "answer": 1,
+      "evidence": "smelled the stems, and smiled before putting them in her basket. She put two soft, bruised ones back",
+      "explanation": "Mencium tangkai tomat dan mengembalikan yang memar menunjukkan Bu Laila teliti memilih tomat yang segar dan utuh.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "inference-l3-p19",
+      "prompt": "What is true about Grandpa?",
+      "choices": [
+        "He is reading the newspaper carefully.",
+        "He is annoyed by the noisy scooters.",
+        "He fell asleep despite the street noise.",
+        "He is riding a scooter outside."
+      ],
+      "answer": 2,
+      "evidence": "with his newspaper open, snoring softly.",
+      "explanation": "Mendengkur pelan dengan koran terbuka di tengah suara bising menunjukkan Kakek sudah tertidur.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "inference-l3-p20",
+      "prompt": "What can be inferred about the family?",
+      "choices": [
+        "They never eat dinner at home.",
+        "This was the first time the lights ever went out.",
+        "They prefer eating in complete darkness.",
+        "They were prepared for a power outage."
+      ],
+      "answer": 3,
+      "evidence": "nobody panicked. Dad immediately reached into the kitchen drawer and pulled out two flashlights with fresh batteries.",
+      "explanation": "Tidak panik dan langsung mengambil senter berbaterai baru dari laci menunjukkan keluarga itu sudah siap menghadapi mati lampu.",
+      "skill": "Making Inferences"
+    }
+  ]
+}

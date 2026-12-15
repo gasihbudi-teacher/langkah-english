@@ -1,0 +1,429 @@
+{
+  "id": "text-information-l3",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "information-l3-p01",
+      "title": "Text 01",
+      "text": "Students may borrow up to three books at a time for one week. However, dictionaries and encyclopedias must remain inside the library. Students who need more time may renew their borrowed books once at the front desk."
+    },
+    {
+      "id": "information-l3-p02",
+      "title": "Text 02",
+      "text": "The city ferry runs every thirty minutes from 6:00 a.m. until 8:00 p.m. on weekdays. On Sundays and public holidays, the first boat leaves at 7:30 a.m. Passengers with bicycles pay no extra fee."
+    },
+    {
+      "id": "information-l3-p03",
+      "title": "Text 03",
+      "text": "Greenfield Swimming Pool offers morning lessons for children aged 7 to 12 on Tuesdays and Thursdays. Registration includes a swim cap, though learners must bring their own goggles and towel."
+    },
+    {
+      "id": "information-l3-p04",
+      "title": "Text 04",
+      "text": "To join the school photography contest, submit one printed photo taken in the last three months. Digital filters that only adjust brightness are fine, but adding or removing objects is not allowed."
+    },
+    {
+      "id": "information-l3-p05",
+      "title": "Text 05",
+      "text": "Bima's café serves hot soup only until 2:00 p.m., while sandwiches and fruit salads are available all day until closing at 9:00 p.m. On Fridays, the café stays open an hour later."
+    },
+    {
+      "id": "information-l3-p06",
+      "title": "Text 06",
+      "text": "When planting basil seeds indoors, place the pot on a sunny windowsill that receives at least four hours of direct light daily. Water only when the top layer of soil feels dry to the touch."
+    },
+    {
+      "id": "information-l3-p07",
+      "title": "Text 07",
+      "text": "The train to Bogor stops at Depok and Citayam before reaching the final station. Express trains skip Citayam on weekday mornings to save eight minutes for office commuters."
+    },
+    {
+      "id": "information-l3-p08",
+      "title": "Text 08",
+      "text": "Students joining the Saturday hiking trip must wear closed-toe shoes and bring at least one liter of water. Sandals are unsafe on rocky trails, and lunch will be provided at the rest shelter."
+    },
+    {
+      "id": "information-l3-p09",
+      "title": "Text 09",
+      "text": "Mrs. Sari's bookshop gives a ten percent discount to students who show a valid school card. However, the discount does not apply to magazines or items already on sale."
+    },
+    {
+      "id": "information-l3-p10",
+      "title": "Text 10",
+      "text": "Our school clinic keeps records of students' allergies and emergency phone numbers. Parents are asked to update these details whenever they change their phone number or home address."
+    },
+    {
+      "id": "information-l3-p11",
+      "title": "Text 11",
+      "text": "At the science museum, the planetarium show lasts forty minutes and starts on the hour from 10:00 a.m. to 4:00 p.m. Because seats are limited, visitors must collect a free time ticket at the desk."
+    },
+    {
+      "id": "information-l3-p12",
+      "title": "Text 12",
+      "text": "To keep fresh strawberries longer in the fridge, wait to wash them until right before eating. Moisture left on the skin causes berries to spoil much faster."
+    },
+    {
+      "id": "information-l3-p13",
+      "title": "Text 13",
+      "text": "The English Debate Club meets in Room 204 every Wednesday after school, except during exam weeks. New members can observe two sessions before deciding whether to sign up."
+    },
+    {
+      "id": "information-l3-p14",
+      "title": "Text 14",
+      "text": "A solar garden lamp charges its small battery using sunlight during the day. At dusk, a light sensor switches the bulb on automatically, and it stays lit for about eight hours."
+    },
+    {
+      "id": "information-l3-p15",
+      "title": "Text 15",
+      "text": "During the school book fair, hardcover novels cost 60,000 rupiah, while paperbacks cost 35,000 rupiah. Anyone buying two paperbacks gets a free bookmark."
+    },
+    {
+      "id": "information-l3-p16",
+      "title": "Text 16",
+      "text": "City Park rents single bikes for 15,000 rupiah per hour and tandem bikes for two riders at 25,000 rupiah per hour. Helmets are provided free with every rental."
+    },
+    {
+      "id": "information-l3-p17",
+      "title": "Text 17",
+      "text": "Rafi's neighborhood collects sorted recyclables every Tuesday morning. Clean paper and cardboard go in blue bags, while plastic bottles go in yellow bags. Glass jars must be taken to the market drop-off bin."
+    },
+    {
+      "id": "information-l3-p18",
+      "title": "Text 18",
+      "text": "When writing a password, avoid using your birthday or pet's name, as those are easy to guess. Combining three unrelated words with a number creates a password that is both memorable and harder to crack."
+    },
+    {
+      "id": "information-l3-p19",
+      "title": "Text 19",
+      "text": "The school art exhibition opens on Friday at 3:00 p.m. in the main hall. Parents are welcome on Friday afternoon and all day Saturday, while Sunday is reserved for cleaning up the displays."
+    },
+    {
+      "id": "information-l3-p20",
+      "title": "Text 20",
+      "text": "Before freezing cooked soup in a glass container, let the soup cool to room temperature and leave two centimeters of empty space at the top. Liquid expands when it freezes and can crack a full jar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "information-l3-p01",
+      "prompt": "Which statement is true according to the text?",
+      "choices": [
+        "Students can extend the borrowing period for eligible books once.",
+        "Students are allowed to take dictionaries home for one week.",
+        "Each student may borrow four books at a time.",
+        "Books can only be renewed through an online form."
+      ],
+      "answer": 0,
+      "evidence": "Students who need more time may renew their borrowed books once at the front desk.",
+      "explanation": "'Extend the borrowing period once' adalah parafrase tepat dari 'renew their borrowed books once'. Kamus tidak boleh dibawa pulang dan batas buku adalah tiga.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "information-l3-p02",
+      "prompt": "What does the text say about Sunday ferry service?",
+      "choices": [
+        "The ferry starts operating at 6:00 a.m.",
+        "The first boat departs at 7:30 a.m.",
+        "Bicycles are not permitted on Sundays.",
+        "The ferry runs every fifteen minutes."
+      ],
+      "answer": 1,
+      "evidence": "On Sundays and public holidays, the first boat leaves at 7:30 a.m.",
+      "explanation": "Jam 6:00 pagi berlaku pada hari kerja, sedangkan pada hari Minggu dan libur nasional kapal pertama berangkat pukul 7:30 pagi.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "information-l3-p03",
+      "prompt": "Which item is included when you register for the lessons?",
+      "choices": [
+        "A pair of goggles",
+        "A large towel",
+        "A swim cap",
+        "A swimming suit"
+      ],
+      "answer": 2,
+      "evidence": "Registration includes a swim cap, though learners must bring their own goggles and towel.",
+      "explanation": "Pendaftaran sudah mencakup topi renang ('swim cap'), sedangkan kacamata renang dan handuk harus dibawa sendiri.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "information-l3-p04",
+      "prompt": "Which rule applies to the photography contest?",
+      "choices": [
+        "Participants must submit three printed photos.",
+        "Photos taken two years ago are accepted.",
+        "All brightness adjustments are forbidden.",
+        "Adding or removing objects in the photo is prohibited."
+      ],
+      "answer": 3,
+      "evidence": "Digital filters that only adjust brightness are fine, but adding or removing objects is not allowed.",
+      "explanation": "Mengubah kecerahan diperbolehkan, tetapi menambah atau menghapus objek tidak diizinkan.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "information-l3-p05",
+      "prompt": "What can a customer order at 4:00 p.m.?",
+      "choices": [
+        "Sandwiches and fruit salads",
+        "Hot soup and sandwiches",
+        "Only hot soup",
+        "Nothing, because the café closes at 2:00 p.m."
+      ],
+      "answer": 0,
+      "evidence": "serves hot soup only until 2:00 p.m., while sandwiches and fruit salads are available all day until closing",
+      "explanation": "Sup panas hanya tersedia sampai pukul 14.00, jadi pada pukul 16.00 pelanggan hanya bisa memesan roti lapis dan salad buah.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "information-l3-p06",
+      "prompt": "According to the instructions, when should you water the basil?",
+      "choices": [
+        "Every four hours during the day",
+        "When the top of the soil feels dry",
+        "Right after placing the pot in the shade",
+        "Twice every morning regardless of soil moisture"
+      ],
+      "answer": 1,
+      "evidence": "Water only when the top layer of soil feels dry to the touch.",
+      "explanation": "Teks menyatakan penyiraman dilakukan hanya ketika lapisan atas tanah terasa kering saat disentuh.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "information-l3-p07",
+      "prompt": "Which statement is correct about weekday morning express trains?",
+      "choices": [
+        "They stop at Citayam for eight minutes.",
+        "They do not go all the way to Bogor.",
+        "They pass Citayam without stopping.",
+        "They run only on weekends."
+      ],
+      "answer": 2,
+      "evidence": "Express trains skip Citayam on weekday mornings to save eight minutes for office commuters.",
+      "explanation": "Kereta ekspres pagi hari kerja melewati ('skip') Stasiun Citayam untuk menghemat delapan menit.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "information-l3-p08",
+      "prompt": "What do students NOT need to bring themselves?",
+      "choices": [
+        "Closed-toe shoes",
+        "One liter of water",
+        "Protection for their feet",
+        "Their own lunch"
+      ],
+      "answer": 3,
+      "evidence": "lunch will be provided at the rest shelter.",
+      "explanation": "Sepatu tertutup dan minimal satu liter air wajib dibawa, sedangkan makan siang sudah disediakan di tempat peristirahatan.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "information-l3-p09",
+      "prompt": "When can a student receive the ten percent discount?",
+      "choices": [
+        "When buying a full-price novel with a valid school card",
+        "When buying a discounted dictionary",
+        "When buying a weekly magazine with a school card",
+        "When shopping without any school card"
+      ],
+      "answer": 0,
+      "evidence": "gives a ten percent discount to students who show a valid school card. However, the discount does not apply to magazines or items already on sale.",
+      "explanation": "Diskon berlaku dengan kartu pelajar yang sah, tetapi tidak berlaku untuk majalah atau barang yang sudah didiskon.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "information-l3-p10",
+      "prompt": "Who is asked to update the clinic records when contact details change?",
+      "choices": [
+        "School nurses",
+        "Parents",
+        "Class teachers",
+        "Bus drivers"
+      ],
+      "answer": 1,
+      "evidence": "Parents are asked to update these details whenever they change their phone number or home address.",
+      "explanation": "Teks secara langsung menyebutkan orang tua ('Parents') yang diminta memperbarui data saat nomor telepon atau alamat berubah.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "information-l3-p11",
+      "prompt": "What must visitors do to attend the planetarium show?",
+      "choices": [
+        "Arrive at 9:00 a.m. for the first show",
+        "Pay an extra ticket fee inside the hall",
+        "Pick up a free time ticket at the desk",
+        "Reserve seats forty minutes before closing"
+      ],
+      "answer": 2,
+      "evidence": "visitors must collect a free time ticket at the desk.",
+      "explanation": "Karena kursi terbatas, pengunjung harus mengambil tiket waktu gratis di meja layanan.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "information-l3-p12",
+      "prompt": "According to the text, what causes strawberries to spoil faster?",
+      "choices": [
+        "Keeping them in the fridge",
+        "Eating them right after washing",
+        "Buying them fresh from a market",
+        "Leaving moisture on their skin"
+      ],
+      "answer": 3,
+      "evidence": "Moisture left on the skin causes berries to spoil much faster.",
+      "explanation": "Kelembapan yang tersisa di kulit stroberi membuatnya lebih cepat membusuk.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "information-l3-p13",
+      "prompt": "Which statement is true about new members?",
+      "choices": [
+        "They may watch two meetings before registering.",
+        "They must sign up before attending their first meeting.",
+        "They meet every Wednesday including exam weeks.",
+        "They must give a speech on their first day."
+      ],
+      "answer": 0,
+      "evidence": "New members can observe two sessions before deciding whether to sign up.",
+      "explanation": "Anggota baru boleh mengamati ('observe') dua pertemuan terlebih dahulu sebelum memutuskan mendaftar.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "information-l3-p14",
+      "prompt": "What turns the solar garden lamp on at dusk?",
+      "choices": [
+        "A manual wall switch",
+        "A built-in light sensor",
+        "A timer set for eight minutes",
+        "Rainwater touching the battery"
+      ],
+      "answer": 1,
+      "evidence": "At dusk, a light sensor switches the bulb on automatically",
+      "explanation": "Teks menyatakan sensor cahaya ('a light sensor') yang menyalakan lampu secara otomatis saat senja.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "information-l3-p15",
+      "prompt": "How can a buyer get a free bookmark?",
+      "choices": [
+        "By buying one hardcover novel",
+        "By visiting the fair on the first day",
+        "By purchasing two paperback books",
+        "By spending 60,000 rupiah on any item"
+      ],
+      "answer": 2,
+      "evidence": "Anyone buying two paperbacks gets a free bookmark.",
+      "explanation": "Pembatas buku gratis diberikan khusus kepada pembeli yang membeli dua buku bersampul lunak ('two paperbacks').",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "information-l3-p16",
+      "prompt": "How much does it cost to rent a bike for two riders for one hour?",
+      "choices": [
+        "15,000 rupiah",
+        "30,000 rupiah",
+        "40,000 rupiah",
+        "25,000 rupiah"
+      ],
+      "answer": 3,
+      "evidence": "tandem bikes for two riders at 25,000 rupiah per hour.",
+      "explanation": "Sepeda tandem untuk dua pengendara bertarif 25.000 rupiah per jam.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "information-l3-p17",
+      "prompt": "Where should residents put glass jars?",
+      "choices": [
+        "At the market drop-off bin",
+        "Inside the blue bags",
+        "Inside the yellow bags",
+        "Beside the Tuesday paper pile"
+      ],
+      "answer": 0,
+      "evidence": "Glass jars must be taken to the market drop-off bin.",
+      "explanation": "Kantong biru untuk kertas/kardus, kantong kuning untuk botol plastik, sedangkan stoples kaca harus dibawa ke tempat pengumpulan di pasar.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "information-l3-p18",
+      "prompt": "What does the text recommend for making a stronger password?",
+      "choices": [
+        "Using your pet's name and birth year",
+        "Joining three unrelated words with a number",
+        "Writing the password on a sticky note",
+        "Using a single short word"
+      ],
+      "answer": 1,
+      "evidence": "Combining three unrelated words with a number creates a password that is both memorable and harder to crack.",
+      "explanation": "Teks menyarankan menggabungkan tiga kata yang tidak berhubungan dengan sebuah angka agar kuat sekaligus mudah diingat.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "information-l3-p19",
+      "prompt": "When can parents visit the art exhibition?",
+      "choices": [
+        "Only on Friday morning",
+        "On Saturday and Sunday",
+        "On Friday afternoon and Saturday",
+        "Every day from Friday to Sunday"
+      ],
+      "answer": 2,
+      "evidence": "Parents are welcome on Friday afternoon and all day Saturday, while Sunday is reserved for cleaning up",
+      "explanation": "Orang tua dapat berkunjung pada Jumat sore dan sepanjang hari Sabtu; hari Minggu khusus untuk membereskan pameran.",
+      "skill": "Supporting Details"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "information-l3-p20",
+      "prompt": "Why should you leave empty space at the top of the jar?",
+      "choices": [
+        "To make the soup cool faster",
+        "To allow space for adding spices later",
+        "To keep the lid from getting wet",
+        "Because liquid expands as it freezes and could crack the glass"
+      ],
+      "answer": 3,
+      "evidence": "Liquid expands when it freezes and can crack a full jar.",
+      "explanation": "Cairan memuai saat membeku, sehingga wadah yang terisi penuh berisiko retak.",
+      "skill": "Supporting Details"
+    }
+  ]
+}
