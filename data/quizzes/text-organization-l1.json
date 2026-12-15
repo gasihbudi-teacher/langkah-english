@@ -1,0 +1,429 @@
+{
+  "id": "text-organization-l1",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "organization-l1-p01",
+      "title": "Text 01",
+      "text": "First, peel the banana. Next, cut it into slices. Finally, put the slices on your toast."
+    },
+    {
+      "id": "organization-l1-p02",
+      "title": "Text 02",
+      "text": "It is raining hard today, so the children play board games inside the house."
+    },
+    {
+      "id": "organization-l1-p03",
+      "title": "Text 03",
+      "text": "Tia wakes up at six. Then she brushes her teeth. After that, she eats breakfast."
+    },
+    {
+      "id": "organization-l1-p04",
+      "title": "Text 04",
+      "text": "I like sweet fruit. For example, I eat mangoes and ripe bananas every week."
+    },
+    {
+      "id": "organization-l1-p05",
+      "title": "Text 05",
+      "text": "Put soap on your wet hands. Rub them together. Then rinse with clean water."
+    },
+    {
+      "id": "organization-l1-p06",
+      "title": "Text 06",
+      "text": "Rudi forgot his umbrella, so his jacket got wet on the way home."
+    },
+    {
+      "id": "organization-l1-p07",
+      "title": "Text 07",
+      "text": "Our school has a small garden. In addition, there is a fish pond near the gate."
+    },
+    {
+      "id": "organization-l1-p08",
+      "title": "Text 08",
+      "text": "Dina wants to buy a pen, but the shop is closed."
+    },
+    {
+      "id": "organization-l1-p09",
+      "title": "Text 09",
+      "text": "First, put tea leaves in a cup. Next, pour hot water. Wait three minutes before drinking."
+    },
+    {
+      "id": "organization-l1-p10",
+      "title": "Text 10",
+      "text": "Keep your desk tidy. Put your books in a stack and place your pencils in a cup."
+    },
+    {
+      "id": "organization-l1-p11",
+      "title": "Text 11",
+      "text": "Edo studied hard for the spelling test. As a result, he got a high score."
+    },
+    {
+      "id": "organization-l1-p12",
+      "title": "Text 12",
+      "text": "I have two pets at home. One is a white cat, and the other is a small bird."
+    },
+    {
+      "id": "organization-l1-p13",
+      "title": "Text 13",
+      "text": "Look left and right before you cross the street. Then walk across carefully."
+    },
+    {
+      "id": "organization-l1-p14",
+      "title": "Text 14",
+      "text": "The bus was late because the road was very busy."
+    },
+    {
+      "id": "organization-l1-p15",
+      "title": "Text 15",
+      "text": "My bag is blue. Also, it has two side pockets for water bottles."
+    },
+    {
+      "id": "organization-l1-p16",
+      "title": "Text 16",
+      "text": "First, plant the seed in soil. Water it gently. Soon a small green shoot will appear."
+    },
+    {
+      "id": "organization-l1-p17",
+      "title": "Text 17",
+      "text": "We wanted to walk to the park, but it started to rain, so we stayed home."
+    },
+    {
+      "id": "organization-l1-p18",
+      "title": "Text 18",
+      "text": "Read the title first. Next, look at the pictures. Finally, read the whole story."
+    },
+    {
+      "id": "organization-l1-p19",
+      "title": "Text 19",
+      "text": "Lina was hungry, so she made a cheese sandwich."
+    },
+    {
+      "id": "organization-l1-p20",
+      "title": "Text 20",
+      "text": "Dogs are friendly pets. However, they need daily walks outside."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "organization-l1-p01",
+      "prompt": "What should you do second?",
+      "choices": [
+        "Cut the banana into slices",
+        "Peel the banana",
+        "Eat the toast",
+        "Wash the knife"
+      ],
+      "answer": 0,
+      "evidence": "First, peel the banana. Next, cut it into slices.",
+      "explanation": "Kata urutan 'First' menunjukkan langkah pertama (mengupas), dan 'Next' menunjukkan langkah kedua (memotong pisang).",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "organization-l1-p02",
+      "prompt": "Why do the children play inside?",
+      "choices": [
+        "They do not have a ball",
+        "It is raining hard outside",
+        "The house is very small",
+        "They want to sleep"
+      ],
+      "answer": 1,
+      "evidence": "It is raining hard today, so the children play board games inside the house.",
+      "explanation": "Kata hubung 'so' menunjukkan akibat: hujan deras menjadi alasan anak-anak bermain di dalam rumah.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "organization-l1-p03",
+      "prompt": "What does Tia do right after she brushes her teeth?",
+      "choices": [
+        "She goes to bed",
+        "She wakes up",
+        "She eats breakfast",
+        "She walks to school"
+      ],
+      "answer": 2,
+      "evidence": "Then she brushes her teeth. After that, she eats breakfast.",
+      "explanation": "Penanda urutan 'After that' menunjukkan kegiatan tepat setelah menggosok gigi adalah sarapan.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "organization-l1-p04",
+      "prompt": "What does the second sentence do?",
+      "choices": [
+        "It asks a question",
+        "It tells the time",
+        "It gives a rule",
+        "It gives examples of sweet fruit"
+      ],
+      "answer": 3,
+      "evidence": "For example, I eat mangoes and ripe bananas every week.",
+      "explanation": "Frasa 'For example' menunjukkan bahwa kalimat kedua berfungsi memberi contoh buah manis yang disukai penulis.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "organization-l1-p05",
+      "prompt": "Which step comes first?",
+      "choices": [
+        "Put soap on your wet hands",
+        "Rinse with clean water",
+        "Dry your hands with a towel",
+        "Turn off the light"
+      ],
+      "answer": 0,
+      "evidence": "Put soap on your wet hands. Rub them together. Then rinse with clean water.",
+      "explanation": "Langkah yang ditulis paling awal adalah memberi sabun pada tangan yang basah, baru menggosok dan membilasnya.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "organization-l1-p06",
+      "prompt": "How are the two parts of the sentence connected?",
+      "choices": [
+        "They show two different days",
+        "Forgetting the umbrella caused his jacket to get wet",
+        "His jacket helped him stay dry",
+        "He bought a new umbrella"
+      ],
+      "answer": 1,
+      "evidence": "Rudi forgot his umbrella, so his jacket got wet on the way home.",
+      "explanation": "Kata 'so' menghubungkan sebab (lupa payung) dengan akibatnya (jaketnya basah).",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "organization-l1-p07",
+      "prompt": "Why does the writer use 'In addition'?",
+      "choices": [
+        "To show a problem",
+        "To end the story",
+        "To add another feature of the school",
+        "To give a reason"
+      ],
+      "answer": 2,
+      "evidence": "In addition, there is a fish pond near the gate.",
+      "explanation": "'In addition' berarti 'selain itu', yang dipakai untuk menambahkan informasi lain tentang fasilitas sekolah.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "organization-l1-p08",
+      "prompt": "What does the word 'but' show here?",
+      "choices": [
+        "Time order",
+        "A list of items",
+        "The same idea",
+        "A contrast or problem"
+      ],
+      "answer": 3,
+      "evidence": "Dina wants to buy a pen, but the shop is closed.",
+      "explanation": "Kata 'but' menunjukkan pertentangan antara keinginan Dina (membeli pulpen) dan kenyataan (toko tutup).",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "organization-l1-p09",
+      "prompt": "What happens last?",
+      "choices": [
+        "You wait three minutes before drinking",
+        "You wash the cup",
+        "You buy tea leaves",
+        "You boil cold milk"
+      ],
+      "answer": 0,
+      "evidence": "Next, pour hot water. Wait three minutes before drinking.",
+      "explanation": "Setelah menuang air panas, langkah terakhir sebelum minum adalah menunggu tiga menit.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "organization-l1-p10",
+      "prompt": "How does the second sentence support the first one?",
+      "choices": [
+        "It asks where the books are",
+        "It shows how to keep the desk tidy",
+        "It says the desk is broken",
+        "It tells a story about a friend"
+      ],
+      "answer": 1,
+      "evidence": "Keep your desk tidy. Put your books in a stack and place your pencils in a cup.",
+      "explanation": "Kalimat kedua menjelaskan cara nyata untuk menjaga meja tetap rapi.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "organization-l1-p11",
+      "prompt": "What does 'As a result' introduce?",
+      "choices": [
+        "The time of the test",
+        "The name of the teacher",
+        "The outcome of studying hard",
+        "A new question"
+      ],
+      "answer": 2,
+      "evidence": "As a result, he got a high score.",
+      "explanation": "'As a result' berarti 'akibatnya/hasilnya', yang memperkenalkan hasil dari belajar giat.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "organization-l1-p12",
+      "prompt": "What does the second sentence do?",
+      "choices": [
+        "It changes the topic",
+        "It asks for pet food",
+        "It gives a warning",
+        "It names the two pets"
+      ],
+      "answer": 3,
+      "evidence": "One is a white cat, and the other is a small bird.",
+      "explanation": "Kalimat pertama menyebut jumlah hewan peliharaan (dua), lalu kalimat kedua merinci kedua hewan tersebut.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "organization-l1-p13",
+      "prompt": "When should you look left and right?",
+      "choices": [
+        "Before you cross the street",
+        "After you reach the other side",
+        "While you are running",
+        "Only at night"
+      ],
+      "answer": 0,
+      "evidence": "Look left and right before you cross the street.",
+      "explanation": "Kata 'before' menunjukkan tindakan melihat ke kiri dan kanan dilakukan sebelum menyeberang.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "organization-l1-p14",
+      "prompt": "What was the cause of the bus being late?",
+      "choices": [
+        "The driver was tired",
+        "The road was very busy",
+        "It was Sunday",
+        "Nobody waited at the stop"
+      ],
+      "answer": 1,
+      "evidence": "The bus was late because the road was very busy.",
+      "explanation": "Kata 'because' memperkenalkan penyebab bus terlambat, yaitu jalanan sangat ramai.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "organization-l1-p15",
+      "prompt": "Why does the writer use 'Also'?",
+      "choices": [
+        "To show a mistake",
+        "To give an opposite idea",
+        "To add another detail about the bag",
+        "To ask a question"
+      ],
+      "answer": 2,
+      "evidence": "Also, it has two side pockets for water bottles.",
+      "explanation": "Kata 'Also' digunakan untuk menambahkan detail lain tentang tas selain warnanya.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "organization-l1-p16",
+      "prompt": "Which happens last?",
+      "choices": [
+        "Putting the seed in soil",
+        "Buying a flowerpot",
+        "Watering the seed",
+        "A small green shoot appears"
+      ],
+      "answer": 3,
+      "evidence": "Water it gently. Soon a small green shoot will appear.",
+      "explanation": "Setelah benih ditanam dan disiram, hal yang terjadi terakhir adalah munculnya tunas hijau kecil.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "organization-l1-p17",
+      "prompt": "Why did they stay home?",
+      "choices": [
+        "It started to rain",
+        "The park was too far",
+        "They finished walking",
+        "It was already dark"
+      ],
+      "answer": 0,
+      "evidence": "it started to rain, so we stayed home.",
+      "explanation": "Hujan mulai turun ('it started to rain') menjadi penyebab mereka tetap di rumah ('so we stayed home').",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "organization-l1-p18",
+      "prompt": "What is the purpose of this short text?",
+      "choices": [
+        "To tell a funny story",
+        "To give steps for reading a story in order",
+        "To describe a library",
+        "To sell a storybook"
+      ],
+      "answer": 1,
+      "evidence": "Read the title first. Next, look at the pictures. Finally, read the whole story.",
+      "explanation": "Urutan 'first', 'Next', dan 'Finally' menyusun teks ini sebagai langkah-langkah berurutan untuk membaca cerita.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "organization-l1-p19",
+      "prompt": "What happened first?",
+      "choices": [
+        "Lina washed her plate",
+        "Lina ate the cheese",
+        "Lina felt hungry",
+        "Lina bought bread"
+      ],
+      "answer": 2,
+      "evidence": "Lina was hungry, so she made a cheese sandwich.",
+      "explanation": "Rasa lapar terjadi lebih dulu dan mendorong Lina membuat roti lapis keju.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "organization-l1-p20",
+      "prompt": "What does 'However' do in the second sentence?",
+      "choices": [
+        "It repeats the first sentence",
+        "It names three dog breeds",
+        "It gives an example of a walk",
+        "It adds an important requirement or contrast"
+      ],
+      "answer": 3,
+      "evidence": "Dogs are friendly pets. However, they need daily walks outside.",
+      "explanation": "Kata 'However' (namun) memperkenalkan hal penting yang perlu diperhatikan meskipun anjing ramah.",
+      "skill": "Text Organization"
+    }
+  ]
+}

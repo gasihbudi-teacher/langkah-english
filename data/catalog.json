@@ -361,6 +361,138 @@
       "examFormat": "sample"
     },
     {
+      "id": "text-words-references-l1",
+      "title": "Makna Kata dan Rujukan — Level 1 (Dasar / Pre-A1)",
+      "description": "20 soal tanpa batas waktu untuk mengenali rujukan kata ganti sederhana dan makna kata dari petunjuk langsung.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "words-references",
+          "level": 1
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Vocabulary in Context",
+        "Reference Questions"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "makna kata dan rujukan",
+        "vocabulary in context",
+        "reference questions",
+        "pre-a1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-words-references-l1.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-words-references-l2",
+      "title": "Makna Kata dan Rujukan — Level 2 (Pemula / A1)",
+      "description": "20 soal tanpa batas waktu untuk menentukan rujukan kata antar kalimat dan makna kata dari konteks bacaan pendek.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "words-references",
+          "level": 2
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Vocabulary in Context",
+        "Reference Questions"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "makna kata dan rujukan",
+        "vocabulary in context",
+        "reference questions",
+        "a1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-words-references-l2.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-organization-l1",
+      "title": "Struktur dan Hubungan Ide — Level 1 (Dasar / Pre-A1)",
+      "description": "20 soal tanpa batas waktu untuk mengenali urutan langkah sederhana serta hubungan sebab-akibat dan contoh dalam teks pendek.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "organization",
+          "level": 1
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Text Organization",
+        "Sequence and Logical Relationships"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "struktur dan hubungan ide",
+        "text organization",
+        "sequence",
+        "pre-a1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-organization-l1.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-organization-l2",
+      "title": "Struktur dan Hubungan Ide — Level 2 (Pemula / A1)",
+      "description": "20 soal tanpa batas waktu untuk memahami urutan kejadian, fungsi kalimat, serta hubungan kontras dan sebab-akibat dalam teks pendek.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "organization",
+          "level": 2
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Text Organization",
+        "Sequence and Logical Relationships"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "struktur dan hubungan ide",
+        "text organization",
+        "sequence",
+        "a1",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-organization-l2.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
       "id": "grammar-foundations",
       "title": "Grammar foundations: five-question check",
       "description": "Cek pemahaman simple present dan subject–verb agreement dalam lima soal.",

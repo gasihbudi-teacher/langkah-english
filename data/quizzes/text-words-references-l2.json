@@ -1,0 +1,429 @@
+{
+  "id": "text-words-references-l2",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "words-references-l2-p01",
+      "title": "Text 01",
+      "text": "Nina lent Rafi a blue notebook yesterday. He returned it to her desk this morning before class started."
+    },
+    {
+      "id": "words-references-l2-p02",
+      "title": "Text 02",
+      "text": "Our science teacher asked us to bring reusable bottles. That way, we do not throw away plastic cups every day."
+    },
+    {
+      "id": "words-references-l2-p03",
+      "title": "Text 03",
+      "text": "The school garden has several herb plants, such as mint and basil. Students water them twice a week."
+    },
+    {
+      "id": "words-references-l2-p04",
+      "title": "Text 04",
+      "text": "Bagas was nervous before his first speech, so his hands shook a little. After the first sentence, he felt calmer."
+    },
+    {
+      "id": "words-references-l2-p05",
+      "title": "Text 05",
+      "text": "Rika and Sinta joined the school choir in July. Both of them practice every Friday afternoon in the music room."
+    },
+    {
+      "id": "words-references-l2-p06",
+      "title": "Text 06",
+      "text": "The path up the hill is steep, so hikers need to take small steps and rest often on the way up."
+    },
+    {
+      "id": "words-references-l2-p07",
+      "title": "Text 07",
+      "text": "Mr. Hadi gave the class a short reading task. He asked the students to finish it before the bell rang."
+    },
+    {
+      "id": "words-references-l2-p08",
+      "title": "Text 08",
+      "text": "Please do not leave your wet umbrella on the wooden floor. Put it in the metal stand near the entrance instead."
+    },
+    {
+      "id": "words-references-l2-p09",
+      "title": "Text 09",
+      "text": "The library received thirty new comic books on Monday. By Wednesday, students had already borrowed most of these."
+    },
+    {
+      "id": "words-references-l2-p10",
+      "title": "Text 10",
+      "text": "Tono is very punctual. He always arrives at school ten minutes before the morning bell rings."
+    },
+    {
+      "id": "words-references-l2-p11",
+      "title": "Text 11",
+      "text": "Dina bought fresh bananas at the market. She sliced them into a bowl of yogurt for breakfast."
+    },
+    {
+      "id": "words-references-l2-p12",
+      "title": "Text 12",
+      "text": "Because the room was crowded, there were no empty chairs left, and several guests had to stand near the wall."
+    },
+    {
+      "id": "words-references-l2-p13",
+      "title": "Text 13",
+      "text": "Our class visited the city museum last Saturday. The guide showed us old maps and explained how they were drawn."
+    },
+    {
+      "id": "words-references-l2-p14",
+      "title": "Text 14",
+      "text": "Don't throw that glass jar into the bin. Keep it, because we can use it as a container for pencils."
+    },
+    {
+      "id": "words-references-l2-p15",
+      "title": "Text 15",
+      "text": "Wulan wrote a thank-you note to her grandmother. She posted it at the post office after lunch."
+    },
+    {
+      "id": "words-references-l2-p16",
+      "title": "Text 16",
+      "text": "The instructions on the packet were brief, using only four short sentences, so everyone understood them quickly."
+    },
+    {
+      "id": "words-references-l2-p17",
+      "title": "Text 17",
+      "text": "There is a small café across from the station. My friends and I often meet there after school."
+    },
+    {
+      "id": "words-references-l2-p18",
+      "title": "Text 18",
+      "text": "Before painting the wall, cover the floor with old newspapers to protect it from drops of paint."
+    },
+    {
+      "id": "words-references-l2-p19",
+      "title": "Text 19",
+      "text": "Fajar found a lost wallet near the bike rack. He handed it to the school guard right away."
+    },
+    {
+      "id": "words-references-l2-p20",
+      "title": "Text 20",
+      "text": "The soup tasted bland at first, so Grandma added a pinch of salt and some pepper to give it more flavor."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "words-references-l2-p01",
+      "prompt": "What does the word 'it' refer to?",
+      "choices": [
+        "The blue notebook",
+        "Her desk",
+        "The morning class",
+        "Rafi's pen"
+      ],
+      "answer": 0,
+      "evidence": "Nina lent Rafi a blue notebook yesterday. He returned it to her desk this morning",
+      "explanation": "Benda yang dipinjamkan Nina dan dikembalikan Rafi ke meja Nina adalah 'a blue notebook', jadi 'it' merujuk pada buku catatan biru tersebut.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "words-references-l2-p02",
+      "prompt": "In this text, what does 'reusable' mean?",
+      "choices": [
+        "Easy to break after one use",
+        "Able to be used more than once",
+        "Sold only in the school canteen",
+        "Made out of paper"
+      ],
+      "answer": 1,
+      "evidence": "bring reusable bottles. That way, we do not throw away plastic cups every day.",
+      "explanation": "Karena tujuannya agar tidak membuang gelas plastik setiap hari, 'reusable' berarti dapat digunakan berulang kali.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "words-references-l2-p03",
+      "prompt": "What does 'them' refer to?",
+      "choices": [
+        "The students",
+        "The weeks",
+        "The herb plants",
+        "The garden tools"
+      ],
+      "answer": 2,
+      "evidence": "has several herb plants, such as mint and basil. Students water them twice a week.",
+      "explanation": "Yang disiram oleh siswa dua kali seminggu adalah tanaman herbal ('herb plants'), sehingga 'them' merujuk pada tanaman tersebut.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "words-references-l2-p04",
+      "prompt": "What does 'nervous' mean in this passage?",
+      "choices": [
+        "Bored with the topic",
+        "Angry at the audience",
+        "Sleepy from staying up late",
+        "Worried and slightly afraid"
+      ],
+      "answer": 3,
+      "evidence": "Bagas was nervous before his first speech, so his hands shook a little.",
+      "explanation": "Tangan yang sedikit gemetar sebelum pidato pertama dan kontras dengan 'felt calmer' menunjukkan 'nervous' berarti gugup/cemas.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "words-references-l2-p05",
+      "prompt": "Who does 'them' refer to?",
+      "choices": [
+        "Rika and Sinta",
+        "Friday afternoons",
+        "All students in the school",
+        "The music teachers"
+      ],
+      "answer": 0,
+      "evidence": "Rika and Sinta joined the school choir in July. Both of them practice every Friday",
+      "explanation": "Frasa 'Both of them' merujuk pada dua orang yang bergabung dengan paduan suara, yaitu Rika dan Sinta.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "words-references-l2-p06",
+      "prompt": "What does 'steep' most likely mean?",
+      "choices": [
+        "Completely flat and smooth",
+        "Rising sharply at a high angle",
+        "Covered in deep snow",
+        "Short and easy to cross"
+      ],
+      "answer": 1,
+      "evidence": "The path up the hill is steep, so hikers need to take small steps and rest often",
+      "explanation": "Jalur mendaki yang membuat pendaki harus melangkah kecil dan sering beristirahat menandakan jalan tersebut curam/terjal ('steep').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "words-references-l2-p07",
+      "prompt": "What does 'it' refer to?",
+      "choices": [
+        "The school bell",
+        "The classroom",
+        "The short reading task",
+        "Mr. Hadi's desk"
+      ],
+      "answer": 2,
+      "evidence": "gave the class a short reading task. He asked the students to finish it before the bell rang.",
+      "explanation": "Hal yang diminta untuk diselesaikan siswa sebelum bel berbunyi adalah tugas membaca singkat ('a short reading task').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "words-references-l2-p08",
+      "prompt": "What does 'entrance' mean?",
+      "choices": [
+        "A place to store old books",
+        "The roof of a building",
+        "A table inside the kitchen",
+        "The door or way into a place"
+      ],
+      "answer": 3,
+      "evidence": "Put it in the metal stand near the entrance instead.",
+      "explanation": "Rak payung biasanya diletakkan di dekat pintu masuk bangunan, dan kata 'entrance' memang berarti pintu masuk.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "words-references-l2-p09",
+      "prompt": "What does 'these' refer to?",
+      "choices": [
+        "The new comic books",
+        "The library shelves",
+        "The students",
+        "Monday and Wednesday"
+      ],
+      "answer": 0,
+      "evidence": "received thirty new comic books on Monday. By Wednesday, students had already borrowed most of these.",
+      "explanation": "Kata 'these' merujuk pada barang jamak yang dipinjam siswa, yaitu tiga puluh buku komik baru ('thirty new comic books').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "words-references-l2-p10",
+      "prompt": "What does 'punctual' mean?",
+      "choices": [
+        "Forgetting to bring books",
+        "Arriving on time, never late",
+        "Speaking loudly in class",
+        "Working only at night"
+      ],
+      "answer": 1,
+      "evidence": "He always arrives at school ten minutes before the morning bell rings.",
+      "explanation": "Selalu datang sepuluh menit sebelum bel berbunyi menjelaskan arti 'punctual', yaitu tepat waktu.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "words-references-l2-p11",
+      "prompt": "What does 'them' refer to?",
+      "choices": [
+        "The bowls",
+        "The markets",
+        "The fresh bananas",
+        "Breakfast spoons"
+      ],
+      "answer": 2,
+      "evidence": "Dina bought fresh bananas at the market. She sliced them into a bowl of yogurt",
+      "explanation": "Yang diiris Dina ke dalam mangkuk yoghurt adalah pisang segar ('fresh bananas').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "words-references-l2-p12",
+      "prompt": "What does 'crowded' mean?",
+      "choices": [
+        "Clean and newly painted",
+        "Dark because the lights were off",
+        "Quiet with only one person",
+        "Filled with too many people"
+      ],
+      "answer": 3,
+      "evidence": "Because the room was crowded, there were no empty chairs left, and several guests had to stand",
+      "explanation": "Tidak ada kursi kosong dan beberapa tamu harus berdiri menandakan ruangan penuh sesak oleh orang ('crowded').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "words-references-l2-p13",
+      "prompt": "What does 'they' refer to?",
+      "choices": [
+        "The old maps",
+        "The students",
+        "The city buses",
+        "The museum guides"
+      ],
+      "answer": 0,
+      "evidence": "The guide showed us old maps and explained how they were drawn.",
+      "explanation": "Kata ganti 'they' merujuk pada benda yang digambar ('were drawn'), yaitu peta-peta tua ('old maps').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "words-references-l2-p14",
+      "prompt": "What does 'container' mean in this text?",
+      "choices": [
+        "A sharp tool for cutting",
+        "Something used to hold things",
+        "A sticker with a name",
+        "A heavy wooden door"
+      ],
+      "answer": 1,
+      "evidence": "Keep it, because we can use it as a container for pencils.",
+      "explanation": "Stoples kaca dapat dipakai untuk menyimpan pensil, sehingga 'container' berarti wadah atau tempat menyimpan.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "words-references-l2-p15",
+      "prompt": "What does 'it' refer to?",
+      "choices": [
+        "The post office",
+        "Her lunch",
+        "The thank-you note",
+        "Her grandmother's house"
+      ],
+      "answer": 2,
+      "evidence": "Wulan wrote a thank-you note to her grandmother. She posted it at the post office",
+      "explanation": "Yang dikirimkan melalui kantor pos adalah catatan terima kasih yang ditulis Wulan ('a thank-you note').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "words-references-l2-p16",
+      "prompt": "What does 'brief' mean?",
+      "choices": [
+        "Hard to read",
+        "Written in another language",
+        "Full of small pictures",
+        "Short and using few words"
+      ],
+      "answer": 3,
+      "evidence": "were brief, using only four short sentences, so everyone understood them quickly.",
+      "explanation": "Frasa 'using only four short sentences' menjelaskan bahwa 'brief' berarti singkat dan padat.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "words-references-l2-p17",
+      "prompt": "What does 'there' refer to?",
+      "choices": [
+        "At the small café",
+        "Inside the station",
+        "At school",
+        "On the train"
+      ],
+      "answer": 0,
+      "evidence": "There is a small café across from the station. My friends and I often meet there",
+      "explanation": "Kata 'there' menunjuk pada tempat berkumpul yang baru disebut di kalimat pertama, yaitu kafe kecil ('a small café').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "words-references-l2-p18",
+      "prompt": "What does 'protect' mean here?",
+      "choices": [
+        "Wash with soap",
+        "Keep safe from harm or stains",
+        "Cut into small pieces",
+        "Paint with bright colors"
+      ],
+      "answer": 1,
+      "evidence": "cover the floor with old newspapers to protect it from drops of paint.",
+      "explanation": "Menutup lantai dengan koran bekas bertujuan melindunginya dari tetesan cat, jadi 'protect' berarti melindungi.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "words-references-l2-p19",
+      "prompt": "What does 'it' refer to?",
+      "choices": [
+        "The bike rack",
+        "His bicycle",
+        "The lost wallet",
+        "The school gate"
+      ],
+      "answer": 2,
+      "evidence": "Fajar found a lost wallet near the bike rack. He handed it to the school guard",
+      "explanation": "Barang temuan yang diserahkan Fajar kepada penjaga sekolah adalah dompet yang hilang ('a lost wallet').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "words-references-l2-p20",
+      "prompt": "What does 'bland' mean?",
+      "choices": [
+        "Too hot to eat",
+        "Very sweet",
+        "Bright green",
+        "Having very little taste"
+      ],
+      "answer": 3,
+      "evidence": "tasted bland at first, so Grandma added a pinch of salt and some pepper to give it more flavor.",
+      "explanation": "Nenek menambahkan garam dan lada untuk memberi lebih banyak rasa ('more flavor'), artinya awalnya sup terasa hambar ('bland').",
+      "skill": "Vocabulary in Context"
+    }
+  ]
+}

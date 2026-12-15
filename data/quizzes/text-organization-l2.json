@@ -1,0 +1,429 @@
+{
+  "id": "text-organization-l2",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "organization-l2-p01",
+      "title": "Text 01",
+      "text": "Every morning, Sari packs her bag before breakfast. After eating, she checks her timetable once more and leaves for the bus stop at six-thirty."
+    },
+    {
+      "id": "organization-l2-p02",
+      "title": "Text 02",
+      "text": "Many students enjoy reading comics at break time. For instance, graphic novels about science are very popular in our school library this term."
+    },
+    {
+      "id": "organization-l2-p03",
+      "title": "Text 03",
+      "text": "The football field was muddy after heavy rain. Therefore, the PE teacher moved the class to the indoor gym for badminton practice."
+    },
+    {
+      "id": "organization-l2-p04",
+      "title": "Text 04",
+      "text": "To save electricity at home, start by turning off lights in empty rooms. Also, unplug phone chargers once the battery is full."
+    },
+    {
+      "id": "organization-l2-p05",
+      "title": "Text 05",
+      "text": "Rama planned to cycle to his cousin's house. However, his front tire was flat, so he took the city bus instead."
+    },
+    {
+      "id": "organization-l2-p06",
+      "title": "Text 06",
+      "text": "First, wash the rice twice in clean water. Next, add fresh water to the pot and turn on the rice cooker. When it clicks to warm, let the rice rest for five minutes."
+    },
+    {
+      "id": "organization-l2-p07",
+      "title": "Text 07",
+      "text": "Our town built a new bike lane last year. Since then, more office workers and students have chosen to ride bicycles to work and school."
+    },
+    {
+      "id": "organization-l2-p08",
+      "title": "Text 08",
+      "text": "Drinking enough water helps your body stay focused during lessons. In contrast, too many sugary drinks can make you feel tired quickly."
+    },
+    {
+      "id": "organization-l2-p09",
+      "title": "Text 09",
+      "text": "Before you submit your essay, read it aloud once. This simple step helps you notice missing words or sentences that sound unclear."
+    },
+    {
+      "id": "organization-l2-p10",
+      "title": "Text 10",
+      "text": "Nadia forgot to set her alarm last night. As a result, she woke up twenty minutes late and missed the first train."
+    },
+    {
+      "id": "organization-l2-p11",
+      "title": "Text 11",
+      "text": "Keeping a small notebook in your bag has several uses. You can write down new English words, homework deadlines, and quick reminders."
+    },
+    {
+      "id": "organization-l2-p12",
+      "title": "Text 12",
+      "text": "Although the museum is small, it displays hundreds of traditional puppets from different islands."
+    },
+    {
+      "id": "organization-l2-p13",
+      "title": "Text 13",
+      "text": "Put your wet shoes on a newspaper near an open window. Do not place them beside a hot stove, because strong heat can damage the glue."
+    },
+    {
+      "id": "organization-l2-p14",
+      "title": "Text 14",
+      "text": "Dito checked the weather app before leaving. Seeing dark clouds on the map, he packed a raincoat in his backpack."
+    },
+    {
+      "id": "organization-l2-p15",
+      "title": "Text 15",
+      "text": "Many learners memorize word lists alone. Yet, seeing words inside short stories often helps them remember meanings much longer."
+    },
+    {
+      "id": "organization-l2-p16",
+      "title": "Text 16",
+      "text": "When you borrow a library book, check the return date stamped inside the cover. If you finish early, return it promptly so other students can read it too."
+    },
+    {
+      "id": "organization-l2-p17",
+      "title": "Text 17",
+      "text": "Last Saturday, our class planted twenty young trees along the school fence. Then we watered each one and placed small wooden signs beside them."
+    },
+    {
+      "id": "organization-l2-p18",
+      "title": "Text 18",
+      "text": "Plastic bags are light and cheap to carry. On the other hand, they take many years to break down in nature."
+    },
+    {
+      "id": "organization-l2-p19",
+      "title": "Text 19",
+      "text": "To keep your desk organized, group similar items together. Put textbooks on the left, notebooks in the middle, and pens in a small cup on the right."
+    },
+    {
+      "id": "organization-l2-p20",
+      "title": "Text 20",
+      "text": "Because the main road was closed for repairs, all morning buses took a longer route through the market street."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "organization-l2-p01",
+      "prompt": "Which action does Sari do second?",
+      "choices": [
+        "She eats breakfast",
+        "She packs her bag",
+        "She checks her timetable",
+        "She goes to the bus stop"
+      ],
+      "answer": 0,
+      "evidence": "Sari packs her bag before breakfast. After eating, she checks her timetable",
+      "explanation": "Sari menyiapkan tas sebelum sarapan ('before breakfast'), jadi sarapan dilakukan setelah menyiapkan tas dan sebelum memeriksa jadwal.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "organization-l2-p02",
+      "prompt": "What is the role of the second sentence?",
+      "choices": [
+        "It disagrees with the first sentence",
+        "It gives a specific example of the first idea",
+        "It explains why the library is closed",
+        "It introduces a completely new topic"
+      ],
+      "answer": 1,
+      "evidence": "For instance, graphic novels about science are very popular in our school library",
+      "explanation": "Frasa 'For instance' (sebagai contoh) menunjukkan kalimat kedua memberi contoh nyata dari bacaan yang disukai siswa.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "organization-l2-p03",
+      "prompt": "Why did the PE teacher move the class indoors?",
+      "choices": [
+        "The students preferred badminton",
+        "The gym needed cleaning",
+        "The field was muddy from heavy rain",
+        "It was too hot outside"
+      ],
+      "answer": 2,
+      "evidence": "The football field was muddy after heavy rain. Therefore, the PE teacher moved the class",
+      "explanation": "Kata 'Therefore' (oleh karena itu) menghubungkan sebab (lapangan berlumpur) dengan keputusan guru pindah ke dalam ruangan.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "organization-l2-p04",
+      "prompt": "How are the two sentences related?",
+      "choices": [
+        "The second sentence shows a problem with the first",
+        "The second sentence gives a reason not to save power",
+        "The second sentence tells what happened yesterday",
+        "The second sentence adds a second way to save electricity"
+      ],
+      "answer": 3,
+      "evidence": "Also, unplug phone chargers once the battery is full.",
+      "explanation": "Kata 'Also' menambahkan cara kedua untuk menghemat listrik selain mematikan lampu.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "organization-l2-p05",
+      "prompt": "What does 'However' signal in this text?",
+      "choices": [
+        "A problem that changed Rama's plan",
+        "The exact time the bus arrived",
+        "A reason why Rama likes cycling",
+        "A list of things Rama packed"
+      ],
+      "answer": 0,
+      "evidence": "However, his front tire was flat, so he took the city bus instead.",
+      "explanation": "'However' menandai hambatan (ban depan kempis) yang bertentangan dengan rencana awal Rama untuk bersepeda.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "organization-l2-p06",
+      "prompt": "When should you let the rice rest?",
+      "choices": [
+        "Before washing the rice",
+        "After the cooker clicks to warm",
+        "Before adding fresh water",
+        "While turning on the cooker"
+      ],
+      "answer": 1,
+      "evidence": "When it clicks to warm, let the rice rest for five minutes.",
+      "explanation": "Kata 'When' menunjukkan waktu mendiamkan nasi adalah setelah penanak nasi berpindah ke mode hangat ('clicks to warm').",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "organization-l2-p07",
+      "prompt": "What does 'Since then' refer to?",
+      "choices": [
+        "Before the town existed",
+        "Every weekend in summer",
+        "The time after the bike lane was built",
+        "Only during school holidays"
+      ],
+      "answer": 2,
+      "evidence": "built a new bike lane last year. Since then, more office workers and students have chosen to ride",
+      "explanation": "'Since then' (sejak saat itu) merujuk pada waktu setelah jalur sepeda baru dibangun tahun lalu.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "organization-l2-p08",
+      "prompt": "How is the second sentence connected to the first?",
+      "choices": [
+        "It repeats the benefit of water",
+        "It explains how to make sugary drinks",
+        "It gives a story about a thirsty student",
+        "It contrasts sugary drinks with water"
+      ],
+      "answer": 3,
+      "evidence": "In contrast, too many sugary drinks can make you feel tired quickly.",
+      "explanation": "Penanda 'In contrast' (sebaliknya) membandingkan dampak buruk minuman manis dengan manfaat air putih.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "organization-l2-p09",
+      "prompt": "What does the second sentence explain?",
+      "choices": [
+        "Why reading the essay aloud is helpful",
+        "When the essay is due",
+        "How long the essay should be",
+        "Where to submit the essay"
+      ],
+      "answer": 0,
+      "evidence": "This simple step helps you notice missing words or sentences that sound unclear.",
+      "explanation": "Kalimat kedua menjelaskan manfaat dari langkah membaca esai dengan suara keras sebelum dikumpulkan.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "organization-l2-p10",
+      "prompt": "Which event happened first?",
+      "choices": [
+        "Nadia missed the first train",
+        "Nadia forgot to set her alarm",
+        "Nadia woke up twenty minutes late",
+        "The train left the station"
+      ],
+      "answer": 1,
+      "evidence": "Nadia forgot to set her alarm last night. As a result, she woke up twenty minutes late",
+      "explanation": "Lupa menyetel alarm terjadi lebih dulu pada malam sebelumnya, lalu berakibat bangun terlambat dan ketinggalan kereta.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "organization-l2-p11",
+      "prompt": "What is the organization of this short text?",
+      "choices": [
+        "A problem followed by a warning",
+        "A story told in past time order",
+        "A main point followed by examples of its uses",
+        "Two opposing opinions about bags"
+      ],
+      "answer": 2,
+      "evidence": "has several uses. You can write down new English words, homework deadlines, and quick reminders.",
+      "explanation": "Kalimat pertama menyatakan gagasan umum ('has several uses'), lalu kalimat kedua memerinci contoh kegunaannya.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "organization-l2-p12",
+      "prompt": "What does 'Although' show in this sentence?",
+      "choices": [
+        "The museum is closed on islands",
+        "Small museums never have puppets",
+        "The puppets made the museum larger",
+        "The large collection is surprising for a small space"
+      ],
+      "answer": 3,
+      "evidence": "Although the museum is small, it displays hundreds of traditional puppets",
+      "explanation": "Kata 'Although' (meskipun) menunjukkan kontras: ukurannya kecil, tetapi koleksinya mencapai ratusan wayang.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "organization-l2-p13",
+      "prompt": "Why does the writer include the second sentence?",
+      "choices": [
+        "To warn against a mistake and explain the reason",
+        "To tell readers where to buy new shoes",
+        "To show how to fold a newspaper",
+        "To describe how a stove works"
+      ],
+      "answer": 0,
+      "evidence": "Do not place them beside a hot stove, because strong heat can damage the glue.",
+      "explanation": "Kalimat kedua memberi peringatan agar tidak meletakkan sepatu dekat kompor panas beserta alasannya.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "organization-l2-p14",
+      "prompt": "What caused Dito to pack a raincoat?",
+      "choices": [
+        "His backpack was empty",
+        "He saw dark clouds on the weather map",
+        "It was already snowing",
+        "His friend asked for a coat"
+      ],
+      "answer": 1,
+      "evidence": "Seeing dark clouds on the map, he packed a raincoat in his backpack.",
+      "explanation": "Melihat awan gelap di peta cuaca menjadi alasan Dito memasukkan jas hujan ke dalam ranselnya.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "organization-l2-p15",
+      "prompt": "What is the purpose of 'Yet' in the second sentence?",
+      "choices": [
+        "To list more word memorization apps",
+        "To give an example of a word list",
+        "To introduce a contrasting, more effective method",
+        "To repeat the first sentence"
+      ],
+      "answer": 2,
+      "evidence": "Yet, seeing words inside short stories often helps them remember meanings much longer.",
+      "explanation": "Kata 'Yet' (namun) mengontraskan hafalan daftar kata dengan metode melihat kata di dalam cerita pendek.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "organization-l2-p16",
+      "prompt": "Why should you return the book promptly?",
+      "choices": [
+        "To get a new stamp",
+        "To avoid checking the cover",
+        "Because the library closes early",
+        "So other students can borrow and read it"
+      ],
+      "answer": 3,
+      "evidence": "return it promptly so other students can read it too.",
+      "explanation": "Kata 'so' menyatakan tujuan/alasan pengembalian tepat waktu: agar siswa lain juga dapat membacanya.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "organization-l2-p17",
+      "prompt": "What did the class do right after planting the trees?",
+      "choices": [
+        "They watered each tree",
+        "They built the school fence",
+        "They painted the classroom",
+        "They went home immediately"
+      ],
+      "answer": 0,
+      "evidence": "planted twenty young trees along the school fence. Then we watered each one",
+      "explanation": "Kata 'Then' menunjukkan tindakan tepat setelah menanam pohon adalah menyiram setiap pohon.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "organization-l2-p18",
+      "prompt": "What does 'On the other hand' do here?",
+      "choices": [
+        "It gives a second benefit of plastic bags",
+        "It presents a negative side to balance the positive side",
+        "It explains how plastic bags are made",
+        "It tells readers to buy more bags"
+      ],
+      "answer": 1,
+      "evidence": "On the other hand, they take many years to break down in nature.",
+      "explanation": "Frasa 'On the other hand' (di sisi lain) menyeimbangkan sisi positif di kalimat pertama dengan dampak buruknya di kalimat kedua.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "organization-l2-p19",
+      "prompt": "How does the second sentence develop the first?",
+      "choices": [
+        "It asks the reader to buy a new desk",
+        "It explains why desks get messy",
+        "It gives concrete steps for grouping items",
+        "It compares textbooks with notebooks"
+      ],
+      "answer": 2,
+      "evidence": "Put textbooks on the left, notebooks in the middle, and pens in a small cup on the right.",
+      "explanation": "Kalimat kedua menjabarkan cara konkret mengelompokkan barang seperti yang disarankan pada kalimat pertama.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "organization-l2-p20",
+      "prompt": "What was the effect of the road closure?",
+      "choices": [
+        "The market closed early",
+        "No buses ran in the afternoon",
+        "Passengers walked to the station",
+        "Morning buses took a longer route"
+      ],
+      "answer": 3,
+      "evidence": "Because the main road was closed for repairs, all morning buses took a longer route",
+      "explanation": "Klausa 'Because...' menyatakan sebab (jalan utama ditutup), sehingga akibatnya bus pagi mengambil rute yang lebih panjang.",
+      "skill": "Sequence and Logical Relationships"
+    }
+  ]
+}

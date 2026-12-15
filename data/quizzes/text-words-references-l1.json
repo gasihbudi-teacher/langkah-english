@@ -1,0 +1,429 @@
+{
+  "id": "text-words-references-l1",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "words-references-l1-p01",
+      "title": "Text 01",
+      "text": "Rani has a yellow umbrella. She puts it near the door."
+    },
+    {
+      "id": "words-references-l1-p02",
+      "title": "Text 02",
+      "text": "Bima likes cold water. He drinks it after running in the park."
+    },
+    {
+      "id": "words-references-l1-p03",
+      "title": "Text 03",
+      "text": "My mother bakes a small cake. It smells very sweet."
+    },
+    {
+      "id": "words-references-l1-p04",
+      "title": "Text 04",
+      "text": "Three boys play football on the grass. They look happy."
+    },
+    {
+      "id": "words-references-l1-p05",
+      "title": "Text 05",
+      "text": "The library is quiet today. Nobody is talking inside."
+    },
+    {
+      "id": "words-references-l1-p06",
+      "title": "Text 06",
+      "text": "Siti buys two apples. She washes them before eating."
+    },
+    {
+      "id": "words-references-l1-p07",
+      "title": "Text 07",
+      "text": "The box is heavy. Edo cannot lift it with one hand."
+    },
+    {
+      "id": "words-references-l1-p08",
+      "title": "Text 08",
+      "text": "Aunt Lina lives in Bandung. We visit her every holiday."
+    },
+    {
+      "id": "words-references-l1-p09",
+      "title": "Text 09",
+      "text": "Look at the tiny kitten. It can fit in one hand."
+    },
+    {
+      "id": "words-references-l1-p10",
+      "title": "Text 10",
+      "text": "Our school has a big garden. Students water the plants there every morning."
+    },
+    {
+      "id": "words-references-l1-p11",
+      "title": "Text 11",
+      "text": "The soup is warm, not cold. You can eat it now."
+    },
+    {
+      "id": "words-references-l1-p12",
+      "title": "Text 12",
+      "text": "Dito puts his notebooks on the desk. Then he opens one of them."
+    },
+    {
+      "id": "words-references-l1-p13",
+      "title": "Text 13",
+      "text": "Maya feels sleepy at ten at night. Her eyes are closing."
+    },
+    {
+      "id": "words-references-l1-p14",
+      "title": "Text 14",
+      "text": "Tari has a new bicycle. She rides it to the market."
+    },
+    {
+      "id": "words-references-l1-p15",
+      "title": "Text 15",
+      "text": "The street is wet because it rained all morning."
+    },
+    {
+      "id": "words-references-l1-p16",
+      "title": "Text 16",
+      "text": "My brother and I share a room. We clean it every Sunday."
+    },
+    {
+      "id": "words-references-l1-p17",
+      "title": "Text 17",
+      "text": "This shirt is cheap. It costs less than a notebook."
+    },
+    {
+      "id": "words-references-l1-p18",
+      "title": "Text 18",
+      "text": "Nadia gives a flower to her teacher. The teacher smiles and thanks her."
+    },
+    {
+      "id": "words-references-l1-p19",
+      "title": "Text 19",
+      "text": "The glass is empty. There is no juice left inside."
+    },
+    {
+      "id": "words-references-l1-p20",
+      "title": "Text 20",
+      "text": "Look at those red shoes by the door. Are they yours?"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "words-references-l1-p01",
+      "prompt": "What does the word 'it' refer to?",
+      "choices": [
+        "The umbrella",
+        "The door",
+        "Rani",
+        "The rain"
+      ],
+      "answer": 0,
+      "evidence": "Rani has a yellow umbrella. She puts it near the door.",
+      "explanation": "Kata ganti 'it' merujuk pada benda tunggal yang sudah disebut sebelumnya, yaitu 'a yellow umbrella'. 'The door' adalah tempat meletakkannya.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "words-references-l1-p02",
+      "prompt": "What does the word 'He' refer to?",
+      "choices": [
+        "The park",
+        "Bima",
+        "Cold water",
+        "A runner"
+      ],
+      "answer": 1,
+      "evidence": "Bima likes cold water. He drinks it after running in the park.",
+      "explanation": "Kata ganti 'He' merujuk pada orang laki-laki yang disebut di kalimat pertama, yaitu Bima.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "words-references-l1-p03",
+      "prompt": "In this text, what does 'sweet' most likely mean?",
+      "choices": [
+        "Having a bitter taste",
+        "Very hot to touch",
+        "Having a sugary taste or smell",
+        "Cold like ice"
+      ],
+      "answer": 2,
+      "evidence": "My mother bakes a small cake. It smells very sweet.",
+      "explanation": "Kue yang baru dipanggang beraroma manis. Jadi 'sweet' berarti manis atau beraroma gula, bukan pahit atau dingin.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "words-references-l1-p04",
+      "prompt": "Who does the word 'They' refer to?",
+      "choices": [
+        "The footballs",
+        "The grass",
+        "The teachers",
+        "The three boys"
+      ],
+      "answer": 3,
+      "evidence": "Three boys play football on the grass. They look happy.",
+      "explanation": "Kata ganti jamak 'They' merujuk pada 'Three boys' yang sedang bermain sepak bola.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "words-references-l1-p05",
+      "prompt": "What does the word 'quiet' mean here?",
+      "choices": [
+        "Making little or no noise",
+        "Full of loud music",
+        "Closed for the day",
+        "Very small and dark"
+      ],
+      "answer": 0,
+      "evidence": "The library is quiet today. Nobody is talking inside.",
+      "explanation": "Kalimat 'Nobody is talking inside' menunjukkan suasana tenang tanpa suara bising, jadi 'quiet' berarti tenang/hening.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "words-references-l1-p06",
+      "prompt": "What does the word 'them' refer to?",
+      "choices": [
+        "Her hands",
+        "The two apples",
+        "Two knives",
+        "Siti's friends"
+      ],
+      "answer": 1,
+      "evidence": "Siti buys two apples. She washes them before eating.",
+      "explanation": "'Them' adalah kata ganti objek jamak yang merujuk pada 'two apples' yang dibeli Siti.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "words-references-l1-p07",
+      "prompt": "What does 'heavy' mean in this text?",
+      "choices": [
+        "Very easy to carry",
+        "Empty inside",
+        "Hard to lift because of weight",
+        "Brightly colored"
+      ],
+      "answer": 2,
+      "evidence": "The box is heavy. Edo cannot lift it with one hand.",
+      "explanation": "Karena Edo tidak bisa mengangkatnya dengan satu tangan, 'heavy' berarti berat.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "words-references-l1-p08",
+      "prompt": "Who does 'her' refer to?",
+      "choices": [
+        "Bandung",
+        "Our holiday",
+        "A neighbor",
+        "Aunt Lina"
+      ],
+      "answer": 3,
+      "evidence": "Aunt Lina lives in Bandung. We visit her every holiday.",
+      "explanation": "Kata ganti objek 'her' merujuk pada perempuan yang disebutkan sebelumnya, yaitu Aunt Lina.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "words-references-l1-p09",
+      "prompt": "What does 'tiny' mean?",
+      "choices": [
+        "Very small",
+        "Very loud",
+        "Very fast",
+        "Very old"
+      ],
+      "answer": 0,
+      "evidence": "Look at the tiny kitten. It can fit in one hand.",
+      "explanation": "Petunjuk 'can fit in one hand' (muat di satu tangan) menjelaskan bahwa 'tiny' berarti sangat kecil.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "words-references-l1-p10",
+      "prompt": "What does the word 'there' refer to?",
+      "choices": [
+        "In the classroom",
+        "In the school garden",
+        "At home",
+        "Near the gate"
+      ],
+      "answer": 1,
+      "evidence": "Our school has a big garden. Students water the plants there every morning.",
+      "explanation": "Kata 'there' menunjuk pada tempat yang disebut di kalimat pertama, yaitu 'a big garden' di sekolah.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "words-references-l1-p11",
+      "prompt": "What does 'warm' mean?",
+      "choices": [
+        "Frozen hard",
+        "Too spicy",
+        "Pleasantly hot",
+        "Very salty"
+      ],
+      "answer": 2,
+      "evidence": "The soup is warm, not cold. You can eat it now.",
+      "explanation": "Lawan kata 'not cold' dan fakta bahwa sup bisa langsung dimakan menunjukkan 'warm' berarti hangat.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "words-references-l1-p12",
+      "prompt": "What does 'them' refer to?",
+      "choices": [
+        "The desks",
+        "His pens",
+        "His chairs",
+        "His notebooks"
+      ],
+      "answer": 3,
+      "evidence": "Dito puts his notebooks on the desk. Then he opens one of them.",
+      "explanation": "Yang dibuka oleh Dito adalah salah satu buku catatan, jadi 'them' merujuk pada 'his notebooks'.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "words-references-l1-p13",
+      "prompt": "What does 'sleepy' mean?",
+      "choices": [
+        "Ready to go to bed",
+        "Ready to run fast",
+        "Very hungry",
+        "Very angry"
+      ],
+      "answer": 0,
+      "evidence": "Maya feels sleepy at ten at night. Her eyes are closing.",
+      "explanation": "Pukul sepuluh malam dan mata yang mulai terpejam menunjukkan 'sleepy' berarti mengantuk.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "words-references-l1-p14",
+      "prompt": "What does 'She' refer to?",
+      "choices": [
+        "The market",
+        "Tari",
+        "The bicycle",
+        "A seller"
+      ],
+      "answer": 1,
+      "evidence": "Tari has a new bicycle. She rides it to the market.",
+      "explanation": "Kata ganti 'She' merujuk pada Tari yang memiliki sepeda baru.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "words-references-l1-p15",
+      "prompt": "What does 'wet' mean?",
+      "choices": [
+        "Dry and dusty",
+        "Full of cars",
+        "Covered with water",
+        "Very wide"
+      ],
+      "answer": 2,
+      "evidence": "The street is wet because it rained all morning.",
+      "explanation": "Hujan sepanjang pagi membuat jalanan tertutup air, jadi 'wet' berarti basah.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "words-references-l1-p16",
+      "prompt": "What does 'We' refer to?",
+      "choices": [
+        "Our parents",
+        "The Sunday class",
+        "Only my brother",
+        "My brother and I"
+      ],
+      "answer": 3,
+      "evidence": "My brother and I share a room. We clean it every Sunday.",
+      "explanation": "Kata ganti 'We' merujuk pada pembicara dan saudaranya ('My brother and I').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "words-references-l1-p17",
+      "prompt": "What does 'cheap' mean?",
+      "choices": [
+        "Low in price",
+        "Hard to wash",
+        "Too small to wear",
+        "Made of wool"
+      ],
+      "answer": 0,
+      "evidence": "This shirt is cheap. It costs less than a notebook.",
+      "explanation": "Kalimat 'costs less than a notebook' (harganya lebih murah dari buku tulis) menunjukkan 'cheap' berarti murah.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "words-references-l1-p18",
+      "prompt": "Who does 'her' at the end refer to?",
+      "choices": [
+        "The teacher",
+        "Nadia",
+        "The flower",
+        "A classmate"
+      ],
+      "answer": 1,
+      "evidence": "Nadia gives a flower to her teacher. The teacher smiles and thanks her.",
+      "explanation": "Guru tersenyum dan berterima kasih kepada Nadia, jadi 'her' di akhir kalimat merujuk pada Nadia.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "words-references-l1-p19",
+      "prompt": "What does 'empty' mean?",
+      "choices": [
+        "Full to the top",
+        "Broken on the floor",
+        "Having nothing inside",
+        "Made of plastic"
+      ],
+      "answer": 2,
+      "evidence": "The glass is empty. There is no juice left inside.",
+      "explanation": "Kalimat 'There is no juice left inside' menegaskan bahwa tidak ada isi di dalam gelas, jadi 'empty' berarti kosong.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "words-references-l1-p20",
+      "prompt": "What does 'they' refer to?",
+      "choices": [
+        "The doors",
+        "Your friends",
+        "The floors",
+        "Those red shoes"
+      ],
+      "answer": 3,
+      "evidence": "Look at those red shoes by the door. Are they yours?",
+      "explanation": "Kata ganti jamak 'they' merujuk pada 'those red shoes' yang berada di dekat pintu.",
+      "skill": "Reference Questions"
+    }
+  ]
+}
