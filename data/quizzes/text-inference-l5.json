@@ -1,0 +1,429 @@
+{
+  "id": "text-inference-l5",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "inference-l5-p01",
+      "title": "Text 01",
+      "text": "When the neighborhood bakery added a small rack of day-old loaves at half price near the door, morning regulars still bought fresh warm bread, yet afternoon students began stopping by after school. Within a month, the owner noticed she no longer threw away leftover loaves at closing time."
+    },
+    {
+      "id": "inference-l5-p02",
+      "title": "Text 02",
+      "text": "During the city's annual book fair, Publisher X set up a bright neon booth with loud music and free tote bags, yet most visitors walked past after grabbing a bag. Two aisles away, Publisher Y placed three wooden benches beside open sample chapters and quietly served hot tea; readers lingered there for twenty minutes at a time."
+    },
+    {
+      "id": "inference-l5-p03",
+      "title": "Text 03",
+      "text": "When Rika checked her grandfather's old radio, the dial moved smoothly and the speaker hummed faintly, but no stations came through clearly. After she clipped a two-meter copper wire onto the back antenna screw and taped the wire along the window frame, three local stations sounded crisp right away."
+    },
+    {
+      "id": "inference-l5-p04",
+      "title": "Text 04",
+      "text": "Every Monday, Coach Adi posts the week's running drills on the locker-room board, leaving Friday blank except for 'Team Choice.' On Thursdays, players vote between a friendly scrimmage, relay races, or stretching games, and attendance on Fridays has been 100 percent all semester."
+    },
+    {
+      "id": "inference-l5-p05",
+      "title": "Text 05",
+      "text": "In a small town, two hardware stores sat across the street from each other. Store A stayed open until 9:00 p.m. and offered free key-cutting with any lock purchase, while Store B closed at 5:00 p.m. and charged extra for keys. When a rainstorm broke several porch latches on a Friday evening, Store A had a line down the sidewalk."
+    },
+    {
+      "id": "inference-l5-p06",
+      "title": "Text 06",
+      "text": "When Maya received an invitation to speak at a regional youth forum, she noticed the organizer's email addressed her as 'Dear Budi' and listed the wrong school name. She replied politely to confirm whether the invitation was truly meant for her before booking a train ticket."
+    },
+    {
+      "id": "inference-l5-p07",
+      "title": "Text 07",
+      "text": "A city park replaced its metal trash cans with heavy concrete bins topped by narrow slots just wide enough for bottles and wrappers. Soon afterward, stray dogs stopped tipping bins over at night, though a few picnickers still left bulky pizza boxes stacked beside the bins because they could not fit inside."
+    },
+    {
+      "id": "inference-l5-p08",
+      "title": "Text 08",
+      "text": "Before the school band's outdoor concert, the conductor tapped the music stands twice, scanned the dark clouds gathering behind the hills, and quietly instructed percussionists to move the wooden xylophones under the covered stage roof first."
+    },
+    {
+      "id": "inference-l5-p09",
+      "title": "Text 09",
+      "text": "When Pak Tono retired after thirty years as a neighborhood postman, residents threw a street party and gave him a framed map of his delivery route marked with tiny stars at every house where he had once helped carry groceries or fixed a loose gate."
+    },
+    {
+      "id": "inference-l5-p10",
+      "title": "Text 10",
+      "text": "Sari's study group agreed to meet at 3:00 p.m. in the library. By 3:15, four members had arrived with their notes open, while Dino walked in carrying two iced coffees and asking what chapter the assignment covered."
+    },
+    {
+      "id": "inference-l5-p11",
+      "title": "Text 11",
+      "text": "When the new ferry terminal opened with automatic ticket gates, elderly passengers initially paused anxiously in front of the glowing green arrows. Within a week, the terminal placed two smiling staff members beside the gates to tap cards together with anyone who looked unsure, and queues began moving smoothly."
+    },
+    {
+      "id": "inference-l5-p12",
+      "title": "Text 12",
+      "text": "Although the restaurant's menu listed twenty complex seafood dishes, the waiter noticed that tables ordering the simple grilled snapper and steamed greens left clean plates and tipped generously, while several elaborate creamy pasta orders went back half-eaten."
+    },
+    {
+      "id": "inference-l5-p13",
+      "title": "Text 13",
+      "text": "Lina noticed that every time she practiced English speaking right after a long afternoon nap, her sentences sounded sluggish. When she switched her speaking practice to right after a brisk ten-minute walk, her recall of vocabulary felt noticeably sharper."
+    },
+    {
+      "id": "inference-l5-p14",
+      "title": "Text 14",
+      "text": "During the school's Science Week, the robotics booth used a remote-controlled arm to pick up foam blocks, drawing a small crowd. Next door, the biology table let students look at pond water drops through microscopes and spot tiny swimming organisms—and had a line wrapping around the corner all afternoon."
+    },
+    {
+      "id": "inference-l5-p15",
+      "title": "Text 15",
+      "text": "When Mr. Hadi noticed three students copying the exact same typo from a classmate's worksheet, he did not announce names in front of the class. Instead, he returned the papers with a brief note asking all three to stay five minutes after the bell to redo the exercise independently."
+    },
+    {
+      "id": "inference-l5-p16",
+      "title": "Text 16",
+      "text": "The mountain guesthouse had no Wi-Fi router and only weak phone reception. On the first evening, guests kept holding their phones near the window; by the third night, everyone was gathered around the dining table playing board games and trading travel stories."
+    },
+    {
+      "id": "inference-l5-p17",
+      "title": "Text 17",
+      "text": "When a small bookstore started wrapping mystery novels in plain brown paper with only three handwritten clues on the front—such as '1920s train, missing violin, snowy storm'—sales of slower-moving titles tripled in a month."
+    },
+    {
+      "id": "inference-l5-p18",
+      "title": "Text 18",
+      "text": "Before signing up for a monthly gym membership, Arif bought a single-week pass and visited at 6:30 p.m.—the exact hour he planned to work out after his office shift. Seeing every treadmill taken and a twenty-minute wait for weights convinced him to look for a quieter gym closer to home."
+    },
+    {
+      "id": "inference-l5-p19",
+      "title": "Text 19",
+      "text": "When the town painted bright footprints along the safest sidewalk route from the housing complex to the elementary school, parents noticed fewer children cutting across the busy main road."
+    },
+    {
+      "id": "inference-l5-p20",
+      "title": "Text 20",
+      "text": "During a job interview for a café barista, the manager asked Tari what she would do if two customers complained at the same time during a morning rush. Tari replied calmly, 'I would acknowledge both right away with eye contact, fix the quickest drink error first, and offer a sincere apology without blaming my teammate.'"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "inference-l5-p01",
+      "prompt": "What can be inferred about the bakery's day-old bread rack?",
+      "choices": [
+        "It attracted budget-conscious afternoon shoppers without hurting morning fresh-bread sales.",
+        "Morning regulars switched entirely to buying half-price loaves.",
+        "The bakery started baking half as much bread each morning.",
+        "Students refused to buy bread after school."
+      ],
+      "answer": 0,
+      "evidence": "morning regulars still bought fresh warm bread, yet afternoon students began stopping by after school. Within a month, the owner noticed she no longer threw away leftover loaves",
+      "explanation": "Pelanggan pagi tetap membeli roti hangat penuh, sementara pelajar sore membeli roti sisa setengah harga—sehingga penjualan baru tercipta tanpa merusak penjualan pagi.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "inference-l5-p02",
+      "prompt": "What does the contrast suggest about visitors at the book fair?",
+      "choices": [
+        "Visitors disliked Publisher Y's book covers.",
+        "Calm spaces to sample books encouraged deeper interest than flashy giveaways.",
+        "Free tote bags were the main reason people stayed at Publisher Y.",
+        "Loud music made visitors buy more books from Publisher X."
+      ],
+      "answer": 1,
+      "evidence": "most visitors walked past after grabbing a bag. Two aisles away, Publisher Y placed three wooden benches beside open sample chapters and quietly served hot tea; readers lingered",
+      "explanation": "Hadiah tas gratis hanya menarik orang sebentar lalu pergi, sedangkan bangku nyaman dan contoh bab membuat pengunjung betah membaca.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "inference-l5-p03",
+      "prompt": "What was most likely wrong with the radio?",
+      "choices": [
+        "The internal speaker was permanently broken.",
+        "All three local radio stations were off the air.",
+        "The radio needed an external antenna to pick up weak indoor signals.",
+        "The volume dial was stuck at zero."
+      ],
+      "answer": 2,
+      "evidence": "the speaker hummed faintly, but no stations came through clearly. After she clipped a two-meter copper wire onto the back antenna screw",
+      "explanation": "Suara dengung menunjukkan speaker masih berfungsi, dan tambahan kabel tembaga di sekrup antena langsung menjernihkan siaran—artinya penerimaannya lemah tanpa antena luar.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "inference-l5-p04",
+      "prompt": "Why does Friday practice likely have perfect attendance?",
+      "choices": [
+        "Friday drills are much shorter than Monday drills.",
+        "Coach Adi cancels practice whenever players vote.",
+        "Players only like running relay races on Fridays.",
+        "Giving players a voice in choosing the activity boosts their motivation to attend."
+      ],
+      "answer": 3,
+      "evidence": "players vote between a friendly scrimmage, relay races, or stretching games, and attendance on Fridays has been 100 percent all semester.",
+      "explanation": "Keterlibatan pemain memilih kegiatan latihan hari Jumat membuat mereka merasa memiliki dan bersemangat hadir penuh.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "inference-l5-p05",
+      "prompt": "Why did Store A likely get the Friday evening rush?",
+      "choices": [
+        "Its late evening hours matched when residents needed urgent repairs after work.",
+        "Store B had run out of porch latches earlier that morning.",
+        "Store A was closer to the rainstorm than Store B.",
+        "Residents preferred paying extra for key-cutting."
+      ],
+      "answer": 0,
+      "evidence": "When a rainstorm broke several porch latches on a Friday evening, Store A had a line down the sidewalk.",
+      "explanation": "Karena badai terjadi Jumat malam saat Toko B sudah tutup pukul 17.00, warga mengantre di Toko A yang buka hingga pukul 21.00.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "inference-l5-p06",
+      "prompt": "Why did Maya hesitate before booking her train ticket?",
+      "choices": [
+        "She did not want to travel by train to the forum.",
+        "The wrong name and school suggested a possible mix-up in the organizer's invitation.",
+        "She wanted to change her speech topic first.",
+        "Her friend Budi had already accepted the invitation."
+      ],
+      "answer": 1,
+      "evidence": "addressed her as 'Dear Budi' and listed the wrong school name. She replied politely to confirm whether the invitation was truly meant for her",
+      "explanation": "Kesalahan nama penerima dan nama sekolah mengindikasikan kemungkinan salah kirim atau tertukar data, sehingga Maya memastikan dulu sebelum membeli tiket.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "inference-l5-p07",
+      "prompt": "What trade-off resulted from the new concrete bins?",
+      "choices": [
+        "Stray dogs learned how to open the narrow slots.",
+        "Picnickers stopped eating pizza in the park.",
+        "Animal scavenging stopped, but oversized trash no longer fit inside the bins.",
+        "The concrete bins blew over in strong winds."
+      ],
+      "answer": 2,
+      "evidence": "stray dogs stopped tipping bins over at night, though a few picnickers still left bulky pizza boxes stacked beside the bins because they could not fit inside.",
+      "explanation": "Desain celah sempit dan bahan beton berat berhasil mencegah anjing liar mengobrak-abrik sampah, namun kotak besar seperti kardus pizza tidak muat masuk.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "inference-l5-p08",
+      "prompt": "Why did the conductor prioritize moving the wooden xylophones?",
+      "choices": [
+        "The xylophones were the lightest instruments on the field.",
+        "The concert was already finished.",
+        "Percussionists refused to play under the stage roof.",
+        "Rain could damage wooden instruments more quickly than brass horns."
+      ],
+      "answer": 3,
+      "evidence": "scanned the dark clouds gathering behind the hills, and quietly instructed percussionists to move the wooden xylophones under the covered stage roof first.",
+      "explanation": "Melihat awan gelap tanda akan hujan, dirigen mengamankan alat musik kayu terlebih dahulu karena kayu rentan rusak terkena air.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "inference-l5-p09",
+      "prompt": "What can we infer about Pak Tono's relationship with the neighborhood?",
+      "choices": [
+        "He was deeply appreciated for small acts of kindness beyond his official job.",
+        "He often got lost along his delivery route without a map.",
+        "He charged residents a small fee for fixing loose gates.",
+        "Residents rarely spoke to him until the day he retired."
+      ],
+      "answer": 0,
+      "evidence": "marked with tiny stars at every house where he had once helped carry groceries or fixed a loose gate.",
+      "explanation": "Pesta perpisahan dan peta berbintang di rumah-rumah yang pernah ia bantu menunjukkan Pak Tono sangat dicintai karena kebaikannya di luar tugas mengantar surat.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "inference-l5-p10",
+      "prompt": "What can be inferred about Dino?",
+      "choices": [
+        "He had already finished the assignment before 3:00 p.m.",
+        "He arrived late and had not checked the assignment details beforehand.",
+        "He organized the study group meeting for 3:15 p.m.",
+        "He brought iced coffees for all four teammates."
+      ],
+      "answer": 1,
+      "evidence": "By 3:15, four members had arrived with their notes open, while Dino walked in carrying two iced coffees and asking what chapter the assignment covered.",
+      "explanation": "Datang pukul 15.15 dan baru menanyakan bab tugas menunjukkan Dino terlambat dan kurang mempersiapkan diri.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "inference-l5-p11",
+      "prompt": "What does this suggest about introducing automated systems in public spaces?",
+      "choices": [
+        "Elderly passengers prefer walking instead of taking ferries.",
+        "Automatic gates should be removed after one week.",
+        "Friendly human guidance helps hesitant users adopt unfamiliar technology.",
+        "Glowing green arrows are too dim to see in daylight."
+      ],
+      "answer": 2,
+      "evidence": "placed two smiling staff members beside the gates to tap cards together with anyone who looked unsure, and queues began moving smoothly.",
+      "explanation": "Pendampingan staf yang ramah membantu pengguna yang ragu merasa nyaman sehingga sistem otomatis berjalan lancar.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "inference-l5-p12",
+      "prompt": "What might the restaurant conclude if it reviews its kitchen waste?",
+      "choices": [
+        "Customers want even more creamy pasta choices on the menu.",
+        "Waiters should stop serving steamed greens.",
+        "Seafood dishes are less popular than pasta dishes.",
+        "Focusing on simpler, well-executed dishes could satisfy guests better and cut food waste."
+      ],
+      "answer": 3,
+      "evidence": "tables ordering the simple grilled snapper and steamed greens left clean plates and tipped generously, while several elaborate creamy pasta orders went back half-eaten.",
+      "explanation": "Piring bersih untuk menu sederhana dan sisa makanan pada pasta rumit menunjukkan tamu lebih menyukai hidangan sederhana yang dimasak dengan baik.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "inference-l5-p13",
+      "prompt": "What can Lina infer from her experience?",
+      "choices": [
+        "Light physical movement helps her feel more alert for speaking practice.",
+        "Afternoon naps make people forget English grammar permanently.",
+        "She should only study vocabulary while walking outside.",
+        "Ten-minute walks are better than sleeping at night."
+      ],
+      "answer": 0,
+      "evidence": "When she switched her speaking practice to right after a brisk ten-minute walk, her recall of vocabulary felt noticeably sharper.",
+      "explanation": "Perbandingan langsung antara kondisi setelah tidur siang dan setelah jalan cepat menunjukkan gerak ringan meningkatkan kewaspadaan Lina saat berlatih.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "inference-l5-p14",
+      "prompt": "Why did the biology table likely draw a longer line?",
+      "choices": [
+        "Foam blocks were too heavy for the robotics arm.",
+        "Hands-on discovery of hidden living things in familiar pond water sparked strong curiosity.",
+        "The robotics booth was closed during the afternoon.",
+        "Students were required to visit the biology table for a grade."
+      ],
+      "answer": 1,
+      "evidence": "let students look at pond water drops through microscopes and spot tiny swimming organisms—and had a line wrapping around the corner",
+      "explanation": "Pengalaman langsung melihat makhluk mikroskopis di setetes air kolam yang akrab dengan keseharian memicu rasa ingin tahu lebih besar.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "inference-l5-p15",
+      "prompt": "What can we infer about Mr. Hadi's teaching approach?",
+      "choices": [
+        "He did not notice that the answers were identical.",
+        "He prefers embarrassing students publicly to stop copying.",
+        "He addresses academic dishonesty firmly while protecting students' dignity privately.",
+        "He allows students to copy worksheets as long as they fix typos."
+      ],
+      "answer": 2,
+      "evidence": "he did not announce names in front of the class. Instead, he returned the papers with a brief note asking all three to stay five minutes after the bell",
+      "explanation": "Pak Hadi tetap tegas meminta siswa mengerjakan ulang secara mandiri, tetapi menyelesaikannya secara pribadi tanpa mempermalukan di depan kelas.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "inference-l5-p16",
+      "prompt": "What change occurred among the guests over the three nights?",
+      "choices": [
+        "They found a hidden Wi-Fi network near the window.",
+        "Most guests checked out early because of poor reception.",
+        "They stopped talking to each other by the third night.",
+        "Disconnecting from phones led guests to socialize with one another."
+      ],
+      "answer": 3,
+      "evidence": "On the first evening, guests kept holding their phones near the window; by the third night, everyone was gathered around the dining table playing board games",
+      "explanation": "Ketiadaan sinyal membuat tamu awalnya gelisah, namun pada malam ketiga justru berinteraksi hangat satu sama lain.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "inference-l5-p17",
+      "prompt": "Why did the brown-paper wrapping likely boost sales?",
+      "choices": [
+        "Curiosity about the brief clues attracted readers who might otherwise have overlooked unfamiliar covers.",
+        "Plain brown paper made the books much cheaper to buy.",
+        "Customers wanted brown paper to wrap school textbooks.",
+        "The bookstore stopped selling any books with colorful covers."
+      ],
+      "answer": 0,
+      "evidence": "sales of slower-moving titles tripled in a month.",
+      "explanation": "Konsep 'blind date with a book' memancing rasa penasaran pembaca lewat tiga petunjuk singkat sehingga judul yang kurang dilirik pun laris.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "inference-l5-p18",
+      "prompt": "Why was Arif's one-week trial at 6:30 p.m. smart?",
+      "choices": [
+        "It got him a permanent discount on a monthly membership.",
+        "Testing the gym during his actual target hour revealed crowding before he committed long-term.",
+        "He discovered he preferred running outdoors at midnight.",
+        "The gym staff gave him free personal training."
+      ],
+      "answer": 1,
+      "evidence": "Seeing every treadmill taken and a twenty-minute wait for weights convinced him to look for a quieter gym closer to home.",
+      "explanation": "Menguji kondisi gym tepat pada jam yang akan ia gunakan menghindarkan Arif dari langganan bulanan di tempat yang terlalu penuh.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "inference-l5-p19",
+      "prompt": "What effect did the painted footprints have?",
+      "choices": [
+        "They forced cars to drive on the sidewalk.",
+        "They made the walk to school twice as long.",
+        "They guided children visually along the safer path.",
+        "Parents stopped walking their children to school."
+      ],
+      "answer": 2,
+      "evidence": "painted bright footprints along the safest sidewalk route from the housing complex to the elementary school, parents noticed fewer children cutting across the busy main road.",
+      "explanation": "Jejak kaki berwarna cerah menjadi penunjuk visual yang menarik dan mudah diikuti anak-anak agar tetap di jalur aman.",
+      "skill": "Making Inferences"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "inference-l5-p20",
+      "prompt": "What does Tari's answer reveal about her?",
+      "choices": [
+        "She prefers working alone rather than with teammates.",
+        "She has never worked in a busy café before.",
+        "She believes customers should wait silently during rush hours.",
+        "She understands how to stay composed, prioritize under pressure, and take responsibility."
+      ],
+      "answer": 3,
+      "evidence": "I would acknowledge both right away with eye contact, fix the quickest drink error first, and offer a sincere apology without blaming my teammate.",
+      "explanation": "Jawaban Tari menunjukkan ketenangan di bawah tekanan, kemampuan menentukan prioritas, dan sikap bertanggung jawab tanpa menyalahkan rekan kerja.",
+      "skill": "Making Inferences"
+    }
+  ]
+}

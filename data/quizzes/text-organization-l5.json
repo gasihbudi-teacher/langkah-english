@@ -1,0 +1,429 @@
+{
+  "id": "text-organization-l5",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "organization-l5-p01",
+      "title": "Text 01",
+      "text": "Early bicycle tires were made of solid rubber, which made every cobblestone jolt travel straight up to the rider's hands. In 1888, John Boyd Dunlop wrapped an air-filled tube around his son's tricycle wheel, transforming comfort overnight. Once racers adopted pneumatic tires, average speeds jumped across European road courses."
+    },
+    {
+      "id": "organization-l5-p02",
+      "title": "Text 02",
+      "text": "Because the hillside trail eroded after every heavy downpour, park rangers installed stepped timber water bars across the path. As a result, rainwater now drains harmlessly into side gullies instead of washing away the gravel surface."
+    },
+    {
+      "id": "organization-l5-p03",
+      "title": "Text 03",
+      "text": "Many people assume desert nights are as scorching as desert afternoons. However, dry sand and thin, cloudless air cannot trap daytime heat, so temperatures frequently plummet near freezing once the sun drops below the horizon."
+    },
+    {
+      "id": "organization-l5-p04",
+      "title": "Text 04",
+      "text": "Before roasting cacao beans, chocolatiers ferment the fresh pulp inside wooden boxes for nearly a week. Only after drying and roasting do the beans enter stone grinders, where hours of friction turn nibs into silky liquid chocolate."
+    },
+    {
+      "id": "organization-l5-p05",
+      "title": "Text 05",
+      "text": "Public libraries once functioned primarily as quiet warehouses for printed books. Today, however, many branches operate as community workshops offering 3D printers, language circles, and tool-lending shelves alongside traditional reading rooms."
+    },
+    {
+      "id": "organization-l5-p06",
+      "title": "Text 06",
+      "text": "Even though the town installed brighter streetlights along Oak Avenue, nighttime collisions actually rose during the first month. Traffic engineers later discovered that the added glare gave drivers false confidence, prompting them to speed through crosswalks."
+    },
+    {
+      "id": "organization-l5-p07",
+      "title": "Text 07",
+      "text": "Urban rooftop gardens offer clear environmental benefits, such as absorbing rainwater and cooling top-floor apartments. Nevertheless, older buildings often require costly structural reinforcement before their roofs can safely support wet soil and planters."
+    },
+    {
+      "id": "organization-l5-p08",
+      "title": "Text 08",
+      "text": "To prepare a watercolor painting that resists warping, artists first soak heavyweight paper in clean water for several minutes. Next, they tape all four edges flat to a wooden board so the sheet tightens evenly as it dries."
+    },
+    {
+      "id": "organization-l5-p09",
+      "title": "Text 09",
+      "text": "When choosing a house plant, beginners often focus solely on how much sunlight a window receives. Yet indoor humidity, drafty air vents, and pot drainage can influence a plant's survival just as strongly as light."
+    },
+    {
+      "id": "organization-l5-p10",
+      "title": "Text 10",
+      "text": "Because sea ice reflects most incoming sunlight back into space, frozen Arctic waters stay relatively cool. Once warmer temperatures melt that bright surface, darker open ocean absorbs far more solar heat, accelerating further melting."
+    },
+    {
+      "id": "organization-l5-p11",
+      "title": "Text 11",
+      "text": "A good field notebook captures far more than final measurements. For instance, jotting down sudden wind shifts, cloud cover, or equipment glitches helps future scientists judge whether an unusual reading was genuine or an error."
+    },
+    {
+      "id": "organization-l5-p12",
+      "title": "Text 12",
+      "text": "First, the bakery's morning crew shapes dough loaves and places them in cool proofing baskets overnight. At 4:00 a.m., bakers score the tops with a razor blade so steam can escape cleanly, and only then slide the loaves onto hot hearth stones."
+    },
+    {
+      "id": "organization-l5-p13",
+      "title": "Text 13",
+      "text": "Two neighboring towns tackled rush-hour congestion in opposite ways. Riverside widened its main highway from two lanes to four, whereas Brookside invested in frequent express buses and protected bike lanes."
+    },
+    {
+      "id": "organization-l5-p14",
+      "title": "Text 14",
+      "text": "Although bamboo grows rapidly without chemical fertilizers, processing it into soft clothing fabric often requires harsh solvents. Therefore, shoppers seeking eco-friendly textiles should check how a garment was manufactured rather than relying on the plant name alone."
+    },
+    {
+      "id": "organization-l5-p15",
+      "title": "Text 15",
+      "text": "Most visitors admire Angkor Wat's towering stone spires, yet the temple complex also relied on an invisible feat of hydraulic engineering. Surrounding moats and vast reservoirs stabilized the sandy soil beneath the heavy towers while storing monsoon water for dry-season farming."
+    },
+    {
+      "id": "organization-l5-p16",
+      "title": "Text 16",
+      "text": "If a beehive becomes overcrowded in late spring, worker bees rear a new queen while the old queen prepares to leave with half the colony. Before departing, scout bees search hollow trees for days until they agree on a dry, sheltered cavity."
+    },
+    {
+      "id": "organization-l5-p17",
+      "title": "Text 17",
+      "text": "During a job interview, candidates often rush to fill every pause with extra talking. In reality, taking two quiet seconds to organize a response shows composure and usually produces a sharper answer."
+    },
+    {
+      "id": "organization-l5-p18",
+      "title": "Text 18",
+      "text": "Because the coastal railway runs along crumbling cliffs, engineers placed motion sensors along the rock face. Whenever heavy rain triggers even tiny shifts in the slope, the system automatically flashes a red warning to approaching trains."
+    },
+    {
+      "id": "organization-l5-p19",
+      "title": "Text 19",
+      "text": "At first glance, moss looks like a fragile carpet clinging to damp stones. Closer inspection, however, reveals microscopic leaf-like structures capable of surviving months of complete drought before springing back to life with a single mist."
+    },
+    {
+      "id": "organization-l5-p20",
+      "title": "Text 20",
+      "text": "To keep stage scenery light enough for touring, carpenters build frames from thin plywood rather than solid oak. They then cover those frames with painted canvas, achieving the look of heavy stone walls at a fraction of the weight."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "organization-l5-p01",
+      "prompt": "How is this passage organized?",
+      "choices": [
+        "It traces a chronological progression from a discomfort problem to an invention and its wider impact.",
+        "It compares two modern bicycle brands based on price and durability.",
+        "It argues that solid rubber tires should replace air-filled tubes.",
+        "It lists safety rules for riding tricycles on cobblestone streets."
+      ],
+      "answer": 0,
+      "evidence": "Early bicycle tires were made of solid rubber, which made every cobblestone jolt travel straight up to the rider's hands. In 1888, John Boyd Dunlop wrapped an air-filled tube around his son's tricycle wheel",
+      "explanation": "Teks ini disusun secara kronologis: masalah ban karet padat di awal, penemuan ban berisi udara pada 1888, lalu dampaknya terhadap kecepatan balap.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "organization-l5-p02",
+      "prompt": "What is the logical relationship between installing timber water bars and the gravel surface staying intact?",
+      "choices": [
+        "Contrast between two unrelated park policies",
+        "Cause and effect: the water bars redirect runoff so erosion stops",
+        "A chronological list of hiking accidents",
+        "A definition of mountain soil types"
+      ],
+      "answer": 1,
+      "evidence": "park rangers installed stepped timber water bars across the path. As a result, rainwater now drains harmlessly into side gullies instead of washing away the gravel surface.",
+      "explanation": "Penanda 'As a result' menunjukkan hubungan sebab-akibat: pemasangan balok kayu pengarah air menyebabkan air mengalir ke parit samping tanpa mengikis kerikil.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "organization-l5-p03",
+      "prompt": "What role does the second sentence serve in relation to the first?",
+      "choices": [
+        "It gives a historical example of desert exploration.",
+        "It repeats the same assumption using different words.",
+        "It corrects a common misconception by explaining the physical cause.",
+        "It recommends what clothing tourists should pack."
+      ],
+      "answer": 2,
+      "evidence": "However, dry sand and thin, cloudless air cannot trap daytime heat, so temperatures frequently plummet near freezing once the sun drops below the horizon.",
+      "explanation": "Kalimat kedua diawali 'However' untuk meluruskan anggapan keliru di kalimat pertama sekaligus menjelaskan penyebab suhu gurun anjlok di malam hari.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "organization-l5-p04",
+      "prompt": "According to the passage, which step occurs immediately before the beans enter stone grinders?",
+      "choices": [
+        "Packing liquid chocolate into wooden boxes",
+        "Harvesting fresh cacao pulp from trees",
+        "Adding sugar and milk to the nibs",
+        "Drying and roasting the fermented beans"
+      ],
+      "answer": 3,
+      "evidence": "Only after drying and roasting do the beans enter stone grinders, where hours of friction turn nibs into silky liquid chocolate.",
+      "explanation": "Frasa 'Only after drying and roasting' menegaskan bahwa pengeringan dan penyangraian terjadi tepat sebelum biji masuk ke penggiling batu.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "organization-l5-p05",
+      "prompt": "Which organizational pattern does the author use?",
+      "choices": [
+        "Past-versus-present contrast showing how an institution's role has broadened",
+        "Step-by-step instructions on how to borrow a 3D printer",
+        "A persuasive argument against buying printed books",
+        "A spatial tour of a single library basement"
+      ],
+      "answer": 0,
+      "evidence": "Public libraries once functioned primarily as quiet warehouses for printed books. Today, however, many branches operate as community workshops",
+      "explanation": "Teks ini membandingkan fungsi perpustakaan di masa lalu ('once functioned') dan masa kini ('Today, however') untuk menunjukkan perluasan perannya.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "organization-l5-p06",
+      "prompt": "What logical relationship connects the brighter streetlights and the rise in collisions?",
+      "choices": [
+        "A simple coincidence with no shared factor",
+        "An unexpected effect: brighter lights led drivers to speed with false confidence",
+        "A chronological comparison of two different avenues",
+        "A rule requiring pedestrians to wear reflective vests"
+      ],
+      "answer": 1,
+      "evidence": "brighter streetlights along Oak Avenue, nighttime collisions actually rose during the first month. Traffic engineers later discovered that the added glare gave drivers false confidence, prompting them to speed",
+      "explanation": "Meskipun terkesan berlawanan intuisi ('Even though'), lampu lebih terang membuat pengemudi terlalu percaya diri dan mengebut sehingga tabrakan justru naik.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "organization-l5-p07",
+      "prompt": "Why does the author include the second sentence?",
+      "choices": [
+        "To list the best vegetable crops for rooftop planters",
+        "To prove that rooftop gardens cool apartments more than trees do",
+        "To introduce a practical limitation that balances the benefits mentioned first",
+        "To explain how rainwater is purified for drinking"
+      ],
+      "answer": 2,
+      "evidence": "Nevertheless, older buildings often require costly structural reinforcement before their roofs can safely support wet soil and planters.",
+      "explanation": "Kata penghubung 'Nevertheless' menandakan kalimat kedua menambahkan batasan praktis (biaya penguatan struktur bangunan lama) atas manfaat yang disebut sebelumnya.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "organization-l5-p08",
+      "prompt": "Why must the artist tape the paper edges to the board after soaking it?",
+      "choices": [
+        "To wash off excess watercolor paint from previous work",
+        "To keep the wooden board from absorbing moisture",
+        "To make the paper thicker before cutting it into squares",
+        "So the sheet tightens evenly as it dries instead of warping"
+      ],
+      "answer": 3,
+      "evidence": "tape all four edges flat to a wooden board so the sheet tightens evenly as it dries.",
+      "explanation": "Hubungan tujuan ('so') menunjukkan bahwa penempelan keempat sisi kertas basah dilakukan agar kertas mengencang rata saat mengering dan tidak melengkung.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "organization-l5-p09",
+      "prompt": "How is the passage structured?",
+      "choices": [
+        "It broadens a narrow focus by adding three equally important factors.",
+        "It ranks house plants from easiest to hardest to grow.",
+        "It narrates one gardener's mistake over four seasons.",
+        "It contrasts outdoor farming with greenhouse agriculture."
+      ],
+      "answer": 0,
+      "evidence": "beginners often focus solely on how much sunlight a window receives. Yet indoor humidity, drafty air vents, and pot drainage can influence a plant's survival just as strongly as light.",
+      "explanation": "Penulis memulai dari satu faktor yang sering terlalu difokuskan pemula (cahaya), lalu memperluas sudut pandang dengan tiga faktor lain yang sama pentingnya.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "organization-l5-p10",
+      "prompt": "What logical sequence does the passage describe?",
+      "choices": [
+        "A seasonal cycle that automatically restores sea ice every summer",
+        "A reinforcing feedback loop in which melting ice leads to faster warming",
+        "A comparison between Arctic and Antarctic wildlife habitats",
+        "A method for measuring ocean depth using sunlight"
+      ],
+      "answer": 1,
+      "evidence": "Once warmer temperatures melt that bright surface, darker open ocean absorbs far more solar heat, accelerating further melting.",
+      "explanation": "Teks ini menjelaskan siklus umpan balik penguat: mencairnya es membuka laut gelap yang menyerap lebih banyak panas sehingga pencairan semakin cepat.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "organization-l5-p11",
+      "prompt": "What is the function of the second sentence?",
+      "choices": [
+        "It criticizes scientists who rely on digital tablets.",
+        "It summarizes the history of weather forecasting.",
+        "It provides concrete examples and explains why the opening claim matters.",
+        "It introduces a conflicting viewpoint about field notebooks."
+      ],
+      "answer": 2,
+      "evidence": "For instance, jotting down sudden wind shifts, cloud cover, or equipment glitches helps future scientists judge whether an unusual reading was genuine or an error.",
+      "explanation": "Penanda 'For instance' menunjukkan kalimat kedua memberi contoh konkret (angin, awan, gangguan alat) dan alasan mengapa catatan lapangan yang detail itu penting.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "organization-l5-p12",
+      "prompt": "What happens right before the loaves are slid onto hot hearth stones?",
+      "choices": [
+        "The crew shapes the dough into loaves.",
+        "The loaves rest overnight in cool baskets.",
+        "Customers line up outside the bakery.",
+        "Bakers score the tops with a razor blade."
+      ],
+      "answer": 3,
+      "evidence": "bakers score the tops with a razor blade so steam can escape cleanly, and only then slide the loaves onto hot hearth stones.",
+      "explanation": "Urutan 'score the tops... and only then slide the loaves' menunjukkan penyayatan bagian atas adonan terjadi tepat sebelum pemanggangan.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "organization-l5-p13",
+      "prompt": "How does the author organize this paragraph?",
+      "choices": [
+        "By contrasting two different solutions to the same transportation problem",
+        "By explaining why express buses cost more than highways",
+        "By tracing the construction timeline of Riverside's highway",
+        "By listing traffic laws enforced in both towns"
+      ],
+      "answer": 0,
+      "evidence": "Two neighboring towns tackled rush-hour congestion in opposite ways. Riverside widened its main highway from two lanes to four, whereas Brookside invested in frequent express buses",
+      "explanation": "Kata 'in opposite ways' dan 'whereas' menandai pola perbandingan/kontras antara dua pendekatan berbeda untuk masalah kemacetan yang sama.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "organization-l5-p14",
+      "prompt": "Why does the author use the word \"Therefore\" in the second sentence?",
+      "choices": [
+        "To introduce an unrelated topic about cotton farming",
+        "To draw a practical conclusion from the contrast presented in the first sentence",
+        "To reject the idea that bamboo grows quickly",
+        "To list the chemical names of textile solvents"
+      ],
+      "answer": 1,
+      "evidence": "processing it into soft clothing fabric often requires harsh solvents. Therefore, shoppers seeking eco-friendly textiles should check how a garment was manufactured",
+      "explanation": "'Therefore' menarik kesimpulan logis: karena pengolahan bambu menjadi kain sering memakai pelarut keras, pembeli perlu mengecek proses produksinya.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "organization-l5-p15",
+      "prompt": "How does the second sentence develop the idea introduced in the first?",
+      "choices": [
+        "It describes the carving tools used on the spires.",
+        "It argues that the stone spires were less important than modern dams.",
+        "It explains the dual function of the hidden water system.",
+        "It lists the dates when each reservoir was built."
+      ],
+      "answer": 2,
+      "evidence": "Surrounding moats and vast reservoirs stabilized the sandy soil beneath the heavy towers while storing monsoon water for dry-season farming.",
+      "explanation": "Kalimat kedua merinci 'hidden feat of hydraulic engineering' dengan menjelaskan dua fungsi parit dan waduk: menstabilkan tanah dan menyimpan air muson.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "organization-l5-p16",
+      "prompt": "According to the passage, what happens before the old queen departs with half the colony?",
+      "choices": [
+        "The colony stops producing honey for the winter.",
+        "The new queen leaves the hive to find a hollow tree.",
+        "All worker bees abandon the old queen inside the hive.",
+        "Scout bees spend days locating and agreeing on a suitable new cavity."
+      ],
+      "answer": 3,
+      "evidence": "Before departing, scout bees search hollow trees for days until they agree on a dry, sheltered cavity.",
+      "explanation": "Frasa 'Before departing' secara eksplisit menyatakan bahwa lebah pengintai mencari dan menyepakati rongga pohon yang cocok sebelum ratu lama berangkat.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "organization-l5-p17",
+      "prompt": "What structure does this short passage follow?",
+      "choices": [
+        "Common habit contrasted with a better alternative and its benefits",
+        "A chronological biography of a successful interviewer",
+        "A list of ten common interview questions",
+        "An argument that silence should replace spoken answers"
+      ],
+      "answer": 0,
+      "evidence": "candidates often rush to fill every pause with extra talking. In reality, taking two quiet seconds to organize a response shows composure",
+      "explanation": "Penulis mengontraskan kebiasaan umum kandidat (terburu-buru mengisi jeda) dengan alternatif yang lebih baik ('In reality') beserta manfaatnya.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "organization-l5-p18",
+      "prompt": "Which chain of events is described in the passage?",
+      "choices": [
+        "Red warnings cause heavy rain, which damages train brakes.",
+        "Heavy rain shifts the slope, motion sensors detect it, and trains receive a red warning.",
+        "Engineers move the railway inland before installing motion sensors.",
+        "Approaching trains trigger rockslides along the coastal cliffs."
+      ],
+      "answer": 1,
+      "evidence": "Whenever heavy rain triggers even tiny shifts in the slope, the system automatically flashes a red warning to approaching trains.",
+      "explanation": "Rantai sebab-akibatnya berurutan: hujan deras menggeser lereng -> sensor gerak mendeteksi -> sistem menyalakan sinyal merah bagi kereta.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "organization-l5-p19",
+      "prompt": "How does the author shift the reader's perspective from the first sentence to the second?",
+      "choices": [
+        "From a scientific definition to a personal story",
+        "From a winter observation to a summer forecast",
+        "From a surface impression of fragility to evidence of remarkable resilience",
+        "From an indoor garden to a tropical rainforest"
+      ],
+      "answer": 2,
+      "evidence": "At first glance, moss looks like a fragile carpet clinging to damp stones. Closer inspection, however, reveals microscopic leaf-like structures capable of surviving months of complete drought",
+      "explanation": "Kontras 'At first glance' vs 'Closer inspection, however' menggeser kesan awal bahwa lumut itu rapuh menjadi bukti ketahanannya terhadap kekeringan.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "organization-l5-p20",
+      "prompt": "What is the logical relationship between the first and second steps?",
+      "choices": [
+        "The second step undoes the work completed in the first step.",
+        "The two steps describe rival theater companies.",
+        "The first step occurs only after the tour ends.",
+        "Both steps work together sequentially to create sturdy-looking scenery that remains lightweight."
+      ],
+      "answer": 3,
+      "evidence": "carpenters build frames from thin plywood rather than solid oak. They then cover those frames with painted canvas, achieving the look of heavy stone walls at a fraction of the weight.",
+      "explanation": "Penanda 'They then' menunjukkan langkah berurutan yang saling melengkapi: membuat rangka ringan lalu menutupinya dengan kanvas berlukis agar tampak seperti batu berat.",
+      "skill": "Sequence and Logical Relationships"
+    }
+  ]
+}

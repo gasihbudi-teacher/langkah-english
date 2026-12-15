@@ -11,7 +11,7 @@ const groups=[
  ['words-references','textWordsReferences'],
  ['organization','textOrganization'],
 ];
-const bands=['Pre-A1','A1','A2','B1','B1–B2'];
+const bands=['Pre-A1','A1','A2','B1','B1–B2','B2'];
 const container=document.querySelector('#resources');
 const tones=['blue','purple','amber','green','rose','teal'];
 

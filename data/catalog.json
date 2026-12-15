@@ -873,6 +873,386 @@
       "examFormat": "sample"
     },
     {
+      "id": "text-central-meaning-l5",
+      "title": "Gagasan Utama Teks — Level 5 (Menengah Atas / B1–B2)",
+      "description": "20 soal tanpa batas waktu untuk menyaring gagasan utama, klaim sentral, dan sintesis paragraf pada tingkat B1–B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "central-meaning",
+          "level": 5
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "gagasan utama",
+        "main idea",
+        "b1-b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-central-meaning-l5.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-central-meaning-l6",
+      "title": "Gagasan Utama Teks — Level 6 (Lanjutan / B2)",
+      "description": "20 soal tanpa batas waktu untuk menganalisis gagasan pokok bernuansa dan argumen kompleks pada tingkat B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "central-meaning",
+          "level": 6
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "gagasan utama",
+        "main idea",
+        "b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-central-meaning-l6.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-writer-purpose-l5",
+      "title": "Tujuan dan Sikap Penulis — Level 5 (Menengah Atas / B1–B2)",
+      "description": "20 soal tanpa batas waktu untuk mengidentifikasi tujuan retoris, sikap penulis, dan fungsi argumen pada tingkat B1–B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "writer-purpose",
+          "level": 5
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Author’s Purpose"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "tujuan penulis",
+        "author's purpose",
+        "b1-b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-writer-purpose-l5.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-writer-purpose-l6",
+      "title": "Tujuan dan Sikap Penulis — Level 6 (Lanjutan / B2)",
+      "description": "20 soal tanpa batas waktu untuk mengevaluasi maksud tersirat, nada kritis, dan strategi retoris penulis pada tingkat B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "writer-purpose",
+          "level": 6
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Author’s Purpose"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "tujuan penulis",
+        "author's purpose",
+        "b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-writer-purpose-l6.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-information-l5",
+      "title": "Informasi Tersurat dan Detail — Level 5 (Menengah Atas / B1–B2)",
+      "description": "20 soal tanpa batas waktu untuk menelusuri detail spesifik, bukti pendukung, dan perbandingan data pada tingkat B1–B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "information",
+          "level": 5
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Supporting Details"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "informasi tersurat",
+        "supporting details",
+        "b1-b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-information-l5.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-information-l6",
+      "title": "Informasi Tersurat dan Detail — Level 6 (Lanjutan / B2)",
+      "description": "20 soal tanpa batas waktu untuk memverifikasi rincian presisi, pengecualian, dan bukti bernuansa dalam teks B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "information",
+          "level": 6
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Supporting Details"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "informasi tersurat",
+        "supporting details",
+        "b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-information-l6.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-inference-l5",
+      "title": "Infrensi dan Makna Tersirat — Level 5 (Menengah Atas / B1–B2)",
+      "description": "20 soal tanpa batas waktu untuk menarik simpulan logis dan makna tersirat dari petunjuk kontekstual tingkat B1–B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "inference",
+          "level": 5
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Making Inferences"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "inferensi",
+        "making inferences",
+        "b1-b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-inference-l5.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-inference-l6",
+      "title": "Infrensi dan Makna Tersirat — Level 6 (Lanjutan / B2)",
+      "description": "20 soal tanpa batas waktu untuk menyimpulkan implikasi halus, asumsi tak terucap, dan konsekuensi logis pada tingkat B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "inference",
+          "level": 6
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Making Inferences"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "inferensi",
+        "making inferences",
+        "b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-inference-l6.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-words-references-l5",
+      "title": "Kosakata Kontekstual dan Rujukan — Level 5 (Menengah Atas / B1–B2)",
+      "description": "20 soal tanpa batas waktu untuk menafsirkan makna kata akademis dalam konteks dan melacak rujukan pronomina tingkat B1–B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "words-references",
+          "level": 5
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Vocabulary in Context",
+        "Reference Questions"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "kosakata kontekstual",
+        "vocabulary in context",
+        "reference questions",
+        "b1-b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-words-references-l5.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-words-references-l6",
+      "title": "Kosakata Kontekstual dan Rujukan — Level 6 (Lanjutan / B2)",
+      "description": "20 soal tanpa batas waktu untuk menguasai nuansa kosakata tingkat lanjut dan rujukan kohesif kompleks pada tingkat B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "words-references",
+          "level": 6
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Vocabulary in Context",
+        "Reference Questions"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "kosakata kontekstual",
+        "vocabulary in context",
+        "reference questions",
+        "b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-words-references-l6.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-organization-l5",
+      "title": "Struktur dan Hubungan Ide — Level 5 (Menengah Atas / B1–B2)",
+      "description": "20 soal tanpa batas waktu untuk memetakan pola organisasi paragraf, transisi logis, dan urutan proses tingkat B1–B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "organization",
+          "level": 5
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Text Organization",
+        "Sequence and Logical Relationships"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "struktur dan hubungan ide",
+        "text organization",
+        "sequence",
+        "b1-b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-organization-l5.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
+      "id": "text-organization-l6",
+      "title": "Struktur dan Hubungan Ide — Level 6 (Lanjutan / B2)",
+      "description": "20 soal tanpa batas waktu untuk menganalisis struktur retoris lanjutan, prasyarat logis, dan pergeseran argumen pada tingkat B2.",
+      "type": "quiz",
+      "placements": [
+        {
+          "pathway": "text-based",
+          "skillGroup": "organization",
+          "level": 6
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Text Organization",
+        "Sequence and Logical Relationships"
+      ],
+      "tags": [
+        "soal berbasis teks",
+        "struktur dan hubungan ide",
+        "text organization",
+        "sequence",
+        "b2",
+        "reading comprehension"
+      ],
+      "relatedLessons": [],
+      "file": "data/quizzes/text-organization-l6.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "kind": "practice",
+      "examFormat": "sample"
+    },
+    {
       "id": "grammar-foundations",
       "title": "Grammar foundations: five-question check",
       "description": "Cek pemahaman simple present dan subject–verb agreement dalam lima soal.",

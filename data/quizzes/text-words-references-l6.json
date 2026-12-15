@@ -1,0 +1,429 @@
+{
+  "id": "text-words-references-l6",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "words-references-l6-p01",
+      "title": "Text 01",
+      "text": "While the committee's final report praised the city's transit expansion, its language regarding maintenance budgets remained conspicuously vague, leaving commuters unsure whether older train lines would receive promised upgrades."
+    },
+    {
+      "id": "words-references-l6-p02",
+      "title": "Text 02",
+      "text": "Researchers studying urban heat islands coated half of a warehouse district's flat roofs with reflective white paint. Within one summer, indoor cooling demand in those buildings fell by nearly a fifth."
+    },
+    {
+      "id": "words-references-l6-p03",
+      "title": "Text 03",
+      "text": "Critics warned that automating routine invoice checks would alienate longtime suppliers. In practice, faster payouts actually fostered goodwill, proving that efficiency and strong relationships are not mutually exclusive."
+    },
+    {
+      "id": "words-references-l6-p04",
+      "title": "Text 04",
+      "text": "Although deep-sea hydrothermal vents lack sunlight, bacteria thrive there by converting hydrogen sulfide into chemical energy. This process forms the foundation of an entire food web miles below the ocean surface."
+    },
+    {
+      "id": "words-references-l6-p05",
+      "title": "Text 05",
+      "text": "During negotiations, the union representative maintained a pragmatic tone, focusing on achievable shift schedules and safety gear rather than revisiting grievances from a decade earlier."
+    },
+    {
+      "id": "words-references-l6-p06",
+      "title": "Text 06",
+      "text": "Many amateur photographers buy expensive lenses before mastering natural lighting. Yet seasoned editors consistently argue that understanding shadow and angle matters far more than hardware."
+    },
+    {
+      "id": "words-references-l6-p07",
+      "title": "Text 07",
+      "text": "Because the island's freshwater aquifer was already strained by tourism, the new resort pledged to desalinate seawater for its gardens—a measure that forestalled protests from local farmers."
+    },
+    {
+      "id": "words-references-l6-p08",
+      "title": "Text 08",
+      "text": "When the symphony hall installed acoustic panels made from recycled wool, echo times dropped across the upper balcony. Musicians noted that the change also helped them hear subtle cues from other sections on stage."
+    },
+    {
+      "id": "words-references-l6-p09",
+      "title": "Text 09",
+      "text": "The memoir avoids sensationalism; instead, the author recounts her years as a rural midwife with quiet candor, acknowledging both exhausting mistakes and moments of unexpected joy."
+    },
+    {
+      "id": "words-references-l6-p10",
+      "title": "Text 10",
+      "text": "Early antibiotics saved millions of lives, yet their routine overuse in livestock gradually bred resistant bacteria. Addressing that unintended legacy now requires stricter veterinary oversight worldwide."
+    },
+    {
+      "id": "words-references-l6-p11",
+      "title": "Text 11",
+      "text": "Far from being an overnight success, the neighborhood cooperative spent four years refining its grain-milling schedule before turning a reliable profit—a testament to patient, incremental planning."
+    },
+    {
+      "id": "words-references-l6-p12",
+      "title": "Text 12",
+      "text": "To reduce plastic waste at marathon aid stations, organizers handed runners edible seaweed capsules filled with water. Although a few participants hesitated at the unfamiliar texture, most praised how clean the streets remained afterward."
+    },
+    {
+      "id": "words-references-l6-p13",
+      "title": "Text 13",
+      "text": "Even when quarterly revenue dipped slightly, the founder refused to slash the apprenticeship program, arguing that training future craftspeople was indispensable to the workshop's long-term reputation."
+    },
+    {
+      "id": "words-references-l6-p14",
+      "title": "Text 14",
+      "text": "For centuries, sailors feared the Sargasso Sea because calm winds could trap wooden ships for weeks. Modern oceanographers, however, value it as a calm nursery where young eels and sea turtles shelter among floating algae."
+    },
+    {
+      "id": "words-references-l6-p15",
+      "title": "Text 15",
+      "text": "Rather than offering generic praise, the coach gave each debater pointed feedback on one weak transition—an approach that accelerated improvement far faster than broad encouragement."
+    },
+    {
+      "id": "words-references-l6-p16",
+      "title": "Text 16",
+      "text": "When city librarians noticed that commuters rarely visited the main branch after work, they placed self-service book lockers inside three busy train stations. Borrowing among evening riders climbed almost immediately."
+    },
+    {
+      "id": "words-references-l6-p17",
+      "title": "Text 17",
+      "text": "The architect's proposal looked striking in digital renderings, yet local builders questioned its feasibility on a steep limestone cliff prone to seasonal landslides."
+    },
+    {
+      "id": "words-references-l6-p18",
+      "title": "Text 18",
+      "text": "During the restoration of a seventeenth-century mural, conservators discovered faint charcoal sketches hidden beneath the final layer of oil paint. Those underlying lines revealed how the artist had altered the figures' poses mid-project."
+    },
+    {
+      "id": "words-references-l6-p19",
+      "title": "Text 19",
+      "text": "Instead of treating errors as failures, the aviation safety board publishes anonymous incident summaries so pilots everywhere can learn from near-misses—a policy credited with fostering transparency across airlines."
+    },
+    {
+      "id": "words-references-l6-p20",
+      "title": "Text 20",
+      "text": "When several coastal villages restored mangrove belts along their muddy shorelines, wave heights during tropical storms fell dramatically. Neighbors down the coast soon launched similar planting drives after witnessing that protection firsthand."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "words-references-l6-p01",
+      "prompt": "In the passage, what does \"conspicuously\" most nearly mean?",
+      "choices": [
+        "Noticeably and strikingly",
+        "Accidentally and briefly",
+        "Politely and sympathetically",
+        "Secretly and illegally"
+      ],
+      "answer": 0,
+      "evidence": "its language regarding maintenance budgets remained conspicuously vague, leaving commuters unsure whether older train lines would receive promised upgrades.",
+      "explanation": "'Conspicuously vague' berarti ketidakjelasannya sangat mencolok dan mudah terlihat, terutama karena kontras dengan pujian terhadap perluasan rute.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "words-references-l6-p02",
+      "prompt": "What does \"those buildings\" refer to?",
+      "choices": [
+        "All warehouses across the entire city",
+        "The warehouses whose flat roofs received reflective white paint",
+        "The residential apartments next to the district",
+        "The research laboratories monitoring summer temperatures"
+      ],
+      "answer": 1,
+      "evidence": "coated half of a warehouse district's flat roofs with reflective white paint. Within one summer, indoor cooling demand in those buildings fell by nearly a fifth.",
+      "explanation": "'Those buildings' merujuk secara spesifik pada separuh bangunan gudang yang atap datarnya dilapisi cat putih reflektif.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "words-references-l6-p03",
+      "prompt": "In the passage, the phrase \"mutually exclusive\" means:",
+      "choices": [
+        "Identical in cost and effort",
+        "Required by government contract",
+        "Unable to exist or be true at the same time",
+        "Popular only among large corporations"
+      ],
+      "answer": 2,
+      "evidence": "faster payouts actually fostered goodwill, proving that efficiency and strong relationships are not mutually exclusive.",
+      "explanation": "Fakta bahwa efisiensi justru menumbuhkan hubungan baik membuktikan kedua hal itu tidak saling meniadakan ('not mutually exclusive').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "words-references-l6-p04",
+      "prompt": "What does \"This process\" refer to?",
+      "choices": [
+        "Sunlight filtering down to the ocean floor",
+        "Deep-sea vents cooling the surrounding water",
+        "Marine animals migrating upward at night",
+        "Bacteria converting hydrogen sulfide into chemical energy"
+      ],
+      "answer": 3,
+      "evidence": "bacteria thrive there by converting hydrogen sulfide into chemical energy. This process forms the foundation of an entire food web",
+      "explanation": "'This process' merujuk pada proses bakteri mengubah hidrogen sulfida menjadi energi kimia di kalimat sebelumnya.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "words-references-l6-p05",
+      "prompt": "In the passage, the word \"pragmatic\" is closest in meaning to:",
+      "choices": [
+        "practical and realistic",
+        "angry and confrontational",
+        "indecisive and hesitant",
+        "nostalgic and emotional"
+      ],
+      "answer": 0,
+      "evidence": "maintained a pragmatic tone, focusing on achievable shift schedules and safety gear rather than revisiting grievances",
+      "explanation": "Fokus pada hal-hal konkret yang dapat dicapai ('achievable shift schedules and safety gear') menunjukkan sikap 'pragmatic' (praktis dan realistis).",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "words-references-l6-p06",
+      "prompt": "In the passage, what does \"hardware\" refer to?",
+      "choices": [
+        "Computer editing software",
+        "Expensive camera lenses and physical gear",
+        "Natural sunlight and outdoor shadows",
+        "Printed photography magazines"
+      ],
+      "answer": 1,
+      "evidence": "buy expensive lenses before mastering natural lighting. Yet seasoned editors consistently argue that understanding shadow and angle matters far more than hardware.",
+      "explanation": "'Hardware' di sini merujuk kembali pada peralatan fisik seperti lensa kamera mahal yang dibahas di kalimat pertama.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "words-references-l6-p07",
+      "prompt": "In the passage, what does \"forestalled\" most nearly mean?",
+      "choices": [
+        "Provoked or intensified",
+        "Delayed until next summer",
+        "Prevented in advance",
+        "Recorded in local newspapers"
+      ],
+      "answer": 2,
+      "evidence": "pledged to desalinate seawater for its gardens—a measure that forestalled protests from local farmers.",
+      "explanation": "Janji menggunakan air laut hasil desalinasi adalah langkah antisipatif yang berhasil mencegah ('forestalled') terjadinya protes petani.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "words-references-l6-p08",
+      "prompt": "What does \"the change\" refer to?",
+      "choices": [
+        "Moving the symphony hall to a quieter neighborhood",
+        "Replacing older instruments with wooden ones",
+        "Expanding seating capacity on the upper balcony",
+        "Installing acoustic panels made from recycled wool"
+      ],
+      "answer": 3,
+      "evidence": "installed acoustic panels made from recycled wool, echo times dropped across the upper balcony. Musicians noted that the change also helped them hear subtle cues",
+      "explanation": "'The change' merujuk pada pemasangan panel akustik dari wol daur ulang yang baru saja dijelaskan.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "words-references-l6-p09",
+      "prompt": "In the passage, the word \"candor\" most nearly means:",
+      "choices": [
+        "Honesty and openness",
+        "Bitterness and regret",
+        "Exaggeration and drama",
+        "Technical complexity"
+      ],
+      "answer": 0,
+      "evidence": "recounts her years as a rural midwife with quiet candor, acknowledging both exhausting mistakes and moments of unexpected joy.",
+      "explanation": "Pengakuan jujur atas kesalahan maupun kebahagiaan tanpa sensasionalisme menegaskan bahwa 'candor' berarti kejujuran dan keterbukaan.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "words-references-l6-p10",
+      "prompt": "What does \"that unintended legacy\" refer to?",
+      "choices": [
+        "The discovery of early antibiotics",
+        "The emergence of antibiotic-resistant bacteria",
+        "The global rise in livestock farming",
+        "The strict veterinary rules passed decades ago"
+      ],
+      "answer": 1,
+      "evidence": "routine overuse in livestock gradually bred resistant bacteria. Addressing that unintended legacy now requires stricter veterinary oversight",
+      "explanation": "'That unintended legacy' (dampak ikutan yang tidak diinginkan) mengacu pada munculnya bakteri kebal antibiotik akibat pemakaian berlebihan.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "words-references-l6-p11",
+      "prompt": "In the passage, what does \"incremental\" most nearly mean?",
+      "choices": [
+        "Reckless and rushed",
+        "Funded by foreign loans",
+        "Step-by-step and gradual",
+        "Secretive and exclusive"
+      ],
+      "answer": 2,
+      "evidence": "spent four years refining its grain-milling schedule before turning a reliable profit—a testament to patient, incremental planning.",
+      "explanation": "Proses empat tahun yang sabar dan bertahap dikontraskan dengan 'overnight success', sehingga 'incremental' berarti bertahap sedikit demi sedikit.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "words-references-l6-p12",
+      "prompt": "In the second sentence, what does \"the unfamiliar texture\" refer to?",
+      "choices": [
+        "The feel of wet asphalt during the marathon",
+        "The paper cups stacked at aid stations",
+        "The fabric of the runners' uniforms",
+        "The consistency of the edible seaweed water capsules"
+      ],
+      "answer": 3,
+      "evidence": "handed runners edible seaweed capsules filled with water. Although a few participants hesitated at the unfamiliar texture",
+      "explanation": "Peserta sempat ragu karena sensasi/tekstur kapsul rumput laut yang belum biasa mereka konsumsi.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "words-references-l6-p13",
+      "prompt": "In the passage, the word \"indispensable\" is closest in meaning to:",
+      "choices": [
+        "essential",
+        "optional",
+        "harmful",
+        "temporary"
+      ],
+      "answer": 0,
+      "evidence": "training future craftspeople was indispensable to the workshop's long-term reputation.",
+      "explanation": "Penolakan untuk memangkas program magang meski pendapatan turun menunjukkan program itu dianggap mutlak diperlukan ('essential').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "words-references-l6-p14",
+      "prompt": "In the second sentence, what does \"it\" refer to?",
+      "choices": [
+        "A wooden ship",
+        "The Sargasso Sea",
+        "Floating algae",
+        "Calm wind"
+      ],
+      "answer": 1,
+      "evidence": "sailors feared the Sargasso Sea because calm winds could trap wooden ships for weeks. Modern oceanographers, however, value it as a calm nursery",
+      "explanation": "Kata ganti 'it' merujuk pada Laut Sargasso ('the Sargasso Sea') yang dahulu ditakuti pelaut, kini dihargai ilmuwan kelautan.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "words-references-l6-p15",
+      "prompt": "In the passage, what does \"pointed\" most nearly mean?",
+      "choices": [
+        "Sharp, direct, and specific",
+        "Vague and overly polite",
+        "Written in cursive handwriting",
+        "Repeated before every tournament"
+      ],
+      "answer": 0,
+      "evidence": "Rather than offering generic praise, the coach gave each debater pointed feedback on one weak transition",
+      "explanation": "'Pointed feedback' dikontraskan dengan pujian umum ('generic praise'), sehingga berarti masukan yang spesifik, tajam, dan langsung ke sasaran.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "words-references-l6-p16",
+      "prompt": "What does \"they\" refer to in the first sentence?",
+      "choices": [
+        "Evening train commuters",
+        "City librarians",
+        "Self-service book lockers",
+        "Busy train stations"
+      ],
+      "answer": 1,
+      "evidence": "When city librarians noticed that commuters rarely visited the main branch after work, they placed self-service book lockers",
+      "explanation": "Subjek yang menyadari kebiasaan komuter dan memasang loker buku swalayan adalah para pustakawan kota ('city librarians').",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "words-references-l6-p17",
+      "prompt": "In the passage, the word \"feasibility\" most nearly means:",
+      "choices": [
+        "Visual beauty",
+        "Historical popularity",
+        "Practicality and workability",
+        "Legal ownership"
+      ],
+      "answer": 2,
+      "evidence": "looked striking in digital renderings, yet local builders questioned its feasibility on a steep limestone cliff prone to seasonal landslides.",
+      "explanation": "Meski tampak memukau secara visual, pembangun mempertanyakan apakah rancangan itu benar-benar dapat dibangun secara praktis ('feasibility') di tebing curam.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "words-references-l6-p18",
+      "prompt": "What does \"Those underlying lines\" refer to?",
+      "choices": [
+        "The cracks in the seventeenth-century wall",
+        "The final layers of bright oil paint",
+        "The notes written by modern conservators",
+        "The faint charcoal sketches beneath the oil paint"
+      ],
+      "answer": 3,
+      "evidence": "discovered faint charcoal sketches hidden beneath the final layer of oil paint. Those underlying lines revealed how the artist had altered the figures' poses",
+      "explanation": "'Those underlying lines' merujuk pada sketsa arang samar ('faint charcoal sketches') yang tersembunyi di bawah lapisan cat minyak.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "words-references-l6-p19",
+      "prompt": "In the passage, what does \"transparency\" most nearly mean?",
+      "choices": [
+        "Higher ticket prices for passengers",
+        "Strict secrecy about flight schedules",
+        "Openness and willingness to share information",
+        "Faster airplane manufacturing"
+      ],
+      "answer": 2,
+      "evidence": "publishes anonymous incident summaries so pilots everywhere can learn from near-misses—a policy credited with fostering transparency across airlines.",
+      "explanation": "Penerbitan ringkasan insiden agar semua pilot bisa belajar mendorong keterbukaan informasi ('transparency') di industri penerbangan.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "words-references-l6-p20",
+      "prompt": "What does \"that protection\" refer to?",
+      "choices": [
+        "The concrete seawalls built in nearby cities",
+        "The muddy shorelines before mangrove planting",
+        "The seasonal arrival of tropical storms",
+        "The reduction in storm wave heights provided by restored mangroves"
+      ],
+      "answer": 3,
+      "evidence": "restored mangrove belts along their muddy shorelines, wave heights during tropical storms fell dramatically. Neighbors down the coast soon launched similar planting drives after witnessing that protection",
+      "explanation": "'That protection' merujuk pada perlindungan berupa penurunan drastis tinggi gelombang badai berkat pemulihan sabuk mangrove.",
+      "skill": "Reference Questions"
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "id": "text-organization-l6",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "organization-l6-p01",
+      "title": "Text 01",
+      "text": "For decades, nutritionists debated whether dietary fat or refined sugar posed the greater risk to heart health. Recent long-term studies suggest that framing the question as a simple duel misses the mark: overall dietary patterns—such as replacing ultra-processed snacks with whole grains, legumes, and olive oil—predict outcomes far more reliably than isolating any single nutrient."
+    },
+    {
+      "id": "organization-l6-p02",
+      "title": "Text 02",
+      "text": "When the regional power grid relies heavily on midday solar panels, electricity becomes abundant and cheap around noon. Conversely, as commuters return home at sunset and solar output drops, backup gas turbines must ramp up rapidly—a steep evening climb that grid engineers call the 'duck curve.'"
+    },
+    {
+      "id": "organization-l6-p03",
+      "title": "Text 03",
+      "text": "Supporters of year-round school calendars argue that shorter, more frequent breaks prevent students from forgetting math skills over long summer vacations. Critics counter, however, that summer camps, seasonal family jobs, and building maintenance schedules all depend on a continuous two-month recess."
+    },
+    {
+      "id": "organization-l6-p04",
+      "title": "Text 04",
+      "text": "Before a deep-sea submersible descends to the ocean floor, engineers pressure-test its titanium hull inside a land-based chamber. Once lowered into the water, acoustic beacons track its position every few seconds; only after the pilot confirms all ballast valves are clear does the craft begin its slow dive."
+    },
+    {
+      "id": "organization-l6-p05",
+      "title": "Text 05",
+      "text": "Early smartphone cameras relied primarily on larger glass lenses to capture sharper photos. Yet as slim phone bodies left little room for bulky optics, engineers shifted toward computational photography—combining multiple rapid exposures with software algorithms to rival dedicated cameras."
+    },
+    {
+      "id": "organization-l6-p06",
+      "title": "Text 06",
+      "text": "Because the valley's clay soil drains poorly during heavy storms, planting deep-rooted orchard trees directly in flat ground often leads to root rot. Consequently, local growers mound the earth into raised berms first, ensuring excess water runs off away from each trunk."
+    },
+    {
+      "id": "organization-l6-p07",
+      "title": "Text 07",
+      "text": "On the surface, translating a novel looks like replacing words in one dictionary with equivalents in another. In practice, however, translators constantly weigh rhythm, cultural idioms, and unspoken humor—choices that make every translation an act of creative interpretation."
+    },
+    {
+      "id": "organization-l6-p08",
+      "title": "Text 08",
+      "text": "Although the new highway bypass shortened intercity driving times by twenty minutes, it also diverted travelers away from downtown diners and bakeries. Within two years, several family-run shops closed, illustrating how infrastructure gains for through-traffic can unintentionally strain small local economies."
+    },
+    {
+      "id": "organization-l6-p09",
+      "title": "Text 09",
+      "text": "Why do certain orchestral melodies linger in memory days after a concert ends? Cognitive scientists point to a balance between predictability and surprise: when a tune follows familiar harmonic rules yet delays an expected note by half a beat, the brain stays actively engaged."
+    },
+    {
+      "id": "organization-l6-p10",
+      "title": "Text 10",
+      "text": "Provided that museum galleries maintain steady humidity near fifty percent, antique wooden instruments rarely crack. If heating systems dry the winter air too sharply, however, spruce soundboards shrink and split along the grain."
+    },
+    {
+      "id": "organization-l6-p11",
+      "title": "Text 11",
+      "text": "Most accounts of polar exploration celebrate the captains whose names appear on maps. Yet behind every expedition stood shipwrights, seamstresses, and dog handlers whose quiet preparation determined whether crews survived the winter."
+    },
+    {
+      "id": "organization-l6-p12",
+      "title": "Text 12",
+      "text": "First, volcanic ash blankets surrounding fields, temporarily smothering crops and pastures. Over subsequent decades, however, weathering breaks those mineral-rich particles into fertile soil—explaining why farming communities repeatedly rebuild near active volcanoes."
+    },
+    {
+      "id": "organization-l6-p13",
+      "title": "Text 13",
+      "text": "When designing public parks, planners often prioritize dramatic fountains and sculpted hedges that photograph well. Residents, by contrast, consistently rank shaded benches, clean restrooms, and smooth walking paths as the features that actually bring them back every week."
+    },
+    {
+      "id": "organization-l6-p14",
+      "title": "Text 14",
+      "text": "Unless a community first establishes reliable cold-storage hubs near rural farms, building wider export roads does little to raise farmers' incomes. Without refrigeration, perishable vegetables spoil before trucks even reach regional markets."
+    },
+    {
+      "id": "organization-l6-p15",
+      "title": "Text 15",
+      "text": "At first, astronomers assumed the faint smudge on their glass plates was a smudge of dust. Closer spectral analysis, however, revealed it to be a distant galaxy whose light had traveled for billions of years—a discovery that forced textbooks to redraw the scale of the universe."
+    },
+    {
+      "id": "organization-l6-p16",
+      "title": "Text 16",
+      "text": "Before a violin maker carves the spruce top plate, the wood seasons indoors for at least five years so moisture levels stabilize. Only after shaping the arch and assembling the body does the craftsperson apply thin coats of oil varnish."
+    },
+    {
+      "id": "organization-l6-p17",
+      "title": "Text 17",
+      "text": "Standardized tests can measure how quickly students recall formulas under time pressure. Yet they rarely capture collaborative problem-solving, persistence after failure, or the curiosity that drives independent research—qualities many employers value just as highly."
+    },
+    {
+      "id": "organization-l6-p18",
+      "title": "Text 18",
+      "text": "Because the mountain pass freezes solid by October, road crews haul gravel and salt to high-altitude depots every August. That advance stockpiling ensures maintenance trucks can clear sudden early snowstorms without waiting for supply convoys from the valley."
+    },
+    {
+      "id": "organization-l6-p19",
+      "title": "Text 19",
+      "text": "Rather than treating folklore as mere fiction, modern historians increasingly examine oral proverbs alongside tax ledgers and court records. Combining both sources reveals how ordinary villagers experienced economic shifts that official chronicles barely mentioned."
+    },
+    {
+      "id": "organization-l6-p20",
+      "title": "Text 20",
+      "text": "While adding a bike lane initially reduced curbside parking by twelve spaces, nearby cafes soon noticed more cyclists stopping for morning coffee. Within six months, weekend sales surpassed pre-renovation levels, easing merchants' early objections."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "organization-l6-p01",
+      "prompt": "How does the author organize this passage?",
+      "choices": [
+        "By introducing a long-standing debate and then reframing it around a broader perspective",
+        "By defending older nutritionists against modern critics",
+        "By listing step-by-step recipes using olive oil and legumes",
+        "By tracing the history of sugar plantations in chronological order"
+      ],
+      "answer": 0,
+      "evidence": "For decades, nutritionists debated whether dietary fat or refined sugar posed the greater risk to heart health. Recent long-term studies suggest that framing the question as a simple duel misses the mark",
+      "explanation": "Penulis memaparkan perdebatan lama (lemak vs gula), lalu membingkai ulang persoalan tersebut dengan menekankan pola makan menyeluruh.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "organization-l6-p02",
+      "prompt": "What logical relationship does the word \"Conversely\" signal between the two sentences?",
+      "choices": [
+        "A cause-and-effect link between commuting and solar panel efficiency",
+        "A sharp contrast between midday surplus and sunset demand",
+        "A chronological summary of how gas turbines were invented",
+        "A definition of residential electricity billing"
+      ],
+      "answer": 1,
+      "evidence": "electricity becomes abundant and cheap around noon. Conversely, as commuters return home at sunset and solar output drops, backup gas turbines must ramp up rapidly",
+      "explanation": "'Conversely' menandai kontras tajam antara kondisi siang hari (listrik surya melimpah) dan petang hari (produksi surya turun sementara permintaan melonjak).",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "organization-l6-p03",
+      "prompt": "What is the primary structural purpose of this passage?",
+      "choices": [
+        "To prove that summer vacations harm student test scores",
+        "To outline how schools should schedule air-conditioning repairs",
+        "To present opposing arguments on an educational policy without taking a side",
+        "To narrate one principal's experience switching to a year-round calendar"
+      ],
+      "answer": 2,
+      "evidence": "Supporters of year-round school calendars argue that shorter, more frequent breaks prevent students from forgetting math skills over long summer vacations. Critics counter, however",
+      "explanation": "Struktur 'Supporters argue... Critics counter, however' menyajikan dua sudut pandang berlawanan secara berimbang tanpa memihak.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "organization-l6-p04",
+      "prompt": "Which sequence accurately reflects the events in the passage?",
+      "choices": [
+        "Lower craft into water -> pressure-test hull -> confirm ballast valves -> begin dive",
+        "Confirm ballast valves -> track with acoustic beacons -> pressure-test hull -> begin dive",
+        "Begin slow dive -> pressure-test hull -> lower craft into water -> track with beacons",
+        "Pressure-test hull on land -> lower craft and track with beacons -> confirm ballast valves -> begin dive"
+      ],
+      "answer": 3,
+      "evidence": "Before a deep-sea submersible descends to the ocean floor, engineers pressure-test its titanium hull inside a land-based chamber. Once lowered into the water, acoustic beacons track its position every few seconds; only after the pilot confirms all ballast valves are clear does the craft begin its slow dive.",
+      "explanation": "Penanda urutan ('Before', 'Once lowered', 'only after') menetapkan urutan: uji tekanan di darat -> diturunkan & dilacak suar akustik -> konfirmasi katup -> mulai menyelam.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "organization-l6-p05",
+      "prompt": "How does the second sentence relate to the first?",
+      "choices": [
+        "It explains how a physical constraint triggered a shift in engineering strategy.",
+        "It argues that dedicated cameras are inferior to older smartphones.",
+        "It provides statistics on global smartphone sales.",
+        "It lists the materials used to polish glass lenses."
+      ],
+      "answer": 0,
+      "evidence": "Yet as slim phone bodies left little room for bulky optics, engineers shifted toward computational photography",
+      "explanation": "Keterbatasan fisik bodi ponsel yang tipis ('left little room for bulky optics') memicu pergeseran strategi dari optik besar ke fotografi komputasional.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "organization-l6-p06",
+      "prompt": "What logical role does the second sentence play?",
+      "choices": [
+        "It contradicts the claim that clay soil drains poorly.",
+        "It presents a practical solution directly prompted by the soil problem.",
+        "It compares orchard trees with shallow-rooted vegetables.",
+        "It traces the seasonal harvest schedule of local growers."
+      ],
+      "answer": 1,
+      "evidence": "Consequently, local growers mound the earth into raised berms first, ensuring excess water runs off away from each trunk.",
+      "explanation": "Penanda 'Consequently' menunjukkan kalimat kedua adalah tindakan solusi yang muncul sebagai akibat langsung dari masalah drainase tanah liat.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "organization-l6-p07",
+      "prompt": "What rhetorical strategy does the author use in this passage?",
+      "choices": [
+        "Comparing two rival translations of the same poem",
+        "Listing grammar rules shared by European languages",
+        "Contrasting a simplistic surface view with the complex reality of the craft",
+        "Arguing that automated software translates novels better than humans"
+      ],
+      "answer": 2,
+      "evidence": "On the surface, translating a novel looks like replacing words in one dictionary with equivalents in another. In practice, however, translators constantly weigh rhythm, cultural idioms, and unspoken humor",
+      "explanation": "Pasangan 'On the surface... In practice, however' mengontraskan anggapan dangkal dengan kompleksitas nyata pekerjaan penerjemah.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "organization-l6-p08",
+      "prompt": "What logical chain does the author highlight?",
+      "choices": [
+        "Closing diners forced the city to build a highway bypass.",
+        "Slower driving times encouraged more tourists to visit downtown bakeries.",
+        "Downtown shop owners funded the bypass to reduce street noise.",
+        "A faster bypass reduced downtown foot traffic, which harmed small businesses."
+      ],
+      "answer": 3,
+      "evidence": "it also diverted travelers away from downtown diners and bakeries. Within two years, several family-run shops closed",
+      "explanation": "Jalan lingkar memangkas waktu tempuh, namun mengalihkan pelancong dari pusat kota sehingga beberapa toko keluarga tutup.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "organization-l6-p09",
+      "prompt": "How is the passage structured?",
+      "choices": [
+        "A question followed by a scientific explanation of the mechanism",
+        "A chronological biography of a famous orchestral composer",
+        "A debate between classical musicians and cognitive scientists",
+        "A step-by-step guide to reading musical notation"
+      ],
+      "answer": 0,
+      "evidence": "Why do certain orchestral melodies linger in memory days after a concert ends? Cognitive scientists point to a balance between predictability and surprise",
+      "explanation": "Teks dibuka dengan pertanyaan ('Why do...') dan langsung dijawab dengan penjelasan mekanisme kognitif oleh ilmuwan.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "organization-l6-p10",
+      "prompt": "Which logical relationship is expressed by \"Provided that\" in the first sentence?",
+      "choices": [
+        "A chronological order of museum renovations",
+        "A necessary condition under which instruments remain undamaged",
+        "A contrast between spruce and oak wood",
+        "A concession that humidity sensors are unreliable"
+      ],
+      "answer": 1,
+      "evidence": "Provided that museum galleries maintain steady humidity near fifty percent, antique wooden instruments rarely crack.",
+      "explanation": "'Provided that' menyatakan syarat/kondisi: selama kelembapan dijaga stabil sekitar lima puluh persen, instrumen kayu antik jarang retak.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "organization-l6-p11",
+      "prompt": "What is the author's main organizational move between the first and second sentences?",
+      "choices": [
+        "Moving from modern expeditions back to ancient voyages",
+        "Providing statistical evidence about winter temperatures",
+        "Shifting focus from famous leaders to overlooked contributors",
+        "Listing supplies packed aboard wooden ships"
+      ],
+      "answer": 2,
+      "evidence": "Most accounts of polar exploration celebrate the captains whose names appear on maps. Yet behind every expedition stood shipwrights, seamstresses, and dog handlers",
+      "explanation": "Kata 'Yet' menggeser sorotan dari kapten terkenal yang sering dipuji menuju para pekerja pendukung yang perannya krusial namun jarang disorot.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "organization-l6-p12",
+      "prompt": "How do the short-term and long-term effects of volcanic ash compare according to the passage?",
+      "choices": [
+        "Both short-term and long-term effects destroy surrounding farmland.",
+        "Ash enriches crops immediately within days of an eruption.",
+        "Weathering removes all minerals from volcanic soil over time.",
+        "Ash initially smothers crops, yet eventually weathers into highly fertile soil."
+      ],
+      "answer": 3,
+      "evidence": "temporarily smothering crops and pastures. Over subsequent decades, however, weathering breaks those mineral-rich particles into fertile soil",
+      "explanation": "Penanda waktu 'First' dan 'Over subsequent decades, however' mengontraskan dampak jangka pendek (menutup tanaman) dan jangka panjang (membentuk tanah subur).",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "organization-l6-p13",
+      "prompt": "What is the organizational pattern of this passage?",
+      "choices": [
+        "A contrast between aesthetic priorities and everyday usability",
+        "A chronological history of fountain construction",
+        "A cause-and-effect explanation of park maintenance budgets",
+        "A persuasive plea to remove all benches from city parks"
+      ],
+      "answer": 0,
+      "evidence": "planners often prioritize dramatic fountains and sculpted hedges that photograph well. Residents, by contrast, consistently rank shaded benches, clean restrooms, and smooth walking paths",
+      "explanation": "Frasa 'by contrast' mengadu prioritas visual/estetika perancang dengan kebutuhan fungsional sehari-hari warga.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "organization-l6-p14",
+      "prompt": "What logical condition does the passage emphasize?",
+      "choices": [
+        "Wider export roads automatically prevent vegetables from spoiling.",
+        "Cold storage is a prerequisite for export roads to benefit farmers financially.",
+        "Farmers earn more by selling spoiled vegetables locally.",
+        "Trucks should travel slower to protect perishable crops."
+      ],
+      "answer": 1,
+      "evidence": "Unless a community first establishes reliable cold-storage hubs near rural farms, building wider export roads does little to raise farmers' incomes.",
+      "explanation": "'Unless... first' menegaskan bahwa gudang berpendingin adalah prasyarat mutlak agar pelebaran jalan ekspor benar-benar meningkatkan pendapatan petani.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "organization-l6-p15",
+      "prompt": "How does the passage build toward its conclusion?",
+      "choices": [
+        "By listing the names of all astronomers at the observatory",
+        "By comparing glass plates with modern digital sensors",
+        "By moving from an initial misinterpretation to a verified discovery and its broader consequence",
+        "By arguing that textbooks should never be revised"
+      ],
+      "answer": 2,
+      "evidence": "At first, astronomers assumed the faint smudge on their glass plates was a smudge of dust. Closer spectral analysis, however, revealed it to be a distant galaxy",
+      "explanation": "Alurnya bergerak dari dugaan keliru awal ('At first') menuju temuan akurat melalui analisis spektrum, lalu ditutup dengan dampaknya pada buku teks.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "organization-l6-p16",
+      "prompt": "Which of the following happens last in the violin-making sequence described?",
+      "choices": [
+        "Seasoning the spruce wood indoors for five years",
+        "Carving the arch of the top plate",
+        "Assembling the body of the violin",
+        "Applying thin coats of oil varnish"
+      ],
+      "answer": 3,
+      "evidence": "Only after shaping the arch and assembling the body does the craftsperson apply thin coats of oil varnish.",
+      "explanation": "Frasa 'Only after shaping the arch and assembling the body' memastikan pelapisan pernis minyak adalah tahap terakhir dalam urutan yang dijelaskan.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "organization-l6-p17",
+      "prompt": "What function does the second sentence serve?",
+      "choices": [
+        "It identifies important abilities that standardized tests fail to measure.",
+        "It proposes replacing all employers with standardized exams.",
+        "It explains how students can memorize formulas faster.",
+        "It summarizes the history of university admissions."
+      ],
+      "answer": 0,
+      "evidence": "Yet they rarely capture collaborative problem-solving, persistence after failure, or the curiosity that drives independent research",
+      "explanation": "Setelah mengakui kelebihan tes standar di kalimat pertama, kalimat kedua ('Yet') menunjukkan keterbatasannya dalam mengukur kemampuan non-hafalan.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "organization-l6-p18",
+      "prompt": "Why do road crews haul gravel and salt in August?",
+      "choices": [
+        "Because snowstorms are heaviest in August",
+        "So supplies are already in place before the pass freezes in October",
+        "Because valley warehouses close during autumn",
+        "To prevent gravel from melting in the summer heat"
+      ],
+      "answer": 1,
+      "evidence": "Because the mountain pass freezes solid by October, road crews haul gravel and salt to high-altitude depots every August. That advance stockpiling ensures maintenance trucks can clear sudden early snowstorms",
+      "explanation": "Pengangkutan pada bulan Agustus adalah langkah antisipatif agar stok siap di tempat sebelum jalur membeku pada Oktober.",
+      "skill": "Sequence and Logical Relationships"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "organization-l6-p19",
+      "prompt": "How is the second sentence related to the first?",
+      "choices": [
+        "It warns historians against trusting oral proverbs.",
+        "It defines the difference between tax ledgers and court records.",
+        "It explains the payoff of pairing folklore with official documents.",
+        "It lists three proverbs from nineteenth-century villages."
+      ],
+      "answer": 2,
+      "evidence": "Combining both sources reveals how ordinary villagers experienced economic shifts that official chronicles barely mentioned.",
+      "explanation": "Kalimat kedua menjelaskan manfaat atau hasil ('reveals how...') dari penggabungan cerita rakyat dan arsip resmi yang disebut di kalimat pertama.",
+      "skill": "Text Organization"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "organization-l6-p20",
+      "prompt": "What sequence of events does the passage describe?",
+      "choices": [
+        "Merchants demanded a bike lane -> parking spaces increased -> coffee sales fell.",
+        "Cafes closed for six months -> cyclists stopped visiting -> parking spaces were restored.",
+        "Weekend sales dropped -> planners removed the bike lane -> merchants objected.",
+        "Parking spaces were reduced -> more cyclists visited cafes -> weekend sales rose and objections faded."
+      ],
+      "answer": 3,
+      "evidence": "adding a bike lane initially reduced curbside parking by twelve spaces, nearby cafes soon noticed more cyclists stopping for morning coffee. Within six months, weekend sales surpassed pre-renovation levels, easing merchants' early objections.",
+      "explanation": "Urutannya jelas: parkir berkurang -> pesepeda lebih banyak mampir ke kafe -> penjualan akhir pekan melampaui level sebelumnya sehingga keberatan pedagang mereda.",
+      "skill": "Sequence and Logical Relationships"
+    }
+  ]
+}

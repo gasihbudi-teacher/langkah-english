@@ -1,0 +1,429 @@
+{
+  "id": "text-words-references-l5",
+  "questionCount": 20,
+  "durationSeconds": 0,
+  "passages": [
+    {
+      "id": "words-references-l5-p01",
+      "title": "Text 01",
+      "text": "Although the neighborhood clinic expanded its weekday hours, residents still faced long queues because only two physicians were on duty. Until the municipality approves additional funding, this bottleneck will continue to delay routine checkups."
+    },
+    {
+      "id": "words-references-l5-p02",
+      "title": "Text 02",
+      "text": "When the coastal ferry company replaced its aging diesel engines with hybrid motors, fuel expenses dropped by thirty percent within six months. That outcome encouraged two neighboring island operators to order similar upgrades for their fleets."
+    },
+    {
+      "id": "words-references-l5-p03",
+      "title": "Text 03",
+      "text": "Many first-time hikers underestimate how quickly mountain weather can shift from clear sunshine to freezing fog. Carrying an extra thermal layer is therefore a prudent precaution rather than unnecessary weight."
+    },
+    {
+      "id": "words-references-l5-p04",
+      "title": "Text 04",
+      "text": "To keep the botanical archive organized, volunteers label each pressed leaf with its collection date, altitude, and soil type. Without these details, even a rare specimen loses much of its value for climate researchers."
+    },
+    {
+      "id": "words-references-l5-p05",
+      "title": "Text 05",
+      "text": "During the town hall debate, several business owners voiced concern that banning curbside parking would hurt evening sales. Yet three months after the pedestrian plaza opened, foot traffic surged and mitigated their fears."
+    },
+    {
+      "id": "words-references-l5-p06",
+      "title": "Text 06",
+      "text": "Solar streetlamps along the rural highway rely on batteries charged during daylight hours. When monsoon clouds linger for days, however, they sometimes dim before dawn to conserve remaining power."
+    },
+    {
+      "id": "words-references-l5-p07",
+      "title": "Text 07",
+      "text": "Although the museum's new audio guide was designed for casual visitors, its scripts are remarkably lucid, explaining complex ceramic techniques in plain language without oversimplifying the history."
+    },
+    {
+      "id": "words-references-l5-p08",
+      "title": "Text 08",
+      "text": "Early drafts of the community cookbook included measurements like 'a teacup of flour' and 'a pinch of salt.' Editors later standardized them into grams and milliliters so cooks everywhere could replicate each dish reliably."
+    },
+    {
+      "id": "words-references-l5-p09",
+      "title": "Text 09",
+      "text": "Critics initially dismissed the compact electric scooter as a passing fad, predicting riders would abandon it after one rainy season. Five years later, its steady commuter adoption has proved those skeptics wrong."
+    },
+    {
+      "id": "words-references-l5-p10",
+      "title": "Text 10",
+      "text": "Before approving the bridge renovation, engineers tested samples of the river mud beneath the main pillars. Those tests revealed a firm layer of bedrock just four meters below the surface."
+    },
+    {
+      "id": "words-references-l5-p11",
+      "title": "Text 11",
+      "text": "Because the software update ran silently in the background, most office staff remained oblivious to the change until they noticed faster file searches the next morning."
+    },
+    {
+      "id": "words-references-l5-p12",
+      "title": "Text 12",
+      "text": "Urban planners planted rows of shade trees between the bike lane and motor traffic. In addition to cooling the pavement, this green barrier makes cyclists feel noticeably safer during rush hour."
+    },
+    {
+      "id": "words-references-l5-p13",
+      "title": "Text 13",
+      "text": "Rather than issuing a sweeping ban on plastic cups, the university offered a modest discount to students who brought reusable tumblers—an incentive that quietly cut disposable waste in half."
+    },
+    {
+      "id": "words-references-l5-p14",
+      "title": "Text 14",
+      "text": "When migratory birds cross open water at night, bright coastal towers can pull them off course. Dimming decorative lights during peak migration weeks helps prevent such disorientation."
+    },
+    {
+      "id": "words-references-l5-p15",
+      "title": "Text 15",
+      "text": "The historian spent a decade verifying letters from nineteenth-century port workers, hoping to corroborate oral stories about a forgotten strike that never appeared in official newspapers."
+    },
+    {
+      "id": "words-references-l5-p16",
+      "title": "Text 16",
+      "text": "At the robotics fair, high school teams had three hours to repair a damaged sensor using only spare parts from a shared bin. That constraint forced students to trade components and collaborate across rival schools."
+    },
+    {
+      "id": "words-references-l5-p17",
+      "title": "Text 17",
+      "text": "After years of sporadic rainfall, farmers in the valley welcomed a steady winter drizzle that soaked deep into the dry topsoil instead of washing away down the hillsides."
+    },
+    {
+      "id": "words-references-l5-p18",
+      "title": "Text 18",
+      "text": "Many listeners assume podcast hosts speak spontaneously, yet most episodes rely on carefully timed outlines. These hidden scripts keep interviews focused without sounding rehearsed."
+    },
+    {
+      "id": "words-references-l5-p19",
+      "title": "Text 19",
+      "text": "To evaluate the new reading app fairly, the school split fourth-grade classes into two balanced groups: one used the app for twenty minutes daily, while the other continued with printed workbooks."
+    },
+    {
+      "id": "words-references-l5-p20",
+      "title": "Text 20",
+      "text": "When heavy rain washed out the wooden footbridge, villagers built a temporary bamboo crossing upstream. It held firm through two more storms until permanent steel beams arrived."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "passageId": "words-references-l5-p01",
+      "prompt": "In the passage, what does the word \"bottleneck\" most nearly mean?",
+      "choices": [
+        "A point of congestion that slows down progress",
+        "A glass container used for storing medicine",
+        "A sudden increase in clinic construction costs",
+        "A new schedule posted on the clinic door"
+      ],
+      "answer": 0,
+      "evidence": "residents still faced long queues because only two physicians were on duty. Until the municipality approves additional funding, this bottleneck will continue to delay routine checkups.",
+      "explanation": "Kata 'bottleneck' di sini merujuk pada hambatan atau kemacetan layanan akibat kurangnya dokter yang memperlambat antrean pemeriksaan rutin.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "passageId": "words-references-l5-p02",
+      "prompt": "What does \"That outcome\" refer to in the second sentence?",
+      "choices": [
+        "The thirty percent drop in fuel expenses",
+        "The retirement of the aging diesel engines",
+        "The expansion of ferry routes to neighboring islands",
+        "The decision to hire additional ship mechanics"
+      ],
+      "answer": 0,
+      "evidence": "fuel expenses dropped by thirty percent within six months. That outcome encouraged two neighboring island operators to order similar upgrades",
+      "explanation": "'That outcome' merujuk langsung pada hasil positif di kalimat sebelumnya, yaitu turunnya biaya bahan bakar sebesar tiga puluh persen dalam enam bulan.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "passageId": "words-references-l5-p03",
+      "prompt": "In the passage, the word \"prudent\" is closest in meaning to:",
+      "choices": [
+        "impatient",
+        "wise and cautious",
+        "expensive",
+        "temporary"
+      ],
+      "answer": 1,
+      "evidence": "Carrying an extra thermal layer is therefore a prudent precaution rather than unnecessary weight.",
+      "explanation": "Karena cuaca gunung berubah cepat, membawa pakaian hangat tambahan disebut sebagai langkah yang 'prudent' (bijaksana dan hati-hati), bukan beban sia-sia.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "passageId": "words-references-l5-p04",
+      "prompt": "What does \"these details\" refer to?",
+      "choices": [
+        "The climate researchers studying the archive",
+        "The volunteers who press the leaves",
+        "The collection date, altitude, and soil type",
+        "The rare specimens stored in glass cases"
+      ],
+      "answer": 2,
+      "evidence": "label each pressed leaf with its collection date, altitude, and soil type. Without these details, even a rare specimen loses much of its value",
+      "explanation": "Frasa 'these details' mengacu pada tiga informasi label yang baru saja disebutkan: tanggal pengumpulan, ketinggian, dan jenis tanah.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "passageId": "words-references-l5-p05",
+      "prompt": "In the passage, what does \"mitigated\" most nearly mean?",
+      "choices": [
+        "Confirmed and worsened",
+        "Ignored completely",
+        "Publicly mocked",
+        "Made less severe or eased"
+      ],
+      "answer": 3,
+      "evidence": "voiced concern that banning curbside parking would hurt evening sales. Yet three months after the pedestrian plaza opened, foot traffic surged and mitigated their fears.",
+      "explanation": "Lonjakan pejalan kaki setelah plaza dibuka membuat kekhawatiran pemilik usaha berkurang atau mereda ('mitigated').",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "passageId": "words-references-l5-p06",
+      "prompt": "In the second sentence, what does the pronoun \"they\" refer to?",
+      "choices": [
+        "Monsoon clouds",
+        "Solar streetlamps",
+        "Daylight hours",
+        "Rural highway drivers"
+      ],
+      "answer": 1,
+      "evidence": "Solar streetlamps along the rural highway rely on batteries charged during daylight hours. When monsoon clouds linger for days, however, they sometimes dim before dawn",
+      "explanation": "Subjek utama yang meredup ('dim') sebelum fajar untuk menghemat daya adalah 'Solar streetlamps' (lampu jalan tenaga surya).",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "passageId": "words-references-l5-p07",
+      "prompt": "In the passage, the word \"lucid\" most nearly means:",
+      "choices": [
+        "Clear and easy to understand",
+        "Overly long and repetitive",
+        "Outdated and inaccurate",
+        "Secretive and mysterious"
+      ],
+      "answer": 0,
+      "evidence": "its scripts are remarkably lucid, explaining complex ceramic techniques in plain language without oversimplifying the history.",
+      "explanation": "Penjelasan lanjutan 'explaining complex ceramic techniques in plain language' menegaskan bahwa 'lucid' berarti jelas dan mudah dipahami.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "passageId": "words-references-l5-p08",
+      "prompt": "What does \"them\" refer to in the second sentence?",
+      "choices": [
+        "The editors of the cookbook",
+        "The early measurements",
+        "The cooks everywhere",
+        "The community dishes"
+      ],
+      "answer": 1,
+      "evidence": "included measurements like 'a teacup of flour' and 'a pinch of salt.' Editors later standardized them into grams and milliliters",
+      "explanation": "Yang diseragamkan menjadi gram dan mililiter oleh editor adalah satuan ukur awal ('measurements') seperti secangkir tepung dan sejumput garam.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "passageId": "words-references-l5-p09",
+      "prompt": "In the passage, what does \"fad\" most nearly mean?",
+      "choices": [
+        "A serious traffic regulation",
+        "A permanent engineering breakthrough",
+        "A short-lived craze or trend",
+        "A dangerous mechanical defect"
+      ],
+      "answer": 2,
+      "evidence": "dismissed the compact electric scooter as a passing fad, predicting riders would abandon it after one rainy season.",
+      "explanation": "Petunjuk 'passing' dan prediksi bahwa pengguna akan meninggalkannya setelah satu musim hujan menunjukkan 'fad' berarti tren sesaat.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "passageId": "words-references-l5-p10",
+      "prompt": "What does \"Those tests\" refer to?",
+      "choices": [
+        "The bridge renovations",
+        "The main pillars",
+        "The river mud currents",
+        "The examinations of the river mud samples"
+      ],
+      "answer": 3,
+      "evidence": "engineers tested samples of the river mud beneath the main pillars. Those tests revealed a firm layer of bedrock",
+      "explanation": "'Those tests' mengacu pada pengujian sampel lumpur sungai yang dilakukan para insinyur di kalimat pertama.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "passageId": "words-references-l5-p11",
+      "prompt": "In the passage, the word \"oblivious\" is closest in meaning to:",
+      "choices": [
+        "unaware",
+        "grateful",
+        "opposed",
+        "addicted"
+      ],
+      "answer": 0,
+      "evidence": "the software update ran silently in the background, most office staff remained oblivious to the change until they noticed faster file searches",
+      "explanation": "Karena pembaruan berjalan diam-diam di latar belakang, staf tidak menyadari ('oblivious') perubahan tersebut sampai keesokan paginya.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "passageId": "words-references-l5-p12",
+      "prompt": "What does \"this green barrier\" refer to?",
+      "choices": [
+        "The bike lane pavement",
+        "The rows of shade trees",
+        "The rush-hour motor traffic",
+        "The urban planners' office"
+      ],
+      "answer": 1,
+      "evidence": "planted rows of shade trees between the bike lane and motor traffic. In addition to cooling the pavement, this green barrier makes cyclists feel noticeably safer",
+      "explanation": "Frasa 'this green barrier' merujuk pada deretan pohon peneduh ('rows of shade trees') yang ditanam di antara jalur sepeda dan lalu lintas bermotor.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "passageId": "words-references-l5-p13",
+      "prompt": "In the passage, what does \"modest\" most nearly mean?",
+      "choices": [
+        "Secret and illegal",
+        "Excessively expensive",
+        "Small or moderate in size",
+        "Forced and unpopular"
+      ],
+      "answer": 2,
+      "evidence": "offered a modest discount to students who brought reusable tumblers—an incentive that quietly cut disposable waste in half.",
+      "explanation": "Dalam konteks diskon, 'modest' berarti potongan harga yang kecil atau wajar (tidak besar-besaran), namun tetap efektif.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "passageId": "words-references-l5-p14",
+      "prompt": "What does \"such disorientation\" refer to?",
+      "choices": [
+        "The birds resting on coastal towers during the day",
+        "The dimming of decorative lights in winter",
+        "The seasonal flight over open water",
+        "The birds being pulled off course by bright coastal towers"
+      ],
+      "answer": 3,
+      "evidence": "bright coastal towers can pull them off course. Dimming decorative lights during peak migration weeks helps prevent such disorientation.",
+      "explanation": "'Such disorientation' merujuk pada kondisi burung yang kehilangan arah/keluar jalur akibat cahaya menara pantai yang terang.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "passageId": "words-references-l5-p15",
+      "prompt": "In the passage, the word \"corroborate\" most nearly means:",
+      "choices": [
+        "Confirm or support with evidence",
+        "Erase from public records",
+        "Translate into another language",
+        "Exaggerate for entertainment"
+      ],
+      "answer": 0,
+      "evidence": "verifying letters from nineteenth-century port workers, hoping to corroborate oral stories about a forgotten strike",
+      "explanation": "Memverifikasi surat-surat pekerja pelabuhan bertujuan untuk menguatkan atau membuktikan kebenaran ('corroborate') cerita lisan tersebut.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "passageId": "words-references-l5-p16",
+      "prompt": "What does \"That constraint\" refer to?",
+      "choices": [
+        "The arrival of judges at the robotics fair",
+        "The rule limiting repairs to three hours and shared spare parts",
+        "The rivalry between neighboring high schools",
+        "The high cost of building brand-new robots"
+      ],
+      "answer": 1,
+      "evidence": "had three hours to repair a damaged sensor using only spare parts from a shared bin. That constraint forced students to trade components",
+      "explanation": "'That constraint' mengacu pada batasan waktu tiga jam dan penggunaan suku cadang seadanya dari wadah bersama.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q17",
+      "questionType": "single",
+      "passageId": "words-references-l5-p17",
+      "prompt": "In the passage, what does \"sporadic\" most nearly mean?",
+      "choices": [
+        "Predictable and daily",
+        "Destructive and flooded",
+        "Irregular and occasional",
+        "Freezing and snowy"
+      ],
+      "answer": 2,
+      "evidence": "After years of sporadic rainfall, farmers in the valley welcomed a steady winter drizzle",
+      "explanation": "Kata 'sporadic' dikontraskan dengan 'steady winter drizzle' (hujan rintik yang stabil), sehingga berarti tidak teratur dan hanya sesekali.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q18",
+      "questionType": "single",
+      "passageId": "words-references-l5-p18",
+      "prompt": "What does \"These hidden scripts\" refer to?",
+      "choices": [
+        "The spontaneous jokes told by listeners",
+        "The advertisements played between episodes",
+        "The recording microphones used in studios",
+        "The carefully timed outlines used for episodes"
+      ],
+      "answer": 3,
+      "evidence": "most episodes rely on carefully timed outlines. These hidden scripts keep interviews focused without sounding rehearsed.",
+      "explanation": "'These hidden scripts' merujuk pada kerangka acara yang sudah diatur waktunya ('carefully timed outlines') di kalimat sebelumnya.",
+      "skill": "Reference Questions"
+    },
+    {
+      "id": "q19",
+      "questionType": "single",
+      "passageId": "words-references-l5-p19",
+      "prompt": "In the passage, the word \"evaluate\" is closest in meaning to:",
+      "choices": [
+        "replace",
+        "purchase",
+        "assess",
+        "delete"
+      ],
+      "answer": 2,
+      "evidence": "To evaluate the new reading app fairly, the school split fourth-grade classes into two balanced groups",
+      "explanation": "Membagi kelas menjadi dua kelompok pembanding dilakukan untuk menilai atau menguji ('evaluate'/'assess') efektivitas aplikasi secara adil.",
+      "skill": "Vocabulary in Context"
+    },
+    {
+      "id": "q20",
+      "questionType": "single",
+      "passageId": "words-references-l5-p20",
+      "prompt": "In the second sentence, what does \"It\" refer to?",
+      "choices": [
+        "The heavy rain",
+        "The shipment of permanent steel beams",
+        "The original wooden footbridge",
+        "The temporary bamboo crossing"
+      ],
+      "answer": 3,
+      "evidence": "villagers built a temporary bamboo crossing upstream. It held firm through two more storms until permanent steel beams arrived.",
+      "explanation": "Kata ganti 'It' merujuk pada jembatan penyeberangan sementara dari bambu ('a temporary bamboo crossing') yang bertahan melewati dua badai.",
+      "skill": "Reference Questions"
+    }
+  ]
+}
