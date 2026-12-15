@@ -81,7 +81,6 @@ body[data-pathway] .pathway-hero {background:var(--theme-surface);border-color:v
 body[data-pathway] .pathway-cover {background:var(--path-color);border-radius:var(--theme-small);border-color:var(--theme-border)}
 body[data-pathway] .pathway-cover::before,body[data-pathway] .pathway-cover::after {display:none}
 body[data-pathway] .pathway-cover .section-kicker {color:var(--theme-on)}
-body[data-pathway] .pathway-cover .path-art {filter:brightness(0)}
 body[data-pathway] .pathway-hero h1 {font-family:var(--theme-display)}
 body[data-pathway] .pathway-hero-links a {min-height:44px;border-radius:var(--theme-small);border-color:var(--theme-border);color:var(--theme-ink);background:var(--theme-raised)}
 body[data-pathway] .pathway-hero-links a:hover,body[data-pathway] .pathway-hero-links a:focus-visible {background:var(--theme-surface);border-color:var(--path-color);color:var(--theme-ink)}
