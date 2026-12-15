@@ -16,7 +16,7 @@ function refresh(){
  panel.querySelector('.selection-title').textContent=local(d.idLabel,d.enLabel);
  panel.querySelector('.selection-desc').textContent=local(d.idDesc,d.enDesc);
  panel.querySelector('.selection-open').href=d.id+'.html';
- panel.querySelector('.selection-open span').textContent=local('Buka jalur','Open pathway');
+ panel.querySelector('.selection-open span').textContent=local('Lihat semua','View all');
  const items=resources.filter(r=>r.placements.some(p=>p.pathway===selected)).sort((a,b)=>(a.order??1000)-(b.order??1000)||a.title.localeCompare(b.title));
  panel.querySelector('.selection-count').textContent=resources.length?`${items.length} ${local('sumber belajar','resources')}`:'';
  panel.querySelector('.selection-list').innerHTML=items.slice(0,3).map(r=>`<li><a href="${esc(link(r.id,r.type))}"><span class="selection-kind">${esc(t(r.type==='lesson'?'homePreviewLesson':'homePreviewQuiz'))}</span><span>${esc(r.title)}</span><span aria-hidden="true">↗</span></a></li>`).join('');
