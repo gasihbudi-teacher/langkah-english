@@ -60,12 +60,14 @@ try{
   }
 
   function renderSummary() {
+    const [meaning, ...points] = (summary.exampleExplanation || '').split('\n');
     const content=summary.blocks ? `<div class="summary-sections">${renderSummarySections(summary.blocks)}</div>` : `
       <h2>${t('summaryIdea')}</h2>
       <p lang="id">${formatIdText(summary.idea)}</p>
       <h2>${t('summaryExample')}</h2>
       <p lang="en" class="summary-example">${esc(summary.example)}</p>
-      <p lang="id">${formatIdText(summary.exampleExplanation)}</p>
+      <p lang="id">${formatIdText(meaning)}</p>
+      ${points.length ? `<ul lang="id">${points.map(point => `<li>${formatIdText(point)}</li>`).join('')}</ul>` : ''}
       ${summary.extra?`<details class="summary-disclosure"><summary lang="id">${esc(summary.extra.label)}</summary><p lang="id">${formatIdText(summary.extra.text)}</p></details>`:''}
     `;
     const faq=summary.faq?.length ? `<section class="summary-faq" lang="id" aria-labelledby="summary-faq-title">
