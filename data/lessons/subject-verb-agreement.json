@@ -3,7 +3,21 @@
   "rangkuman": {
     "idea": "Cocokkan kata kerja dengan inti subjek. Dalam bentuk sekarang, [[she plays]] berbeda dari [[they play]]. Untuk [[be]], bandingkan [[she is]] dengan [[they are]]. Jika subjek panjang, cari benda atau orang utama yang dibicarakan.",
     "example": "The box of pens is full.\nThe pens are red.",
-    "exampleExplanation": "“Kotak berisi pulpen itu penuh.” / “Pulpen-pulpen itu merah.”\nApa yang penuh? Satu kotak. Tutup sementara [[of pens]] dan baca [[The box is full.]]\nApa yang merah? Beberapa pulpen. Karena [[pens]] jamak, gunakan [[are]].\nKata yang paling dekat dengan [[is]] di kalimat pertama memang [[pens]], tetapi yang dibicarakan adalah [[box]]."
+    "exampleExplanation": "“Kotak berisi pulpen itu penuh.” / “Pulpen-pulpen itu merah.”\nApa yang penuh? Satu kotak. Tutup sementara [[of pens]] dan baca [[The box is full.]]\nApa yang merah? Beberapa pulpen. Karena [[pens]] jamak, gunakan [[are]].\nKata yang paling dekat dengan [[is]] di kalimat pertama memang [[pens]], tetapi yang dibicarakan adalah [[box]].",
+    "gradeExamples": {
+      "10": {
+        "example": "One student is absent. Two students are absent.",
+        "explanation": "Jumlah siswa berubah dari satu menjadi dua. Sesuaikan [[is]] untuk satu dan [[are]] untuk lebih dari satu."
+      },
+      "11": {
+        "example": "Each of the students has a ticket.",
+        "explanation": "[[Each]] menyoroti siswa satu per satu. Walaupun ada kata jamak [[students]], gunakan [[has]]."
+      },
+      "12": {
+        "example": "The number of applicants has risen. A number of applicants have withdrawn.",
+        "explanation": "[[The number]] berarti satu angka yang meningkat. [[A number of applicants]] berarti beberapa pelamar yang mundur. Makna ini menentukan pilihan [[has]] atau [[have]]."
+      }
+    }
   },
   "objectives": [
     "Menemukan inti subjek dalam sebuah frasa.",

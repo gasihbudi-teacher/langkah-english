@@ -13,7 +13,21 @@
         "question": "Jika dua hal terjadi bersamaan, apakah yang satu pasti penyebabnya?",
         "answer": "Periksa apakah teks memberi bukti bahwa satu hal menyebabkan yang lain."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The concert starts at seven in the hall.",
+        "explanation": "Jika soal menanyakan lokasi, cari [[in the hall]]. Jika menanyakan waktu, cari [[at seven]]. Pilih rincian sesuai pertanyaan."
+      },
+      "11": {
+        "example": "Doors open at six, an hour before the concert.",
+        "explanation": "Pintu dibuka pukul enam. [[An hour before]] berarti konser baru dimulai pukul tujuh. Bedakan dua waktu kegiatan."
+      },
+      "12": {
+        "example": "The notice says seven, but a later announcement moves the concert to eight.",
+        "explanation": "Bandingkan sumber berdasarkan waktu terbit. [[Later announcement]] menandai pembaruan. Gunakan pukul delapan untuk jadwal terbaru."
+      }
+    }
   },
   "objectives": [
     "Membedakan gagasan utama dari detail pendukung.",

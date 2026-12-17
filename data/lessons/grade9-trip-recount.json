@@ -13,7 +13,21 @@
         "question": "Bagaimana tahu kegiatan mana yang duluan?",
         "answer": "Cari [[first]] (pertama), [[then]] (lalu), dan keterangan waktu."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "We reached the lake at noon and ate there.",
+        "explanation": "Kapan? Tengah hari. Di mana kami makan? [[There]] merujuk pada danau yang baru disebut."
+      },
+      "11": {
+        "example": "Before we reached the lake, our guide had checked the trail.",
+        "explanation": "Pemandu memeriksa jalur lebih dulu. [[Had checked]] menunjukkan kegiatan yang sudah selesai saat kami tiba."
+      },
+      "12": {
+        "example": "Only on the way home did I realise how much the guide had done.",
+        "explanation": "[[Only on the way home]] menunjukkan kapan penulis menyadarinya. Cerita beralih dari perjalanan ke renungan tentang jasa pemandu."
+      }
+    }
   },
   "objectives": [
     "Mengidentifikasi informasi orientasi: siapa yang terlibat, kapan dan di mana kegiatan berlangsung, serta tujuan kegiatan.",

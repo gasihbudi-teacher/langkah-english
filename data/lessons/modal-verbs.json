@@ -7,6 +7,20 @@
     "extra": {
       "label": "Larangan atau pilihan?",
       "text": "[[You must not go]] berarti kamu dilarang pergi. [[You do not have to go]] berarti kamu boleh pergi jika mau. Yang kedua hanya menghapus kewajiban."
+    },
+    "gradeExamples": {
+      "10": {
+        "example": "You can borrow two books.",
+        "explanation": "[[Can]] di meja perpustakaan memberi izin meminjam dua buku. Maknanya di sini berkaitan dengan aturan."
+      },
+      "11": {
+        "example": "You must return the books, but you need not come in person.",
+        "explanation": "Mengembalikan buku wajib. [[Need not]] berarti kamu boleh meminta orang lain mengantarkannya."
+      },
+      "12": {
+        "example": "Longer opening hours might improve access.",
+        "explanation": "[[Might]] menunjukkan kemungkinan. Jika dampak jam buka baru belum diukur, kata ini lebih hati-hati daripada [[will]] yang menyatakan prediksi lebih tegas."
+      }
     }
   },
   "objectives": [

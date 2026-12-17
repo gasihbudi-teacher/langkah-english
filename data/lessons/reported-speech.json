@@ -7,6 +7,20 @@
     "extra": {
       "label": "Melaporkan pertanyaan",
       "text": "[[Where is the key?]] menjadi [[Ana asked where the key was]]. Pertanyaannya sekarang menjadi bagian dari laporan, jadi [[the key]] muncul sebelum [[was]]."
+    },
+    "gradeExamples": {
+      "10": {
+        "example": "Rani said, “I am ready.” Rani said she was ready.",
+        "explanation": "Saat ucapan Rani diceritakan kembali, [[I]] menjadi [[she]]. [[Was]] menyatakan keadaan saat Rani berbicara."
+      },
+      "11": {
+        "example": "“Where do you live?” He asked where I lived.",
+        "explanation": "Dalam pertanyaan yang dilaporkan, letakkan subjek sebelum kata kerja. Gunakan [[where I lived]] tanpa [[do]]."
+      },
+      "12": {
+        "example": "“We may postpone the event,” the organisers said.",
+        "explanation": "Laporkan dengan [[The organisers said they might postpone the event.]] Kata [[might]] menjaga makna kemungkinan. Penundaan belum diputuskan."
+      }
     }
   },
   "objectives": [

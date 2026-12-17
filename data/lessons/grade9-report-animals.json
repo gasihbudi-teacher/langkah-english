@@ -13,7 +13,21 @@
         "question": "Kata [[they]] merujuk pada apa?",
         "answer": "Dalam laporan hewan, [[they]] sering merujuk pada hewan yang baru disebut. Cek kalimat sebelumnya."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Bats are mammals. Most bats are active at night.",
+        "explanation": "Kalimat awal mengelompokkan kelelawar. [[Most]] berarti sebagian besar. Ada kemungkinan pengecualian."
+      },
+      "11": {
+        "example": "Some bats spread seeds as they feed on fruit.",
+        "explanation": "Saat memakan buah, beberapa kelelawar menyebarkan biji. Ini menjelaskan perannya bagi tumbuhan."
+      },
+      "12": {
+        "example": "Although many bats eat insects, their diets vary by species.",
+        "explanation": "[[Although]] mengingatkan pembaca bahwa pola umum punya pengecualian. Jangan menyimpulkan semua jenis kelelawar memakan serangga."
+      }
+    }
   },
   "objectives": [
     "Mengidentifikasi [[general classification]] yang memperkenalkan spesies dan wilayah asalnya.",

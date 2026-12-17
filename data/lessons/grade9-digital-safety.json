@@ -13,7 +13,21 @@
         "question": "Apa yang tidak boleh kukirim lewat chat?",
         "answer": "Jaga kata sandi dan kode masuk sekali pakai."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Keep your login code private.",
+        "explanation": "[[Keep]] memberi perintah. [[Private]] berarti hanya kamu yang boleh mengetahui kode masukmu."
+      },
+      "11": {
+        "example": "The message looks official, yet the sender is unknown.",
+        "explanation": "[[Yet]] menandai hal yang perlu dicurigai. Tampilan resmi tidak memastikan identitas pengirim."
+      },
+      "12": {
+        "example": "Our school will never ask for your password by email.",
+        "explanation": "[[Never]] berarti tidak pernah. Jika ada permintaan seperti itu, hubungi sekolah lewat kontak resminya tanpa membalas pesan tersebut."
+      }
+    }
   },
   "objectives": [
     "Mengelompokkan contoh informasi pribadi yang perlu dilindungi dalam penggunaan layanan daring.",

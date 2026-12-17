@@ -13,7 +13,21 @@
         "question": "Kata [[it]] menggantikan apa?",
         "answer": "Cari benda yang sudah disebut, lalu cek apakah maknanya cocok."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The bus stops near the bank.",
+        "explanation": "Cari inti [[the bus stops]]. Tambahkan [[near the bank]] untuk mengetahui lokasi bus berhenti."
+      },
+      "11": {
+        "example": "The bank was closed, so we used the cash machine.",
+        "explanation": "[[Cash machine]] berarti mesin ATM. Petunjuk ini menunjukkan [[bank]] adalah tempat mengurus uang, bukan tepi sungai."
+      },
+      "12": {
+        "example": "Although the bank had closed, its cash machine was still available.",
+        "explanation": "[[Its]] menghubungkan mesin ATM dengan bank. [[Although]] menunjukkan layanan tertentu tetap tersedia meskipun kantor sudah tutup."
+      }
+    }
   },
   "objectives": [
     "Belajar menemukan subjek, ide penting, dan petunjuk hubungan untuk pembaca pemula.",

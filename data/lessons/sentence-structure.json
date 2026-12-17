@@ -3,7 +3,21 @@
   "rangkuman": {
     "idea": "Kalimat dasar biasanya memberi tahu siapa atau apa yang dibahas, lalu apa yang dilakukan atau bagaimana keadaannya. Bagian pertama disebut subjek. Kata kerja memberi tindakan atau menghubungkan subjek dengan keterangannya.",
     "example": "Birds fly.\nLia reads a book.\nLia is happy.",
-    "exampleExplanation": "“Burung terbang.” / “Lia membaca buku.” / “Lia bahagia.”\n[[Birds fly]] → Siapa? Burung. Melakukan apa? Terbang. Kalimat sudah lengkap.\n[[Lia reads a book]] → Membaca apa? [[A book]] menjadi objek.\n[[Lia is happy]] → Bagaimana keadaan Lia? [[Happy]] menjelaskan Lia. [[Is]] menghubungkan keduanya."
+    "exampleExplanation": "“Burung terbang.” / “Lia membaca buku.” / “Lia bahagia.”\n[[Birds fly]] → Siapa? Burung. Melakukan apa? Terbang. Kalimat sudah lengkap.\n[[Lia reads a book]] → Membaca apa? [[A book]] menjadi objek.\n[[Lia is happy]] → Bagaimana keadaan Lia? [[Happy]] menjelaskan Lia. [[Is]] menghubungkan keduanya.",
+    "gradeExamples": {
+      "10": {
+        "example": "Lina reads novels.",
+        "explanation": "Siapa? [[Lina]]. Melakukan apa? [[Reads]]. Membaca apa? [[Novels]]. Urutannya subjek, kata kerja, lalu objek."
+      },
+      "11": {
+        "example": "Lina gave her friend a novel.",
+        "explanation": "[[Her friend]] adalah penerima. [[A novel]] adalah benda yang diberikan. Susunan lain yang setara ialah [[Lina gave a novel to her friend.]]"
+      },
+      "12": {
+        "example": "The novel that Lina recommended changed my mind.",
+        "explanation": "Cari inti [[The novel changed my mind]]. [[That Lina recommended]] menjelaskan novel yang mana. Subjek utama tetap novel itu."
+      }
+    }
   },
   "objectives": [
     "Menemukan [[subject]] dan [[verb]] dalam kalimat sederhana.",

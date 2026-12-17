@@ -3,7 +3,21 @@
   "rangkuman": {
     "idea": "Beberapa kata bisa bekerja bersama untuk menamai satu benda atau beberapa benda. Cari kata benda inti. Kata sebelum atau sesudahnya bisa memberi jumlah, warna, atau ciri lain.",
     "example": "Two small bags with red straps are here.",
-    "exampleExplanation": "“Ada dua tas kecil bertali merah di sini.”\nBenda utamanya apa? [[Bags]] → tas. [[Two]] memberi jumlah dan [[small]] memberi ukuran tas.\nBagian [[with red straps]] menambahkan ciri. [[Red]] menerangkan [[straps]], jadi yang merah adalah talinya. Warna tas belum disebutkan."
+    "exampleExplanation": "“Ada dua tas kecil bertali merah di sini.”\nBenda utamanya apa? [[Bags]] → tas. [[Two]] memberi jumlah dan [[small]] memberi ukuran tas.\nBagian [[with red straps]] menambahkan ciri. [[Red]] menerangkan [[straps]], jadi yang merah adalah talinya. Warna tas belum disebutkan.",
+    "gradeExamples": {
+      "10": {
+        "example": "Three old wooden chairs stood outside.",
+        "explanation": "Benda intinya [[chairs]]. [[Three]] menunjukkan jumlah, [[old]] usia, dan [[wooden]] bahan."
+      },
+      "11": {
+        "example": "The chairs near the door need repair.",
+        "explanation": "Kursi mana? [[Near the door]] mempersempit pilihan. Kalimat ini tidak mengatakan semua kursi rusak."
+      },
+      "12": {
+        "example": "The cost of repairing the old chairs has doubled.",
+        "explanation": "Yang naik dua kali lipat adalah [[cost]], yaitu biaya. Intinya tunggal, sehingga penulis memakai [[has]] meskipun [[chairs]] jamak."
+      }
+    }
   },
   "objectives": [
     "Menemukan head noun dan membedakan noun group dari kata kerja atau bagian lain dalam kalimat.",
