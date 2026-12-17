@@ -7,6 +7,20 @@
     "extra": {
       "label": "Apa arti “tidak semua”?",
       "text": "[[Not all students agreed]] berarti sebagian siswa tidak setuju. Kita belum tahu jumlahnya. Menafsirkan kalimat itu sebagai “semua siswa menolak” akan mengubah cakupan penyangkalannya."
+    },
+    "gradeExamples": {
+      "10": {
+        "example": "The students in the hall are waiting.",
+        "explanation": "Siapa yang menunggu? Singkirkan keterangan tempat [[in the hall]]. Intinya [[the students are waiting]]."
+      },
+      "11": {
+        "example": "The students who arrived early may leave first.",
+        "explanation": "[[Who arrived early]] membatasi kelompok yang boleh pulang dulu. Izin itu hanya diberikan kepada siswa yang datang lebih awal."
+      },
+      "12": {
+        "example": "Not all students who applied were accepted.",
+        "explanation": "[[Not all]] berarti tidak semua. Ada pelamar yang ditolak. Kalimat ini tidak menyebut berapa orang yang diterima."
+      }
     }
   },
   "objectives": [

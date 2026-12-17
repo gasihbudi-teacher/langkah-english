@@ -3,7 +3,21 @@
   "rangkuman": {
     "idea": "[[Clause]] atau klausa adalah bagian kalimat yang biasanya punya subjek dan kata kerja. Sebagian klausa sudah memberi pesan lengkap. Sebagian lain perlu disambung ke pesan utama.",
     "example": "I stayed home because it rained.",
-    "exampleExplanation": "“Aku tetap di rumah karena hujan.”\n[[I stayed home]] → Subjeknya [[I]], kata kerjanya [[stayed]]. Bagian ini sudah bisa berdiri sendiri.\n[[because it rained]] → Ada subjek [[it]] dan kata kerja [[rained]]. Kata [[because]] membuat kita menunggu informasi tentang akibatnya.\nJadi, satu kalimat ini memuat dua klausa."
+    "exampleExplanation": "“Aku tetap di rumah karena hujan.”\n[[I stayed home]] → Subjeknya [[I]], kata kerjanya [[stayed]]. Bagian ini sudah bisa berdiri sendiri.\n[[because it rained]] → Ada subjek [[it]] dan kata kerja [[rained]]. Kata [[because]] membuat kita menunggu informasi tentang akibatnya.\nJadi, satu kalimat ini memuat dua klausa.",
+    "gradeExamples": {
+      "10": {
+        "example": "The bell rang. We left.",
+        "explanation": "Ada dua kejadian. [[The bell]] berpasangan dengan [[rang]], sedangkan [[we]] berpasangan dengan [[left]]. Masing-masing bisa berdiri sendiri."
+      },
+      "11": {
+        "example": "When the bell rang, we left.",
+        "explanation": "[[When]] membuat bagian pertama menjawab “kapan?” Bagian [[we left]] menyampaikan kejadian utama."
+      },
+      "12": {
+        "example": "We left because the hall was closing, although the talk was unfinished.",
+        "explanation": "Cari inti [[we left]]. Bagian [[because]] memberi alasan kami pergi. Bagian [[although]] menunjukkan hal yang biasanya membuat kami tetap tinggal."
+      }
+    }
   },
   "objectives": [
     "Menemukan subjek dan kata kerja dalam satu klausa."

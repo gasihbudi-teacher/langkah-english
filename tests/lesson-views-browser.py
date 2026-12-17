@@ -54,6 +54,22 @@ def verify_lesson(page, url, resource):
             assert all(card.is_visible() for card in cards.all())
     else:
         expect(panel.locator(".summary-example")).to_have_text(data["rangkuman"]["example"])
+    grades = data["rangkuman"].get("gradeExamples", {})
+    panels = panel.locator(".summary-grades details")
+    expect(panels).to_have_count(len(grades))
+    for i, grade in enumerate(sorted(grades)):
+        item = panels.nth(i)
+        example = item.locator(".grade-example")
+        expect(example).to_be_hidden()
+        expect(item.locator("summary")).to_contain_text(grade)
+        item.locator("summary").press("Enter")
+        expect(example).to_be_visible()
+        expect(example).to_have_text(grades[grade]["example"])
+        expect(item.locator('p[lang="id"]')).to_have_text(
+            grades[grade]["explanation"].replace("[[", "").replace("]]", ""))
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        item.locator("summary").press("Enter")
+        expect(example).to_be_hidden()
     faq = panel.locator(".summary-faq")
     items = data["rangkuman"].get("faq", [])
     if items:

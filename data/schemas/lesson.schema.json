@@ -85,6 +85,20 @@
           "type": "string",
           "pattern": "\\S"
         },
+        "gradeExamples": {
+          "type": "object",
+          "required": ["10", "11", "12"],
+          "propertyNames": { "enum": ["10", "11", "12"] },
+          "additionalProperties": {
+            "type": "object",
+            "required": ["example", "explanation"],
+            "properties": {
+              "example": { "type": "string", "pattern": "\\S" },
+              "explanation": { "type": "string", "pattern": "\\S" }
+            },
+            "additionalProperties": false
+          }
+        },
         "faq": {
           "type": "array",
           "minItems": 1,
