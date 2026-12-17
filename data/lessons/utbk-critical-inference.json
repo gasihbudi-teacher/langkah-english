@@ -13,7 +13,21 @@
         "question": "Kalau dua jawaban tampak mungkin, pilih yang mana?",
         "answer": "Pilih yang didukung lebih banyak petunjuk dan membutuhkan lebih sedikit asumsi."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The classroom was dark. Rina turned on the lights.",
+        "explanation": "Ruangan gelap memberi alasan yang masuk akal mengapa Rina menyalakan lampu. Teks tidak menyebut apakah saat itu malam."
+      },
+      "11": {
+        "example": "More students visited after the library extended its hours.",
+        "explanation": "Jumlah pengunjung naik setelah jam buka diperpanjang. [[After]] memberi urutan waktu. Bisa saja minggu itu juga ada ujian."
+      },
+      "12": {
+        "example": "Attendance rose at both the pilot school and schools that kept their old hours.",
+        "explanation": "Sekolah tanpa perubahan jadwal juga mengalami kenaikan. Untuk menilai dampak jadwal baru, bandingkan besar kenaikan dan kondisi awal setiap sekolah."
+      }
+    }
   },
   "objectives": [
     "Menyusun inferensi yang didukung petunjuk serta menolak kesimpulan yang terlalu pasti.",

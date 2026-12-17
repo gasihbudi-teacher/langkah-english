@@ -13,7 +13,21 @@
         "question": "Apa beda “tidak disebut” dan “bertentangan”?",
         "answer": "“Tidak disebut” berarti teks tidak memberi jawabannya. “Bertentangan” berarti teks mengatakan hal sebaliknya."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The train leaves at 7 a.m. from platform two.",
+        "explanation": "Jika ditanya [[which platform]], jawab peron dua. Pukul tujuh menjawab pertanyaan waktu."
+      },
+      "11": {
+        "example": "The gate opens at six, but passengers may board at seven.",
+        "explanation": "Gerbang dibuka pukul enam. [[Board]] berarti naik kendaraan. Penumpang baru boleh naik pukul tujuh."
+      },
+      "12": {
+        "example": "Tickets are refundable only if cancelled at least 24 hours before departure.",
+        "explanation": "Perhatikan [[at least]]. Syaratnya minimal 24 jam. Pembatalan tepat 24 jam sebelumnya memenuhi batas waktu, sedangkan 23 jam tidak."
+      }
+    }
   },
   "objectives": [
     "Menemukan informasi tersurat berdasarkan jenis pertanyaan.",

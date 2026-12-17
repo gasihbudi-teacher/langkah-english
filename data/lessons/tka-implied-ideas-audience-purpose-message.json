@@ -13,7 +13,21 @@
         "question": "Bagaimana menemukan pembaca sasaran?",
         "answer": "Cari sapaan, kebutuhan, atau petunjuk yang cocok untuk kelompok tertentu."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "New students, bring your ID cards tomorrow.",
+        "explanation": "[[New students]] menunjukkan pembaca sasaran. Pengumuman ini mengingatkan siswa baru agar membawa kartu identitas."
+      },
+      "11": {
+        "example": "Still looking for a club? Join our trial session on Friday.",
+        "explanation": "Pertanyaannya menyasar siswa yang belum memilih klub. [[Join]] memperlihatkan tujuan penulis mengajak mereka mencoba."
+      },
+      "12": {
+        "example": "Your old books could be someone’s first library. Donate today.",
+        "explanation": "Penulis mengajak orang menyumbang. Gambaran buku bekas yang sangat berarti bagi orang lain membuat pembaca melihat manfaat sumbangannya."
+      }
+    }
   },
   "objectives": [
     "Menyimpulkan ide yang tidak dinyatakan langsung dengan menggabungkan petunjuk dari beberapa bagian teks.",

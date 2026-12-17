@@ -13,7 +13,21 @@
         "question": "Apakah semua bukti cocok untuk semua klaim?",
         "answer": "Cek apakah yang diukur, siapa yang diukur, dan waktunya sesuai dengan klaim."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The park has six benches. It is beautiful.",
+        "explanation": "Jumlah bangku bisa diperiksa dengan menghitung. [[Beautiful]] menyatakan penilaian yang bisa berbeda bagi tiap orang."
+      },
+      "11": {
+        "example": "Eight of ten visitors rated the park highly.",
+        "explanation": "Hasil survei bisa diperiksa meskipun yang diukur adalah pendapat. Data ini hanya mewakili sepuluh pengunjung yang ditanya."
+      },
+      "12": {
+        "example": "Only members of the park’s fan club were surveyed.",
+        "explanation": "Penggemar mungkin lebih menyukai taman daripada pengunjung umum. Untuk menilai pendapat semua pengunjung, perlu sumber yang lebih beragam."
+      }
+    }
   },
   "objectives": [
     "Membedakan pernyataan faktual yang dapat diperiksa dari opini atau penilaian penulis.",

@@ -13,7 +13,21 @@
         "question": "Sebelum membandingkan persentase, apa yang perlu dicek?",
         "answer": "Cek apa yang dihitung dan siapa yang termasuk dalam total tiap kelompok."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Six out of ten students walk to school.",
+        "explanation": "Enam dari sepuluh berarti 60 persen. Lebih dari separuh siswa dalam kelompok itu berjalan kaki ke sekolah."
+      },
+      "11": {
+        "example": "Class A: 12 of 30 walk. Class B: 10 of 20 walk.",
+        "explanation": "Jumlah pejalan kaki lebih banyak di A. Namun, persentasenya lebih tinggi di B karena 10 dari 20 adalah 50 persen, sedangkan 12 dari 30 hanya 40 persen."
+      },
+      "12": {
+        "example": "An online survey found that 90% of respondents had reliable internet.",
+        "explanation": "Siapa yang mungkin tidak terjangkau survei daring? Orang dengan koneksi buruk. Angka 90 persen berlaku untuk responden dan belum tentu mewakili seluruh warga."
+      }
+    }
   },
   "objectives": [
     "Membaca laporan sosial dan membedakan perubahan jumlah dari perubahan persentase.",

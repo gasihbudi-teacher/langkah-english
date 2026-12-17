@@ -13,7 +13,21 @@
         "question": "Bagaimana memilih prediksi yang paling masuk akal?",
         "answer": "Pilih kejadian yang paling sesuai dengan keadaan dan tindakan tokoh sejauh ini."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The road was wet. Rani walked slowly.",
+        "explanation": "Jalan basah bisa licin. Rani mungkin berjalan pelan agar tidak terpeleset. Alasannya tidak tertulis langsung."
+      },
+      "11": {
+        "example": "Bima returned the wallet without taking the money.",
+        "explanation": "Perbuatannya mendukung kesimpulan bahwa Bima jujur. Bukti utamanya uang itu dikembalikan utuh."
+      },
+      "12": {
+        "example": "The river kept rising, and families packed bags.",
+        "explanation": "Ketinggian air dan tas yang disiapkan memberi petunjuk keluarga mungkin akan mengungsi. Mengatakan mereka sudah pergi melampaui bukti."
+      }
+    }
   },
   "objectives": [
     "Menyusun inferensi dari beberapa petunjuk dan membedakan fakta tertulis dari asumsi.",

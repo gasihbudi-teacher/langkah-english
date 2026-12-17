@@ -13,7 +13,21 @@
         "question": "Apa itu hasil pengamatan?",
         "answer": "Hal yang dicatat atau diukur, misalnya tinggi tanaman atau nilai rata-rata."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Plant A grew 4 cm. Plant B grew 2 cm.",
+        "explanation": "Tanaman A bertambah tinggi 2 cm lebih banyak. Angka ini mengukur pertumbuhan. Tinggi akhir belum diketahui."
+      },
+      "11": {
+        "example": "Plant A received more light and more water than plant B.",
+        "explanation": "Ada dua perbedaan perlakuan. Untuk menguji pengaruh cahaya saja, samakan jumlah air dan kondisi lain."
+      },
+      "12": {
+        "example": "The effect appeared in one trial but disappeared in three larger trials.",
+        "explanation": "Temuan awal tidak terulang dalam tiga percobaan lebih besar. Bukti belum konsisten. Kesimpulan bahwa perlakuan selalu berhasil terlalu kuat."
+      }
+    }
   },
   "objectives": [
     "Membedakan hasil penelitian, penjelasan alternatif, dan kesimpulan yang tidak berlebihan.",

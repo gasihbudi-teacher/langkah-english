@@ -13,7 +13,21 @@
         "question": "Apa beda ringkasan dan sintesis?",
         "answer": "Ringkasan mengambil inti. Sintesis menghubungkan inti dari beberapa bagian atau sumber."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Apples and mangoes are fruit. Carrots are vegetables.",
+        "explanation": "Kelompokkan berdasarkan jenisnya. Apel dan mangga masuk kelompok buah. Wortel masuk kelompok sayur."
+      },
+      "11": {
+        "example": "The club collected seeds, planted them and recorded growth.",
+        "explanation": "Untuk membuat kerangka, ambil tiga tindakan berurutan. Mengumpulkan benih, menanam, lalu mencatat pertumbuhan."
+      },
+      "12": {
+        "example": "Text A: The garden supplies vegetables. Text B: Students use it for experiments.",
+        "explanation": "Gabungkan dua fungsi dalam satu kalimat. [[The garden provides food and supports science lessons.]] Ringkasan ini memuat informasi dari kedua sumber."
+      }
+    }
   },
   "objectives": [
     "Membedakan topik, gagasan utama, rincian pendukung, dan fungsi paragraf dalam bacaan lengkap.",

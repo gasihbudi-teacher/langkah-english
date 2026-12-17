@@ -13,7 +13,21 @@
         "question": "Kalau ada kata [[first]], apakah teksnya selalu prosedur?",
         "answer": "Periksa tujuannya. [[First]] bisa mengurutkan langkah atau kejadian yang sudah berlalu."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The soup is spicy. Add a little water.",
+        "explanation": "Kalimat pertama menggambarkan rasa. Kalimat kedua memerintahkan tindakan. Ciri ini membantu membedakan deskripsi dan prosedur."
+      },
+      "11": {
+        "example": "Yesterday we cooked together. Suddenly, the lights went out.",
+        "explanation": "[[Yesterday]] memberi waktu. [[Suddenly]] memperkenalkan masalah. Baca lanjutannya untuk melihat apakah cerita berfokus pada urutan pengalaman atau penyelesaian masalah."
+      },
+      "12": {
+        "example": "Cooking classes should be compulsory because they teach independence.",
+        "explanation": "[[Should]] menyatakan posisi dan [[because]] memberi alasan. Walaupun topiknya memasak, tujuan kalimat ini meyakinkan pembaca, bukan mengajarkan resep."
+      }
+    }
   },
   "objectives": [
     "Mengenali tujuan komunikatif descriptive, recount, narrative, procedure, dan analytical exposition.",

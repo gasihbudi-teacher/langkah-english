@@ -17,7 +17,21 @@
         "question": "Bagaimana mengerjakan soal kategori?",
         "answer": "Baca label kategorinya, lalu tentukan kategori setiap baris dari bukti yang sesuai."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "The shop closes at five. When does it close?",
+        "explanation": "Untuk pilihan tunggal, cocokkan [[when]] dengan waktu tutup. Jawab [[at five]], yaitu pukul lima."
+      },
+      "11": {
+        "example": "Bring a ruler and a pencil. Leave your bag outside.",
+        "explanation": "Untuk pilihan jamak tentang benda yang harus dibawa masuk, pilih penggaris dan pensil. Tas disebut tetapi harus ditinggal di luar."
+      },
+      "12": {
+        "example": "The lab opens on weekdays only. Friday visits require booking.",
+        "explanation": "Nilai setiap pernyataan terpisah. “Buka hari Jumat” benar. “Boleh datang Jumat tanpa memesan” salah. Dua aturan berlaku sekaligus."
+      }
+    }
   },
   "objectives": [
     "Mengenali kata tugas pada pertanyaan dan menentukan bentuk respons yang diminta.",
