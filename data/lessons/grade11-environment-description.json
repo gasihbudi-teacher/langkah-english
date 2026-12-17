@@ -13,7 +13,21 @@
         "question": "Mengapa letak pengamatan penting?",
         "answer": "Kondisi bisa berbeda menurut lokasi, misalnya di dekat jembatan dan di bagian hilir."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Plastic bags float near the bridge.",
+        "explanation": "[[Plastic bags]] menyebut benda yang terlihat. [[Near the bridge]] membatasi letaknya. Belum ada keterangan tentang asal sampah."
+      },
+      "11": {
+        "example": "The water is clear upstream but cloudy below the bridge.",
+        "explanation": "[[But]] membandingkan dua lokasi. Air di hulu jernih, sementara air di bawah jembatan keruh. Penyebabnya belum diketahui."
+      },
+      "12": {
+        "example": "After heavy rain, the river appeared darker than usual.",
+        "explanation": "Hujan terjadi lebih dulu. [[Appeared darker]] hanya melaporkan perubahan yang terlihat. Untuk menyatakan air tercemar, kita memerlukan hasil pemeriksaan."
+      }
+    }
   },
   "objectives": [
     "Mengidentifikasi detail pengamatan lingkungan berdasarkan lokasi dan ciri yang dapat dilihat atau diukur.",

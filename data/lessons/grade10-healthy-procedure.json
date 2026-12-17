@@ -13,7 +13,21 @@
         "question": "Apa yang kulakukan jika ada [[if]]?",
         "answer": "Baca syaratnya dulu. Ikuti tindakan itu jika syaratnya terpenuhi."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Wash the apple before you slice it.",
+        "explanation": "Ada dua tindakan. [[Before]] menunjukkan bahwa mencuci dilakukan lebih dulu agar buah sudah bersih saat dipotong."
+      },
+      "11": {
+        "example": "Use a clean spoon so that the yoghurt stays fresh.",
+        "explanation": "[[Use a clean spoon]] memberi perintah. [[So that]] memperkenalkan tujuannya, yaitu menjaga yoghurt tetap segar."
+      },
+      "12": {
+        "example": "Keep the salad cold until you serve it.",
+        "explanation": "Kapan batasnya? [[Until you serve it]] berarti sampai disajikan. Petunjuk ini lebih jelas daripada [[Keep it cold for a while]] yang tidak memberi batas pasti."
+      }
+    }
   },
   "objectives": [
     "Menganalisis tujuan, sasaran pembaca, dan susunan langkah dalam [[healthy procedure text]].",

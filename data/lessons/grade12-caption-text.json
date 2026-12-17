@@ -13,7 +13,21 @@
         "question": "Bolehkah menebak perasaan orang di foto?",
         "answer": "Gunakan tindakan yang terlihat. Sebut perasaan jika ada keterangan yang dapat diperiksa."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Two students sort bottles in the school yard.",
+        "explanation": "Keterangan foto ini menjawab siapa, melakukan apa, dan di mana. [[Sort]] berarti memilah, bukan membuang."
+      },
+      "11": {
+        "example": "Students sort bottles during Friday’s recycling drive.",
+        "explanation": "[[During Friday’s recycling drive]] memberi konteks kegiatan yang mungkin tidak tampak di foto. Tambahkan jika jadwal acara sudah dipastikan."
+      },
+      "12": {
+        "example": "Students collected 200 bottles, according to the event log.",
+        "explanation": "Angka 200 berasal dari catatan acara. [[According to]] memberi sumber agar pembaca tahu jumlah itu tidak ditebak dari foto."
+      }
+    }
   },
   "objectives": [
     "Membaca gambar secara hati-hati lalu membedakan pengamatan dari dugaan.",

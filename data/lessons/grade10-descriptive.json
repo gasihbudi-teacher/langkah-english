@@ -13,7 +13,21 @@
         "question": "Bagaimana menunjukkan bahwa tempat itu terang?",
         "answer": "Gunakan petunjuk yang disebut, misalnya jendela besar atau cahaya yang masuk."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Our library has tall windows and green walls.",
+        "explanation": "Apa yang bisa kamu gambar? [[Tall]] memberi ukuran jendela, sedangkan [[green]] memberi warna dinding."
+      },
+      "11": {
+        "example": "Sunlight fills the room, but the back corner stays dark.",
+        "explanation": "[[But]] menandai pengecualian. Ruangannya terang, kecuali sudut belakang. Kata “seluruh” akan membuat deskripsinya keliru."
+      },
+      "12": {
+        "example": "A quiet corner beside the window offers a good place to study.",
+        "explanation": "Untuk panduan siswa baru, gabungkan letak dan manfaat. [[Beside the window]] membantu menemukan tempatnya, sedangkan [[quiet]] menjelaskan mengapa cocok untuk belajar."
+      }
+    }
   },
   "objectives": [
     "Menganalisis bagaimana detail yang dipilih penulis membentuk kesan keseluruhan dalam [[descriptive text]].",

@@ -13,7 +13,21 @@
         "question": "Bagaimana membandingkan bukti dengan adil?",
         "answer": "Cocokkan satuan, waktu, dan kelompok yang dihitung sebelum menilai hasilnya."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "A: We need more buses. B: We need cheaper tickets.",
+        "explanation": "Keduanya membahas transportasi. A menyoroti jumlah bus, sedangkan B menyoroti harga tiket."
+      },
+      "11": {
+        "example": "A: The bus is always full. B: Many students cannot afford the fare.",
+        "explanation": "Bus penuh mendukung usul menambah kapasitas. Siswa yang tidak mampu membayar memberi alasan untuk menurunkan tarif."
+      },
+      "12": {
+        "example": "The survey measured ticket costs but did not ask about crowding.",
+        "explanation": "Survei bisa membantu menilai masalah harga. Untuk menilai usul menambah bus, kita masih perlu data kepadatan penumpang."
+      }
+    }
   },
   "objectives": [
     "Mengidentifikasi perbedaan klaim, jenis bukti, dan definisi ukuran antara dua sumber yang membahas topik yang sama.",

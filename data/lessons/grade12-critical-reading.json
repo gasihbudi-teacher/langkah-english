@@ -13,7 +13,21 @@
         "question": "Apa contoh simpulan yang terlalu luas?",
         "answer": "Jika hanya satu kelas yang ditanya, judul “Semua siswa setuju” melampaui bukti."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Nine of our ten players liked the new shoes.",
+        "explanation": "[[Our ten players]] membatasi siapa yang ditanya. Sembilan pemain menyukai sepatu itu. Pendapat siswa lain belum diketahui."
+      },
+      "11": {
+        "example": "The company that sells the shoes paid for the survey.",
+        "explanation": "Penjual membiayai survei. Ini alasan untuk memeriksa cara peserta dipilih. Hasilnya belum tentu salah."
+      },
+      "12": {
+        "example": "Players reported greater comfort, but their running times did not improve.",
+        "explanation": "Rasa nyaman dan kecepatan diukur secara berbeda. Klaim bahwa sepatu membuat pelari lebih cepat tidak didukung catatan waktu."
+      }
+    }
   },
   "objectives": [
     "Membedakan pertanyaan survei, bukti, dan simpulan penulis.",

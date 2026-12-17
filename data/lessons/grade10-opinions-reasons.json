@@ -13,7 +13,21 @@
         "question": "Bagaimana menanggapi dengan sopan?",
         "answer": "Mulai dengan bagian yang kamu setujui, lalu pakai [[but]] untuk menyebut kendala atau pandangan lain."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "I think we need a fan because the room is hot.",
+        "explanation": "[[I think]] menandai pendapat. [[Because]] menjawab mengapa kipas diperlukan. Ruangan terasa panas."
+      },
+      "11": {
+        "example": "I agree that the room is hot, but a fan may be noisy.",
+        "explanation": "Pembicara setuju tentang masalahnya. Setelah [[but]], ia meragukan solusi karena kipas mungkin berisik."
+      },
+      "12": {
+        "example": "A quiet fan could help, provided the school can afford it.",
+        "explanation": "Usul ini menjawab keberatan soal suara. [[Provided]] memberi syarat tambahan, yaitu sekolah mampu membelinya."
+      }
+    }
   },
   "objectives": [
     "Membedakan pendapat, alasan, dan persetujuan sopan dalam dialog.",

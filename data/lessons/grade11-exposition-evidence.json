@@ -13,7 +13,21 @@
         "question": "Bolehkah survei satu kelas mewakili sekolah?",
         "answer": "Survei itu memberi bukti tentang respondennya. Untuk menyimpulkan tentang sekolah, periksa apakah kelompok lain juga terwakili."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Our class needs a shelf. Twenty books are on the floor.",
+        "explanation": "Usulnya rak baru. Rincian dua puluh buku di lantai menunjukkan ada masalah penyimpanan."
+      },
+      "11": {
+        "example": "Three classes share one shelf, and two have requested more space.",
+        "explanation": "Permintaan dua kelas memperkuat alasan untuk menambah tempat. Jangan mengubah [[two]] menjadi “semua kelas”."
+      },
+      "12": {
+        "example": "The shelf was full on Monday, but half empty on Friday.",
+        "explanation": "Satu pengamatan bisa menyesatkan. Sebelum mengusulkan rak permanen, periksa penggunaan selama beberapa minggu agar kesimpulannya lebih kuat."
+      }
+    }
   },
   "objectives": [
     "Membedakan klaim (claim), alasan logis (reason), bukti terukur (evidence), dan batasan data (limitation).",

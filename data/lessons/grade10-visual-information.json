@@ -13,7 +13,21 @@
         "question": "Bagaimana mencari jadwal yang tepat?",
         "answer": "Cocokkan nama kegiatan dengan hari, jam, dan lokasi pada baris yang sama."
       }
-    ]
+    ],
+    "gradeExamples": {
+      "10": {
+        "example": "Art show • Hall A • 9 May • 10 a.m.",
+        "explanation": "Cari satuan sesudah angka. [[May]] menandai tanggal 9 Mei. [[A.m.]] menandai pukul 10 pagi. [[Hall A]] menunjukkan lokasi."
+      },
+      "11": {
+        "example": "Entries close on 2 May. The exhibition opens on 9 May.",
+        "explanation": "Ada dua tanggal untuk dua kegiatan. Peserta harus memperhatikan batas pendaftaran 2 Mei. Pengunjung bisa datang mulai 9 Mei."
+      },
+      "12": {
+        "example": "Poster: Free entry. Booking page: Registration required.",
+        "explanation": "Gratis dan wajib mendaftar bisa berlaku bersamaan. Gabungkan dua sumber menjadi [[Entry is free, but visitors must register.]] Pengunjung tetap perlu mendaftar."
+      }
+    }
   },
   "objectives": [
     "Menemukan kegiatan, hari, waktu, dan lokasi dengan menggabungkan judul, label, angka, dan keterangan pada poster.",
