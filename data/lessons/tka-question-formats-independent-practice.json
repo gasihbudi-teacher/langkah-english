@@ -3,7 +3,7 @@
   "rangkuman": {
     "idea": "Baca perintah soal dulu. Pilihan tunggal meminta satu jawaban. Pilihan jamak meminta semua pilihan yang benar. Dalam soal kategori, periksa setiap baris sendiri. Gunakan bukti dari bacaan, termasuk waktu dan kata pembatas.",
     "example": "Lia brought a pen and a bag.\nWhich items did Lia bring?",
-    "exampleExplanation": "Artinya “Lia membawa pena dan tas. Benda apa saja yang Lia bawa?” Jika perintahnya memilih semua jawaban yang benar, tandai pena dan tas karena keduanya tertulis.",
+    "exampleExplanation": "“Lia membawa pena dan tas. Benda apa saja yang Lia bawa?”\n[[And]] menghubungkan dua benda. Jika diminta memilih semua jawaban yang sesuai, pilih [[a pen]] dan [[a bag]].\nJika hanya boleh memilih satu jawaban, cari pilihan yang memuat keduanya.\nUntuk soal kategori, periksa setiap benda secara terpisah. Buku tidak disebutkan, jadi kita belum tahu apakah Lia membawa buku.",
     "extra": {
       "label": "Menguji pilihan secara terpisah",
       "text": "Untuk soal kategori, periksa tiap baris. Pada contoh tadi, pena dan tas masuk kategori “dibawa”. Jika ada pilihan buku, bacaan tidak menyebut buku, jadi jangan masukkan ke kategori itu."

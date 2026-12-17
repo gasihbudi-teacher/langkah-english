@@ -3,7 +3,7 @@
   "rangkuman": {
     "idea": "Bandingkan jumlah dengan jumlah keseluruhan kelompok. Persentase menunjukkan bagian dari tiap 100 orang. Kelompok dengan jawaban “ya” lebih banyak bisa memiliki persentase lebih kecil bila kelompoknya jauh lebih besar.",
     "example": "In Class A, 8 of 20 students said yes. In Class B, 6 of 10 said yes.",
-    "exampleExplanation": "Artinya “Di kelas A, 8 dari 20 siswa menjawab ya. Di kelas B, 6 dari 10 menjawab ya.” Jumlahnya lebih besar di A. Bagian kelompoknya lebih besar di B, yaitu 60% dibanding 40%.",
+    "exampleExplanation": "“Di kelas A, 8 dari 20 siswa menjawab ya. Di kelas B, 6 dari 10 siswa menjawab ya.”\nJika ditanya [[how many]] (berapa orang), kelas A lebih banyak. Delapan orang lebih banyak daripada enam.\nJika ditanya [[which class had a higher percentage]] (kelas mana yang persentasenya lebih tinggi), samakan pembandingnya.\nKelas A → 8 dari 20 = 4 dari 10 = 40%. Kelas B → 6 dari 10 = 60%. Jadi, persentase kelas B lebih tinggi.",
     "faq": [
       {
         "question": "Apa beda jumlah dan persentase?",
