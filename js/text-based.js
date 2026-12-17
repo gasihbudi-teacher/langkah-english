@@ -1,4 +1,4 @@
-import {error,esc,getCatalog,progress,quizDrafts,byResourceTitle,compareTitles} from './core.js';
+import {error,esc,getCatalog,progress,quizDrafts,compareTitles} from './core.js';
 import {initI18n,onLanguageChange,t} from './i18n.js';
 import {playlistAlbum,playlistTrackList} from './playlist-ui.js';
 
@@ -32,7 +32,7 @@ try{
   const record=progress.read(),drafts=quizDrafts();
   const sortedGroups=[...groups].sort((a,b)=>compareTitles(t(a[1]),t(b[1])));
   container.innerHTML=sortedGroups.map(([code,label],index)=>{
-   const quizzes=[...quizzesBySkill.get(code)].sort((a,b)=>byResourceTitle(a.quiz,b.quiz));
+   const quizzes=[...quizzesBySkill.get(code)].sort((a,b)=>a.level-b.level);
    const items=quizzes.map(({quiz})=>quiz);
    const rows=playlistTrackList(items,record,drafts,pathway,quiz=>{
     const entry=quizzes.find(item=>item.quiz.id===quiz.id);
