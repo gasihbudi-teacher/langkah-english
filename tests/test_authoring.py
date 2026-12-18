@@ -45,6 +45,22 @@ class AuthoringTests(unittest.TestCase):
         lesson["rangkuman"] = {"blocks": [{"type": "example", "text": "She runs.", "note": "Ia berlari."}]}
         self.assertEqual(list(content_errors("lesson", lesson)), [])
 
+    def test_grade_examples_work_in_both_summary_formats(self):
+        item = {"example": "Ari runs.", "explanation": "[[Runs]] menyatakan tindakan Ari."}
+        grades = {str(n): item for n in (10, 11, 12)}
+        for summary in (self.lesson["rangkuman"], {"blocks": [{"type": "text", "text": "Isi"}]}):
+            lesson = dict(self.lesson, rangkuman=dict(summary, gradeExamples=grades))
+            self.assertEqual(list(content_errors("lesson", lesson)), [])
+            for bad in (
+                {"10": item, "12": item},
+                {**grades, "9": item},
+                {**grades, "11": {"example": "Ari runs."}},
+                {**grades, "12": dict(item, explanation="   ")},
+            ):
+                with self.subTest(bad=bad):
+                    lesson["rangkuman"]["gradeExamples"] = bad
+                    self.assertTrue(list(content_errors("lesson", lesson)))
+
     def test_grammar_examples_and_open_reflection(self):
         self.assertEqual(list(content_errors("lesson", self.lesson)), [])
 

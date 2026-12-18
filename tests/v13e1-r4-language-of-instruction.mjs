@@ -45,7 +45,20 @@ for(const r of lessons)walk(load(r.file).blocks);
 assert.equal(stepTranslations,stepExamples,'Every scaffold English example must have visible Indonesian meaning');
 assert.equal(modelTranslations,models,'Every connected model passage must have Indonesian support');
 assert.equal(exampleTranslations,exampleItems,'Every worked-example card must have Indonesian meaning');
-assert.equal(checkpoints,65);
+// Retain the earlier 65 checkpoints and verify each new guide separately.
+const beginnerIds=['adjective','adverb','auxiliary-verb','clause','conjunction','noun','pronoun','tense'];
+let beginnerCheckpoints=0;
+for(const id of beginnerIds){
+ const lesson=load(lessons.find(r=>r.id===id).file);
+ const guide=lesson.blocks.find(b=>b.type==='scaffold');
+ assert.ok(guide?.steps.length, id+': missing beginner scaffold');
+ assert.ok(guide.steps.every(s=>s.english?.trim() && s.indonesian?.trim() && s.why?.trim()), id+': incomplete worked example');
+ const checks=lesson.blocks.filter(b=>b.type==='checkpoint');
+ assert.ok(checks.length && lesson.blocks.indexOf(checks[0])>lesson.blocks.indexOf(guide), id+': missing post-teaching checkpoint');
+ assert.ok(lesson.blocks.some(b=>b.type==='self_check'), id+': missing independent writing task');
+ beginnerCheckpoints+=checks.length;
+}
+assert.equal(checkpoints-beginnerCheckpoints,65);
 assert.equal(checkpointTranslations,checkpoints,'Every checkpoint prompt must have Indonesian meaning');
 assert.equal(checkpointChoiceTranslations,checkpoints,'Every checkpoint must translate all of its choices');
 assert.equal(reflections,65);
@@ -76,7 +89,7 @@ assert.match(read('js/results.js'),/choiceExplanations&&language\(\)==='en'/);
 assert.match(read('js/results.js'),/row\.explanation&&language\(\)==='en'/);
 assert.match(read('js/results.js'),/t\('explanationHeading'\)/);
 
-const idMarker=/\b(?:yang|dan|di|ke|dari|untuk|dengan|pada|adalah|ini|itu|kita|siswa|bacaan|kalimat|dapat|akan|sebagai|karena|jika|maka|namun|tetapi|setelah|sebelum|ketika|oleh|dalam|tidak|bukan|sudah|telah|serta|atau|agar|sehingga|pilihan|jawaban|teks|bukti|benar|salah|kata|frasa|bagian|pernyataan|menunjukkan|berarti|merupakan|disebut|tersebut|menerangkan|berfungsi|tujuan|tujuannya|menekankan|keterbatasan|para|kurator|menyusun|mengembangkan|memeriksa|melestarikan|sekaligus|konteks|membuat|membantu|menjelaskan|menggunakan|menyatakan|menggambarkan|menghubungkan|mendukung|mengacu|merujuk|menentukan|menyimpulkan|memperkenalkan|menandai|menguraikan|menerima|tindakan|perbaikan|bentuk|pola|struktur|subjek|verba|objek|nomina|klausa|infinitif|sejajar|alasan|simpulan|kesimpulan|rincian|kelompok|pengunjung|keluarga|anak|tempat|menyediakan|informasi|hasil|proses|langkah|aturan|waktu|tempat|peristiwa|ungkapan|urutan|pertanyaan|instruksi|petunjuk|penjelasan|pembahasan|fakta|opini|klaim|sumber|penulis|pembaca|tokoh|cerita|paragraf|istilah|makna|arti|fungsi|menulis|membaca|menjawab|menilai|memilih|mengenali|membandingkan|menafsirkan|menarik|perbedaan|persamaan|hubungan|menempatkan|mempertahankan|melakukan|dilakukan|digunakan|dijelaskan|disebutkan|diperiksa|dilaporkan|dicatat|diperlukan|diberikan|diketahui|berada|terjadi|menjadi|menurut|refleksi|akhir|menunjukkan|tujuannya|menerangkan|kemudian|sedangkan|saat|selama|terdapat|berdasarkan|sesuai|tepat|benar|salah|perlu|masih|belum|sudah|telah|lebih|kurang|paling|semua|setiap|kedua|pertama|ketiga|terakhir|berikut|sebelumnya|sebab|akibat|meskipun|sementara|apabila|maka|agar|supaya|sehingga|terhadap|sebagai|yakni|yaitu|bahwa|tersebut|mereka|kami|kamu|Anda|dia|ia|saya|guru|sekolah|kegiatan|proyek|laporan|catatan|survei|data|contoh|model|bahasa|Inggris|Indonesia|terjemahan|digunakan|menyebutkan|menyimpulkan|mengembangkan|melestarikan|menekankan|meminta|berterima|berwarna|pukul|melukis)\b/i;
+const idMarker=/\b(?:yang|dan|di|ke|dari|untuk|dengan|pada|adalah|ini|itu|kita|siswa|bacaan|kalimat|dapat|akan|sebagai|karena|jika|maka|namun|tetapi|setelah|sebelum|ketika|oleh|dalam|tidak|bukan|sudah|telah|serta|atau|agar|sehingga|pilihan|jawaban|teks|bukti|benar|salah|kata|frasa|bagian|pernyataan|menunjukkan|berarti|merupakan|disebut|tersebut|menerangkan|berfungsi|tujuan|tujuannya|menekankan|keterbatasan|para|kurator|menyusun|mengembangkan|memeriksa|melestarikan|sekaligus|konteks|membuat|membantu|menjelaskan|menggunakan|menyatakan|menggambarkan|menghubungkan|mendukung|mengacu|merujuk|menentukan|menyimpulkan|memperkenalkan|menandai|menguraikan|menerima|tindakan|perbaikan|bentuk|pola|struktur|subjek|verba|objek|nomina|klausa|infinitif|sejajar|alasan|simpulan|kesimpulan|rincian|kelompok|pengunjung|keluarga|anak|tempat|menyediakan|informasi|hasil|proses|langkah|aturan|waktu|tempat|peristiwa|ungkapan|urutan|pertanyaan|instruksi|petunjuk|penjelasan|pembahasan|fakta|opini|klaim|sumber|penulis|pembaca|tokoh|cerita|paragraf|istilah|makna|arti|fungsi|menulis|membaca|menjawab|menilai|memilih|mengenali|membandingkan|menafsirkan|menarik|perbedaan|persamaan|hubungan|menempatkan|mempertahankan|melakukan|dilakukan|digunakan|dipakai|kendala|dijelaskan|disebutkan|diperiksa|dilaporkan|dicatat|diperlukan|diberikan|diketahui|berada|terjadi|menjadi|menurut|refleksi|akhir|menunjukkan|tujuannya|menerangkan|kemudian|sedangkan|saat|selama|terdapat|berdasarkan|sesuai|tepat|benar|salah|perlu|masih|belum|sudah|telah|lebih|kurang|paling|semua|setiap|kedua|pertama|ketiga|terakhir|berikut|sebelumnya|sebab|akibat|meskipun|sementara|apabila|maka|agar|supaya|sehingga|terhadap|sebagai|yakni|yaitu|bahwa|tersebut|mereka|kami|kamu|Anda|dia|ia|saya|guru|sekolah|kegiatan|proyek|laporan|catatan|survei|data|contoh|model|bahasa|Inggris|Indonesia|terjemahan|digunakan|menyebutkan|menyimpulkan|mengembangkan|melestarikan|menekankan|meminta|berterima|berwarna|pukul|melukis)\b/i;
 let qCount=0,embeddedCount=0;
 const untranslatedExplanations=[];
 for(const r of lessons){const d=load(r.file);embeddedCount+=d.practice?.length||0;}

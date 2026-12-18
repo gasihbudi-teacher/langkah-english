@@ -18,11 +18,13 @@ for(const id of ['tka-support','tka-modules','tka-practice','tka-mocks','tka-sup
 assert.match(tka,/js\/tka\.js/);
 for(const page of fs.readdirSync(root).filter(n=>n.endsWith('.html'))){
  const content=read(page);
- assert.match(content,/data-i18n="navTka" href="tka\.html"/,`${page} missing TKA nav`);
+ if(page==='tanya.html'){
+  assert.match(content,/class="page-back" href="index\.html"/,'Tanya AI must link back to the portal');
+ }else assert.match(content,/data-i18n="navTka" href="tka\.html"/,`${page} missing TKA nav`);
  const ids=[...content.matchAll(/\bid="([a-z0-9-]+)"/gi)].map(x=>x[1]);
  assert.equal(ids.length,new Set(ids).size,`Duplicate id in ${page}`);
 }
-assert.match(read('index.html'),/href="tka\.html" aria-label="Persiapan TKA"/); // TKA remains a first-class homepage destination after the simplified redesign.
+assert.match(read('index.html'),/href="tka\.html" data-direct="tka"/); // TKA remains a first-class homepage destination after the simplified redesign.
 const plan=read('js/tka.js');
 const modules=[...plan.matchAll(/\['(TKA-\d\d)','([^']+)',(\d+),'(\w+)'\]/g)];
 assert.equal(modules.length,10);

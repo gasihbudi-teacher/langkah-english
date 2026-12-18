@@ -6,8 +6,14 @@ const pages = fs.readdirSync(new URL('../', import.meta.url)).filter(name => nam
 const css = read('css/motion.css');
 const js = read('js/motion.js');
 
-assert.equal(pages.length, 11, 'Expected all 11 website pages to be present.');
-for (const page of pages) {
+// The standalone Tanya AI form has no shared navigation or motion script.
+const shellPages = pages.filter(page => page !== 'tanya.html');
+assert.deepEqual(shellPages.sort(), [
+  'grammar.html', 'index.html', 'lesson.html', 'quiz.html', 'results.html',
+  'sas.html', 'school.html', 'search.html', 'text-based.html', 'tka.html', 'utbk.html'
+]);
+assert.match(read('tanya.html'), /src="js\/tanya\.js"/);
+for (const page of shellPages) {
   const html = read(page);
   assert.match(html, /href="css\/motion\.css"/, `${page} must load the shared motion stylesheet.`);
   assert.match(html, /src="js\/motion\.js"/, `${page} must load the shared motion behavior.`);
@@ -30,4 +36,4 @@ assert.match(js, /prefers-reduced-motion/, 'Reduced-motion preference must be ch
 assert.match(js, /IntersectionObserver/, 'Scroll reveals must use IntersectionObserver.');
 assert.match(js, /MutationObserver/, 'Dynamically rendered lesson and quiz UI must be observed.');
 
-console.log('PASS motion UI: shared animation assets are wired into all 11 pages; homepage, navigation, lesson, quiz, results and reduced-motion hooks are present.');
+console.log('PASS motion UI: shared animation assets are wired into all 11 shared-shell pages; homepage, navigation, lesson, quiz, results and reduced-motion hooks are present.');

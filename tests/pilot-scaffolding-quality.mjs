@@ -95,7 +95,9 @@ assert.deepEqual(negativeGuide.steps[7].mistake,{
   explanation:'Setelah [[but]], klausa kedua memakai urutan biasa ([[she also danced]]), bukan inversi ([[did she also dance]]).'
 },'Not only should show a targeted incorrect/correct contrast');
 assert.match(negativeGuide.steps[8].pattern,/Only by \+ V-ing/,'Only by should be covered because it appears in the source assessment');
-assert.doesNotMatch(JSON.stringify(negative).toLowerCase(),/pemicu|trigger|kata kerja/,'Negative Inversion should use the agreed terminology consistently');
+// Rangkuman uses plain Indonesian. The pilot's technical vocabulary belongs to the full guide.
+assert.doesNotMatch(JSON.stringify(negative).toLowerCase(),/pemicu|trigger/);
+assert.doesNotMatch(JSON.stringify(negative.blocks).toLowerCase(),/kata kerja/,'Negative Inversion should use the agreed terminology consistently');
 assert.equal(negative.practice.length,6,'Negative Inversion independent practice must remain unchanged');
 assert.equal(negative.assessments[0],'negative-inversion-grade-12-test','Negative Inversion assessment reference must remain unchanged');
 const negativeQuiz=JSON.parse(fs.readFileSync(path.join(root,'data/quizzes/negative-inversion-grade-12-test.json'),'utf8'));
