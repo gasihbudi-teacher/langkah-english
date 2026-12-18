@@ -24,8 +24,74 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Ciri apa yang bisa kamu sebutkan?",
+      "text": "[[Adjective]] adalah kata sifat. Kata ini memberi tahu warna, ukuran, atau keadaan seseorang atau sesuatu."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Bayangkan ada beberapa tas di kelas. Gunakan cirinya agar temanmu tahu tas mana yang kamu maksud.",
+      "steps": [
+        {
+          "phase": "Pilih tas yang tepat",
+          "title": "Tambahkan warna",
+          "explanation": "Letakkan kata warna sebelum nama benda.",
+          "english": "I need a bag.\nI need a red bag.",
+          "indonesian": "Aku perlu tas.\nAku perlu tas merah.",
+          "why": "[[Bag]] menyebut bendanya. [[Red]] mempersempit pilihan ke tas merah."
+        },
+        {
+          "phase": "Pilih tas yang tepat",
+          "title": "Bedakan ukurannya",
+          "explanation": "Ganti ciri tas tanpa mengganti bendanya.",
+          "english": "I need a small bag.\nI need a big bag.",
+          "indonesian": "Aku perlu tas kecil.\nAku perlu tas besar.",
+          "why": "[[Small]] dan [[big]] sama-sama menjelaskan ukuran [[bag]]. Urutannya dalam bahasa Inggris adalah ciri lalu benda."
+        },
+        {
+          "phase": "Jelaskan keadaan tas",
+          "title": "Mulai dengan bendanya",
+          "explanation": "Jika bendanya sudah jelas, kamu bisa menyebut cirinya sesudah [[is]].",
+          "english": "The bag is heavy.",
+          "indonesian": "Tas itu berat.",
+          "why": "[[Heavy]] menjelaskan keadaan tas. [[Is]] menghubungkan [[the bag]] dengan ciri itu."
+        },
+        {
+          "phase": "Jelaskan keadaan tas",
+          "title": "Bandingkan dua susunan",
+          "explanation": "Ciri yang sama bisa muncul di dua tempat.",
+          "english": "I carry a heavy bag.\nMy bag is heavy.",
+          "indonesian": "Aku membawa tas yang berat.\nTasku berat.",
+          "why": "Pada [[a heavy bag]], sifat muncul tepat sebelum [[bag]]. Pada [[my bag is heavy]], sifat muncul setelah [[is]]. Keduanya menjelaskan tas."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "adjective-check",
+      "prompt": "In “The small bag is wet”, which word describes the condition of the bag?",
+      "translation": "Dalam [[The small bag is wet.]] (Tas kecil itu basah), kata mana yang menunjukkan keadaan tas saat ini, selain ukurannya?",
+      "choices": [
+        "small",
+        "wet",
+        "bag"
+      ],
+      "translationChoices": [
+        "kecil",
+        "basah",
+        "tas"
+      ],
+      "answer": 1,
+      "hint": "Bayangkan tas itu sudah dijemur sampai kering. Ciri mana yang berubah?",
+      "explanation": "[[Wet]] berarti basah. [[Small]] juga kata sifat, tetapi menjelaskan ukuran. [[Bag]] adalah benda yang dijelaskan."
+    },
+    {
+      "type": "self_check",
+      "title": "Satu warna, dua susunan",
+      "prompt": "Tulis “Aku punya cangkir biru” dan “Cangkir itu biru”. Gunakan [[I have]], [[cup]] (cangkir), [[blue]] (biru), dan [[is]].",
+      "model": "I have a blue cup.\nThe cup is blue.",
+      "modelTranslation": "Aku punya cangkir biru.\nCangkir itu biru.",
+      "criteria": "Pada kalimat pertama, [[blue]] tepat sebelum [[cup]]. Pada kalimat kedua, [[blue]] sesudah [[is]]."
     }
   ],
   "practice": [

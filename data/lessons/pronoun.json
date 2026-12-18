@@ -24,8 +24,82 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Siapa atau apa yang dimaksud?",
+      "text": "[[Pronoun]] adalah kata ganti. Kita memakainya agar nama orang atau benda tidak perlu diulang terus."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Ikuti siapa yang melakukan tindakan dan benda apa yang dipakai dalam dua kalimat yang berurutan.",
+      "steps": [
+        {
+          "phase": "Satu orang atau benda",
+          "title": "Ganti nama yang berulang",
+          "explanation": "Kenalkan orangnya dulu. Di kalimat berikutnya, gunakan kata ganti untuk orang yang sama.",
+          "english": "Lina has a kite. She smiles.",
+          "indonesian": "Lina punya layang-layang. Ia tersenyum.",
+          "why": "[[She]] merujuk pada Lina. Coba baca [[Lina smiles.]] Maknanya tetap."
+        },
+        {
+          "phase": "Satu orang atau benda",
+          "title": "Kenali pelaku lain",
+          "explanation": "Gunakan [[he]] untuk merujuk pada seorang anak laki-laki yang sudah disebut.",
+          "english": "My brother sees the kite. He runs.",
+          "indonesian": "Saudara laki-lakiku melihat layang-layang itu. Ia berlari.",
+          "why": "[[He]] menggantikan [[my brother]]. Yang berlari adalah saudara laki-lakiku."
+        },
+        {
+          "phase": "Satu orang atau benda",
+          "title": "Lacak bendanya",
+          "explanation": "Untuk satu benda yang sudah disebut, kita bisa memakai [[it]].",
+          "english": "Lina has a kite. She flies it.",
+          "indonesian": "Lina punya layang-layang. Ia menerbangkannya.",
+          "why": "Siapa yang menerbangkan? [[She]] merujuk pada Lina. Apa yang diterbangkan? [[It]] merujuk pada layang-layang."
+        },
+        {
+          "phase": "Lebih dari satu",
+          "title": "Ganti dua nama sekaligus",
+          "explanation": "Untuk beberapa orang yang melakukan kegiatan bersama, gunakan [[they]].",
+          "english": "Lina and Budi meet. They play together.",
+          "indonesian": "Lina dan Budi bertemu. Mereka bermain bersama.",
+          "why": "[[They]] mewakili Lina dan Budi sekaligus. Jika diganti [[she]], hanya Lina yang disebut sebagai pelaku."
+        },
+        {
+          "phase": "Lebih dari satu",
+          "title": "Periksa jumlah bendanya",
+          "explanation": "Beberapa benda juga bisa diganti dengan [[they]] sebagai subjek.",
+          "english": "The kites are new. They are red.",
+          "indonesian": "Layang-layang itu baru. Semuanya berwarna merah.",
+          "why": "[[Kites]] berarti lebih dari satu layang-layang. Karena itu, kalimat berikutnya memakai [[they are]]. Untuk satu layang-layang, gunakan [[it is]]."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "pronoun-check",
+      "prompt": "What does “it” refer to in “Rina buys a cake for her friends. She cuts it”?",
+      "translation": "Dalam [[Rina buys a cake for her friends. She cuts it.]] (Rina membeli kue untuk teman-temannya. Ia memotongnya), apa yang dimaksud dengan [[it]]?",
+      "choices": [
+        "Rina",
+        "a cake",
+        "her friends"
+      ],
+      "translationChoices": [
+        "Rina",
+        "sebuah kue",
+        "teman-temannya"
+      ],
+      "answer": 1,
+      "hint": "Masukkan setiap pilihan ke posisi [[it]]. Periksa apakah kalimatnya masuk akal.",
+      "explanation": "[[She cuts a cake.]] masuk akal karena kuenya yang dipotong. Rina melakukan tindakan itu, sedangkan teman-temannya akan mendapat kue."
+    },
+    {
+      "type": "self_check",
+      "title": "Hindari pengulangan",
+      "prompt": "Tulis ulang kalimat kedua saja. Ganti [[Rudi]] dan [[the ball]] dengan kata ganti dalam [[Rudi has a ball. Rudi kicks the ball.]]",
+      "model": "He kicks it.",
+      "modelTranslation": "Ia menendangnya.",
+      "criteria": "[[He]] menggantikan Rudi sebagai pelaku. [[It]] menggantikan satu bola yang ditendang."
     }
   ],
   "practice": [

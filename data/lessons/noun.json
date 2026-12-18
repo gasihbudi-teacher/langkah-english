@@ -24,8 +24,82 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Siapa atau apa yang disebut?",
+      "text": "[[Noun]] adalah kata yang menamai orang, hewan, tempat, benda, atau hal seperti perasaan."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Bayangkan sebuah gambar. Temukan dulu siapa yang ada di sana, lalu apa yang ada di sekitarnya.",
+      "steps": [
+        {
+          "phase": "Orang dan hewan",
+          "title": "Cari nama orang atau perannya",
+          "explanation": "Tanyakan siapa yang melakukan kegiatan itu.",
+          "english": "A teacher reads.",
+          "indonesian": "Seorang guru membaca.",
+          "why": "[[Teacher]] menamai orang. [[Reads]] memberi tahu apa yang dilakukan guru."
+        },
+        {
+          "phase": "Orang dan hewan",
+          "title": "Ganti pelakunya",
+          "explanation": "Nama hewan juga bisa mengisi posisi yang sama.",
+          "english": "A teacher sleeps.\nA cat sleeps.",
+          "indonesian": "Seorang guru tidur.\nSeekor kucing tidur.",
+          "why": "Yang berubah hanya siapa yang tidur. [[Teacher]] dan [[cat]] sama-sama kata benda."
+        },
+        {
+          "phase": "Benda dan tempat",
+          "title": "Temukan benda yang dipakai",
+          "explanation": "Satu kalimat bisa memuat beberapa kata benda.",
+          "english": "The teacher opens a book.",
+          "indonesian": "Guru itu membuka sebuah buku.",
+          "why": "Siapa yang membuka? [[Teacher]]. Apa yang dibuka? [[Book]]. Keduanya menamai sesuatu."
+        },
+        {
+          "phase": "Benda dan tempat",
+          "title": "Tambahkan tempat",
+          "explanation": "Lihat bagian yang memberi tahu lokasi kegiatan.",
+          "english": "The teacher opens a book in the library.",
+          "indonesian": "Guru itu membuka buku di perpustakaan.",
+          "why": "[[In the library]] menjawab “di mana?”. Di dalam bagian itu, [[library]] menamai tempat."
+        },
+        {
+          "phase": "Benda dan tempat",
+          "title": "Bedakan nama benda dan kegunaannya",
+          "explanation": "Satu kata bisa punya tugas berbeda. Baca kalimatnya sampai selesai.",
+          "english": "I have a brush.\nI brush my hair.",
+          "indonesian": "Aku punya sikat rambut.\nAku menyikat rambutku.",
+          "why": "Pada kalimat pertama, [[brush]] menamai alat. Pada kalimat kedua, [[brush]] menyatakan tindakan."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "noun-check",
+      "prompt": "Which word names a place in “The boy kicks a ball in the park”?",
+      "translation": "Dalam [[The boy kicks a ball in the park.]] (Anak laki-laki itu menendang bola di taman), kata mana yang menamai tempat?",
+      "choices": [
+        "boy",
+        "ball",
+        "park"
+      ],
+      "translationChoices": [
+        "anak laki-laki",
+        "bola",
+        "taman"
+      ],
+      "answer": 2,
+      "hint": "Bayangkan adegannya. Bedakan pelaku, benda yang ditendang, dan lokasinya.",
+      "explanation": "[[Park]] menamai tempat bermain. [[Boy]] menamai orang dan [[ball]] menamai benda. Ketiganya kata benda, tetapi hanya satu yang menyebut lokasi."
+    },
+    {
+      "type": "self_check",
+      "title": "Pindahkan kucingnya",
+      "prompt": "Salin [[A cat sleeps in the kitchen.]] Ganti hanya nama tempatnya agar kucing itu tidur di taman. Gunakan [[garden]] (taman).",
+      "model": "A cat sleeps in the garden.",
+      "modelTranslation": "Seekor kucing tidur di taman.",
+      "criteria": "Nama hewan [[cat]] dan tindakan [[sleeps]] tetap. Hanya [[kitchen]] (dapur) yang berubah menjadi [[garden]]."
     }
   ],
   "practice": [

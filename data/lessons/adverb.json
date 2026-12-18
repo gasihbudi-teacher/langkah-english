@@ -24,8 +24,82 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Bagaimana, kapan, atau seberapa sering?",
+      "text": "[[Adverb]] adalah kata keterangan. Di sini kita pakai kata keterangan untuk memberi rincian tentang suatu kegiatan."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Mulai dengan [[Rina sings.]] (Rina bernyanyi). Tambahkan satu rincian setiap kali.",
+      "steps": [
+        {
+          "phase": "Tiga jenis keterangan",
+          "title": "Bagaimana caranya?",
+          "explanation": "Bayangkan kamu mendengar suara Rina.",
+          "english": "Rina sings softly.",
+          "indonesian": "Rina bernyanyi dengan suara lembut.",
+          "why": "[[Softly]] menjelaskan cara Rina bernyanyi. Jika diganti [[loudly]], suaranya menjadi keras."
+        },
+        {
+          "phase": "Tiga jenis keterangan",
+          "title": "Kapan kejadiannya?",
+          "explanation": "Sekarang perhatikan waktunya.",
+          "english": "Rina sang yesterday.",
+          "indonesian": "Rina bernyanyi kemarin.",
+          "why": "[[Yesterday]] memberi tahu kapan. [[Sang]] adalah bentuk lampau dari [[sing]]. Kita belum tahu sekeras apa suaranya."
+        },
+        {
+          "phase": "Tiga jenis keterangan",
+          "title": "Seberapa sering?",
+          "explanation": "Frekuensi memberi tahu seberapa sering kegiatan berulang.",
+          "english": "Rina often sings.\nRina rarely sings.",
+          "indonesian": "Rina sering bernyanyi.\nRina jarang bernyanyi.",
+          "why": "[[Often]] dan [[rarely]] muncul sebelum [[sings]]. Keduanya menjelaskan seberapa sering Rina bernyanyi."
+        },
+        {
+          "phase": "Dua rincian sekaligus",
+          "title": "Pisahkan dua pertanyaan",
+          "explanation": "Satu kegiatan bisa punya lebih dari satu keterangan.",
+          "english": "Rina often sings softly.",
+          "indonesian": "Rina sering bernyanyi dengan suara lembut.",
+          "why": "Seberapa sering? [[Often]]. Bagaimana caranya? [[Softly]]. Keduanya menjelaskan [[sings]]."
+        },
+        {
+          "phase": "Dua rincian sekaligus",
+          "title": "Periksa fungsinya",
+          "explanation": "Kata keterangan tidak selalu berakhiran [[-ly]].",
+          "english": "Rina runs fast.",
+          "indonesian": "Rina berlari cepat.",
+          "why": "[[Fast]] menjawab “bagaimana Rina berlari?”. Dalam kalimat ini, [[fast]] sudah menjadi kata keterangan."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "adverb-check",
+      "prompt": "Which word tells you how Danu read in “Danu read slowly yesterday”?",
+      "translation": "Dalam [[Danu read slowly yesterday.]] (Danu membaca perlahan kemarin), kata mana yang menunjukkan cara Danu membaca?",
+      "choices": [
+        "slowly",
+        "yesterday",
+        "read"
+      ],
+      "translationChoices": [
+        "perlahan",
+        "kemarin",
+        "membaca"
+      ],
+      "answer": 0,
+      "hint": "Bayangkan Danu membaca teks yang sama dengan kecepatan berbeda. Kata mana yang perlu diganti?",
+      "explanation": "[[Slowly]] memberi tahu kecepatannya. [[Yesterday]] memberi waktu, sedangkan [[read]] menyebut kegiatannya."
+    },
+    {
+      "type": "self_check",
+      "title": "Ubah dua rincian",
+      "prompt": "Ubah [[Ari often walks slowly.]] agar berarti “Ari jarang berjalan cepat.” Gunakan [[rarely]] (jarang) dan [[fast]] (cepat).",
+      "model": "Ari rarely walks fast.",
+      "modelTranslation": "Ari jarang berjalan cepat.",
+      "criteria": "[[Rarely]] menggantikan [[often]] untuk mengubah frekuensi. [[Fast]] menggantikan [[slowly]] untuk mengubah cara berjalan."
     }
   ],
   "practice": [
