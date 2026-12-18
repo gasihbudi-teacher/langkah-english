@@ -89,9 +89,6 @@ try{
   }
 
   function render(){
-    const oldIndex = document.querySelector('.reader-index');
-    const showIndex = oldIndex?.open;
-    const openPhases = [...document.querySelectorAll('.scaffold-phase[open]')].map(phase=>phase.id);
     const practiceSection=`<section id="lesson-practice-view" class="lesson-practice-view" data-lesson-view-panel="practice" aria-label="${t('readPractice')}" hidden><div id="lesson-practice"><h2>${t('tryIt')}</h2><p class="lesson-practice-instruction" lang="id">${t('lessonPracticeInstruction')}</p><div id="practice"></div></div></section>`;
     document.querySelector('#content').innerHTML=`<article class="reading" data-track="${esc(primary.pathway)}">
     <a href="${esc(backUrl)}" class="page-back">← ${t('backPath')}</a>
@@ -134,7 +131,7 @@ try{
     for(const [key,element] of targets)if(!element.id)element.id='read-'+key;
     const tools=document.createElement('nav');tools.className='lesson-tools';
     tools.setAttribute('aria-label',t('readingContents'));
-    tools.innerHTML=`<details class="reader-index" ${showIndex?'open':''}><summary><span class="lesson-tools-text">${t('readingContents')}</span></summary><div class="lesson-toc">${targets.map(([key,element])=>`<a href="#${element.id}">${t(key)}</a>`).join('')}</div></details><button class="focus-button" type="button" aria-pressed="false"></button>`;
+    tools.innerHTML=`<details class="reader-index"><summary><span class="lesson-tools-text">${t('readingContents')}</span></summary><div class="lesson-toc">${targets.map(([key,element])=>`<a href="#${element.id}">${t(key)}</a>`).join('')}</div></details><button class="focus-button" type="button" aria-pressed="false"></button>`;
     reading.querySelector('#lesson-full-view').prepend(tools);
     reading.querySelectorAll('[data-lesson-view]').forEach(button=>{
       button.addEventListener('click',()=>{
@@ -151,7 +148,6 @@ try{
       });
     });
     selectView(activeView);
-    for(const id of openPhases)document.getElementById(id).open=true;
     const focusButton=tools.querySelector('.focus-button');
     const activeFocus=()=>{
       focusButton.textContent=document.body.classList.contains('focus-reading')?t('exitFocus'):t('focusMode');
@@ -210,7 +206,21 @@ try{
     return target;
   }
   render();
-  onLanguageChange(render);
+  onLanguageChange(()=>{
+    // A language switch rebuilds the same lesson in the same authored order.
+    // Keep transient work here only. A fresh visit must start with closed panels.
+    const reading = document.querySelector('#content');
+    const open = [...reading.querySelectorAll('details')].map(item=>item.open);
+    const writing = [...reading.querySelectorAll('.writing-self-check textarea')].map(field=>field.value);
+    const hints = [...reading.querySelectorAll('[data-check-hint]')].map(button=>button.getAttribute('aria-expanded')==='true');
+    render();
+    reading.querySelectorAll('details').forEach((item,i)=>{item.open = open[i] ?? false});
+    reading.querySelectorAll('.writing-self-check textarea').forEach((field,i)=>{field.value = writing[i] ?? ''});
+    reading.querySelectorAll('[data-check-hint]').forEach((button,i)=>{
+      if(hints[i])button.click();
+    });
+    window.__langkahReadingScrollHandler();
+  });
   addEventListener('hashchange',()=>{
     const target=openLinkedDetails(location.hash,true);
     pendingAnchor=target ? '' : location.hash;

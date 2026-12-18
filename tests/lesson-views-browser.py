@@ -107,6 +107,41 @@ def verify_lesson(page, url, resource):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
 
+def verify_beginner_guide(page, url):
+    page.goto(url + "noun")
+    page.locator('[data-lesson-view="summary"]').click()
+    grade = page.locator(".summary-grades details").nth(1)
+    grade.locator("summary").click()
+    page.locator('[data-lesson-view="full"]').click()
+    phase = page.locator(".scaffold-phase").first
+    expect(phase).to_have_js_property("open", False)
+    phase.locator(":scope > summary").press("Enter")
+    meaning = phase.locator(".lesson-translation").first
+    meaning.locator("summary").press("Enter")
+    page.locator("[data-check-hint]").click()
+    answer = page.locator("[data-check-answer]").get_attribute("data-check-answer")
+    page.locator(f'[data-check-choice="{answer}"]').click()
+    draft = page.locator(".writing-self-check textarea")
+    response = "A cat sleeps in the garden."
+    draft.fill(response)
+
+    for lang in ("en", "id"):
+        page.locator(f"[data-lang={lang}]").click()
+        assert_view(page, "full")
+        expect(meaning.locator(".translation-content")).to_be_visible()
+        expect(page.locator(".checkpoint-hint-text")).to_be_visible()
+        expect(page.locator(".checkpoint-result")).to_have_attribute("data-correct", "true")
+        expect(draft).to_have_value(response)
+        expect(grade).to_have_js_property("open", True)
+
+    page.locator('[data-lesson-view="summary"]').click()
+    expect(grade.locator(".grade-example")).to_be_visible()
+    page.reload()
+    assert_view(page, None)
+    expect(grade).to_have_js_property("open", False)
+    expect(draft).to_have_value("")
+
+
 def main():
     catalog = json.loads((ROOT / "data/catalog.json").read_text())
     lessons = [r for r in catalog["resources"] if r["type"] == "lesson"]
@@ -122,6 +157,7 @@ def main():
             page.on("pageerror", lambda error: errors.append(str(error)))
             for resource in lessons:
                 verify_lesson(page, url, resource)
+            verify_beginner_guide(page, url)
             page.goto(url + "grade12-discussion-text#belajar-langkah-1")
             assert_view(page, None)
             page.locator('[data-lesson-view="summary"]').click()
