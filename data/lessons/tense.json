@@ -24,8 +24,82 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Kebiasaan atau kejadian yang sudah lewat?",
+      "text": "[[Tense]] berkaitan dengan bentuk kata kerja dan waktu. Kita mulai dari dua bentuk yang sering muncul, yaitu [[simple present]] untuk kebiasaan dan [[simple past]] untuk kejadian yang sudah selesai di masa lalu."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Bayangkan kamu menceritakan perjalanan ke sekolah. Perhatikan apa yang berubah saat kamu beralih dari rutinitas ke cerita kemarin.",
+      "steps": [
+        {
+          "phase": "Bandingkan waktunya",
+          "title": "Kenali kegiatan berulang",
+          "explanation": "[[Every day]] berarti setiap hari. Gunakan bentuk sekarang untuk kebiasaan ini.",
+          "english": "I walk to school every day.",
+          "indonesian": "Aku berjalan kaki ke sekolah setiap hari.",
+          "why": "Dengan subjek [[I]], bentuk sekarang yang kita gunakan adalah [[walk]]."
+        },
+        {
+          "phase": "Bandingkan waktunya",
+          "title": "Ceritakan perjalanan kemarin",
+          "explanation": "[[Yesterday]] berarti kemarin. Perjalanannya sudah selesai.",
+          "english": "I walked to school yesterday.",
+          "indonesian": "Kemarin aku berjalan kaki ke sekolah.",
+          "why": "Dalam bahasa Indonesia, “berjalan kaki” tetap sama. Dalam bahasa Inggris, [[walk]] berubah menjadi [[walked]]."
+        },
+        {
+          "phase": "Bandingkan waktunya",
+          "title": "Pertahankan pelaku yang sama",
+          "explanation": "Bandingkan bentuk kata kerja ketika subjeknya nama satu orang.",
+          "english": "Dina walks to school every day.\nDina walked to school yesterday.",
+          "indonesian": "Dina berjalan kaki ke sekolah setiap hari.\nKemarin Dina berjalan kaki ke sekolah.",
+          "why": "[[Walks]] memakai akhiran [[-s]] karena subjeknya Dina dalam kalimat kebiasaan. Untuk masa lalu, [[walked]] berlaku bagi Dina maupun aku."
+        },
+        {
+          "phase": "Kenali bentuk lain",
+          "title": "Temukan perubahan tanpa akhiran",
+          "explanation": "Beberapa kata kerja memiliki bentuk lampau khusus.",
+          "english": "I go by bus every day.\nI went by bus yesterday.",
+          "indonesian": "Aku naik bus setiap hari.\nKemarin aku naik bus.",
+          "why": "Pasangannya [[go]] dan [[went]]. Bentuk lampau tidak selalu berakhir dengan [[-ed]]."
+        },
+        {
+          "phase": "Kenali bentuk lain",
+          "title": "Baca tanpa petunjuk waktu",
+          "explanation": "Jika tidak ada kata “kemarin”, lihat bentuk kata kerjanya.",
+          "english": "Dina missed the bus. She walked to school.",
+          "indonesian": "Dina ketinggalan bus. Ia berjalan kaki ke sekolah.",
+          "why": "[[Missed]] dan [[walked]] menunjukkan dua peristiwa lampau. Hari tepatnya tidak disebutkan."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "tense-check",
+      "prompt": "Which sentence describes one completed trip to school in the past?",
+      "translation": "Kalimat mana yang menceritakan satu perjalanan ke sekolah yang sudah selesai di masa lalu?",
+      "choices": [
+        "I went to school by bike.",
+        "I go to school by bike every day.",
+        "I am going to school by bike now."
+      ],
+      "translationChoices": [
+        "Aku pergi ke sekolah naik sepeda.",
+        "Setiap hari aku pergi ke sekolah naik sepeda.",
+        "Aku sedang pergi ke sekolah naik sepeda sekarang."
+      ],
+      "answer": 0,
+      "hint": "Bedakan satu perjalanan yang selesai, perjalanan rutin, dan perjalanan yang masih berlangsung.",
+      "explanation": "[[Went]] adalah bentuk lampau dari [[go]]. [[Every day]] menunjukkan kebiasaan di kalimat kedua. [[Am going]] bersama [[now]] menunjukkan perjalanan sedang berlangsung."
+    },
+    {
+      "type": "self_check",
+      "title": "Tuliskan kejadian kemarin",
+      "prompt": "Ubah [[I play football every day.]] dan [[I go home at four every day.]] menjadi dua kalimat tentang kemarin. Ganti [[every day]] dengan [[yesterday]] di kedua kalimat.",
+      "model": "I played football yesterday.\nI went home at four yesterday.",
+      "modelTranslation": "Kemarin aku bermain sepak bola.\nKemarin aku pulang pukul empat.",
+      "criteria": "Kedua kata kerja berubah. [[Play]] mendapat [[-ed]] menjadi [[played]], sedangkan [[go]] berubah menjadi [[went]]. Keterangan jam tetap [[at four]]."
     }
   ],
   "practice": [

@@ -24,8 +24,82 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Apa hubungan kedua bagian?",
+      "text": "[[Conjunction]] adalah kata penghubung. Pilihan kata ini memberi tahu pembaca apakah kita menambahkan informasi, menawarkan pilihan, menunjukkan pertentangan, atau memberi alasan."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Bayangkan kamu sedang memesan makanan. Mengganti satu kata bisa mengubah pesananmu.",
+      "steps": [
+        {
+          "phase": "Ambil keduanya atau pilih satu",
+          "title": "Tambahkan satu lagi",
+          "explanation": "Gunakan [[and]] jika kedua hal sama-sama dimaksud.",
+          "english": "I want rice and soup.",
+          "indonesian": "Aku ingin nasi dan sup.",
+          "why": "[[Rice]] dan [[soup]] sama-sama masuk pesanan. [[And]] menggabungkan keduanya."
+        },
+        {
+          "phase": "Ambil keduanya atau pilih satu",
+          "title": "Tawarkan pilihan",
+          "explanation": "Saat meminta seseorang memilih satu dari dua hidangan, gunakan [[or]].",
+          "english": "Would you like rice or soup?",
+          "indonesian": "Kamu mau nasi atau sup?",
+          "why": "Jika hanya ingin sup, cukup jawab [[Soup, please.]] Kata [[or]] membuka pilihan."
+        },
+        {
+          "phase": "Bandingkan atau beri alasan",
+          "title": "Tunjukkan hal yang tidak terduga",
+          "explanation": "Pakai [[but]] jika bagian kedua berlawanan dengan dugaan dari bagian pertama.",
+          "english": "The bowl is small, but it is heavy.",
+          "indonesian": "Mangkuk itu kecil, tetapi berat.",
+          "why": "Benda kecil sering kita bayangkan ringan. [[But]] mengantar ciri yang mengejutkan, yaitu [[heavy]]."
+        },
+        {
+          "phase": "Bandingkan atau beri alasan",
+          "title": "Jelaskan alasan",
+          "explanation": "Gunakan [[because]] untuk menjawab “mengapa?”.",
+          "english": "I chose soup because I was cold.",
+          "indonesian": "Aku memilih sup karena aku kedinginan.",
+          "why": "Pilihan ada di awal. [[Because I was cold]] menjelaskan apa yang membuatku memilih sup."
+        },
+        {
+          "phase": "Bandingkan atau beri alasan",
+          "title": "Ubah urutan sebab dan hasil",
+          "explanation": "Jika alasan disebut lebih dulu, gunakan [[so]] untuk mengantar hasilnya.",
+          "english": "I was cold, so I chose soup.",
+          "indonesian": "Aku kedinginan, jadi aku memilih sup.",
+          "why": "Keputusannya tetap sama. Sesudah [[because]] kita membaca alasan. Sesudah [[so]] kita membaca hasilnya."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "conjunction-check",
+      "prompt": "Which word shows a contrast in “The soup smells good, ___ it tastes bad”?",
+      "translation": "Lengkapi [[The soup smells good, ___ it tastes bad.]] Aroma supnya enak, rasanya tidak enak. Kata mana yang menekankan pertentangan?",
+      "choices": [
+        "because",
+        "but",
+        "or"
+      ],
+      "translationChoices": [
+        "karena",
+        "tetapi",
+        "atau"
+      ],
+      "answer": 1,
+      "hint": "Bayangkan rasa yang kamu harapkan saat mencium aroma enak. Bandingkan dengan rasa yang disebutkan.",
+      "explanation": "[[But]] menekankan perbedaan antara aroma dan rasa. [[Because]] memberi alasan, sedangkan [[or]] menawarkan alternatif."
+    },
+    {
+      "type": "self_check",
+      "title": "Dua cara memberi alasan",
+      "prompt": "Gabungkan [[I drank water.]] (Aku minum air.) dan [[I was thirsty.]] (Aku haus.) Tulis satu kalimat dengan [[because]], lalu satu lagi dengan [[so]]. Pertahankan sebab dan hasilnya.",
+      "model": "I drank water because I was thirsty.\nI was thirsty, so I drank water.",
+      "modelTranslation": "Aku minum air karena aku haus.\nAku haus, jadi aku minum air.",
+      "criteria": "Haus selalu menjadi alasan. Letakkan [[I was thirsty]] sesudah [[because]] pada kalimat pertama dan sebelum [[so]] pada kalimat kedua."
     }
   ],
   "practice": [

@@ -24,8 +24,82 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Kata mana yang membantu kata kerja utama?",
+      "text": "[[Auxiliary verb]] adalah kata kerja bantu. Kata ini membantu membentuk pertanyaan atau menunjukkan makna seperti kegiatan yang sedang berlangsung dan kemampuan."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Ikuti satu kegiatan, yaitu membaca. Temukan kata yang menunjukkan kegiatan itu, lalu lihat apa tugas kata di depannya.",
+      "steps": [
+        {
+          "phase": "Kegiatan dan kemampuan",
+          "title": "Mulai dari kegiatan utama",
+          "explanation": "Temukan kegiatan yang dilakukan tokoh.",
+          "english": "Lia reads comics.",
+          "indonesian": "Lia membaca komik.",
+          "why": "[[Reads]] menyebut kegiatan membaca. Ini kata kerja utama. Kalimat ini tidak memerlukan kata bantu."
+        },
+        {
+          "phase": "Kegiatan dan kemampuan",
+          "title": "Tunjukkan kegiatan yang sedang berlangsung",
+          "explanation": "Gabungkan [[is]] dengan kata kerja berakhiran [[-ing]] untuk Lia.",
+          "english": "Lia is reading a comic.",
+          "indonesian": "Lia sedang membaca komik.",
+          "why": "[[Reading]] menyebut kegiatannya. [[Is]] membantu membentuk [[is reading]] yang berarti sedang membaca."
+        },
+        {
+          "phase": "Kegiatan dan kemampuan",
+          "title": "Tunjukkan kemampuan",
+          "explanation": "Gunakan [[can]] dan bentuk dasar kata kerja.",
+          "english": "Lia can read.",
+          "indonesian": "Lia bisa membaca.",
+          "why": "[[Can]] menunjukkan kemampuan. [[Read]] tetap menyebut kegiatan. Kita belum tahu apakah Lia sedang membaca saat ini."
+        },
+        {
+          "phase": "Buat pertanyaan",
+          "title": "Jika sudah ada kata bantu",
+          "explanation": "Pindahkan kata bantu ke depan subjek. Biarkan kata kerja utama di tempatnya.",
+          "english": "Lia can read.\nCan Lia read?",
+          "indonesian": "Lia bisa membaca.\nApakah Lia bisa membaca?",
+          "why": "Hanya posisi [[can]] dan [[Lia]] yang bertukar. Cara yang sama berlaku untuk [[Is Lia reading?]] (Apakah Lia sedang membaca?)."
+        },
+        {
+          "phase": "Buat pertanyaan",
+          "title": "Jika belum ada kata bantu",
+          "explanation": "Untuk menanyakan kebiasaan, gunakan [[does]] dengan [[he]], [[she]], atau nama satu orang. Gunakan [[do]] dengan [[I]], [[you]], [[we]], atau [[they]].",
+          "english": "Lia reads comics.\nDoes Lia read comics?\nDo you read comics?",
+          "indonesian": "Lia membaca komik.\nApakah Lia membaca komik?\nApakah kamu membaca komik?",
+          "why": "[[Does]] dan [[do]] membantu membentuk pertanyaan. Sesudah subjek, gunakan bentuk dasar [[read]] pada keduanya."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "auxiliary-verb-check",
+      "prompt": "Which question asks about an action happening right now?",
+      "translation": "Kalimat mana yang menanyakan apakah suatu kegiatan sedang berlangsung sekarang?",
+      "choices": [
+        "Can Lia sing?",
+        "Does Lia sing every day?",
+        "Is Lia singing now?"
+      ],
+      "translationChoices": [
+        "Apakah Lia bisa bernyanyi?",
+        "Apakah Lia bernyanyi setiap hari?",
+        "Apakah Lia sedang bernyanyi sekarang?"
+      ],
+      "answer": 2,
+      "hint": "Bayangkan kamu menelepon teman untuk tahu apa yang sedang Lia lakukan. Bedakan itu dari bakat dan jadwalnya.",
+      "explanation": "[[Is]] bersama [[singing]] menanyakan kegiatan yang sedang berlangsung. [[Can]] menanyakan kemampuan, sedangkan [[does]] bersama [[every day]] menanyakan kebiasaan."
+    },
+    {
+      "type": "self_check",
+      "title": "Buat dua pertanyaan",
+      "prompt": "Ubah [[Ari can swim.]] dan [[Ari swims on Sundays.]] menjadi pertanyaan ya atau tidak. Pertahankan keterangan hari pada pertanyaan kedua.",
+      "model": "Can Ari swim?\nDoes Ari swim on Sundays?",
+      "modelTranslation": "Apakah Ari bisa berenang?\nApakah Ari berenang setiap hari Minggu?",
+      "criteria": "Pada kalimat pertama, pindahkan [[can]] ke depan. Pada kalimat kedua, tambahkan [[does]] sebelum [[Ari]] lalu kembalikan [[swims]] menjadi [[swim]]."
     }
   ],
   "practice": [

@@ -24,8 +24,82 @@
   ],
   "blocks": [
     {
-      "type": "text",
-      "text": "Penjelasan Bertahap sedang disiapkan. Kamu bisa mulai belajar dari Rangkuman."
+      "type": "definition",
+      "title": "Apa yang membuat satu klausa?",
+      "text": "Dalam contoh ini, satu klausa punya subjek (siapa atau apa yang dibicarakan) dan kata kerja yang menyatakan apa yang terjadi atau bagaimana keadaannya."
+    },
+    {
+      "type": "scaffold",
+      "intro": "Mulai dari dua kata. Lalu lihat apa yang berubah saat kita menambahkan keterangan waktu dan alasan.",
+      "steps": [
+        {
+          "phase": "Temukan pasangannya",
+          "title": "Mulai dari satu kejadian",
+          "explanation": "Cari siapa yang dibicarakan dan apa yang terjadi.",
+          "english": "Lia smiled.",
+          "indonesian": "Lia tersenyum.",
+          "why": "[[Lia]] adalah subjek. [[Smiled]] adalah kata kerjanya. Dua kata ini sudah menyampaikan satu kejadian lengkap."
+        },
+        {
+          "phase": "Temukan pasangannya",
+          "title": "Bedakan kelompok kata dan klausa",
+          "explanation": "Menambah kata sifat saja belum memberi kita kata kerja.",
+          "english": "The little boy smiled.",
+          "indonesian": "Anak laki-laki kecil itu tersenyum.",
+          "why": "[[The little boy]] hanya menyebut siapa. Begitu [[smiled]] ditambahkan, kita tahu apa yang ia lakukan."
+        },
+        {
+          "phase": "Temukan pasangannya",
+          "title": "Kenali kalimat tentang keadaan",
+          "explanation": "Kata kerja juga bisa menghubungkan subjek dengan keadaannya.",
+          "english": "Lia was happy.",
+          "indonesian": "Lia merasa senang.",
+          "why": "[[Lia]] adalah subjek. [[Was]] adalah kata kerja yang menghubungkan Lia dengan sifat [[happy]]. Tidak harus ada gerakan."
+        },
+        {
+          "phase": "Hubungkan dua kejadian",
+          "title": "Tambahkan waktu",
+          "explanation": "Temukan pasangan subjek dan kata kerja di setiap bagian.",
+          "english": "Lia smiled when the bell rang.",
+          "indonesian": "Lia tersenyum ketika bel berbunyi.",
+          "why": "[[Lia smiled]] bisa berdiri sendiri. [[When the bell rang]] juga punya subjek [[the bell]] dan kata kerja [[rang]], tetapi bagian ini bergantung pada klausa utama untuk menjelaskan kapan Lia tersenyum."
+        },
+        {
+          "phase": "Hubungkan dua kejadian",
+          "title": "Tambahkan alasan",
+          "explanation": "Kata [[because]] mengantar klausa yang menjelaskan alasan.",
+          "english": "Lia smiled because her team won.",
+          "indonesian": "Lia tersenyum karena timnya menang.",
+          "why": "Mengapa Lia tersenyum? [[Because her team won]]. Di dalam bagian alasan, [[her team]] menjadi subjek dan [[won]] menjadi kata kerja."
+        }
+      ]
+    },
+    {
+      "type": "checkpoint",
+      "id": "clause-check",
+      "prompt": "Which part of “We waited until the bus arrived” has a subject and verb and tells us when the wait ended?",
+      "translation": "Baca [[We waited until the bus arrived.]] (Kami menunggu sampai bus tiba.) Bagian mana yang punya subjek dan kata kerja serta menjelaskan kapan kami selesai menunggu?",
+      "choices": [
+        "We waited",
+        "the bus",
+        "until the bus arrived"
+      ],
+      "translationChoices": [
+        "kami menunggu",
+        "bus itu",
+        "sampai bus tiba"
+      ],
+      "answer": 2,
+      "hint": "Periksa dua hal. Apakah bagian itu menyebut kejadian? Apakah kejadian itu memberi batas waktu?",
+      "explanation": "[[Until the bus arrived]] memberi batas waktu. [[The bus]] adalah subjek dan [[arrived]] kata kerjanya. [[We waited]] hanya menyebut kegiatan utama. [[The bus]] saja belum punya kata kerja."
+    },
+    {
+      "type": "self_check",
+      "title": "Satukan dua klausa",
+      "prompt": "Gabungkan [[Rina laughed.]] (Rina tertawa.) dan [[The baby danced.]] (Bayi itu menari.) Mulai dengan [[Rina]] dan gunakan [[when]] untuk menjelaskan kapan Rina tertawa.",
+      "model": "Rina laughed when the baby danced.",
+      "modelTranslation": "Rina tertawa ketika bayi itu menari.",
+      "criteria": "Pastikan [[Rina]] tetap berpasangan dengan [[laughed]] dan [[the baby]] dengan [[danced]]. Letakkan [[when]] sebelum kejadian yang menunjukkan waktu."
     }
   ],
   "practice": [
