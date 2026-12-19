@@ -16,7 +16,11 @@ try{
   const here=same.findIndex(x=>x.id===m.id);
   const previous=here>0?same[here-1]:null;
   const following=here>=0&&here<same.length-1?same[here+1]:null;
-  const assessments=(d.assessments||[]).map(id=>c.resources.find(r=>r.id===id&&r.type==='quiz')).filter(Boolean).sort(byResourceTitle);
+const assessmentIds=new Set(d.assessments||[]);
+  // Some lessons predate their quizzes. Use the catalog's reverse links for those lessons.
+  const assessments=c.resources.filter(r=>r.type==='quiz' && (
+    assessmentIds.size ? assessmentIds.has(r.id) : r.relatedLessons?.includes(m.id)
+  )).sort(byResourceTitle);
   const related=(m.relatedLessons||[]).map(id=>c.resources.find(r=>r.id===id)).filter(Boolean).sort(byResourceTitle);
   const prerequisite=(m.prerequisites||[]).map(id=>c.resources.find(r=>r.id===id&&r.type==='lesson')).filter(Boolean);
   const summary=d.rangkuman;

@@ -7923,6 +7923,319 @@
       "unofficial": true,
       "kind": "practice",
       "examFormat": "topic"
+    },
+    {
+      "id": "sas-grade-9-semester-1-reading",
+      "title": "SAS Grade 9 Semester 1 — Everyday Stories and Instructions",
+      "description": "Latihan Bahasa Inggris kelas 9 semester 1. 12 soal tentang cerita penemuan kamera, petunjuk membuat dudukan ponsel, dan deskripsi perpustakaan. Dilengkapi terjemahan dan pembahasan dalam bahasa Indonesia.",
+      "type": "quiz",
+      "kind": "test",
+      "examFormat": "topic",
+      "placements": [
+        {
+          "pathway": "sas",
+          "grade": 9,
+          "semester": 1
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea",
+        "Supporting Details",
+        "Making Inferences",
+        "Reference Questions",
+        "Author’s Purpose",
+        "Vocabulary in Context"
+      ],
+      "tags": [
+        "SAS",
+        "Grade 9",
+        "Semester 1",
+        "Recount Text — A School Trip (Grade 9)",
+        "Procedure Text: Upcycling Materials",
+        "Reading a Place — Descriptive Text (Grade 9)"
+      ],
+      "relatedLessons": [
+        "grade9-trip-recount",
+        "grade9-upcycling-procedure",
+        "grade9-reading"
+      ],
+      "file": "data/quizzes/sas-grade-9-semester-1-reading.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "sas-grade-9-semester-2-reading",
+      "title": "SAS Grade 9 Semester 2 — Stories and Community Notices",
+      "description": "Latihan Bahasa Inggris kelas 9 semester 2. 12 soal tentang cerita feri, pengalaman berbagi makanan, dan pengumuman tukar sepeda. Dilengkapi terjemahan dan pembahasan dalam bahasa Indonesia.",
+      "type": "quiz",
+      "kind": "test",
+      "examFormat": "topic",
+      "placements": [
+        {
+          "pathway": "sas",
+          "grade": 9,
+          "semester": 2
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Supporting Details",
+        "Making Inferences",
+        "Reference Questions",
+        "Main Idea",
+        "Author’s Purpose",
+        "Vocabulary in Context"
+      ],
+      "tags": [
+        "SAS",
+        "Grade 9",
+        "Semester 2",
+        "Understanding a Narrative — Characters and Plot (Grade 9)",
+        "Recount Text — A School Trip (Grade 9)",
+        "Report Text: Indonesian Wildlife"
+      ],
+      "relatedLessons": [
+        "grade9-narrative",
+        "grade9-trip-recount",
+        "grade9-report-animals"
+      ],
+      "file": "data/quizzes/sas-grade-9-semester-2-reading.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "estimatedMinutes": 18
+    },
+    {
+      "id": "sas-grade-10-semester-2-reading",
+      "title": "SAS Grade 10 Semester 2 — Experiences, Procedures and Opinions",
+      "description": "Latihan Bahasa Inggris kelas 10 semester 2. 12 soal tentang pengalaman jalan amal, prosedur membawa bekal, dan opini tentang latihan musik. Dilengkapi terjemahan dan pembahasan dalam bahasa Indonesia.",
+      "type": "quiz",
+      "kind": "test",
+      "examFormat": "topic",
+      "placements": [
+        {
+          "pathway": "sas",
+          "grade": 10,
+          "semester": 2
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Supporting Details",
+        "Vocabulary in Context",
+        "Making Inferences",
+        "Author’s Purpose",
+        "Main Idea"
+      ],
+      "tags": [
+        "SAS",
+        "Grade 10",
+        "Semester 2",
+        "Sports Event Recount",
+        "Healthy Procedure — Preparing a Safe Snack Box (Grade 10)",
+        "Expressing Opinions and Supporting Reasons"
+      ],
+      "relatedLessons": [
+        "grade10-sports-recount",
+        "grade10-healthy-procedure",
+        "grade10-opinions-reasons"
+      ],
+      "file": "data/quizzes/sas-grade-10-semester-2-reading.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "estimatedMinutes": 20
+    },
+    {
+      "id": "sas-grade-11-semester-2-reading",
+      "title": "SAS Grade 11 Semester 2 — Explanations, Arguments and Messages",
+      "description": "Latihan Bahasa Inggris kelas 11 semester 2. 12 soal tentang proses pengembunan, argumen tentang lokakarya, dan pesan untuk relawan. Dilengkapi terjemahan dan pembahasan dalam bahasa Indonesia.",
+      "type": "quiz",
+      "kind": "test",
+      "examFormat": "topic",
+      "placements": [
+        {
+          "pathway": "sas",
+          "grade": 11,
+          "semester": 2
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea",
+        "Supporting Details",
+        "Reference Questions",
+        "Making Inferences",
+        "Author’s Purpose",
+        "Vocabulary in Context"
+      ],
+      "tags": [
+        "SAS",
+        "Grade 11",
+        "Semester 2",
+        "Explanation texts (Grade 11)",
+        "Analytical exposition (Grade 11)",
+        "Digital Identity and Transactional Messages",
+        "Describing Environmental Conditions"
+      ],
+      "relatedLessons": [
+        "grade11-explanation",
+        "grade11-exposition",
+        "grade11-online-identity",
+        "grade11-environment-description"
+      ],
+      "file": "data/quizzes/sas-grade-11-semester-2-reading.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "estimatedMinutes": 24
+    },
+    {
+      "id": "sas-grade-12-semester-2-reading",
+      "title": "SAS Grade 12 Semester 2 — Evaluating Claims and Context",
+      "description": "Latihan Bahasa Inggris kelas 12 semester 2. 12 soal tentang penilaian bukti, kosakata dalam konteks, lamaran kerja, dan diskusi kebijakan publik. Dilengkapi terjemahan dan pembahasan dalam bahasa Indonesia.",
+      "type": "quiz",
+      "kind": "test",
+      "examFormat": "topic",
+      "placements": [
+        {
+          "pathway": "sas",
+          "grade": 12,
+          "semester": 2
+        }
+      ],
+      "difficulty": "Advanced",
+      "grammarTopics": [],
+      "readingSkills": [
+        "Main Idea",
+        "Making Inferences",
+        "Vocabulary in Context",
+        "Supporting Details",
+        "Author’s Purpose"
+      ],
+      "tags": [
+        "SAS",
+        "Grade 12",
+        "Semester 2",
+        "Academic vocabulary in context",
+        "Discussion Text: Weighing Two Sides",
+        "Curriculum Vitae (CV): Writing a Student CV",
+        "Comparing Arguments and Evaluating Evidence"
+      ],
+      "relatedLessons": [
+        "grade12-academic-vocab",
+        "grade12-discussion-text",
+        "grade12-curriculum-vitae",
+        "grade12-compare-arguments"
+      ],
+      "file": "data/quizzes/sas-grade-12-semester-2-reading.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "estimatedMinutes": 27
+    },
+    {
+      "id": "grammar-basics-review",
+      "title": "Word Classes and Sentence Basics — Mixed Practice",
+      "description": "16 soal tentang kata benda, kata sifat, kata keterangan, klausa, bentuk waktu, konjungsi, kata kerja, dan kata ganti. Dilengkapi terjemahan dan pembahasan dalam bahasa Indonesia.",
+      "type": "quiz",
+      "kind": "practice",
+      "examFormat": "topic",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Beginner",
+      "grammarTopics": [
+        "Noun",
+        "Adjective",
+        "Adverb",
+        "Clause",
+        "Tense",
+        "Conjunction",
+        "Auxiliary Verb",
+        "Pronoun"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "Grammar",
+        "Beginner",
+        "Noun (Kata Benda)",
+        "Adjective (Kata Sifat)",
+        "Adverb (Kata Keterangan)",
+        "Clause (Klausa)",
+        "Tense (Bentuk Waktu Kata Kerja)",
+        "Conjunction (Kata Penghubung)",
+        "Auxiliary Verb (Kata Kerja Bantu)",
+        "Pronoun (Kata Ganti)"
+      ],
+      "relatedLessons": [
+        "noun",
+        "adjective",
+        "adverb",
+        "clause",
+        "tense",
+        "conjunction",
+        "auxiliary-verb",
+        "pronoun"
+      ],
+      "file": "data/quizzes/grammar-basics-review.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "estimatedMinutes": 16
+    },
+    {
+      "id": "grammar-in-context-review",
+      "title": "Grammar in Context — Mixed Practice",
+      "description": "16 soal tentang perfect tense, kalimat pasif, modal, pengandaian, klausa relatif, gerund, infinitif, dan kalimat tidak langsung. Dilengkapi terjemahan dan pembahasan dalam bahasa Indonesia.",
+      "type": "quiz",
+      "kind": "practice",
+      "examFormat": "topic",
+      "placements": [
+        {
+          "pathway": "grammar"
+        }
+      ],
+      "difficulty": "Intermediate",
+      "grammarTopics": [
+        "Perfect Tenses",
+        "Passive Voice",
+        "Modal Verbs",
+        "Conditional Sentences",
+        "Relative Clauses",
+        "Gerunds and Infinitives",
+        "Reported Speech"
+      ],
+      "readingSkills": [],
+      "tags": [
+        "Grammar",
+        "Intermediate",
+        "Perfect Tenses",
+        "Passive Voice",
+        "Modal Verbs",
+        "Conditional Sentences",
+        "Relative Clauses",
+        "Gerunds and Infinitives",
+        "Reported Speech",
+        "Descriptive Text — Details, Space, and Atmosphere (Grade 10)"
+      ],
+      "relatedLessons": [
+        "perfect-tenses",
+        "passive-voice",
+        "modal-verbs",
+        "conditional-sentences",
+        "relative-clauses",
+        "gerunds-infinitives",
+        "reported-speech",
+        "grade10-descriptive"
+      ],
+      "file": "data/quizzes/grammar-in-context-review.json",
+      "aiGenerated": true,
+      "unofficial": true,
+      "estimatedMinutes": 20
     }
   ],
   "curriculumNote": "Pemetaan tematik terhadap CP Inggris 2025 Fase D/E/F dan buku pemerintah, bukan silabus wajib atau kutipan buku."

@@ -200,7 +200,14 @@ export const homeThumbnails = Object.freeze({
   "utbk-school-food-waste-scaffolding-2": "theme-utbk-school-food-waste-scaffolding-2",
   "utbk-how-fog-forms-scaffolding-3": "theme-utbk-how-fog-forms-scaffolding-3",
   "utbk-borrowed-chess-clock-scaffolding-4": "theme-utbk-borrowed-chess-clock-scaffolding-4",
-  "utbk-shoe-size-scaffolding-5": "theme-utbk-shoe-size-scaffolding-5"
+  "utbk-shoe-size-scaffolding-5": "theme-utbk-shoe-size-scaffolding-5",
+  "sas-grade-9-semester-1-reading": "functional-language",
+  "sas-grade-9-semester-2-reading": "main-idea",
+  "sas-grade-10-semester-2-reading": "questions",
+  "sas-grade-11-semester-2-reading": "text-details",
+  "sas-grade-12-semester-2-reading": "writer-purpose",
+  "grammar-basics-review": "grammar-assessment",
+  "grammar-in-context-review": "grammar-patterns"
 });
 
 export const homeThumbnailFallbacks = Object.freeze({
@@ -210,4 +217,15 @@ export const homeThumbnailFallbacks = Object.freeze({
   tka: 'reading-bridge',
   sas: 'argumentative-assessment',
   'text-based': 'reading-strategies',
+});
+
+// The alternate themes reuse artwork from each review’s first related lesson.
+export const skinSources = Object.freeze({
+  "functional-language": "theme-grade9-trip-recount",
+  "main-idea": "theme-grade9-narrative",
+  "questions": "theme-grade10-sports-recount",
+  "text-details": "theme-grade11-explanation",
+  "writer-purpose": "theme-grade12-academic-vocab",
+  "grammar-assessment": "theme-noun",
+  "grammar-patterns": "theme-perfect-tenses"
 });

@@ -1,0 +1,324 @@
+{
+  "id": "sas-grade-10-semester-2-reading",
+  "questionCount": 12,
+  "durationSeconds": 1200,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Extra Kilometre",
+      "text": "At the start of our charity walk, I promised to finish first. By the fourth kilometre I was ahead of everyone except a student in a yellow shirt. Then I spotted a faded arrow pointing down a muddy path. The map in my pocket showed a sharp left turn instead. I ran after the student, who had already taken the path, and we walked back together. By the time we reached the finish line, most of the fruit was gone. We divided the last orange and drew a clearer sign for next year's walk."
+    },
+    {
+      "id": "p2",
+      "title": "Packing a Cool Lunch",
+      "text": "Start with a clean, insulated lunch bag. Chill your cooked food in the refrigerator before packing it. In the morning, place one frozen pack on the bottom of the bag. Add the sealed food container, then place a second frozen pack above it. Close the bag immediately. At school, keep it out of direct sunlight and open it only when you are ready to eat. The two cold packs slow the rise in temperature, but they cannot keep food cold indefinitely."
+    },
+    {
+      "id": "p3",
+      "title": "A Quiet Corner for Practice",
+      "text": "Some classmates want every music practice to take place in the main hall. I think we should also reserve a small classroom twice a week. In the hall, the drums often drown out the flutes. When we tried the smaller room last Thursday, the flute players could hear one another and correct their timing. The hall still matters for full rehearsals. My proposal is to keep Fridays for the entire band and give smaller groups the classroom on Tuesdays and Thursdays."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "prompt": "What made the narrator question the arrow?",
+      "choices": [
+        "The other student stopped",
+        "The path was closed",
+        "A volunteer removed the sign",
+        "The map indicated a different turn"
+      ],
+      "answer": 3,
+      "explanation": "Kata “instead” menandai perbedaan antara arah pada peta dan panah yang menunjuk jalan berlumpur.",
+      "translationId": {
+        "prompt": "Apa yang membuat narator meragukan tanda panah?",
+        "choices": [
+          "Siswa lain berhenti",
+          "Jalan setapak ditutup",
+          "Seorang relawan mencabut rambu",
+          "Peta menunjukkan belokan yang berbeda"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Supporting Details",
+      "evidence": "The map in my pocket showed a sharp left turn instead."
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "prompt": "What does “faded” suggest about the arrow?",
+      "choices": [
+        "It was moving",
+        "Its colour had weakened",
+        "It had just been painted",
+        "It was missing entirely"
+      ],
+      "answer": 1,
+      "explanation": "Panah masih terlihat sehingga belum hilang. “Faded” menggambarkan warna yang sudah tidak kuat lagi.",
+      "translationId": {
+        "prompt": "Apa makna “faded” terkait tanda panah itu?",
+        "choices": [
+          "Tanda itu bergerak",
+          "Warnanya telah memudar",
+          "Tanda itu baru dicat",
+          "Tanda itu hilang sama sekali"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Vocabulary in Context",
+      "evidence": "I spotted a faded arrow"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "prompt": "Which action shows a change in the narrator's priorities?",
+      "choices": [
+        "Putting a map in a pocket",
+        "Going out of the way to help another walker",
+        "Trying to lead at the start",
+        "Noticing the colour of a shirt"
+      ],
+      "answer": 1,
+      "explanation": "Semula narator ingin menang. Ia kemudian rela menambah jarak dan kehilangan waktu agar peserta lain kembali ke rute.",
+      "translationId": {
+        "prompt": "Tindakan mana yang menunjukkan perubahan prioritas narator?",
+        "choices": [
+          "Memasukkan peta ke saku",
+          "Menyimpang dari rute untuk membantu peserta lain",
+          "Berusaha memimpin sejak awal",
+          "Memperhatikan warna kaus"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Making Inferences",
+      "evidence": "I ran after the student, who had already taken the path, and we walked back together."
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "prompt": "Why did the two students make a new sign?",
+      "choices": [
+        "To help future walkers avoid the wrong path",
+        "To mark the fruit table",
+        "To advertise a different race",
+        "To record their finishing times"
+      ],
+      "answer": 0,
+      "explanation": "Rambu yang lebih jelas ditujukan untuk kegiatan tahun depan agar peserta tidak mengalami kebingungan yang sama.",
+      "translationId": {
+        "prompt": "Mengapa kedua siswa membuat rambu baru?",
+        "choices": [
+          "Untuk mencegah peserta berikutnya salah jalan",
+          "Untuk menandai meja buah",
+          "Untuk mengiklankan lomba lain",
+          "Untuk mencatat waktu finis mereka"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Author’s Purpose",
+      "evidence": "drew a clearer sign for next year's walk"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "prompt": "What must happen before the cooked food is packed?",
+      "choices": [
+        "It must be left in the sun",
+        "It must be mixed with ice",
+        "It must be chilled",
+        "It must be divided into two meals"
+      ],
+      "answer": 2,
+      "explanation": "Kata “before” menunjukkan bahwa makanan didinginkan di lemari es sebelum dimasukkan ke tas.",
+      "translationId": {
+        "prompt": "Apa yang harus dilakukan sebelum makanan matang dikemas?",
+        "choices": [
+          "Makanan harus dijemur",
+          "Makanan harus dicampur es",
+          "Makanan harus didinginkan",
+          "Makanan harus dibagi menjadi dua porsi"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Supporting Details",
+      "evidence": "Chill your cooked food in the refrigerator before packing it."
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "prompt": "Where should the food container sit?",
+      "choices": [
+        "Outside the insulated bag",
+        "Between two frozen packs",
+        "Above both packs",
+        "Under both packs"
+      ],
+      "answer": 1,
+      "explanation": "Kantong pertama ada di dasar tas, kemudian wadah makanan, lalu kantong kedua di atas wadah.",
+      "translationId": {
+        "prompt": "Di mana wadah makanan seharusnya diletakkan?",
+        "choices": [
+          "Di luar tas berinsulasi",
+          "Di antara dua kantong pendingin beku",
+          "Di atas kedua kantong pendingin",
+          "Di bawah kedua kantong pendingin"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Supporting Details",
+      "evidence": "Add the sealed food container, then place a second frozen pack above it."
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "prompt": "Which word gives a direct instruction in the opening sentence?",
+      "choices": [
+        "Start",
+        "Insulated",
+        "Bag",
+        "Clean"
+      ],
+      "answer": 0,
+      "explanation": "Kata kerja dasar “Start” mengawali kalimat perintah. “Clean” di sini menerangkan tas.",
+      "translationId": {
+        "prompt": "Kata mana yang memberikan perintah langsung pada kalimat pembuka?",
+        "choices": [
+          "Mulailah",
+          "Berinsulasi",
+          "Tas",
+          "Bersih"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Grammar in Context",
+      "evidence": "Start with a clean, insulated lunch bag."
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "prompt": "Why does the writer include the final warning?",
+      "choices": [
+        "Sunlight freezes the food",
+        "One pack lasts longer than two",
+        "The bag must stay open",
+        "The cooling effect has a time limit"
+      ],
+      "answer": 3,
+      "explanation": "“Cannot” dan “indefinitely” membatasi klaim sebelumnya. Suhu naik lebih lambat, tetapi tidak akan tetap rendah selamanya.",
+      "translationId": {
+        "prompt": "Mengapa penulis menyertakan peringatan terakhir?",
+        "choices": [
+          "Sinar matahari membekukan makanan",
+          "Satu kantong bertahan lebih lama daripada dua",
+          "Tas harus tetap terbuka",
+          "Efek pendinginan memiliki batas waktu"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Making Inferences",
+      "evidence": "they cannot keep food cold indefinitely"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "prompt": "What arrangement does the writer favour?",
+      "choices": [
+        "Cancel the full rehearsals",
+        "Move every rehearsal to the classroom",
+        "Use both rooms for different kinds of practice",
+        "Reserve the hall only for drums"
+      ],
+      "answer": 2,
+      "explanation": "Usul penulis memadukan latihan seluruh kelompok di aula dengan latihan kelompok kecil di kelas.",
+      "translationId": {
+        "prompt": "Pengaturan apa yang didukung penulis?",
+        "choices": [
+          "Batalkan latihan lengkap",
+          "Pindahkan semua latihan ke ruang kelas",
+          "Gunakan kedua ruangan untuk jenis latihan berbeda",
+          "Pesan aula hanya untuk drum"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Main Idea",
+      "evidence": "keep Fridays for the entire band and give smaller groups the classroom on Tuesdays and Thursdays"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "prompt": "What does “drown out” mean in the passage?",
+      "choices": [
+        "Help to tune",
+        "Play more slowly",
+        "Make difficult to hear",
+        "Bring into harmony"
+      ],
+      "answer": 2,
+      "explanation": "Suara drum menutupi suara seruling. Di kelas yang lebih kecil, para pemain seruling justru dapat saling mendengar.",
+      "translationId": {
+        "prompt": "Apa arti “drown out” dalam bacaan?",
+        "choices": [
+          "Membantu menyetem",
+          "Memainkan lebih lambat",
+          "Membuat sulit terdengar",
+          "Membuat selaras"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Vocabulary in Context",
+      "evidence": "the drums often drown out the flutes"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "prompt": "What improved during the trial?",
+      "choices": [
+        "The number of drums",
+        "The size of the hall",
+        "The length of the lesson",
+        "The flute players' timing"
+      ],
+      "answer": 3,
+      "explanation": "Teks menyebut pemain seruling bisa memperbaiki ketepatan waktu bermain saat saling mendengar.",
+      "translationId": {
+        "prompt": "Apa yang membaik selama uji coba?",
+        "choices": [
+          "Jumlah drum",
+          "Ukuran aula",
+          "Durasi pelajaran",
+          "Ketepatan waktu bermain para pemain seruling"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Supporting Details",
+      "evidence": "correct their timing"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "prompt": "Why mention the value of the hall?",
+      "choices": [
+        "To acknowledge a benefit of the existing arrangement",
+        "To criticise the flute players",
+        "To withdraw the classroom request",
+        "To announce a public concert"
+      ],
+      "answer": 0,
+      "explanation": "Penulis mengakui kegunaan aula untuk latihan lengkap sambil tetap mengusulkan ruang lain bagi kelompok kecil.",
+      "translationId": {
+        "prompt": "Mengapa penulis menyebut manfaat aula?",
+        "choices": [
+          "Untuk mengakui manfaat pengaturan yang sudah ada",
+          "Untuk mengkritik pemain seruling",
+          "Untuk menarik permintaan ruang kelas",
+          "Untuk mengumumkan konser umum"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Author’s Purpose",
+      "evidence": "The hall still matters for full rehearsals."
+    }
+  ]
+}

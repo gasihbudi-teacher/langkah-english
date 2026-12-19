@@ -1,0 +1,324 @@
+{
+  "id": "sas-grade-12-semester-2-reading",
+  "questionCount": 12,
+  "durationSeconds": 1620,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Longer Evening at the Library",
+      "text": "In May, the district library extended its closing time from six to eight on Wednesdays. Total Wednesday visits rose by a quarter compared with April, while visits on other weekdays were almost unchanged. The director called the trial a clear success. A closer look complicates that verdict. May was also the month in which the library began hosting a popular Wednesday language club at five. The door counter records entries but does not distinguish club members from other readers, nor does it record departures. Before extending hours across the district, we should track evening occupancy at several branches, including some without clubs. A busy doorway is a poor substitute for knowing who actually needs a later closing time."
+    },
+    {
+      "id": "p2",
+      "title": "The Archive Assistant",
+      "text": "The museum seeks a temporary assistant to catalogue recorded interviews. Applicants must be able to check names against written records and explain uncertain dates without presenting guesses as facts. In her application, Sari describes transcribing twelve interviews for a local history project. When a speaker named two different years for the opening of a cinema, she checked the town register. It listed only the date of the building permit. She kept both years in the transcript and added a note explaining what the register confirmed. Her application includes a sample of that note, with personal details removed. It gives no indication of how many interviews she can process in a week."
+    },
+    {
+      "id": "p3",
+      "title": "Should the Square Go Car-Free?",
+      "text": "Shopkeepers disagree about a proposal to close the town square to cars on Saturdays. Café owners point to a festival weekend when tables spilled into the street and sales doubled. Hardware dealers remember the same weekend differently. Customers collecting heavy orders had to park three blocks away, and several postponed their purchases. Neither experience is a reliable forecast for an ordinary Saturday, since the festival attracted unusually large crowds. A six-week trial with a loading zone on the western edge could test whether easier pedestrian access and practical deliveries can coexist. To judge the outcome, the council should compare sales by business type and record missed collections, rather than relying on a single figure for total revenue."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "prompt": "What does the writer recommend before wider adoption?",
+      "choices": [
+        "Restore the old schedule immediately",
+        "End the language club",
+        "Count only language club members",
+        "Compare evening use across different branches"
+      ],
+      "answer": 3,
+      "explanation": "Penulis mengusulkan pengukuran jumlah pengguna pada malam hari di cabang dengan dan tanpa klub agar pengaruh klub bisa dipisahkan.",
+      "translationId": {
+        "prompt": "Apa saran penulis sebelum penerapan yang lebih luas?",
+        "choices": [
+          "Segera kembalikan jadwal lama",
+          "Hentikan klub bahasa",
+          "Hitung hanya anggota klub bahasa",
+          "Bandingkan penggunaan pada malam hari di beberapa cabang"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Main Idea",
+      "evidence": "track evening occupancy at several branches, including some without clubs"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "prompt": "Why does the new club complicate the director's claim?",
+      "choices": [
+        "It restricted access to the door counter",
+        "It meets only after the new closing time",
+        "It could explain more entries before the extra hours",
+        "It caused visits on all weekdays to rise"
+      ],
+      "answer": 2,
+      "explanation": "Klub mulai pukul lima, sebelum jam tutup lama. Anggotanya dapat menambah angka kunjungan meski tidak menggunakan dua jam tambahan.",
+      "translationId": {
+        "prompt": "Mengapa klub baru mempersulit penilaian direktur?",
+        "choices": [
+          "Klub membatasi akses ke alat penghitung",
+          "Klub hanya bertemu setelah jam tutup yang baru",
+          "Klub bisa menjelaskan kenaikan jumlah orang masuk sebelum jam tambahan",
+          "Klub menyebabkan kenaikan kunjungan setiap hari kerja"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Making Inferences",
+      "evidence": "a popular Wednesday language club at five"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "prompt": "What does “verdict” mean in this context?",
+      "choices": [
+        "Club timetable",
+        "Judgement about the trial",
+        "Official library regulation",
+        "Record of departures"
+      ],
+      "answer": 1,
+      "explanation": "“That verdict” merujuk pada penilaian direktur bahwa uji coba jelas berhasil.",
+      "translationId": {
+        "prompt": "Apa arti “verdict” dalam konteks ini?",
+        "choices": [
+          "Jadwal klub",
+          "Penilaian terhadap uji coba",
+          "Peraturan resmi perpustakaan",
+          "Catatan orang yang keluar"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Vocabulary in Context",
+      "evidence": "The director called the trial a clear success. A closer look complicates that verdict."
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "prompt": "Which finding would most strengthen the case for later hours?",
+      "choices": [
+        "The entrance counter was replaced in May",
+        "April had fewer Wednesdays than May",
+        "Branches without clubs also have many readers after six",
+        "Club members enter together at five"
+      ],
+      "answer": 2,
+      "explanation": "Banyaknya pembaca setelah jam tutup lama di cabang tanpa klub mendukung kebutuhan jam tambahan secara langsung tanpa pengaruh klub.",
+      "translationId": {
+        "prompt": "Temuan mana yang paling memperkuat alasan memperpanjang jam buka?",
+        "choices": [
+          "Alat penghitung pintu masuk diganti pada bulan Mei",
+          "Bulan April memiliki lebih sedikit hari Rabu daripada Mei",
+          "Cabang tanpa klub juga memiliki banyak pembaca setelah pukul enam",
+          "Anggota klub masuk bersama pukul lima"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Making Inferences",
+      "evidence": "who actually needs a later closing time"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "prompt": "What did the register actually establish?",
+      "choices": [
+        "When the cinema first opened",
+        "When the building permit was issued",
+        "How many people attended the opening",
+        "Which year the speaker preferred"
+      ],
+      "answer": 1,
+      "explanation": "Kata “only” membatasi bukti pada tanggal izin bangunan. Tanggal pembukaan belum dapat dipastikan.",
+      "translationId": {
+        "prompt": "Apa yang benar-benar dipastikan oleh arsip kota?",
+        "choices": [
+          "Kapan bioskop pertama kali dibuka",
+          "Kapan izin bangunan diterbitkan",
+          "Berapa orang menghadiri pembukaan",
+          "Tahun mana yang lebih disukai narasumber"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Supporting Details",
+      "evidence": "It listed only the date of the building permit."
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "prompt": "Which action best demonstrates Sari's handling of uncertainty?",
+      "choices": [
+        "Using the permit date as the opening date",
+        "Selecting the earlier date without comment",
+        "Deleting the disputed passage",
+        "Preserving both dates and describing the evidence"
+      ],
+      "answer": 3,
+      "explanation": "Sari memisahkan keterangan narasumber dari fakta yang tercatat, sehingga pembaca dapat menilai batas bukti.",
+      "translationId": {
+        "prompt": "Tindakan mana yang paling menunjukkan cara Sari menangani ketidakpastian?",
+        "choices": [
+          "Menggunakan tanggal izin sebagai tanggal pembukaan",
+          "Memilih tanggal lebih awal tanpa komentar",
+          "Menghapus bagian yang diperdebatkan",
+          "Mempertahankan kedua tanggal dan menjelaskan buktinya"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Making Inferences",
+      "evidence": "She kept both years in the transcript and added a note explaining what the register confirmed."
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "prompt": "What does “transcribing” involve here?",
+      "choices": [
+        "Writing down recorded speech",
+        "Scheduling an interview",
+        "Issuing a permit",
+        "Designing a building"
+      ],
+      "answer": 0,
+      "explanation": "Kata “transcript” menunjukkan hasil tertulis dari rekaman. Proses mengubah ucapan menjadi tulisan disebut “transcribing”.",
+      "translationId": {
+        "prompt": "Apa yang dilakukan saat “transcribing” dalam konteks ini?",
+        "choices": [
+          "Menuliskan ucapan yang direkam",
+          "Menjadwalkan wawancara",
+          "Menerbitkan izin",
+          "Merancang bangunan"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Vocabulary in Context",
+      "evidence": "She kept both years in the transcript"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "prompt": "What information would the museum still need to estimate weekly output?",
+      "choices": [
+        "Her processing rate",
+        "The source used to check the dates",
+        "An example of her annotation",
+        "The subject of her project"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah total dua belas wawancara tidak menunjukkan kecepatan kerja tanpa informasi waktu pengerjaan.",
+      "translationId": {
+        "prompt": "Informasi apa yang masih diperlukan museum untuk memperkirakan hasil kerja mingguan?",
+        "choices": [
+          "Kecepatan kerjanya",
+          "Sumber untuk memeriksa tanggal",
+          "Contoh catatannya",
+          "Topik proyeknya"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Supporting Details",
+      "evidence": "It gives no indication of how many interviews she can process in a week."
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "prompt": "What does “tables spilled into the street” suggest?",
+      "choices": [
+        "The seating area expanded outdoors",
+        "The café closed its outdoor area",
+        "The tables blocked every delivery",
+        "Furniture fell from a truck"
+      ],
+      "answer": 0,
+      "explanation": "Ungkapan ini menggambarkan penempatan meja yang meluas hingga ke jalan ketika pengunjung ramai.",
+      "translationId": {
+        "prompt": "Apa maksud “tables spilled into the street”?",
+        "choices": [
+          "Area tempat duduk meluas ke luar ruangan",
+          "Kafe menutup area luar ruangannya",
+          "Meja menghalangi semua pengiriman",
+          "Perabot jatuh dari truk"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Vocabulary in Context",
+      "evidence": "tables spilled into the street and sales doubled"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "prompt": "Why might total revenue be misleading?",
+      "choices": [
+        "The council cannot record sales",
+        "Gains for cafés could conceal losses elsewhere",
+        "The trial would last only one day",
+        "All shops sell the same products"
+      ],
+      "answer": 1,
+      "explanation": "Dampak pada kafe dan toko perkakas berbeda. Jika digabung, kenaikan pada satu jenis usaha bisa menutupi penurunan pada jenis lain.",
+      "translationId": {
+        "prompt": "Mengapa pendapatan total bisa menyesatkan?",
+        "choices": [
+          "Dewan tidak dapat mencatat penjualan",
+          "Keuntungan kafe dapat menutupi kerugian usaha lain",
+          "Uji coba hanya berlangsung satu hari",
+          "Semua toko menjual produk yang sama"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Making Inferences",
+      "evidence": "compare sales by business type"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "prompt": "What is the proposed loading zone meant to address?",
+      "choices": [
+        "The cost of café tables",
+        "The lack of festival tickets",
+        "The difficulty of collecting heavy goods",
+        "The length of the trial"
+      ],
+      "answer": 2,
+      "explanation": "Jarak parkir menyulitkan pengambilan barang berat. Zona di tepi alun-alun akan memberi titik pengambilan yang lebih dekat.",
+      "translationId": {
+        "prompt": "Masalah apa yang hendak diatasi dengan zona bongkar muat?",
+        "choices": [
+          "Biaya meja kafe",
+          "Kekurangan tiket festival",
+          "Kesulitan mengambil barang berat",
+          "Lamanya uji coba"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Author’s Purpose",
+      "evidence": "Customers collecting heavy orders had to park three blocks away"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "prompt": "Which statement best represents the writer's position?",
+      "choices": [
+        "Reject any restriction on cars",
+        "Adopt a permanent ban based on festival sales",
+        "Let café owners decide alone",
+        "Test a compromise under ordinary conditions"
+      ],
+      "answer": 3,
+      "explanation": "Penulis menilai festival kurang mewakili Sabtu biasa dan mengusulkan uji coba yang mempertimbangkan pejalan kaki serta pengambilan barang.",
+      "translationId": {
+        "prompt": "Pernyataan mana yang paling mewakili sikap penulis?",
+        "choices": [
+          "Tolak semua pembatasan mobil",
+          "Terapkan larangan permanen berdasarkan penjualan festival",
+          "Biarkan pemilik kafe saja yang memutuskan",
+          "Uji jalan tengah dalam kondisi biasa"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Main Idea",
+      "evidence": "Neither experience is a reliable forecast for an ordinary Saturday"
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "id": "grammar-basics-review",
+  "questionCount": 16,
+  "durationSeconds": 0,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "prompt": "Which word names a thing in “The old clock ticks loudly”?",
+      "choices": [
+        "loudly",
+        "old",
+        "clock",
+        "ticks"
+      ],
+      "answer": 2,
+      "explanation": "“Clock” menamai benda yang berdetak. “Old” menjelaskan benda itu, sedangkan “ticks” menyatakan tindakannya.",
+      "translationId": {
+        "prompt": "Kata mana yang menamai benda dalam “The old clock ticks loudly”?",
+        "choices": [
+          "dengan keras",
+          "tua",
+          "jam",
+          "berdetak"
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "prompt": "Which word names a feeling in “We felt joy after the race”?",
+      "choices": [
+        "race",
+        "felt",
+        "after",
+        "joy"
+      ],
+      "answer": 3,
+      "explanation": "“Joy” adalah kata benda abstrak yang menamai perasaan. “Race” juga kata benda, tetapi menamai kegiatan.",
+      "translationId": {
+        "prompt": "Kata mana yang menamai perasaan dalam “We felt joy after the race”?",
+        "choices": [
+          "perlombaan",
+          "merasakan",
+          "setelah",
+          "kegembiraan"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "prompt": "Which word describes the bag in “Tina carried a heavy bag”?",
+      "choices": [
+        "Tina",
+        "heavy",
+        "bag",
+        "carried"
+      ],
+      "answer": 1,
+      "explanation": "Kata sifat “heavy” menjelaskan keadaan tas. “Carried” menunjukkan tindakan Tina.",
+      "translationId": {
+        "prompt": "Kata mana yang menerangkan tas dalam “Tina carried a heavy bag”?",
+        "choices": [
+          "Tina",
+          "berat",
+          "tas",
+          "membawa"
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "prompt": "Which sentence uses “light” to describe weight?",
+      "choices": [
+        "Turn on the light.",
+        "Light enters the room.",
+        "The box is light.",
+        "We light a candle."
+      ],
+      "answer": 2,
+      "explanation": "Setelah “is”, kata “light” menerangkan sifat kotak. Pada pilihan lain kata itu berarti lampu, menyalakan, atau cahaya.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menggunakan “light” untuk menerangkan berat?",
+        "choices": [
+          "Nyalakan lampunya.",
+          "Cahaya masuk ke ruangan.",
+          "Kotak itu ringan.",
+          "Kami menyalakan lilin."
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "prompt": "Which word tells how the child spoke in “The child spoke softly yesterday”?",
+      "choices": [
+        "softly",
+        "spoke",
+        "yesterday",
+        "child"
+      ],
+      "answer": 0,
+      "explanation": "“Softly” menjelaskan cara berbicara. “Yesterday” juga kata keterangan, tetapi menjawab pertanyaan kapan.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan cara anak itu berbicara dalam “The child spoke softly yesterday”?",
+        "choices": [
+          "dengan lembut",
+          "berbicara",
+          "kemarin",
+          "anak"
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "prompt": "In “We often walk home”, what does “often” tell us?",
+      "choices": [
+        "Where we live",
+        "How fast we walk",
+        "How frequently we walk",
+        "Who walks with us"
+      ],
+      "answer": 2,
+      "explanation": "“Often” berarti sering. Kata ini memberi informasi frekuensi kegiatan berjalan kaki.",
+      "translationId": {
+        "prompt": "Dalam “We often walk home”, informasi apa yang diberikan “often”?",
+        "choices": [
+          "Di mana kami tinggal",
+          "Seberapa cepat kami berjalan",
+          "Seberapa sering kami berjalan",
+          "Siapa yang berjalan bersama kami"
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "prompt": "Which group of words has a subject and a verb?",
+      "choices": [
+        "a wet coat",
+        "after the storm",
+        "under the roof",
+        "the rain stopped"
+      ],
+      "answer": 3,
+      "explanation": "“The rain” merupakan subjek dan “stopped” merupakan predikat. Ketiga frasa lain tidak memiliki pasangan subjek dan kata kerja.",
+      "translationId": {
+        "prompt": "Kelompok kata mana yang memiliki subjek dan kata kerja?",
+        "choices": [
+          "jas basah",
+          "setelah badai",
+          "di bawah atap",
+          "hujan berhenti"
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "prompt": "Which part of “When the bell rang, we left” can stand alone?",
+      "choices": [
+        "we left",
+        "when",
+        "when the bell rang",
+        "the bell"
+      ],
+      "answer": 0,
+      "explanation": "“We left” menyampaikan gagasan lengkap. Kata “when” membuat bagian yang diawalinya bergantung pada klausa utama.",
+      "translationId": {
+        "prompt": "Bagian mana dari “When the bell rang, we left” yang dapat berdiri sendiri?",
+        "choices": [
+          "kami pergi",
+          "ketika",
+          "ketika bel berbunyi",
+          "bel itu"
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "prompt": "Which sentence describes a regular habit?",
+      "choices": [
+        "I am swimming now.",
+        "I swam yesterday.",
+        "I will swim tomorrow.",
+        "I swim every Friday."
+      ],
+      "answer": 3,
+      "explanation": "“Every Friday” menunjukkan kegiatan berulang. Bentuk simple present “swim” cocok untuk kebiasaan itu.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menggambarkan kebiasaan rutin?",
+        "choices": [
+          "Saya sedang berenang sekarang.",
+          "Saya berenang kemarin.",
+          "Saya akan berenang besok.",
+          "Saya berenang setiap Jumat."
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "prompt": "Which sentence reports a completed event in the past?",
+      "choices": [
+        "Riko washed the cups last night.",
+        "Riko will wash the cups.",
+        "Riko washes cups daily.",
+        "Riko is washing the cups."
+      ],
+      "answer": 0,
+      "explanation": "Bentuk lampau “washed” dan penanda “last night” menunjukkan peristiwa yang telah selesai.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menyatakan kejadian yang sudah selesai di masa lalu?",
+        "choices": [
+          "Riko mencuci cangkir tadi malam.",
+          "Riko akan mencuci cangkir.",
+          "Riko mencuci cangkir setiap hari.",
+          "Riko sedang mencuci cangkir."
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "prompt": "Which word adds a second item in “I bought rice and eggs”?",
+      "choices": [
+        "rice",
+        "eggs",
+        "and",
+        "bought"
+      ],
+      "answer": 2,
+      "explanation": "“And” menghubungkan dua kata benda yang sama-sama menjadi objek dari “bought”.",
+      "translationId": {
+        "prompt": "Kata mana yang menambahkan barang kedua dalam “I bought rice and eggs”?",
+        "choices": [
+          "beras",
+          "telur",
+          "dan",
+          "membeli"
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "prompt": "Which word can join the ideas to show contrast? “It was late, ___ we stayed.”",
+      "choices": [
+        "so",
+        "but",
+        "because",
+        "or"
+      ],
+      "answer": 1,
+      "explanation": "Tetap tinggal berlawanan dengan dugaan bahwa orang akan pulang saat larut. “But” menandai pertentangan tersebut.",
+      "translationId": {
+        "prompt": "Kata mana yang menghubungkan dua gagasan yang bertentangan dalam “It was late, ___ we stayed”?",
+        "choices": [
+          "jadi",
+          "tetapi",
+          "karena",
+          "atau"
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "prompt": "Which word shows the action in “Two birds build a nest”?",
+      "choices": [
+        "build",
+        "two",
+        "birds",
+        "nest"
+      ],
+      "answer": 0,
+      "explanation": "“Build” menyatakan apa yang dilakukan burung. “Nest” adalah benda yang dibuat.",
+      "translationId": {
+        "prompt": "Kata mana yang menunjukkan tindakan dalam “Two birds build a nest”?",
+        "choices": [
+          "membangun",
+          "dua",
+          "burung",
+          "sarang"
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "prompt": "Which sentence uses “paint” as a verb?",
+      "choices": [
+        "We need more paint.",
+        "They paint the fence.",
+        "The paint is blue.",
+        "This paint dries fast."
+      ],
+      "answer": 1,
+      "explanation": "Sesudah subjek “They”, kata “paint” menyatakan tindakan mengecat pagar. Pada pilihan lain “paint” menamai bahan.",
+      "translationId": {
+        "prompt": "Kalimat mana yang memakai “paint” sebagai kata kerja?",
+        "choices": [
+          "Kami butuh lebih banyak cat.",
+          "Mereka mengecat pagar.",
+          "Catnya biru.",
+          "Cat ini cepat kering."
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "prompt": "“Dina and I are ready.” Which pronoun can replace the whole subject?",
+      "choices": [
+        "It",
+        "We",
+        "They",
+        "She"
+      ],
+      "answer": 1,
+      "explanation": "Subjek mencakup penutur dan Dina. Kata ganti subjek orang pertama jamak adalah “we”.",
+      "translationId": {
+        "prompt": "“Dina and I are ready.” Kata ganti mana yang dapat menggantikan seluruh subjek?",
+        "choices": [
+          "Itu",
+          "Kami",
+          "Mereka",
+          "Dia perempuan"
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "prompt": "What does “them” replace in “I found my keys and put them in a bowl”?",
+      "choices": [
+        "a bowl",
+        "found",
+        "I",
+        "my keys"
+      ],
+      "answer": 3,
+      "explanation": "“Them” menggantikan objek jamak “my keys”. Mangkuk hanya menunjukkan tempat meletakkan kunci.",
+      "translationId": {
+        "prompt": "Apa yang digantikan “them” dalam “I found my keys and put them in a bowl”?",
+        "choices": [
+          "sebuah mangkuk",
+          "menemukan",
+          "saya",
+          "kunci-kunci saya"
+        ]
+      }
+    }
+  ]
+}

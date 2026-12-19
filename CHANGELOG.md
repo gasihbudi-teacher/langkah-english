@@ -1,5 +1,11 @@
 # Langkah English --- Changelog
 
+## Content update
+
+- Added five timed reading assessments for Grade 9 in both semesters and Grades 10–12 in semester 2. Each has three original passages and 12 questions.
+- Added beginner and intermediate grammar reviews with 16 questions apiece. All 92 new questions include Indonesian translations and explanations.
+- Connected 11 lessons that had no assessment links to relevant quizzes. Lessons with existing assessment lists keep their original links.
+
 ## Unreleased — Spotify-inspired pathway catalogues
 
 ### Platform and learning experience

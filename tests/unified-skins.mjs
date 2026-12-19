@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import {homeThumbnails} from '../js/home-thumbnails.mjs';
+import {homeThumbnails, skinSources} from '../js/home-thumbnails.mjs';
 const root=new URL('../',import.meta.url);
 const read=p=>fs.readFileSync(new URL(p,root),'utf8');
 const css=read('css/skins.css');
@@ -24,7 +24,7 @@ for(const skin of expected.slice(1)){
  assert.ok(css.includes(`:root[data-skin="${skin}"]`));
  for(const cover of new Set(Object.values(homeThumbnails))){
   const filename=`${cover}.svg`;
-  const path=`assets/skin-thumbnails/${skin}/${filename}`;
+  const path=`assets/skin-thumbnails/${skin}/${skinSources[cover] || cover}.svg`;
   assert.match(read(path),/<svg\b/);
   assert.ok(css.includes(`img[src$="home-thumbnails/${filename}"]{content:url("../${path}")}`),`Missing CSS cover substitution: ${path}`);
  }

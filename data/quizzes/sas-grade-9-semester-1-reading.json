@@ -1,0 +1,324 @@
+{
+  "id": "sas-grade-9-semester-1-reading",
+  "questionCount": 12,
+  "durationSeconds": 1080,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Camera Box",
+      "text": "Every Tuesday, our class takes photos for the school magazine. Last Tuesday, we found a small wooden box by the gate. Inside it was a camera with a green strap. We wanted to find the owner, but we did not open the photo files. Instead, we put up a notice about a lost camera. We left out the colour of the strap. At lunch, a girl from the next class came to our room. She told us the colour and showed us a photo of herself holding the camera. We gave it back to her."
+    },
+    {
+      "id": "p2",
+      "title": "The Bottle Stand",
+      "text": "To make a phone stand, use a clean, empty plastic bottle with a wide, flat side. Ask an adult to cut off the top half. Cover the cut edge with thick tape. Then fill the bottom with a little dry sand to keep the stand steady. Put a folded cloth over the sand. Finally, place your phone inside, with the screen facing you. If the phone sits too low, add another fold to the cloth."
+    },
+    {
+      "id": "p3",
+      "title": "Two Places to Read",
+      "text": "Our library has two reading areas. The front room has long tables and six bright lamps. Students often work on posters there. The back room has small chairs by a window. It is quieter because groups must stay in the front room. Both areas have shelves of short stories. On Fridays, a volunteer reads a story aloud in the front room at three. The back room stays open for silent reading."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "prompt": "What is the story mainly about?",
+      "choices": [
+        "Returning a lost camera",
+        "Taking a class photo",
+        "Choosing a new magazine",
+        "Making a wooden box"
+      ],
+      "answer": 0,
+      "explanation": "Kotak dan majalah hanya menjadi latar. Rangkaian peristiwa berpusat pada upaya menemukan pemilik kamera hingga kamera kembali kepadanya.",
+      "translationId": {
+        "prompt": "Apa inti cerita ini?",
+        "choices": [
+          "Mengembalikan kamera yang hilang",
+          "Mengambil foto kelas",
+          "Memilih majalah baru",
+          "Membuat kotak kayu"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Main Idea",
+      "evidence": "We gave it back to her."
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "prompt": "Where did the class find the box?",
+      "choices": [
+        "Under a lunch table",
+        "In the next classroom",
+        "Near the gate",
+        "Inside a cupboard"
+      ],
+      "answer": 2,
+      "explanation": "Kata “by” di sini menunjukkan lokasi di dekat gerbang. Ruang kelas adalah tempat siswi itu datang kemudian.",
+      "translationId": {
+        "prompt": "Di mana kelas itu menemukan kotak tersebut?",
+        "choices": [
+          "Di bawah meja makan",
+          "Di kelas sebelah",
+          "Di dekat gerbang",
+          "Di dalam lemari"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Supporting Details",
+      "evidence": "by the gate"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "prompt": "Why did the class leave the colour out of the notice?",
+      "choices": [
+        "To check who knew that detail",
+        "To choose a new strap",
+        "To keep the gate open",
+        "To hide the camera from teachers"
+      ],
+      "answer": 0,
+      "explanation": "Warna tali dapat ditanyakan kepada orang yang mengaku sebagai pemilik. Siswi itu menyebutkannya dan juga menunjukkan foto sebagai bukti.",
+      "translationId": {
+        "prompt": "Mengapa kelas itu tidak mencantumkan warna pada pengumuman?",
+        "choices": [
+          "Untuk memeriksa siapa yang mengetahui ciri itu",
+          "Untuk memilih tali baru",
+          "Agar gerbang tetap terbuka",
+          "Untuk menyembunyikan kamera dari guru"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Making Inferences",
+      "evidence": "She told us the colour"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "prompt": "What does “it” refer to in the last sentence?",
+      "choices": [
+        "The gate",
+        "The notice",
+        "The magazine",
+        "The camera"
+      ],
+      "answer": 3,
+      "explanation": "Benda yang dipegang dalam foto dan dikembalikan kepada siswi itu adalah kamera. Pengumuman hanya membantu menemukan pemiliknya.",
+      "translationId": {
+        "prompt": "Apa yang dirujuk “it” pada kalimat terakhir?",
+        "choices": [
+          "Gerbang",
+          "Pengumuman",
+          "Majalah",
+          "Kamera"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Reference Questions",
+      "evidence": "holding the camera. We gave it back"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "prompt": "What does the text teach readers to do?",
+      "choices": [
+        "Fill a bottle with water",
+        "Clean a phone screen",
+        "Turn a bottle into a phone stand",
+        "Make tape from cloth"
+      ],
+      "answer": 2,
+      "explanation": "Tujuan disebut di awal. Botol, pasir, dan kain merupakan bahan untuk membuat dudukan ponsel.",
+      "translationId": {
+        "prompt": "Apa yang diajarkan teks ini kepada pembaca?",
+        "choices": [
+          "Mengisi botol dengan air",
+          "Membersihkan layar ponsel",
+          "Mengubah botol menjadi dudukan ponsel",
+          "Membuat selotip dari kain"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Author’s Purpose",
+      "evidence": "To make a phone stand"
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "prompt": "What should cover the cut edge?",
+      "choices": [
+        "Dry sand",
+        "A phone case",
+        "The bottle cap",
+        "Thick tape"
+      ],
+      "answer": 3,
+      "explanation": "Selotip tebal dipasang pada tepi bekas potongan. Pasir dimasukkan ke bagian dasar setelah langkah ini.",
+      "translationId": {
+        "prompt": "Apa yang harus menutupi tepi bekas potongan?",
+        "choices": [
+          "Pasir kering",
+          "Sarung ponsel",
+          "Tutup botol",
+          "Selotip tebal"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Supporting Details",
+      "evidence": "Cover the cut edge with thick tape."
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "prompt": "What does “steady” mean here?",
+      "choices": [
+        "Soft",
+        "Empty",
+        "Stable",
+        "Shiny"
+      ],
+      "answer": 2,
+      "explanation": "Pasir menambah berat pada dasar dudukan agar tidak mudah goyah. Jadi “steady” berarti stabil.",
+      "translationId": {
+        "prompt": "Apa arti “steady” di sini?",
+        "choices": [
+          "Lembut",
+          "Kosong",
+          "Stabil",
+          "Mengilap"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Vocabulary in Context",
+      "evidence": "sand to keep the stand steady"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "prompt": "The bottle hides part of the screen. What should you do first?",
+      "choices": [
+        "Fold the cloth again",
+        "Take out the sand",
+        "Turn the screen away",
+        "Remove all the tape"
+      ],
+      "answer": 0,
+      "explanation": "Lipatan tambahan membuat alas lebih tebal sehingga posisi ponsel menjadi lebih tinggi.",
+      "translationId": {
+        "prompt": "Botol menutupi sebagian layar. Apa yang sebaiknya dilakukan terlebih dahulu?",
+        "choices": [
+          "Lipat lagi kainnya",
+          "Keluarkan pasirnya",
+          "Arahkan layar menjauh",
+          "Lepaskan semua selotip"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Making Inferences",
+      "evidence": "If the phone sits too low, add another fold to the cloth."
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "prompt": "What can students find in both rooms?",
+      "choices": [
+        "Long tables",
+        "Short stories",
+        "Six lamps",
+        "Group posters"
+      ],
+      "answer": 1,
+      "explanation": "Kata “both” menunjukkan bahwa rak cerita pendek tersedia di kedua ruangan. Meja panjang dan enam lampu hanya disebut untuk ruang depan.",
+      "translationId": {
+        "prompt": "Apa yang dapat ditemukan siswa di kedua ruangan?",
+        "choices": [
+          "Meja panjang",
+          "Cerita pendek",
+          "Enam lampu",
+          "Poster kelompok"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Supporting Details",
+      "evidence": "Both areas have shelves of short stories."
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "prompt": "Where should a group finish a poster?",
+      "choices": [
+        "In the silent reading area",
+        "In the front room",
+        "By the back window",
+        "Between the small chairs"
+      ],
+      "answer": 1,
+      "explanation": "Aturan perpustakaan mengharuskan kelompok berada di ruang depan, termasuk saat menyelesaikan poster.",
+      "translationId": {
+        "prompt": "Di mana sebaiknya sebuah kelompok menyelesaikan poster?",
+        "choices": [
+          "Di area membaca senyap",
+          "Di ruang depan",
+          "Di dekat jendela belakang",
+          "Di antara kursi kecil"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Making Inferences",
+      "evidence": "groups must stay in the front room"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "prompt": "Which word compares the noise levels in the two rooms?",
+      "choices": [
+        "Bright",
+        "Quieter",
+        "Long",
+        "Small"
+      ],
+      "answer": 1,
+      "explanation": "Akhiran “-er” pada “quieter” menunjukkan perbandingan. Ruang belakang lebih tenang karena kegiatan kelompok dilakukan di depan.",
+      "translationId": {
+        "prompt": "Kata mana yang membandingkan tingkat kebisingan kedua ruangan?",
+        "choices": [
+          "Terang",
+          "Lebih tenang",
+          "Panjang",
+          "Kecil"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Grammar in Context",
+      "evidence": "It is quieter"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "prompt": "What happens at three on Fridays?",
+      "choices": [
+        "Students move the lamps",
+        "Groups enter the back room",
+        "Both rooms close",
+        "A volunteer reads aloud"
+      ],
+      "answer": 3,
+      "explanation": "Jadwal pukul tiga merujuk pada kegiatan membaca nyaring oleh relawan. Ruang belakang tetap terbuka.",
+      "translationId": {
+        "prompt": "Apa yang terjadi pukul tiga pada hari Jumat?",
+        "choices": [
+          "Siswa memindahkan lampu",
+          "Kelompok masuk ke ruang belakang",
+          "Kedua ruangan tutup",
+          "Seorang relawan membacakan cerita"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Supporting Details",
+      "evidence": "On Fridays, a volunteer reads a story aloud in the front room at three."
+    }
+  ]
+}

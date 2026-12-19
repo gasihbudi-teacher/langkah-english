@@ -1,0 +1,324 @@
+{
+  "id": "sas-grade-9-semester-2-reading",
+  "questionCount": 12,
+  "durationSeconds": 1080,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "A Bell for the Ferry",
+      "text": "A small island had a bell beside its ferry dock. Each evening the boatman rang it twice before leaving. One evening the rope broke. A boy offered to shout, but the wind carried his voice out to sea. A fruit seller tapped an empty metal tray with a spoon. People at the market looked up. She tapped it twice more, and the last passengers ran to the dock. The next day the boatman fixed the rope. He also hung a tray on the wall of his boat."
+    },
+    {
+      "id": "p2",
+      "title": "A Different Lunch Break",
+      "text": "On Monday, we held our first lunch exchange. Each student brought a dish and wrote its ingredients on a card. Before we shared the food, our teacher put a blue sticker on every dish that contained nuts. My friend Rani cannot eat nuts, so she read the cards and chose a bowl of rice without a sticker. At the end of lunch, we put the cards into a folder. Next month, we will use them to make a class recipe book."
+    },
+    {
+      "id": "p3",
+      "title": "Bike Swap Day",
+      "text": "Bring your old bicycle to the community hall on Sunday between eight and ten. Volunteers will check the brakes and tyres. Only bicycles that pass both checks may enter the swap area. You will receive a numbered ticket for an approved bike. At eleven, show the ticket to take another bike home. If you cannot find one you like, use the same ticket to collect your own bike by noon."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "prompt": "What usually signalled the ferry's departure?",
+      "choices": [
+        "A boy shouting",
+        "Two rings of a bell",
+        "A seller waving",
+        "Three taps on a tray"
+      ],
+      "answer": 1,
+      "explanation": "Kebiasaan tukang perahu ditandai oleh “each evening”. Nampan hanya digunakan saat tali putus.",
+      "translationId": {
+        "prompt": "Apa yang biasanya menandakan keberangkatan feri?",
+        "choices": [
+          "Teriakan anak laki-laki",
+          "Dua bunyi lonceng",
+          "Lambaian penjual",
+          "Tiga ketukan pada nampan"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Supporting Details",
+      "evidence": "rang it twice before leaving"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "prompt": "Why did the boy's idea fail?",
+      "choices": [
+        "The market was closed",
+        "He left before the ferry",
+        "The tray broke",
+        "The wind blew his voice away from the market"
+      ],
+      "answer": 3,
+      "explanation": "Suara anak terbawa ke arah laut sehingga tidak mencapai calon penumpang di pasar.",
+      "translationId": {
+        "prompt": "Mengapa ide anak itu gagal?",
+        "choices": [
+          "Pasar sudah tutup",
+          "Dia pergi sebelum feri berangkat",
+          "Nampan pecah",
+          "Angin membawa suaranya menjauhi pasar"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Making Inferences",
+      "evidence": "the wind carried his voice out to sea"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "prompt": "Who is “She” in “She tapped it twice more”?",
+      "choices": [
+        "The island chief",
+        "The fruit seller",
+        "A passenger's sister",
+        "The boy's teacher"
+      ],
+      "answer": 1,
+      "explanation": "Penjual buah adalah tokoh yang mulai mengetuk nampan. Kata “more” menunjukkan ia melanjutkan tindakan itu.",
+      "translationId": {
+        "prompt": "Siapa yang dimaksud “She” dalam “She tapped it twice more”?",
+        "choices": [
+          "Kepala pulau",
+          "Penjual buah",
+          "Saudara perempuan penumpang",
+          "Guru anak itu"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Reference Questions",
+      "evidence": "A fruit seller tapped an empty metal tray"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "prompt": "Why does the boatman keep a tray on board?",
+      "choices": [
+        "To sell fruit every night",
+        "To replace the repaired rope",
+        "To have a spare signal",
+        "To collect tickets"
+      ],
+      "answer": 2,
+      "explanation": "Setelah melihat nampan berhasil menarik perhatian, tukang perahu menyimpannya sebagai cadangan meski tali sudah diperbaiki.",
+      "translationId": {
+        "prompt": "Mengapa tukang perahu menyimpan nampan di perahu?",
+        "choices": [
+          "Untuk menjual buah setiap malam",
+          "Untuk mengganti tali yang sudah diperbaiki",
+          "Agar ada alat pemberi isyarat cadangan",
+          "Untuk mengumpulkan tiket"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Making Inferences",
+      "evidence": "He also hung a tray on the wall of his boat."
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "prompt": "Which title best sums up the event?",
+      "choices": [
+        "Shopping for Blue Stickers",
+        "Selling Books at Lunch",
+        "Sharing Food Safely at School",
+        "A Visit to a Rice Farm"
+      ],
+      "answer": 2,
+      "explanation": "Siswa berbagi makanan sambil mencatat bahan dan menandai hidangan yang mengandung kacang. Buku resep merupakan rencana lanjutan.",
+      "translationId": {
+        "prompt": "Judul mana yang paling tepat merangkum kegiatan ini?",
+        "choices": [
+          "Belanja Stiker Biru",
+          "Menjual Buku Saat Makan Siang",
+          "Berbagi Makanan dengan Aman di Sekolah",
+          "Kunjungan ke Sawah"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Main Idea",
+      "evidence": "Each student brought a dish and wrote its ingredients on a card."
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "prompt": "When did the teacher add stickers?",
+      "choices": [
+        "Before the students shared food",
+        "Before anyone brought a dish",
+        "After the folder was full",
+        "During the next month's meeting"
+      ],
+      "answer": 0,
+      "explanation": "Kata “before” menempatkan kegiatan menempelkan stiker sebelum makanan dibagikan.",
+      "translationId": {
+        "prompt": "Kapan guru menempelkan stiker?",
+        "choices": [
+          "Sebelum siswa berbagi makanan",
+          "Sebelum ada yang membawa hidangan",
+          "Setelah map penuh",
+          "Saat pertemuan bulan berikutnya"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Supporting Details",
+      "evidence": "Before we shared the food, our teacher put a blue sticker"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "prompt": "Why did Rani check the cards?",
+      "choices": [
+        "To count the bowls",
+        "To find the cheapest dish",
+        "To choose a book cover",
+        "To avoid an ingredient she cannot eat"
+      ],
+      "answer": 3,
+      "explanation": "Kata “so” menghubungkan pantangan makan kacang dengan tindakan memeriksa bahan pada kartu.",
+      "translationId": {
+        "prompt": "Mengapa Rani memeriksa kartu-kartu itu?",
+        "choices": [
+          "Untuk menghitung mangkuk",
+          "Untuk mencari hidangan termurah",
+          "Untuk memilih sampul buku",
+          "Untuk menghindari bahan yang tidak boleh ia makan"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Making Inferences",
+      "evidence": "Rani cannot eat nuts, so she read the cards"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "prompt": "What will the class use to make the book?",
+      "choices": [
+        "The blue stickers",
+        "The lunch tables",
+        "The empty bowls",
+        "The ingredient cards"
+      ],
+      "answer": 3,
+      "explanation": "Kata “them” merujuk pada “the cards”, benda jamak yang berisi informasi untuk buku resep.",
+      "translationId": {
+        "prompt": "Apa yang akan digunakan kelas untuk membuat buku itu?",
+        "choices": [
+          "Stiker biru",
+          "Meja makan",
+          "Mangkuk kosong",
+          "Kartu bahan makanan"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Reference Questions",
+      "evidence": "we put the cards into a folder. Next month, we will use them"
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "prompt": "Why was the notice written?",
+      "choices": [
+        "To explain how to exchange a bike",
+        "To report a missing ticket",
+        "To advertise a new bike shop",
+        "To teach volunteers to fix tyres"
+      ],
+      "answer": 0,
+      "explanation": "Pengumuman menjelaskan langkah mengikuti kegiatan tukar sepeda, mulai dari pemeriksaan hingga pengambilan.",
+      "translationId": {
+        "prompt": "Mengapa pengumuman ini ditulis?",
+        "choices": [
+          "Untuk menjelaskan cara menukar sepeda",
+          "Untuk melaporkan tiket yang hilang",
+          "Untuk mengiklankan toko sepeda baru",
+          "Untuk mengajari relawan memperbaiki ban"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Author’s Purpose",
+      "evidence": "show the ticket to take another bike home"
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "prompt": "A bike has good tyres but broken brakes. What happens?",
+      "choices": [
+        "It goes home with a volunteer",
+        "It cannot enter the swap area",
+        "It gets two tickets",
+        "It enters at eleven"
+      ],
+      "answer": 1,
+      "explanation": "Kata “both” berarti dua pemeriksaan harus berhasil. Rem rusak berarti satu syarat belum terpenuhi.",
+      "translationId": {
+        "prompt": "Ban sepeda bagus tetapi remnya rusak. Apa yang terjadi?",
+        "choices": [
+          "Sepeda dibawa pulang relawan",
+          "Sepeda tidak boleh masuk ke area penukaran",
+          "Sepeda mendapat dua tiket",
+          "Sepeda masuk pukul sebelas"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Making Inferences",
+      "evidence": "Only bicycles that pass both checks may enter"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "prompt": "What does “collect” mean in the last sentence?",
+      "choices": [
+        "Measure",
+        "Sell",
+        "Pick up",
+        "Repair"
+      ],
+      "answer": 2,
+      "explanation": "Pemilik dapat mengambil kembali sepedanya dengan tiket yang sama jika tidak menemukan pengganti.",
+      "translationId": {
+        "prompt": "Apa arti “collect” pada kalimat terakhir?",
+        "choices": [
+          "Mengukur",
+          "Menjual",
+          "Mengambil",
+          "Memperbaiki"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Vocabulary in Context",
+      "evidence": "collect your own bike by noon"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "prompt": "What is the latest time to get your own bike back?",
+      "choices": [
+        "Twelve o'clock in the afternoon",
+        "Eight in the morning",
+        "Eleven in the morning",
+        "Ten in the morning"
+      ],
+      "answer": 0,
+      "explanation": "“By noon” berarti paling lambat pukul dua belas siang. Pukul sebelas adalah awal pengambilan sepeda pengganti.",
+      "translationId": {
+        "prompt": "Kapan batas waktu untuk mengambil kembali sepeda sendiri?",
+        "choices": [
+          "Pukul dua belas siang",
+          "Pukul delapan pagi",
+          "Pukul sebelas pagi",
+          "Pukul sepuluh pagi"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Supporting Details",
+      "evidence": "by noon"
+    }
+  ]
+}

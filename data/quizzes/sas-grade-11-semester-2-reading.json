@@ -1,0 +1,324 @@
+{
+  "id": "sas-grade-11-semester-2-reading",
+  "questionCount": 12,
+  "durationSeconds": 1440,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "When the Windows Mist Up",
+      "text": "After a crowded evening meeting, the inside of our classroom windows was covered with tiny drops. Several students assumed that rain had leaked through the frames, yet the pavement outside was dry. As people breathe, they release water vapour. When warm, humid air touches a cold pane, the air next to the glass cools. If it cools to its dew point, some vapour becomes liquid on the surface. Opening a vent can reduce the mist when the incoming air contains less moisture. On a humid night, however, the same action may have little effect."
+    },
+    {
+      "id": "p2",
+      "title": "An Hour for Repairs",
+      "text": "Our district should give its mobile repair workshop a regular place at the monthly market. During a two-hour trial, technicians fixed eighteen lamps and taught six visitors how to identify a loose switch. Critics point out that the team can help only a handful of households in one visit. That is true if we count repairs alone. One visitor later used the same checking routine at a neighbourhood meeting, where ten more people practised it. A regular workshop would make such exchanges easier to repeat. Attendance records alone would miss this wider benefit."
+    },
+    {
+      "id": "p3",
+      "title": "A Note to the River Team",
+      "text": "Thank you for offering to survey the riverbank this Saturday. The council has postponed work on the footbridge, so the eastern route remains open. Please meet at the east gate at seven rather than at the sports field shown on the old map. If the river rises above the red marker, we will work from the raised viewing deck instead of walking along the bank. Bring the printed recording sheets even if you have installed the app. Last month poor reception left two teams unable to save their observations until they returned to town."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "prompt": "Which process does the passage explain?",
+      "choices": [
+        "Rain passing through damaged frames",
+        "Water evaporating from a pavement",
+        "Water vapour forming drops on cold glass",
+        "Glass absorbing water from the air"
+      ],
+      "answer": 2,
+      "explanation": "Perubahan uap menjadi cairan pada kaca merupakan proses utama. Kebocoran hanya dugaan awal siswa.",
+      "translationId": {
+        "prompt": "Proses apa yang dijelaskan bacaan?",
+        "choices": [
+          "Air hujan melewati bingkai rusak",
+          "Air menguap dari trotoar",
+          "Uap air membentuk tetesan pada kaca dingin",
+          "Kaca menyerap air dari udara"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Main Idea",
+      "evidence": "some vapour becomes liquid on the surface"
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "prompt": "What observation weakened the leak explanation?",
+      "choices": [
+        "The frames had been replaced",
+        "The windows were open",
+        "The meeting was short",
+        "The ground outside was dry"
+      ],
+      "answer": 3,
+      "explanation": "Trotoar yang kering tidak mendukung dugaan hujan. Tidak ada informasi tentang penggantian bingkai.",
+      "translationId": {
+        "prompt": "Pengamatan apa yang melemahkan dugaan kebocoran?",
+        "choices": [
+          "Bingkai telah diganti",
+          "Jendela terbuka",
+          "Pertemuan berlangsung singkat",
+          "Permukaan tanah di luar kering"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Supporting Details",
+      "evidence": "the pavement outside was dry"
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "prompt": "What does “it” refer to in “If it cools”?",
+      "choices": [
+        "Air beside the pane",
+        "The classroom floor",
+        "A window frame",
+        "Liquid on the surface"
+      ],
+      "answer": 0,
+      "explanation": "Subjek yang mengalami pendinginan pada kedua kalimat adalah udara di samping kaca.",
+      "translationId": {
+        "prompt": "Apa rujukan “it” dalam “If it cools”?",
+        "choices": [
+          "Udara di dekat kaca",
+          "Lantai kelas",
+          "Bingkai jendela",
+          "Cairan pada permukaan"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Reference Questions",
+      "evidence": "the air next to the glass cools. If it cools"
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "prompt": "When is opening a vent most likely to help?",
+      "choices": [
+        "When outdoor air is drier than indoor air",
+        "When both air samples contain equal moisture",
+        "Whenever the room is crowded",
+        "Only when it is raining"
+      ],
+      "answer": 0,
+      "explanation": "Ventilasi membantu jika udara yang masuk membawa lebih sedikit uap air. Jumlah orang saja tidak menjamin kondisi itu.",
+      "translationId": {
+        "prompt": "Kapan membuka ventilasi paling mungkin membantu?",
+        "choices": [
+          "Saat udara luar lebih kering daripada udara dalam",
+          "Saat kadar air kedua udara sama",
+          "Setiap kali ruangan penuh",
+          "Hanya saat hujan"
+        ]
+      },
+      "passageId": "p1",
+      "skill": "Making Inferences",
+      "evidence": "when the incoming air contains less moisture"
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "prompt": "What is the author's central claim?",
+      "choices": [
+        "The workshop deserves a recurring market slot",
+        "Market attendance should be limited",
+        "The district should replace all old lamps",
+        "Only technicians should attend meetings"
+      ],
+      "answer": 0,
+      "explanation": "Kalimat pembuka menyatakan pendapat utama. Data perbaikan dan kisah pengunjung menjadi alasan pendukung.",
+      "translationId": {
+        "prompt": "Apa gagasan utama penulis?",
+        "choices": [
+          "Lokakarya layak mendapat jadwal rutin di pasar",
+          "Jumlah pengunjung pasar harus dibatasi",
+          "Pemerintah daerah harus mengganti semua lampu lama",
+          "Hanya teknisi yang boleh menghadiri pertemuan"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Main Idea",
+      "evidence": "Our district should give its mobile repair workshop a regular place at the monthly market."
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "prompt": "What limitation do critics identify?",
+      "choices": [
+        "No visitors learn useful skills",
+        "Technicians refuse to teach",
+        "Few households receive direct help per visit",
+        "The market opens only once a year"
+      ],
+      "answer": 2,
+      "explanation": "“A handful” berarti jumlah kecil. Kritik berfokus pada jangkauan bantuan langsung dalam satu kunjungan.",
+      "translationId": {
+        "prompt": "Keterbatasan apa yang disoroti pengkritik?",
+        "choices": [
+          "Tidak ada pengunjung yang belajar keterampilan berguna",
+          "Teknisi menolak mengajar",
+          "Hanya sedikit rumah tangga mendapat bantuan langsung tiap kunjungan",
+          "Pasar buka hanya setahun sekali"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Supporting Details",
+      "evidence": "the team can help only a handful of households in one visit"
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "prompt": "Why include the neighbourhood meeting?",
+      "choices": [
+        "To prove that all repairs are permanent",
+        "To show that skills can spread beyond the workshop",
+        "To calculate the price of lamps",
+        "To propose a different market location"
+      ],
+      "answer": 1,
+      "explanation": "Sepuluh orang lain berlatih lewat seorang pengunjung. Contoh ini menjawab kritik tentang sedikitnya penerima manfaat langsung.",
+      "translationId": {
+        "prompt": "Mengapa pertemuan warga disebutkan?",
+        "choices": [
+          "Untuk membuktikan semua perbaikan bersifat permanen",
+          "Untuk menunjukkan bahwa keterampilan dapat menyebar di luar lokakarya",
+          "Untuk menghitung harga lampu",
+          "Untuk mengusulkan lokasi pasar lain"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Author’s Purpose",
+      "evidence": "ten more people practised it"
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "prompt": "Which follow-up question best measures the wider benefit?",
+      "choices": [
+        "How far is the market from home?",
+        "Whom have you taught since attending?",
+        "What time did you arrive?",
+        "What colour was your lamp?"
+      ],
+      "answer": 1,
+      "explanation": "Manfaat yang luput dari daftar hadir ialah penyebaran keterampilan. Menanyakan siapa yang ikut belajar sesudahnya mengukur dampak itu.",
+      "translationId": {
+        "prompt": "Pertanyaan lanjutan mana yang paling sesuai untuk mengukur manfaat yang lebih luas?",
+        "choices": [
+          "Seberapa jauh pasar dari rumah?",
+          "Siapa yang Anda ajari sejak mengikuti kegiatan?",
+          "Pukul berapa Anda tiba?",
+          "Apa warna lampu Anda?"
+        ]
+      },
+      "passageId": "p2",
+      "skill": "Making Inferences",
+      "evidence": "Attendance records alone would miss this wider benefit."
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "prompt": "What is the main purpose of the note?",
+      "choices": [
+        "To cancel Saturday's visit",
+        "To ask for bridge designs",
+        "To publish the survey findings",
+        "To update volunteers on survey arrangements"
+      ],
+      "answer": 3,
+      "explanation": "Pesan memperbarui titik temu serta memberi petunjuk tentang lokasi dan peralatan survei.",
+      "translationId": {
+        "prompt": "Apa tujuan utama pesan ini?",
+        "choices": [
+          "Membatalkan kunjungan hari Sabtu",
+          "Meminta rancangan jembatan",
+          "Menerbitkan hasil survei",
+          "Memberi relawan informasi terbaru tentang pengaturan survei"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Author’s Purpose",
+      "evidence": "Please meet at the east gate at seven rather than at the sports field shown on the old map."
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "prompt": "What does “postponed” mean here?",
+      "choices": [
+        "Completed early",
+        "Cancelled permanently",
+        "Moved to a later date",
+        "Expanded in scope"
+      ],
+      "answer": 2,
+      "explanation": "Pekerjaan ditunda sehingga rute masih terbuka. Penundaan tidak sama dengan pembatalan permanen.",
+      "translationId": {
+        "prompt": "Apa arti “postponed” di sini?",
+        "choices": [
+          "Diselesaikan lebih awal",
+          "Dibatalkan selamanya",
+          "Diundur ke waktu lain",
+          "Diperluas cakupannya"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Vocabulary in Context",
+      "evidence": "postponed work on the footbridge, so the eastern route remains open"
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "prompt": "The water passes the red marker. What should the team do?",
+      "choices": [
+        "Meet on the footbridge",
+        "Move to the sports field",
+        "Walk along the bank",
+        "Observe from the raised deck"
+      ],
+      "answer": 3,
+      "explanation": "Klausa “if” menetapkan syarat. Saat air melewati batas, tim beralih ke dek yang lebih tinggi.",
+      "translationId": {
+        "prompt": "Air melewati tanda merah. Apa yang harus dilakukan tim?",
+        "choices": [
+          "Berkumpul di jembatan",
+          "Pindah ke lapangan olahraga",
+          "Berjalan di tepi sungai",
+          "Mengamati dari dek yang tinggi"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Making Inferences",
+      "evidence": "If the river rises above the red marker, we will work from the raised viewing deck"
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "prompt": "Why are paper forms still needed?",
+      "choices": [
+        "The council bans phones",
+        "The network may be unreliable",
+        "The old map has no scale",
+        "The app costs too much"
+      ],
+      "answer": 1,
+      "explanation": "Masalah sinyal sebelumnya menghambat penyimpanan data. Kertas menjadi cadangan bila masalah itu terjadi lagi.",
+      "translationId": {
+        "prompt": "Mengapa formulir kertas tetap dibutuhkan?",
+        "choices": [
+          "Pemerintah setempat melarang ponsel",
+          "Jaringan mungkin tidak stabil",
+          "Peta lama tidak memiliki skala",
+          "Aplikasi terlalu mahal"
+        ]
+      },
+      "passageId": "p3",
+      "skill": "Supporting Details",
+      "evidence": "poor reception left two teams unable to save their observations"
+    }
+  ]
+}

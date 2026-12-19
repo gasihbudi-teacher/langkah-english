@@ -1,0 +1,360 @@
+{
+  "id": "grammar-in-context-review",
+  "questionCount": 16,
+  "durationSeconds": 0,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "questionType": "single",
+      "prompt": "Which sentence connects a past loss with a present problem?",
+      "choices": [
+        "I have lost my key, so I cannot get in.",
+        "I will buy a spare key.",
+        "I keep a key in my pocket.",
+        "I lost a key once but found it immediately."
+      ],
+      "answer": 0,
+      "explanation": "“Have lost” menyatakan kejadian lampau yang akibatnya masih terasa sekarang, yaitu tidak bisa masuk.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menghubungkan kehilangan di masa lalu dengan masalah saat ini?",
+        "choices": [
+          "Kunci saya hilang sehingga saya tidak bisa masuk.",
+          "Saya akan membeli kunci cadangan.",
+          "Saya menyimpan kunci di saku.",
+          "Saya pernah kehilangan kunci tetapi langsung menemukannya."
+        ]
+      }
+    },
+    {
+      "id": "q2",
+      "questionType": "single",
+      "prompt": "Which phrase gives a starting point for “We have lived here ___”?",
+      "choices": [
+        "for a decade",
+        "for three months",
+        "for two weeks",
+        "since March"
+      ],
+      "answer": 3,
+      "explanation": "“Since” diikuti titik awal waktu. Frasa dengan “for” menunjukkan durasi, walaupun juga dapat melengkapi kalimat.",
+      "translationId": {
+        "prompt": "Frasa mana yang menunjukkan titik awal dalam “We have lived here ___”?",
+        "choices": [
+          "selama satu dekade",
+          "selama tiga bulan",
+          "selama dua minggu",
+          "sejak Maret"
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "questionType": "single",
+      "prompt": "Which sentence puts the repaired object in subject position?",
+      "choices": [
+        "Iwan repaired the radio.",
+        "A technician repaired it.",
+        "The radio was repaired by Iwan.",
+        "Iwan will repair it."
+      ],
+      "answer": 2,
+      "explanation": "Dalam bentuk pasif “was repaired”, penerima tindakan yaitu radio menjadi subjek. Pelaku mengikuti “by”.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menempatkan benda yang diperbaiki sebagai subjek?",
+        "choices": [
+          "Iwan memperbaiki radio.",
+          "Seorang teknisi memperbaikinya.",
+          "Radio diperbaiki oleh Iwan.",
+          "Iwan akan memperbaikinya."
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "questionType": "single",
+      "prompt": "Who performed the action in “The seeds were collected by volunteers”?",
+      "choices": [
+        "Volunteers",
+        "The writer",
+        "The seeds",
+        "An unnamed farmer"
+      ],
+      "answer": 0,
+      "explanation": "Frasa “by volunteers” menyebut pelaku pengumpulan. “The seeds” adalah subjek pasif yang menerima tindakan.",
+      "translationId": {
+        "prompt": "Siapa yang melakukan tindakan dalam “The seeds were collected by volunteers”?",
+        "choices": [
+          "Para relawan",
+          "Penulis",
+          "Benih-benih itu",
+          "Seorang petani yang tidak disebutkan"
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "questionType": "single",
+      "prompt": "Which notice expresses a requirement?",
+      "choices": [
+        "Visitors might need a map.",
+        "Visitors could bring a snack.",
+        "Visitors may use the lift.",
+        "Visitors must sign in."
+      ],
+      "answer": 3,
+      "explanation": "“Must” menunjukkan kewajiban. “May” memberi izin, sedangkan “might” menyatakan kemungkinan.",
+      "translationId": {
+        "prompt": "Pengumuman mana yang menyatakan kewajiban?",
+        "choices": [
+          "Pengunjung mungkin memerlukan peta.",
+          "Pengunjung bisa membawa camilan.",
+          "Pengunjung boleh memakai lift.",
+          "Pengunjung wajib mengisi daftar hadir."
+        ]
+      }
+    },
+    {
+      "id": "q6",
+      "questionType": "single",
+      "prompt": "Which reply gives permission to use a desk?",
+      "choices": [
+        "It might be broken.",
+        "You may use it now.",
+        "You must not touch it.",
+        "I should clean it."
+      ],
+      "answer": 1,
+      "explanation": "“May” dengan subjek “you” memberi izin dalam jawaban ini. “Must not” justru menyatakan larangan.",
+      "translationId": {
+        "prompt": "Jawaban mana yang memberi izin untuk memakai meja?",
+        "choices": [
+          "Meja itu mungkin rusak.",
+          "Kamu boleh memakainya sekarang.",
+          "Kamu dilarang menyentuhnya.",
+          "Saya sebaiknya membersihkannya."
+        ]
+      }
+    },
+    {
+      "id": "q7",
+      "questionType": "single",
+      "prompt": "Which sentence imagines a situation contrary to the present fact that I own no boat?",
+      "choices": [
+        "If I owned a boat, I would sail here.",
+        "If it rains, I will stay home.",
+        "I used to own a boat.",
+        "I am buying a ticket."
+      ],
+      "answer": 0,
+      "explanation": "Pola “if” dengan bentuk lampau dan “would” dengan kata kerja dasar menyatakan pengandaian yang berlawanan dengan keadaan sekarang.",
+      "translationId": {
+        "prompt": "Kalimat mana yang mengandaikan keadaan yang bertentangan dengan fakta bahwa saat ini saya tidak punya perahu?",
+        "choices": [
+          "Seandainya saya punya perahu, saya akan berlayar ke sini.",
+          "Jika hujan, saya akan tetap di rumah.",
+          "Dulu saya punya perahu.",
+          "Saya sedang membeli tiket."
+        ]
+      }
+    },
+    {
+      "id": "q8",
+      "questionType": "single",
+      "prompt": "In “If the gate opens, we will enter”, what is the condition?",
+      "choices": [
+        "We leave",
+        "The gate opens",
+        "The gate closes",
+        "We enter"
+      ],
+      "answer": 1,
+      "explanation": "Klausa setelah “if” memuat syarat. Bagian “we will enter” adalah hasil yang diharapkan.",
+      "translationId": {
+        "prompt": "Dalam “If the gate opens, we will enter”, apa syaratnya?",
+        "choices": [
+          "Kami pergi",
+          "Gerbang terbuka",
+          "Gerbang tertutup",
+          "Kami masuk"
+        ]
+      }
+    },
+    {
+      "id": "q9",
+      "questionType": "single",
+      "prompt": "Which noun does “who won the prize” describe in “The artist who won the prize thanked her teacher”?",
+      "choices": [
+        "The teacher",
+        "The audience",
+        "The prize",
+        "The artist"
+      ],
+      "answer": 3,
+      "explanation": "Klausa relatif terletak tepat setelah “the artist” dan menjelaskan seniman yang dimaksud.",
+      "translationId": {
+        "prompt": "Kata benda mana yang diterangkan “who won the prize” dalam “The artist who won the prize thanked her teacher”?",
+        "choices": [
+          "Guru itu",
+          "Penonton",
+          "Hadiah itu",
+          "Seniman itu"
+        ]
+      }
+    },
+    {
+      "id": "q10",
+      "questionType": "single",
+      "prompt": "Which relative word shows possession? “I met a writer ___ novel won an award.”",
+      "choices": [
+        "whom",
+        "where",
+        "whose",
+        "when"
+      ],
+      "answer": 2,
+      "explanation": "“Whose” menghubungkan penulis dengan novel miliknya. Setelahnya ada kata benda “novel”.",
+      "translationId": {
+        "prompt": "Kata relatif mana yang menunjukkan kepemilikan dalam “I met a writer ___ novel won an award”?",
+        "choices": [
+          "yang menjadi objek",
+          "di mana",
+          "yang memiliki",
+          "ketika"
+        ]
+      }
+    },
+    {
+      "id": "q11",
+      "questionType": "single",
+      "prompt": "Which sentence uses an -ing form as the subject?",
+      "choices": [
+        "She bought a cycling helmet.",
+        "Cycling saves time.",
+        "We are cycling now.",
+        "I enjoy cycling."
+      ],
+      "answer": 1,
+      "explanation": "“Cycling” menjadi subjek dari “saves”. Setelah “enjoy”, kata yang sama justru menjadi objek.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menggunakan bentuk -ing sebagai subjek?",
+        "choices": [
+          "Dia membeli helm sepeda.",
+          "Bersepeda menghemat waktu.",
+          "Kami sedang bersepeda.",
+          "Saya menikmati bersepeda."
+        ]
+      }
+    },
+    {
+      "id": "q12",
+      "questionType": "single",
+      "prompt": "Which sentence uses an infinitive to express purpose?",
+      "choices": [
+        "We needed a rest.",
+        "We stopped running.",
+        "We stopped to rest.",
+        "We were resting."
+      ],
+      "answer": 2,
+      "explanation": "Infinitif “to rest” menjawab alasan kami berhenti. “Stopped running” menyatakan kegiatan yang dihentikan.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menggunakan infinitif untuk menyatakan tujuan?",
+        "choices": [
+          "Kami membutuhkan istirahat.",
+          "Kami berhenti berlari.",
+          "Kami berhenti untuk beristirahat.",
+          "Kami sedang beristirahat."
+        ]
+      }
+    },
+    {
+      "id": "q13",
+      "questionType": "single",
+      "prompt": "Ayu said, “I am tired.” Which report keeps Ayu as the tired person?",
+      "choices": [
+        "Ayu told him to rest.",
+        "Ayu said she was tired.",
+        "Ayu said we were tired.",
+        "Ayu asked if I was tired."
+      ],
+      "answer": 1,
+      "explanation": "“I” merujuk pada Ayu saat ia berbicara. Dalam laporan orang lain, rujukannya menjadi “she” dan “am” bergeser menjadi “was”.",
+      "translationId": {
+        "prompt": "Ayu berkata, “I am tired.” Kalimat tidak langsung mana yang tetap menyatakan bahwa Ayu yang lelah?",
+        "choices": [
+          "Ayu menyuruhnya beristirahat.",
+          "Ayu berkata bahwa ia lelah.",
+          "Ayu berkata bahwa kami lelah.",
+          "Ayu bertanya apakah saya lelah."
+        ]
+      }
+    },
+    {
+      "id": "q14",
+      "questionType": "single",
+      "prompt": "Ben asked, “Where is the station?” Which sentence reports his question?",
+      "choices": [
+        "Ben described the station.",
+        "Ben knew where the station was.",
+        "Ben asked when the train left.",
+        "Ben asked where the station was."
+      ],
+      "answer": 3,
+      "explanation": "Pertanyaan tidak langsung mempertahankan “where” dan memakai urutan subjek lalu kata kerja, yaitu “the station was”.",
+      "translationId": {
+        "prompt": "Ben bertanya, “Where is the station?” Kalimat mana yang melaporkan pertanyaannya?",
+        "choices": [
+          "Ben menggambarkan stasiun itu.",
+          "Ben tahu di mana stasiun berada.",
+          "Ben bertanya kapan kereta berangkat.",
+          "Ben bertanya di mana stasiun berada."
+        ]
+      }
+    },
+    {
+      "id": "q15",
+      "questionType": "single",
+      "prompt": "Which sentence gives advice without imposing a rule?",
+      "choices": [
+        "You must wear a badge.",
+        "You cannot enter this room.",
+        "You should take a break.",
+        "You are required to register."
+      ],
+      "answer": 2,
+      "explanation": "“Should” menyampaikan saran. Pilihan lain menyatakan kewajiban atau larangan.",
+      "translationId": {
+        "prompt": "Kalimat mana yang memberi saran tanpa menetapkan aturan?",
+        "choices": [
+          "Kamu wajib memakai tanda pengenal.",
+          "Kamu tidak boleh memasuki ruangan ini.",
+          "Kamu sebaiknya beristirahat.",
+          "Kamu diwajibkan mendaftar."
+        ]
+      }
+    },
+    {
+      "id": "q16",
+      "questionType": "single",
+      "prompt": "Which sentence describes a possible future result of a condition?",
+      "choices": [
+        "If the rain stops, we will play.",
+        "We always play indoors.",
+        "It is raining on the field.",
+        "We played after the rain stopped."
+      ],
+      "answer": 0,
+      "explanation": "Bentuk present setelah “if” dan “will” pada klausa hasil menunjukkan kemungkinan yang masih terbuka di masa depan.",
+      "translationId": {
+        "prompt": "Kalimat mana yang menggambarkan kemungkinan hasil suatu syarat di masa depan?",
+        "choices": [
+          "Jika hujan berhenti, kami akan bermain.",
+          "Kami selalu bermain di dalam ruangan.",
+          "Hujan sedang turun di lapangan.",
+          "Kami bermain setelah hujan berhenti."
+        ]
+      }
+    }
+  ]
+}
